@@ -1,0 +1,119 @@
+## The story
+
+::: story Nine million pages on fire
+Around the year 640, a Chinese monk named Xuanzang (Hiuen Tsang) reached **Nalanda** in Bihar after a journey of years. He found ten thousand students and more than a thousand teachers. At the gate stood a learned gatekeeper who asked difficult questions; most visitors had to go home. That was the entrance examination, 1400 years ago. Teaching, food and beds were free, paid for by the income of about a hundred villages.
+
+About 1200 the university was destroyed. It is said that its library burned for three months. In 2014 classes began again at a new Nalanda, a few kilometres from the ruins. India's higher education is a very old story with a gap in the middle; this lesson fills both sides.
+:::
+
+## Ancient centres
+
+| Centre | Where | Known for |
+|---|---|---|
+| **Takshashila** | near Rawalpindi (Pakistan) | oldest; medicine, politics; **Panini, Chanakya, Charaka** |
+| **Nalanda** | Bihar; 5th century, **Kumaragupta I** | Buddhist university; library *Dharmaganja*; Xuanzang, Yijing |
+| **Vikramashila** | Bihar; king **Dharmapala** | tantric Buddhism; six gates with scholars |
+| **Vallabhi** | Gujarat; Maitraka kings | Hinayana; law, administration |
+| Odantapuri | Bihar; Gopala | |
+| Kanchi, Mithila, Nadia | | Sanskrit, Nyaya |
+
+**Gurukula:** pupils lived with the teacher. *Shravana* (hear), *manana* (think), *nididhyasana* (deep meditation). **Upanayana** began Vedic study; **pabbajja** (entry) and **upasampada** (full order) in Buddhist education. **14 vidyas, 64 kalas.** Two kinds of knowledge: *para* and *apara*.
+
+## British time
+
+| Year | |
+|---|---|
+| 1781 | Calcutta Madrasa (Warren Hastings) |
+| 1791 | Banaras Sanskrit College (Jonathan Duncan) |
+| 1813 | **Charter Act**: one lakh rupees a year for education |
+| 1835 | **Macaulay's Minute**: English education |
+| **1854** | **Wood's Despatch**: "Magna Carta" of Indian education |
+| **1857** | universities of **Calcutta, Bombay, Madras** |
+| 1882 | **Hunter Commission** (primary) |
+| 1902, 1904 | Raleigh Commission, Universities Act (Curzon) |
+| 1917 | **Sadler Commission** (Calcutta University) |
+| 1929 | Hartog Committee (waste and stagnation) |
+| 1937 | **Wardha scheme**: Gandhi's *Nai Talim* |
+| 1944 | Sargent Plan |
+
+## After independence
+
+| Year | |
+|---|---|
+| **1948-49** | **Radhakrishnan** University Education Commission → UGC |
+| 1952-53 | Mudaliar (secondary) |
+| **1953 / 1956** | UGC begins / becomes statutory by the **UGC Act, 1956** |
+| **1964-66** | **Kothari Commission**: 10+2+3, 6% of GDP |
+| 1968, **1986** (1992) | national policies |
+| 1985 | IGNOU |
+| 1994 | **NAAC** (Bengaluru) |
+| 2005-09 | National Knowledge Commission (Sam Pitroda) |
+| 2009 | Yash Pal Committee; Right to Education Act |
+| 2013 | RUSA (now PM-USHA) |
+| 2015 | **NIRF** |
+| **2020** | **NEP 2020** (chair of the draft committee: **K. Kasturirangan**) |
+
+## NEP 2020
+
+- School **5+3+3+4** in place of 10+2.
+- **GER of 50% in higher education by 2035.**
+- Degree of 3 or 4 years with **multiple entry and exit**: 1 year certificate, 2 diploma, 3 bachelor, 4 with honours/research.
+- **Academic Bank of Credits.** M.Phil. ended.
+- Large **multidisciplinary** institutions; no hard line between arts and science.
+- One regulator, a **National Research Foundation** (now **ANRF**, Act of 2023).
+- Mother tongue at least to class 5; Indian Knowledge Systems; 6% of GDP; "light but tight" regulation.
+- Four-year integrated B.Ed.
+
+## How it is governed
+
+- Education is on the **Concurrent List** (42nd Amendment, **1976**).
+- **Constitution:** **Art. 21A** free education, 6 to 14; **Art. 45** early childhood; **Art. 30** minorities' institutions; Art. 15(4), 46 weaker sections; **Art. 51A(k)** parents' duty.
+
+| Body | Task |
+|---|---|
+| **UGC** | universities, standards, grants |
+| **AICTE** | technical education |
+| **NCTE** | teacher education |
+| **NAAC** | **accredits** |
+| **NIRF** | **ranks** (5 parameters: teaching, research, graduation outcomes, outreach, perception) |
+| **NTA** | examinations (2017) |
+| **AIU** | association; equivalence of degrees |
+| ICSSR, CSIR, ICAR, ICMR | research |
+| **INFLIBNET** | library network (Gandhinagar) |
+
+**Kinds of universities:** **central** (Act of Parliament; Visitor = President), **state** (Chancellor usually the Governor), **private** (state act), **deemed** (UGC Act, Section 3), **institutes of national importance** (IITs, AIIMS). **Open universities:** first Dr B.R. Ambedkar Open University (1982).
+
+{{fig:ger}}
+
+**Newest official figures (AISHE 2023-24, released in July 2026):** GER **30.0** (women **31.2**), about **4.50 crore** students, **1,289** universities.
+
+**Changes on the way (December 2026):**
+
+- A bill to replace UGC, AICTE and NCTE with one body, the **Viksit Bharat Shiksha Adhishthan**, was introduced in December 2025. It is **still before a joint parliamentary committee**, so UGC continues.
+- NAAC has decided to change from grades to "accredited / not accredited", followed by five maturity levels, but the launch has been **delayed**.
+- NIRF has had a category for the **Sustainable Development Goals** since 2025.
+
+**Values:** *constitutional* (justice, liberty, equality, fraternity), *human*, *professional*. **Value education:** by example more than by lecture.
+
+::: check Which commission said "The destiny of India is now being shaped in her classrooms"?
+The **Kothari Commission** (1964-66).
+:::
+
+::: exam
+Order of commissions, body and task, ancient centre and founder, NEP numbers, articles of the Constitution. **Look at the news once more in the last week.**
+:::
+
+::: mistake
+- **NAAC ranks.** NAAC accredits, NIRF ranks.
+- **UGC Act 1953.** It began in 1953; the Act is of **1956**.
+- **Education is a state subject.** Since 1976 it is concurrent.
+:::
+
+::: summary
+- Takshashila, Nalanda (Kumaragupta), Vikramashila (Dharmapala), Vallabhi.
+- 1813, 1835, 1854, 1857, 1882, 1917, 1937.
+- Radhakrishnan 1948, Kothari 1964, NEP 1986, NEP 2020.
+- NEP 2020: 5+3+3+4, GER 50% by 2035, credits, multiple exit.
+- Concurrent List since 1976. Art. 21A.
+- NAAC accredits, NIRF ranks, NTA examines.
+:::

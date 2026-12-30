@@ -1,0 +1,97 @@
+## The story
+
+::: story The women who held the trees
+In March 1973, workers came to a mountain village in what is now Uttarakhand to cut down ash trees. The villagers had no weapons and no money. They did one simple thing: they **hugged** the trees. "Cut us first." A year later, in Reni, **Gaura Devi** and 27 women stood all night between the axes and 2,500 trees. The men with axes went away.
+
+*Chipko* means "to stick to". These women had read no book about ecology. But they knew what every scientist now repeats: forest means soil, water, fuel and life. This chapter is about how people live from nature, how they spoil it, and what the world has promised to do.
+:::
+
+## Development and environment
+
+**Sustainable development** (**Brundtland Report**, *Our Common Future*, **1987**): development that meets the needs of today without harming the ability of **future generations** to meet theirs.
+
+| Year | Event |
+|---|---|
+| 1972 | **Stockholm** conference: first on the human environment; 5 June = World Environment Day |
+| 1987 | **Montreal Protocol** (ozone); Brundtland Report |
+| 1992 | **Rio Earth Summit**: Agenda 21, UNFCCC, biodiversity convention |
+| 1997 | **Kyoto Protocol** (emission cuts for rich countries) |
+| 2000 | **MDGs**: 8 goals to 2015 |
+| 2015 | **SDGs**: **17 goals, 169 targets, to 2030**; **Paris Agreement**: well below 2 °C, if possible 1.5 °C |
+| 2021 | Glasgow: India's net zero by **2070** |
+| 2022 | Montreal: protect 30% of land and sea by 2030 |
+
+**The 17 SDGs in order:** 1 no poverty, 2 zero hunger, 3 health, 4 **quality education**, 5 gender equality, 6 water, 7 clean energy, 8 work and growth, 9 industry and innovation, 10 less inequality, 11 cities, 12 responsible consumption, 13 **climate action**, 14 life below water, 15 life on land, 16 peace and justice, 17 partnerships.
+
+**Approaches:** *anthropocentric* (man first), *ecocentric* (nature first). **Ecological footprint:** land needed for our way of life. **Carbon footprint:** greenhouse gases we cause.
+
+## Pollution
+
+**Air**
+
+- **Primary** pollutants come directly: CO, SO₂, NO, dust. **Secondary** form in the air: **ozone**, PAN, acid rain, smog.
+- **PM2.5**: smaller than 2.5 µm; goes deep into the lungs. **CO** binds to haemoglobin. **SO₂, NOₓ → acid rain** (pH below 5.6).
+- **Photochemical smog** (Los Angeles): NOₓ + hydrocarbons + sunlight. **Classical smog** (London): smoke + fog + SO₂.
+- **AQI India** has 8 pollutants: PM10, PM2.5, NO₂, SO₂, CO, O₃, NH₃, Pb. 0 to 50 good; 401 to 500 severe.
+
+**Water**
+
+- **BOD** (biochemical oxygen demand): high BOD = dirty. **DO** = dissolved oxygen: high = clean.
+- **Eutrophication:** fertiliser → algae → no oxygen → dead fish.
+- Mercury → **Minamata**; cadmium → **Itai-itai**; arsenic → black foot; fluoride → teeth and bones; nitrate → blue baby.
+- **Biomagnification:** DDT grows along the food chain.
+
+**Noise** (dB): day limits: industry 75, commercial 65, homes **55**, silence zone 50; night 45 for homes.
+
+**Solid waste:** reduce, reuse, recycle. E-waste: lead, mercury, cadmium. **Radioactive** waste.
+
+## Climate change
+
+{{fig:greenhouse}}
+
+**Greenhouse gases:** water vapour, **CO₂**, **CH₄** (cattle, rice fields), **N₂O** (fertiliser), CFCs, O₃. **Global warming potential** (100 years): CO₂ 1, CH₄ about 28, N₂O about 265 to 273, SF₆ over 23,000. The largest share of human warming: **CO₂**.
+
+**Ozone layer** (stratosphere) stops UV; destroyed by chlorine from **CFCs**. Unit: Dobson.
+
+**Mitigation** = less emission. **Adaptation** = live with the change.
+
+**India's promises:** by 2030: 50% of power capacity from non-fossil sources and 45% less emission intensity than in 2005. In March 2026 the government approved the next goals for 2035: **47%** less intensity and **60%** non-fossil capacity. Net zero in 2070.
+
+## Energy
+
+| Renewable | Not renewable |
+|---|---|
+| sun, wind, water, biomass, geothermal, tides | coal, oil, gas, uranium |
+
+In November 2026, about **56%** of India's installed power capacity was non-fossil (solar the largest, about 180 GW), but coal still produces most of the electricity. **International Solar Alliance:** India and France, 2015; seat in Gurugram.
+
+## Life and disasters
+
+- **Biodiversity hotspots in India:** Himalaya, Western Ghats, Indo-Burma, Sundaland (Nicobar).
+- *In situ:* national parks, biosphere reserves. *Ex situ:* zoos, seed banks.
+- **Natural disasters:** earthquake (Richter, magnitude), cyclone, flood, drought, tsunami, landslide. Cycle: prevention → preparedness → response → recovery. **NDMA** (Disaster Management Act, **2005**; chair: Prime Minister).
+
+**Laws:** Wildlife 1972, Water 1974, Air 1981, **Environment (Protection) Act 1986** (after Bhopal, 1984), Biodiversity 2002, **National Green Tribunal 2010**. **EIA** = environmental impact assessment, before large projects. **National Action Plan on Climate Change** 2008: 8 missions.
+
+::: check A lake has a very high BOD. Is the water good?
+No. Microbes use much oxygen to break down the dirt. Fish cannot breathe.
+:::
+
+::: exam
+Years and agreements in order, SDG number, pollutant and illness, PM2.5, primary or secondary pollutant, India's targets. Check the newest numbers a week before the exam.
+:::
+
+::: mistake
+- **"Ozone is good."** Above yes, near the ground no.
+- **MDGs 17.** MDGs 8, SDGs 17.
+- **High DO = dirty.** High **BOD** is dirty.
+:::
+
+::: summary
+- Brundtland 1987; Rio 1992; Kyoto 1997; Paris 2015; SDGs 17 to 2030.
+- Montreal = ozone. Kyoto, Paris = climate.
+- Secondary pollutants: ozone, PAN.
+- Minamata mercury, Itai-itai cadmium.
+- India: net zero 2070.
+- EPA 1986, NGT 2010, DM Act 2005.
+:::

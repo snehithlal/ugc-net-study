@@ -1,0 +1,221 @@
+? E An argument that goes from particular cases to a general rule is
++ inductive
+- deductive
+- circular
+- invalid
+~ One crow, two crows, all crows.
+= Induction: particular → general, and the conclusion is probable.
+? E In a valid deductive argument with true premises, the conclusion is
++ certainly true
+- probably true
+- false
+- unknown
+~ Sound argument.
+= The form guarantees that truth passes from premises to conclusion.
+? E The contradictory of "All students are honest" is
++ Some students are not honest
+- No student is honest
+- Some students are honest
+- All honest people are students
+~ A and O.
+= One single dishonest student is enough to make "All" false.
+? E If "No cat is a dog" is true, then "Some cats are dogs" is
++ false
+- true
+- uncertain
+- probable
+~ E and I are contradictory.
+= If one is true, the other must be false.
+? E "All A are B. All B are C." It follows that
++ all A are C
+- all C are A
+- no A is C
+- some A are not C
+~ A circle in a circle in a circle.
+= A lies inside B and B inside C.
+So A lies inside C.
+? E "All roses are flowers. Some flowers are red." It follows that
++ none of the other three follows
+- some roses are red
+- all roses are red
+- no rose is red
+~ Draw the red part away from the roses.
+= The red flowers may or may not be roses.
+Nothing is certain.
+? E Knowing that there is fire because one sees smoke is
++ anumana
+- pratyaksha
+- upamana
+- shabda
+~ Not seen but concluded.
+= Smoke is seen (pratyaksha), fire is inferred (anumana).
+? E Knowledge from the word of a trustworthy person is
++ shabda
+- anupalabdhi
+- arthapatti
+- anumana
+~ Shabda = word.
+= Verbal testimony of a reliable person or text is shabda.
+? E The school that accepts only perception is
++ Charvaka
+- Nyaya
+- Samkhya
+- Advaita Vedanta
+~ The materialists of India.
+= Charvaka rejects even inference, because it can go wrong.
+? E How many pramanas does the Nyaya school accept?
++ 4
+- 2
+- 3
+- 6
+~ Perception, inference, …
+= Pratyaksha, anumana, upamana, shabda.
+? E Devadatta is fat but does not eat by day; so he eats at night. This is
++ arthapatti
+- upamana
+- pratyaksha
+- anupalabdhi
+~ The only possible explanation.
+= Postulation: we accept a fact because nothing else explains what we see.
+? E "There is no jar on the table" is known by
++ anupalabdhi
+- upamana
+- shabda
+- arthapatti
+~ Knowing an absence.
+= Non-apprehension: the jar would be seen if it were there.
+? E The constant relation between smoke and fire is called
++ vyapti
+- paksha
+- sadhya
+- upanaya
+~ The heart of inference.
+= Vyapti = invariable relation between hetu and sadhya.
+? M In "The hill has fire because it has smoke", the hill is the
++ paksha
+- hetu
+- sadhya
+- sapaksha
+~ The place about which we speak.
+= Paksha: hill. Sadhya: fire. Hetu: smoke. Sapaksha: kitchen.
+? E "Don't believe her theory; she is too young." This is the fallacy of
++ ad hominem
+- straw man
+- slippery slope
+- false dilemma
+~ Against the person.
+= Her age says nothing about the theory.
+? E "Everyone is buying this phone, so it must be the best." This is
++ ad populum
+- circular reasoning
+- red herring
+- ad hominem
+~ Popular = many people.
+= The number of believers does not prove a claim.
+? E "The rooster crows, then the sun rises; so the rooster makes the sun rise." This is
++ false cause (post hoc)
+- straw man
+- false dilemma
+- appeal to authority
+~ After it, therefore because of it.
+= That B follows A in time does not show that A causes B.
+? M "Some S are P" is true. Then "Some S are not P" is
++ uncertain
+- true
+- false
+- contradictory
+~ Subcontraries can both be true.
+= Perhaps all S are P, perhaps not.
+From I alone we cannot decide O.
+? M Two contrary statements
++ cannot both be true but may both be false
+- cannot both be false but may both be true
+- are always both true
+- always have opposite truth values
+~ "All are tall", "None is tall".
+= Both can be false if some are tall and some not.
+Opposite truth values belong to contradictories.
+? M The right order of the five members of the Nyaya syllogism is
++ pratijna, hetu, udaharana, upanaya, nigamana
+- hetu, pratijna, upanaya, udaharana, nigamana
+- pratijna, udaharana, hetu, nigamana, upanaya
+- udaharana, hetu, pratijna, upanaya, nigamana
+~ Claim, reason, example, use, conclusion.
+= Claim first, conclusion last, and the example stands in the middle.
+? M "Sound is eternal because it is produced" is the hetvabhasa called
++ viruddha
+- asiddha
+- badhita
+- satpratipaksha
+~ The reason proves the opposite.
+= What is produced also ends.
+So the reason contradicts the claim: viruddha.
+? M The river is swollen, so it must have rained in the hills. In Nyaya this anumana is
++ sheshavat
+- purvavat
+- samanyatodrishta
+- shabda
+~ From effect to cause.
+= Purvavat: cause → effect (clouds → rain).
+Sheshavat: effect → cause.
+? M "All dogs are animals. No animal is a stone." It follows that
++ no dog is a stone
+- some dogs are stones
+- all stones are dogs
+- some stones are animals
+~ Dogs live inside the animal circle.
+= Stones are completely outside the animal circle.
+So they are outside the dog circle too.
+? M From two negative premises
++ no conclusion follows
+- a negative conclusion follows
+- an affirmative conclusion follows
+- a universal conclusion follows
+~ No link remains.
+= The middle term is separated from both ends.
+So nothing connects them.
+? M "Either you support this law or you hate your country." This is a
++ false dilemma
+- hasty generalisation
+- circular argument
+- straw man
+~ Are there really only two choices?
+= A person can love the country and still dislike the law.
+? M A valid argument may have
++ false premises
+- true premises and a false conclusion
+- no premises
+- a conclusion that does not follow
+~ Valid = right form.
+= "All cats are green; Tom is a cat; Tom is green" is valid, though its first premise is false.
+True premises with a false conclusion is never valid.
+? E In "Because it is raining, the match is cancelled", the premise is
++ it is raining
+- the match is cancelled
+- both parts
+- neither part
+~ What gives the reason?
+= "Because" marks the premise.
+? M How many pramanas does Advaita Vedanta accept?
++ 6
+- 4
+- 5
+- 3
+~ With Bhatta Mimamsa.
+= Perception, inference, comparison, testimony, postulation, non-perception.
+? H Statements: Some teachers are writers. All writers are readers. Conclusions: (I) Some teachers are readers. (II) Some readers are teachers.
++ both follow
+- only I follows
+- only II follows
+- neither follows
+~ "Some A are B" can be turned round.
+= The teachers who are writers are also readers: I follows.
+Turning it round: some readers are teachers: II follows.
+? H If "All A are B" is false, which one is certainly true?
++ Some A are not B
+- No A is B
+- Some A are B
+- All B are A
+~ Contradictory.
+= The false A makes O true.
+The others may or may not be true.

@@ -1,0 +1,58 @@
+? E In a pie chart, 25% is shown by an angle of
++ 90°
+- 25°
+- 45°
+- 100°
+~ 1% = 3.6°.
+= $25\times3.6=90°$: a quarter of the circle.
+? E The best chart for showing how a value changes over many years is a
++ line graph
+- pie chart
+- scatter plot
+- table of contents
+~ Follow the line through time.
+= A line joins the points and shows the trend.
+? E In a histogram the bars touch each other because the data are
++ continuous
+- discrete
+- qualitative
+- nominal
+~ One class ends where the next begins.
+= Heights 150-155, 155-160 have no gap between them.
+? E A rate rises from 40% to 50%. The rise is
++ 10 percentage points
+- 10 per cent
+- 25 percentage points
+- 50 per cent
+~ Points: simple difference.
+= 50 − 40 = 10 points.
+As a relative change it is 10/40 = 25 per cent.
+? M The ogive (cumulative frequency curve) is used to find the
++ median
+- mode
+- range only
+- standard deviation
+~ Go to half of the total.
+= Find N/2 on the vertical axis, go to the curve and then down.
+? E The five V's of big data do not include
++ validity of visas
+- volume
+- velocity
+- variety
+~ Volume, velocity, variety, veracity, value.
+= The other three are the original V's.
+? E The Indian portal for open government data is
++ data.gov.in
+- swayam.gov.in
+- ndl.gov.in
+- umang.gov.in
+~ Read the name.
+= It offers data sets of ministries for free use.
+? H Assertion: The average of 40% of class A and 60% of class B is always 50%. Reason: The classes may have different sizes.
++ the assertion is false but the reason is true
+- both are true and the reason explains the assertion
+- both are true but the reason does not explain it
+- both are false
+~ 10 pupils and 100 pupils.
+= The simple average is right only for equal classes.
+So the assertion is false, and the reason tells why.

@@ -1,0 +1,220 @@
+? E Nalanda university was founded by
++ Kumaragupta I
+- Ashoka
+- Dharmapala
+- Harsha
+~ A Gupta king, 5th century.
+= Dharmapala founded Vikramashila. Harsha supported Nalanda later.
+? E Vikramashila was founded by
++ Dharmapala
+- Kumaragupta I
+- Chandragupta Maurya
+- Gopala
+~ A Pala king.
+= Gopala founded Odantapuri; his son Dharmapala founded Vikramashila.
+? E NEP 2020 wants to reach a gross enrolment ratio in higher education of
++ 50% by 2035
+- 30% by 2030
+- 100% by 2030
+- 50% by 2047
+~ Half of the young people.
+= The aim is 50% by 2035. (100% by 2030 is for school education.)
+? E The body that accredits universities and colleges in India is
++ NAAC
+- NIRF
+- NTA
+- AIU
+~ National Assessment and … Council.
+= NIRF ranks, NTA conducts examinations.
+? E The UGC became a statutory body by an Act of
++ 1956
+- 1948
+- 1953
+- 1986
+~ Three years after it began.
+= It was opened in 1953 and got its Act in 1956.
+? E The Kothari Commission worked during
++ 1964-66
+- 1948-49
+- 1952-53
+- 1985-86
+~ It proposed 10+2+3.
+= Radhakrishnan 1948-49, Mudaliar 1952-53, Kothari 1964-66.
+? E The document called the Magna Carta of Indian education is
++ Wood's Despatch
+- Macaulay's Minute
+- the Charter Act
+- the Sargent Plan
+~ 1854.
+= It planned a full system from primary school to university.
+? E The first three modern universities of India (1857) were at
++ Calcutta, Bombay and Madras
+- Delhi, Banaras and Aligarh
+- Lahore, Allahabad and Calcutta
+- Mysore, Patna and Madras
+~ The three Presidency towns.
+= They followed the model of London University.
+? E Education was put on the Concurrent List by the
++ 42nd Amendment
+- 44th Amendment
+- 86th Amendment
+- 73rd Amendment
+~ 1976.
+= Before 1976 it was a state subject.
+The 86th gave the right to education.
+? E The article of the Constitution that gives free and compulsory education to children of 6 to 14 is
++ 21A
+- 30
+- 45
+- 51A
+~ Beside the right to life.
+= Added by the 86th Amendment, 2002.
+? E The committee that drafted NEP 2020 was led by
++ K. Kasturirangan
+- D.S. Kothari
+- Yash Pal
+- Sam Pitroda
+~ A former head of ISRO.
+= The Kasturirangan committee gave its draft in 2019.
+? E In place of 10+2, NEP 2020 gives the school structure
++ 5+3+3+4
+- 5+3+4+3
+- 3+5+3+4
+- 8+4
+~ 15 years, beginning at age 3.
+= Foundational 5, preparatory 3, middle 3, secondary 4.
+? E The Visitor of central universities is the
++ President of India
+- Prime Minister
+- Governor
+- Education Minister
+~ The head of the state.
+= In state universities the Governor is usually the Chancellor.
+? E Technical education is looked after by
++ AICTE
+- NCTE
+- ICSSR
+- NCERT
+~ T for Technical.
+= NCTE: teacher education. ICSSR: social science research.
+? E The NIRF was started in 2015 to
++ rank higher education institutions
+- give loans
+- conduct NET
+- print textbooks
+~ R for Ranking.
+= It ranks on five groups of parameters.
+? E The famous Chinese visitor who studied at Nalanda in the 7th century was
++ Xuanzang (Hiuen Tsang)
+- Fa-Hien
+- Marco Polo
+- Al-Biruni
+~ In the time of Harsha.
+= Fa-Hien came in the early 5th century.
+? E Under NEP 2020, a student who leaves after two years of an undergraduate programme receives a
++ diploma
+- certificate
+- degree
+- nothing
+~ 1, 2, 3, 4 years.
+= 1: certificate, 2: diploma, 3: bachelor's degree, 4: with honours or research.
+? E Gandhi's scheme of basic education (Nai Talim) is known as the
++ Wardha scheme
+- Hartog scheme
+- Sargent scheme
+- Sadler scheme
+~ A town in Maharashtra, 1937.
+= Learning through a craft, in the mother tongue, free for seven years.
+? M Put in order: (a) Hunter Commission, (b) Wood's Despatch, (c) Sadler Commission, (d) Macaulay's Minute.
++ d, b, a, c
+- b, d, a, c
+- d, a, b, c
+- a, b, d, c
+~ 1835, 1854, 1882, 1917.
+= Macaulay 1835, Wood 1854, Hunter 1882, Sadler 1917.
+? M The first open university in India was
++ Dr B.R. Ambedkar Open University, Hyderabad
+- IGNOU, New Delhi
+- YCMOU, Nashik
+- Kota Open University
+~ Three years before IGNOU.
+= It began in 1982 as Andhra Pradesh Open University. IGNOU came in 1985.
+? M Deemed-to-be universities are declared under which section of the UGC Act?
++ Section 3
+- Section 12B
+- Section 2(f)
+- Section 22
+~ 12B is about grants.
+= Section 2(f) defines a university, 3 is for deemed universities, 12B for central grants, 22 for the right to give degrees.
+? M According to AISHE 2023-24 (released in July 2026), the GER in higher education is
++ 30.0
+- 23.7
+- 27.3
+- 50.0
+~ It crossed this round number for the first time.
+= 23.7 was the value of 2014-15.
+50 is the goal for 2035.
+? M Which article gives minorities the right to set up and run educational institutions?
++ Article 30
+- Article 19
+- Article 21A
+- Article 46
+~ Next to Article 29.
+= Article 29 protects language and culture; 30 gives the right to institutions; 46 cares for weaker sections.
+? M The library of Nalanda was called
++ Dharmaganja
+- Saraswati Mahal
+- Shodhganga
+- Vishwa Bharati
+~ The mart of religion or truth.
+= It had three buildings: Ratnasagara, Ratnodadhi and Ratnaranjaka.
+? M The recommendation to spend 6% of national income on education was first made by the
++ Kothari Commission
+- Radhakrishnan Commission
+- Hunter Commission
+- Yash Pal Committee
+~ 1964-66.
+= Both later policies, 1986 and 2020, repeated the aim.
+? M At the end of 2026, the Viksit Bharat Shiksha Adhishthan Bill is
++ before a joint parliamentary committee
+- already an Act that replaced UGC
+- rejected by the Supreme Court
+- a part of the Constitution
+~ Introduced in December 2025.
+= It wants to replace UGC, AICTE and NCTE.
+Until it is passed, these bodies continue.
+? E An Academic Bank of Credits is used to
++ store and transfer the credits of a student
+- give loans to students
+- pay teachers' salaries
+- keep library books
+~ Credits, not rupees.
+= It makes multiple entry and exit possible.
+? E The home of NAAC is in
++ Bengaluru
+- New Delhi
+- Mumbai
+- Hyderabad
+~ In Karnataka.
+= It was set up in 1994 as an autonomous body of the UGC.
+? M In Vedic education, the three steps were
++ shravana, manana, nididhyasana
+- pabbajja, upasampada, nirvana
+- pratijna, hetu, udaharana
+- certificate, diploma, degree
+~ Hear, think, meditate.
+= Pabbajja and upasampada belong to Buddhist education.
+? M Values such as justice, liberty, equality and fraternity in the Preamble are
++ constitutional values
+- market values
+- aesthetic values
+- religious values
+~ Where are they written?
+= They are written in the Preamble of the Constitution.
+? E The National Testing Agency conducts, among others,
++ UGC NET
+- UPSC Civil Services
+- bank examinations
+- driving tests
+~ You are preparing for it.
+= NTA was set up in 2017 and also conducts JEE Main, NEET UG and CUET.

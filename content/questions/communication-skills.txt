@@ -1,0 +1,214 @@
+? E Communication with yourself is called
++ intrapersonal
+- interpersonal
+- mass
+- group
+~ Intra = inside.
+= Thinking, planning and talking to yourself are intrapersonal.
+Interpersonal is between persons.
+? E Changing an idea into words or signs is
++ encoding
+- decoding
+- feedback
+- noise
+~ Done by the sender.
+= The sender encodes, the receiver decodes.
+? E A word that is understood in two different ways is an example of a
++ semantic barrier
+- physical barrier
+- organisational barrier
+- time barrier
+~ It concerns meaning.
+= Semantics = the study of meaning.
+? E The study of body movements in communication is called
++ kinesics
+- proxemics
+- haptics
+- chronemics
+~ Kinetic = moving.
+= Kinesics: movement. Proxemics: distance. Haptics: touch. Chronemics: time.
+? E "Who says what in which channel to whom with what effect" is the model of
++ Lasswell
+- Berlo
+- Schramm
+- Aristotle
+~ 1948, five questions.
+= Harold Lasswell put communication into these five questions.
+? E Which model brought the idea of noise?
++ Shannon-Weaver
+- Lasswell
+- Aristotle
+- Two-step flow
+~ They were working on telephone lines.
+= Shannon and Weaver described how noise disturbs a signal on its way.
+? E The informal channel of an organisation is called the
++ grapevine
+- hierarchy
+- circular
+- memorandum
+~ It grows in all directions.
+= Rumours and friendly talk spread quickly without following the official lines.
+? E The response of the receiver to the sender is
++ feedback
+- encoding
+- channel
+- context
+~ It closes the circle.
+= Feedback shows whether the message was understood.
+? E Media tell people "what to think about". This is the theory of
++ agenda setting
+- magic bullet
+- uses and gratifications
+- spiral of silence
+~ McCombs and Shaw.
+= By giving much space to a topic, media make it look important.
+? E In the two-step flow theory, information goes from media first to
++ opinion leaders
+- children
+- the government
+- advertisers
+~ People trust people.
+= Opinion leaders use media more and pass the ideas on to others.
+? E The best classroom communication is
++ two-way
+- one-way
+- only written
+- without questions
+~ The learner should be active.
+= Questions and answers let the teacher see whether pupils understand.
+? E Distance between persons as a form of communication is studied in
++ proxemics
+- kinesics
+- paralanguage
+- semiotics
+~ Proximity.
+= Edward Hall described intimate, personal, social and public distance.
+? E The tone and speed of the voice belong to
++ paralanguage
+- verbal content
+- haptics
+- proxemics
+~ "Beside language".
+= Not what is said, but how it is said.
+? E In mass communication, feedback is usually
++ delayed and limited
+- immediate
+- impossible
+- always face to face
+~ A letter to the editor.
+= The audience is large and far away.
+Its reaction comes late, through surveys, letters or sales.
+? E Communication from a clerk to the manager is
++ upward
+- downward
+- horizontal
+- diagonal
+~ Lower level to higher level.
+= Reports, suggestions and complaints go upward.
+? E Berlo's model is known by the letters
++ SMCR
+- AIDA
+- SWOT
+- PQRST
+~ Source, message, …
+= Source, Message, Channel, Receiver.
+? M A model in which both people send and receive at the same time is
++ transactional
+- linear
+- hypodermic
+- vertical
+~ While you speak, you see my face.
+= In a transactional model there are no fixed roles; both affect each other all the time.
+? M Schramm said that communication succeeds when sender and receiver share
++ a common field of experience
+- the same age
+- the same phone
+- the same profession only
+~ Two overlapping circles.
+= The more experience they share, the better the message is understood.
+? E The phrase "the medium is the message" is by
++ Marshall McLuhan
+- Wilbur Schramm
+- Paulo Freire
+- Harold Lasswell
+~ He also spoke of the "global village".
+= McLuhan said that the kind of medium itself changes society, whatever its content.
+? M The theory that says that media act on people directly like an injection is
++ the hypodermic needle theory
+- cultivation theory
+- uses and gratifications theory
+- gatekeeping
+~ Also called magic bullet.
+= It sees the audience as passive. Later studies showed that people are more active.
+? M Assertion: Good teachers use pauses while speaking. Reason: Pauses give learners time to decode the message.
++ both are true and the reason explains the assertion
+- both are true but the reason does not explain it
+- the assertion is true but the reason is false
+- both are false
+~ The receiver needs time too.
+= Pauses help understanding and hold attention.
+The reason explains it exactly.
+? M Prasar Bharati is the public body that runs
++ Akashvani and Doordarshan
+- private television channels
+- newspapers
+- the Press Council of India
+~ Public radio and TV.
+= It was set up in 1997 under the Prasar Bharati Act, 1990.
+? E Listening in which you try to feel what the speaker feels is
++ empathetic listening
+- critical listening
+- selective listening
+- passive listening
+~ Empathy.
+= Critical listening judges; empathetic listening understands feelings.
+? M Which is the right order?
++ encoding, channel, decoding, feedback
+- decoding, encoding, channel, feedback
+- channel, encoding, feedback, decoding
+- encoding, feedback, channel, decoding
+~ Follow the message.
+= Sender encodes → channel carries → receiver decodes → feedback returns.
+? M In Flanders' interaction analysis, the largest number of categories is for
++ teacher talk
+- pupil talk
+- silence
+- writing on the board
+~ 7, 2 and 1.
+= Seven categories are for teacher talk, two for pupil talk, one for silence or confusion.
+? E An editor who decides which news is published is acting as a
++ gatekeeper
+- receiver
+- opinion leader
+- decoder
+~ He opens or closes the gate.
+= Gatekeeping means choosing what passes on to the public.
+? M A speaker uses many technical words before village farmers. The main barrier is
++ jargon, a semantic barrier
+- a physical barrier
+- information overload only
+- a chronemic barrier
+~ They hear well but do not understand.
+= The sound arrives but not the meaning.
+The words do not belong to the listeners' experience.
+? E Doordarshan began in India in
++ 1959
+- 1947
+- 1975
+- 1982
+~ A small experiment in Delhi.
+= It started on 15 September 1959. Colour TV came in 1982.
+? M If a person's words and body language disagree, listeners usually believe the
++ body language
+- words
+- written text
+- grammar
+~ "I am not angry!" shouted with a red face.
+= Non-verbal signs are less controlled, so people take them as more honest.
+? E Intimate distance in Hall's proxemics goes up to about
++ 45 cm
+- 1.2 m
+- 3.6 m
+- 7 m
+~ Family and close friends.
+= Intimate: to 45 cm. Personal: to 1.2 m. Social: to 3.6 m. Public: beyond.

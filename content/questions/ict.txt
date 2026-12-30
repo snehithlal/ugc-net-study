@@ -1,0 +1,220 @@
+? E Which memory loses its contents when the power is switched off?
++ RAM
+- ROM
+- hard disk
+- DVD
+~ Volatile.
+= RAM needs power to keep data. ROM, disks and DVDs keep it.
+? E Which protocol is used to send email?
++ SMTP
+- POP3
+- IMAP
+- DNS
+~ S for Send (Simple Mail Transfer Protocol).
+= SMTP sends. POP3 and IMAP fetch the mail.
+? E The full form of URL is
++ Uniform Resource Locator
+- Universal Record Link
+- United Resource Line
+- Uniform Reading List
+~ The address of a page.
+= It tells the browser where a resource is found.
+? E Which one is the largest?
++ terabyte
+- gigabyte
+- megabyte
+- kilobyte
+~ K, M, G, T.
+= Each step is 1024 times larger: KB < MB < GB < TB.
+? E SWAYAM PRABHA is
++ a group of education TV channels
+- a digital library
+- a payment app
+- a list of theses
+~ PRABHA comes through the dish.
+= SWAYAM: online courses.
+SWAYAM PRABHA: DTH television channels.
+? E A false email that tries to steal your password is called
++ phishing
+- spamming
+- hacking a server
+- buffering
+~ It sounds like "fishing".
+= The mail is the bait, and it looks as if it comes from a bank or company.
+? E A malicious program that spreads through networks by itself, without a host file, is a
++ worm
+- virus
+- Trojan horse
+- cookie
+~ A virus needs a file.
+= A worm copies itself from computer to computer without help.
+? E The brain of a computer is the
++ CPU
+- RAM
+- monitor
+- modem
+~ ALU + CU.
+= The central processing unit carries out the instructions.
+? E Which one is an operating system?
++ Linux
+- MS Word
+- Google Chrome
+- Photoshop
+~ It manages the whole computer.
+= Word, Chrome and Photoshop are application programs that run on an operating system.
+? E DNS changes
++ a domain name into an IP address
+- a picture into text
+- analog into digital signals
+- a program into machine code
+~ The telephone book of the internet.
+= You type a name; computers need a number.
+? E In a mail, addresses in this field are hidden from the other receivers:
++ Bcc
+- Cc
+- To
+- Subject
+~ B for blind.
+= Blind carbon copy.
+? E OMR is used mostly for
++ checking objective answer sheets
+- reading cheques
+- typing text
+- printing photos
+~ Optical **mark** recognition.
+= It finds the marked circles. Cheques use MICR.
+? E Two-way learning at the same time, such as a live video class, is
++ synchronous
+- asynchronous
+- offline
+- self-paced only
+~ Same time.
+= Recorded lectures and forums are asynchronous.
+? E MOOC stands for
++ Massive Open Online Course
+- Modern Online Open Class
+- Multiple Option Online Course
+- Main Open Office Computer
+~ Open to everyone, very many learners.
+= SWAYAM and NPTEL offer MOOCs.
+? E Which is a private network that uses internet technology inside an organisation?
++ intranet
+- extranet
+- WWW
+- Ethernet cable
+~ Intra = inside.
+= An extranet opens a part of it to partners.
+? E The binary number 1101 is equal to the decimal number
++ 13
+- 11
+- 14
+- 15
+~ 8, 4, 2, 1.
+= $8+4+0+1=13$.
+? E Learning that combines classroom and online teaching is called
++ blended learning
+- rote learning
+- flipped memory
+- distance learning only
+~ A mixture.
+= Blended = face to face + online.
+? E In a flipped classroom, pupils
++ study the lecture at home and practise in class
+- sit with their backs to the teacher
+- never meet the teacher
+- write examinations at home only
+~ Lecture and homework change places.
+= Class time is then free for questions and problems.
+? E Which one is an example of open source software?
++ LibreOffice
+- MS Office
+- Adobe Photoshop
+- Windows
+~ Anyone may read and change its code.
+= LibreOffice, Linux, Firefox and Moodle are open source.
+? M The right order from small to large is
++ PAN, LAN, MAN, WAN
+- LAN, PAN, WAN, MAN
+- WAN, MAN, LAN, PAN
+- PAN, MAN, LAN, WAN
+~ Person, local, city, wide.
+= Personal (metres), local (building), metropolitan (city), wide (country, world).
+? M Put in order of speed, fastest first:
++ register, cache, RAM, hard disk
+- RAM, cache, register, hard disk
+- cache, register, hard disk, RAM
+- hard disk, RAM, cache, register
+~ The nearer to the CPU, the faster.
+= Registers are inside the CPU, then cache, then RAM, then disk.
+? M The National Digital Library of India is developed by
++ IIT Kharagpur
+- IIT Madras
+- INFLIBNET
+- IGNOU
+~ In West Bengal.
+= NDLI is a project of the Ministry of Education through IIT Kharagpur.
+Shodhganga is by INFLIBNET.
+? M A program that translates and runs another program line by line is
++ an interpreter
+- a compiler
+- an assembler
+- a loader
+~ Like a live translator.
+= A compiler translates the whole program first.
+? M SaaS, PaaS and IaaS are kinds of
++ cloud services
+- computer viruses
+- printers
+- network cables
+~ "As a Service".
+= Software, Platform and Infrastructure as a Service.
+? M The first public computer network, from which the internet grew, was
++ ARPANET
+- NSFNET
+- ERNET
+- Ethernet
+~ USA, 1969.
+= ARPANET joined four universities in 1969.
+? E An online service of the government for its citizens belongs to
++ G2C
+- G2B
+- G2G
+- B2B
+~ C for citizens.
+= Examples: passport, DigiLocker, income tax return.
+? E A program that locks your files and asks for money is
++ ransomware
+- spyware
+- adware
+- freeware
+~ Ransom.
+= The files are encrypted. The best protection is a good backup.
+? E HTTPS is safer than HTTP because
++ the data are encrypted
+- the page is shorter
+- it needs no password
+- it works without the internet
+~ S = secure.
+= Others on the way cannot read what is sent.
+? M Which statement is correct?
++ The World Wide Web is a service that runs on the internet
+- The internet is a part of the World Wide Web
+- The two names mean the same
+- The web is older than the internet
+~ Email runs on the internet too, but is not the web.
+= The internet (from 1969) is the network.
+The web (from about 1990) is a system of linked pages on it.
+? M The main law on electronic records and cyber crime in India is the
++ Information Technology Act, 2000
+- Right to Information Act, 2005
+- Copyright Act, 1957
+- Companies Act, 2013
+~ Y2K year.
+= It gives legal value to electronic records and digital signatures and punishes cyber crimes.
+? E Which file ending belongs to a picture?
++ .png
+- .mp3
+- .exe
+- .xlsx
+~ .jpg and .gif belong to the same family.
+= .mp3 is sound, .exe a program, .xlsx a spreadsheet.

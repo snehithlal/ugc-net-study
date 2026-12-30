@@ -1,0 +1,217 @@
+? E How many Sustainable Development Goals are there?
++ 17
+- 8
+- 15
+- 169
+~ 169 is the number of targets.
+= 17 goals with 169 targets, to be reached by 2030.
+The Millennium Goals were 8.
+? E The report "Our Common Future" (1987) is also known as the
++ Brundtland Report
+- Kyoto Report
+- Stern Review
+- Club of Rome Report
+~ Named after a Norwegian prime minister.
+= Gro Harlem Brundtland led the commission that defined sustainable development.
+? E The Montreal Protocol is about
++ protecting the ozone layer
+- cutting carbon dioxide
+- saving wetlands
+- trade in animals
+~ CFCs.
+= It ended the use of CFCs and is called the most successful environmental treaty.
+? E Which one is a secondary pollutant?
++ ground-level ozone
+- carbon monoxide
+- sulphur dioxide
+- dust
+~ It forms in the air.
+= NOₓ and hydrocarbons react in sunlight and make ozone.
+? E Minamata disease is caused by
++ mercury
+- cadmium
+- lead
+- arsenic
+~ A bay in Japan, fish.
+= Cadmium causes Itai-itai.
+Mercury went into fish and then into people.
+? E The Paris Agreement aims to hold warming well below
++ 2 °C
+- 5 °C
+- 1 °C
+- 3 °C
+~ And to try for 1.5 °C.
+= Well below 2 °C above the level before industry, with efforts for 1.5 °C.
+? E A high BOD of water means that the water is
++ polluted with organic matter
+- clean
+- salty
+- cold
+~ Microbes are eating.
+= The more waste, the more oxygen the microbes need.
+? E The greenhouse gas that contributes most to human-made global warming is
++ carbon dioxide
+- methane
+- ozone
+- sulphur dioxide
+~ Not the strongest per molecule, but the largest amount.
+= Methane is stronger per molecule, but there is much less of it.
+? E Quality education is SDG number
++ 4
+- 1
+- 5
+- 13
+~ No poverty 1, zero hunger 2, health 3, …
+= 4: quality education. 5: gender equality. 13: climate action.
+? E Acid rain is caused mainly by
++ sulphur dioxide and nitrogen oxides
+- carbon monoxide and ozone
+- methane and CFCs
+- dust and pollen
+~ They become acids with water.
+= They form sulphuric and nitric acid.
+? E The Chipko movement was for the protection of
++ forests
+- rivers
+- tigers
+- air
+~ To hug.
+= Villagers embraced trees to stop the cutting, in the 1970s.
+? E PM2.5 are particles with a diameter of less than
++ 2.5 micrometres
+- 2.5 millimetres
+- 2.5 nanometres
+- 25 micrometres
+~ Thinner than a hair by thirty times.
+= They pass deep into the lungs and even into the blood.
+? E Which one is a renewable source of energy?
++ biomass
+- coal
+- natural gas
+- uranium
+~ It grows again.
+= Coal, gas and uranium are taken from limited stores.
+? E India has announced that it will reach net zero emissions by
++ 2070
+- 2030
+- 2047
+- 2050
+~ Said at Glasgow in 2021.
+= 2030 is the year for the nearer targets.
+? E Growth of too much algae in a lake because of fertilisers is
++ eutrophication
+- biomagnification
+- desalination
+- sedimentation
+~ Too well fed.
+= Algae die, microbes use up the oxygen, and fish die.
+? E The rise of DDT concentration along the food chain is called
++ biomagnification
+- eutrophication
+- photosynthesis
+- bioremediation
+~ Small fish → big fish → bird.
+= Each animal eats many of the lower ones and keeps their poison.
+? E The Environment (Protection) Act of India was passed in
++ 1986
+- 1972
+- 1981
+- 2010
+~ After the Bhopal gas tragedy of 1984.
+= Wildlife 1972, Water 1974, Air 1981, Environment 1986, NGT 2010.
+? M Put in order of time: (a) Kyoto Protocol, (b) Stockholm Conference, (c) Paris Agreement, (d) Rio Earth Summit.
++ b, d, a, c
+- d, b, a, c
+- b, a, d, c
+- a, b, d, c
+~ 72, 92, 97, 2015.
+= Stockholm 1972, Rio 1992, Kyoto 1997, Paris 2015.
+? E The chairperson of the National Disaster Management Authority is the
++ Prime Minister
+- President
+- Home Minister
+- Chief Justice
+~ Act of 2005.
+= NDMA was set up under the Disaster Management Act, 2005, with the Prime Minister as chair.
+? M Photochemical smog needs
++ sunlight, nitrogen oxides and hydrocarbons
+- fog, soot and sulphur dioxide
+- rain and dust
+- methane and cold air
+~ Los Angeles at noon.
+= London smog is made of smoke, fog and SO₂.
+"Photo" tells you that light is needed.
+? M The ozone layer lies in the
++ stratosphere
+- troposphere
+- mesosphere
+- thermosphere
+~ 15 to 35 km above us.
+= There it stops ultraviolet rays. In the troposphere ozone is a pollutant.
+? M Planting mangroves to protect a coast from rising seas is an example of
++ adaptation
+- mitigation only
+- eutrophication
+- acidification
+~ Living with the change.
+= Mitigation reduces the cause (emissions).
+Adaptation reduces the harm.
+? M The permitted noise level in residential areas of India by day is
++ 55 dB
+- 75 dB
+- 65 dB
+- 45 dB
+~ 45 is for the night.
+= Industry 75, commercial 65, residential 55, silence zone 50 (day).
+? M Which one is ex situ conservation?
++ seed bank
+- national park
+- biosphere reserve
+- wildlife sanctuary
+~ Outside its natural home.
+= Parks, sanctuaries and reserves protect life where it lives: in situ.
+? M The International Solar Alliance was started by India together with
++ France
+- Germany
+- Japan
+- the USA
+~ Announced in Paris, 2015.
+= Its seat is in Gurugram, India.
+? M Which of these is not a greenhouse gas?
++ nitrogen (N₂)
+- methane
+- nitrous oxide
+- water vapour
+~ 78% of the air.
+= If N₂ held heat, the earth would be very hot.
+Two equal atoms do not absorb infrared.
+? M In March 2026, the government approved a goal for 2035 to reduce the emission intensity of GDP, compared with 2005, by
++ 47%
+- 33%
+- 45%
+- 100%
+~ A little more than the goal for 2030.
+= 45% is the goal for 2030. For 2035 it is 47%, together with 60% non-fossil power capacity.
+? M An environmental impact assessment is made
++ before a large project begins
+- after the project is finished
+- only for schools
+- only after an accident
+~ To decide whether and how it may be built.
+= It studies the likely effects and asks the public, before permission is given.
+? M Lead, mercury and cadmium are found together mostly in
++ electronic waste
+- kitchen waste
+- paper waste
+- garden waste
+~ Old phones and batteries.
+= E-waste must be collected separately because these metals poison soil and water.
+? H Assertion: Ozone near the ground is harmful. Reason: Ozone in the stratosphere stops ultraviolet rays.
++ both are true but the reason does not explain the assertion
+- both are true and the reason explains the assertion
+- the assertion is true but the reason is false
+- the assertion is false but the reason is true
+~ Two different places, two different roles.
+= Near the ground ozone irritates lungs: true.
+High up it protects: true.
+But the second does not explain the first.

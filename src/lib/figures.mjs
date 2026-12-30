@@ -593,3 +593,40 @@ export const figures = {};
   const b = '<path class="nside" d="M14 40H154V96H120L98 52H70L48 96H14Z"/>' + ln('M48 96L70 52H98L120 96', 'w') + t(84, 32, 'thin membrane', mid) + t(84, 118, 'bulk: cut into the wafer', mid) + '<rect class="nside" x="190" y="70" width="140" height="26"/><path class="pside" d="M200 70V52H318V60H214V70Z"/>' + t(262, 46, 'free beam', mid) + ln('M232 66H312', 'dash') + t(260, 118, 'surface: build on top,', mid) + t(260, 132, 'then remove what is below', mid);
   figures.micromachining = fig(345, 140, b, 'Two ways of making moving parts from silicon.');
 }
+
+{ // Research steps
+  const s = ['Problem', 'Read what is known', 'Hypothesis', 'Design, sample', 'Collect data', 'Analyse', 'Report'];
+  figures['research-steps'] = fig(330, 214, s.map((x, i) => `<rect class="${i % 2 ? 'part' : 'nside'}" x="70" y="${8 + i * 29}" width="170" height="22" rx="4"/>` + t(155, 23 + i * 29, x, mid) + (i < 6 ? ln(`M155 ${30 + i * 29}V${36 + i * 29}`, 'arrow') : '')).join('') + ln('M240 193H290V19H246M252 14l-6 5 6 5', 'c2') + t(298, 104, 'new') + t(298, 118, 'questions', 'dx="-6"'), 'Each answer opens the next question.');
+}
+{ // Communication loop
+  const bx = (x, y, w, a, b2, c = 'part') => `<rect class="${c}" x="${x}" y="${y}" width="${w}" height="40" rx="4"/>` + t(x + w / 2, y + (b2 ? 18 : 25), a, mid) + (b2 ? t(x + w / 2, y + 31, b2, mid) : '');
+  const b = bx(8, 30, 74, 'sender', 'encodes', 'nside') + bx(128, 30, 90, 'message', 'channel') + bx(264, 30, 78, 'receiver', 'decodes', 'pside') + ln('M82 50H124M118 45l6 5-6 5M218 50H260M254 45l6 5-6 5') + ln('M303 70V108H45V74M40 80l5-6 5 6', 'c1') + t(174, 124, 'feedback', mid) + ln('M166 6l8 8-6 4 8 8', 'c2') + t(186, 16, 'noise');
+  figures.communication = fig(350, 132, b, 'Without feedback, the sender never knows what really arrived.');
+}
+{ // Square of opposition
+  const b = '<rect class="part" x="60" y="26" width="220" height="110" style="fill:none"/>' + ln('M60 26L280 136M280 26L60 136', 'c2') + t(44, 24, 'A', mid) + t(296, 24, 'E', mid) + t(44, 146, 'I', mid) + t(296, 146, 'O', mid) + t(170, 18, 'contrary', mid) + t(170, 152, 'subcontrary', mid) + t(170, 62, 'contradictory', mid) + t(66, 84, 'subaltern') + t(274, 84, 'subaltern', 'text-anchor="end"') + t(8, 12, 'All S are P') + t(262, 12, 'No S is P') + t(8, 164, 'Some S are P') + t(236, 164, 'Some S are not P');
+  figures.opposition = fig(345, 170, b, 'The two diagonals (orange) always have opposite truth values.');
+}
+{ // Venn
+  const c = (x, y, r, k) => `<circle class="${k}" cx="${x}" cy="${y}" r="${r}" style="fill-opacity:.5"/>`;
+  const b = c(66, 62, 50, 'nside') + c(56, 68, 24, 'pside') + t(56, 72, 'S', mid) + t(96, 48, 'P', mid) + t(66, 130, 'All S are P', mid) + c(152, 62, 32, 'pside') + c(222, 62, 32, 'nside') + t(152, 66, 'S', mid) + t(222, 66, 'P', mid) + t(187, 130, 'No S is P', mid) + c(288, 62, 34, 'pside') + c(324, 62, 34, 'nside') + t(276, 66, 'S', mid) + t(338, 66, 'P', mid) + t(306, 66, '×', mid) + t(306, 130, 'Some S are P', mid);
+  figures.venn = fig(364, 138, b, 'Drawing circles makes a syllogism visible.');
+}
+{ // DI bars
+  const d = [400, 500, 450, 600, 750]; let b = ln('M50 10V130H330'); [200, 400, 600, 800].forEach((v) => { b += ln(`M50 ${130 - v * 0.145}H330`, 'dash') + t(44, 134 - v * 0.145, v, 'text-anchor="end"'); });
+  d.forEach((v, i) => { b += `<rect class="nside" x="${66 + i * 52}" y="${130 - v * 0.145}" width="32" height="${v * 0.145}"/>` + t(82 + i * 52, 125 - v * 0.145, v, mid) + t(82 + i * 52, 145, 2021 + i, mid); });
+  figures['di-table'] = fig(340, 152, b, 'Students of a college.');
+}
+
+{ // Options sieve
+  const o = [['1', 'always, never, only …', 0], ['2', 'true in life, not in the passage', 0], ['3', 'first half right, second half wrong', 0], ['4', 'one sentence proves it', 1]];
+  figures.options = fig(330, 150, o.map(([n, a, ok], i) => `<rect class="${ok ? 'nside' : 'part'}" x="20" y="${10 + i * 34}" width="290" height="27" rx="4"/>` + t(38, 28 + i * 34, n, mid) + t(56, 28 + i * 34, a) + ln(ok ? `M284 ${24 + i * 34}l6 7 12-14` : `M286 ${17 + i * 34}l12 12M298 ${17 + i * 34}l-12 12`, ok ? 'c1' : 'c2')).join(''), 'Cross out three options. Do not search for the right one first.');
+}
+{ // Greenhouse
+  const b = '<rect class="nside" x="20" y="118" width="310" height="24"/>' + t(175, 134, 'warm earth', mid) + ln('M20 54C100 40 250 40 330 54', 'dash') + t(262, 36, 'greenhouse gases') .replace('x="262"', 'x="236"') + '<circle class="pside" cx="44" cy="22" r="14"/>' + ln('M58 32L120 114M113 110l7 4 1-8', 'c2') + t(84, 90, 'sunlight', 'text-anchor="end"') + ln('M170 114L200 52M193 57l7-5 2 8M212 52L240 114M232 110l8 4 2-9', 'c1') + ln('M280 114V16M275 22l5-6 5 6', 'c1') + t(206, 100, 'heat', mid) + t(290, 78, 'some') + t(290, 92, 'escapes');
+  figures.greenhouse = fig(345, 150, b, 'Light comes in, heat goes out slowly. More gas means a thicker blanket.');
+}
+{ // GER
+  const d = [['2014-15', 23.7], ['2022-23', 29.5], ['2023-24', 30], ['goal 2035', 50]];
+  figures.ger = fig(330, 148, ln('M40 10V118H320') + d.map(([y, v], i) => `<rect class="${i === 3 ? 'pside' : 'nside'}" x="${58 + i * 66}" y="${118 - v * 1.9}" width="40" height="${v * 1.9}"/>` + t(78 + i * 66, 112 - v * 1.9, v, mid) + t(78 + i * 66, 134, y, mid)).join(''), 'Gross enrolment ratio in higher education, per cent (AISHE), and the goal of NEP 2020.');
+}

@@ -1,0 +1,244 @@
+? E A teacher tries a new method to solve a problem in her own class. This is
++ action research
+- fundamental research
+- historical research
+- ethnography
+~ Local, immediate, by the person herself.
+= Action research solves a practical problem of the researcher's own place.
+It does not try to build a general theory.
+? E Research done mainly to build theory is called
++ fundamental research
+- applied research
+- action research
+- evaluative research
+~ Knowledge for its own sake.
+= Fundamental (basic, pure) research increases knowledge without an immediate use in mind.
+? E Rejecting a null hypothesis that is true is a
++ Type I error
+- Type II error
+- sampling error only
+- correct decision
+~ A false alarm.
+= Type I (α): a true H₀ is rejected.
+Type II (β): a false H₀ is accepted.
+? E To find the names of drug users, a researcher asks each person to name others. This is
++ snowball sampling
+- stratified sampling
+- cluster sampling
+- systematic sampling
+~ It grows while rolling.
+= Each person leads to the next.
+It is useful for hidden groups.
+? E A researcher takes every 10th name from a list. This is
++ systematic sampling
+- quota sampling
+- cluster sampling
+- purposive sampling
+~ A fixed step k.
+= After a random start, each kth unit is taken, k = N/n.
+? E Dividing a population into groups by income and then taking a random sample from each group is
++ stratified random sampling
+- cluster sampling
+- convenience sampling
+- snowball sampling
+~ Some from every layer.
+= Strata are layers that are alike inside.
+Taking a sample from each keeps every group represented.
+? E Temperature in degrees Celsius is measured on
++ an interval scale
+- a ratio scale
+- an ordinal scale
+- a nominal scale
+~ Is 0 °C "no temperature"?
+= The steps are equal, but the zero is not a true zero.
+So it is an interval scale. Kelvin is a ratio scale.
+? E The best average for nominal data is the
++ mode
+- mean
+- median
+- standard deviation
+~ Can you add blood groups?
+= Names cannot be added or put in order.
+Only the most frequent one, the mode, has meaning.
+? E To compare the means of four groups, the proper test is
++ ANOVA
+- t-test
+- chi-square
+- Spearman's rho
+~ More than two means.
+= The t-test compares two means.
+ANOVA (F test) compares three or more in one step.
+? E The chi-square test is used for
++ frequencies of categories
+- means of two groups
+- the slope of a line
+- standard deviations only
+~ How many people chose each option?
+= It compares observed with expected frequencies.
+It is a non-parametric test.
+? E An instrument that gives the same result again and again is
++ reliable
+- valid
+- objective only
+- standardised only
+~ A clock that is always five minutes fast.
+= Reliability = consistency.
+The clock is reliable but not valid.
+? E Using another person's words without naming the source is
++ plagiarism
+- paraphrasing with citation
+- triangulation
+- fabrication
+~ Stealing words.
+= Fabrication means inventing data.
+Plagiarism means presenting others' work as your own.
+? E The review of literature is done mainly to
++ find what is known and where the gap is
+- make the thesis longer
+- collect primary data
+- test the hypothesis
+~ Before you walk, look at the map.
+= It avoids repeating old work and shows what is still unknown.
+? E In an experiment on the effect of light on plant growth, the plant growth is the
++ dependent variable
+- independent variable
+- extraneous variable
+- constant
+~ What do you measure at the end?
+= Light is changed: independent.
+Growth is measured: dependent.
+? E Which research can best show cause and effect?
++ experimental
+- descriptive survey
+- historical
+- case study
+~ The researcher changes one thing and keeps the others fixed.
+= Only control of variables lets us say that A causes B.
+? E "There is no difference between boys and girls in reading speed" is a
++ null hypothesis
+- directional hypothesis
+- research question
+- conclusion
+~ No difference.
+= H₀ says that there is no difference or relation.
+? M A valid test is always
++ reliable
+- long
+- objective type
+- easy
+~ Can you hit the centre every time without being consistent?
+= Validity needs reliability.
+But a reliable test need not be valid.
+? M Living with a tribe for a year to understand its culture is
++ ethnography
+- ex post facto research
+- experimental research
+- correlational research
+~ "Ethnos" = people.
+= The researcher takes part in daily life and describes the culture from inside.
+? M Studying the effect of smoking on lungs by comparing people who already smoke with those who do not is
++ ex post facto research
+- true experimental research
+- action research
+- historical research
+~ "After the fact".
+= The researcher cannot and must not make people smoke.
+The cause has already happened.
+? M Epistemology asks
++ how we can know something
+- what exists
+- what is beautiful
+- how much it costs
+~ Ontology: what is real?
+= Ontology: nature of reality. Epistemology: nature of knowledge. Axiology: values.
+? M A researcher has 12 papers with these citations: 40, 22, 15, 9, 7, 6, 5, 3, 2, 1, 0, 0. The h-index is
++ 6
+- 5
+- 7
+- 12
+~ h papers with at least h citations each.
+= The 6th paper has 6 citations: 6 ≥ 6.
+The 7th has 5: 5 < 7.
+So h = 6.
+? M Confirming a finding by using interviews, observation and documents together is called
++ triangulation
+- sampling
+- randomisation
+- operationalisation
+~ Three views of the same thing.
+= Different methods or sources that agree make the result more trustworthy.
+? E Which style is used mostly in engineering papers, with numbers in square brackets?
++ IEEE
+- APA
+- MLA
+- Chicago author-date
+~ [1], [2], …
+= IEEE uses numbered references.
+APA uses (author, year).
+? M In a normal distribution, about what per cent of values lie within one standard deviation of the mean?
++ 68
+- 50
+- 95
+- 99.7
+~ 68, 95, 99.7.
+= One σ: 68%. Two σ: 95%. Three σ: 99.7%.
+? M Put in order: (a) data collection, (b) hypothesis, (c) review of literature, (d) report, (e) analysis.
++ c, b, a, e, d
+- b, c, a, d, e
+- a, b, c, e, d
+- c, a, b, e, d
+~ Know → guess → collect → analyse → tell.
+= Review (c), hypothesis (b), data (a), analysis (e), report (d).
+? H Assertion: A high correlation between two variables proves that one causes the other. Reason: A third variable may cause both.
++ the assertion is false but the reason is true
+- both are true and the reason explains the assertion
+- both are true but the reason does not explain it
+- the assertion is true but the reason is false
+~ Ice cream and drowning.
+= Correlation never proves cause: the assertion is false.
+A third variable can indeed cause both: the reason is true.
+? E The website that keeps Indian PhD theses is
++ Shodhganga
+- SWAYAM
+- NPTEL
+- ShodhShuddhi
+~ "Ganga" of research.
+= Shodhganga (INFLIBNET) stores theses.
+ShodhShuddhi provides plagiarism-detection software.
+? M If the level of significance is lowered from 0.05 to 0.01, the chance of a Type I error
++ falls and that of a Type II error rises
+- rises and that of a Type II error falls
+- and a Type II error both fall
+- stays the same
+~ A stricter judge.
+= Fewer true H₀ are rejected, but more false H₀ slip through.
+
+? M Two classes have the same mean of 50. Their standard deviations are 5 and 15. The coefficient of variation shows that
++ the first class is more consistent
+- the second class is more consistent
+- both are equally consistent
+- nothing can be said
+~ $\sigma/\bar x\times100$.
+= First: 5/50 = 10%. Second: 15/50 = 30%.
+A smaller value means more consistent marks.
+? E Research that uses words, interviews and meanings instead of numbers is
++ qualitative
+- quantitative
+- experimental
+- statistical
+~ Quality, not quantity.
+= Qualitative research looks for meaning and builds theory from the data.
+? E Before taking part in a study, people must give their
++ informed consent
+- examination marks
+- signature on the final report
+- agreement with the hypothesis
+~ They must know and agree.
+= Informed consent means that they know the purpose and risks and freely agree.
+? M Taking all the students of five randomly chosen schools is
++ cluster sampling
+- stratified sampling
+- quota sampling
+- simple random sampling of students
+~ Whole groups are taken.
+= Schools are clusters. The clusters are chosen at random and everybody in them is studied.

@@ -1,0 +1,146 @@
+## The story
+
+::: story The smoke on the hill
+Two friends walk in the hills. One points: *"Look, smoke. There is a fire on that hill."* The other asks: *"How do you know? You cannot see any fire."*
+
+*"Because wherever there is smoke, there is fire, **as in the kitchen**. On this hill there is smoke. So there is fire."*
+
+This little talk is about two thousand years old. It is the favourite example of the **Nyaya** thinkers of India, and in five steps it holds the whole science of reasoning: a claim, a reason, a universal rule with an example, its use, and the conclusion. In Greece, Aristotle was doing the same with *"All men are mortal; Socrates is a man…"*. This lesson joins both schools.
+:::
+
+## Argument: premises and conclusion
+
+**Premises** are the reasons; the **conclusion** is what they support. (Conclusion words: therefore, so, hence. Premise words: because, since, as.)
+
+| | **Deductive** | **Inductive** |
+|---|---|---|
+| Direction | general → particular | particular → general |
+| Conclusion | **certain** if the premises are true | **probable** |
+| Judged as | **valid / invalid**, sound | strong / weak |
+| Example | All metals conduct; iron is a metal; so iron conducts. | 100 crows were black; so all crows are black. |
+
+**Valid** = the form is right. **Sound** = valid **and** true premises. A valid argument can have false premises!
+
+**Abductive:** the best explanation (a doctor's diagnosis). **Analogical:** similar in some ways, so similar in others.
+
+## Categorical statements
+
+| Type | Form | Quantity, quality | Distributes |
+|---|---|---|---|
+| **A** | All S are P | universal affirmative | S |
+| **E** | No S is P | universal negative | S and P |
+| **I** | Some S are P | particular affirmative | none |
+| **O** | Some S are not P | particular negative | P |
+
+{{fig:opposition}}
+
+**Square of opposition**
+
+- **Contradictory** (A-O, E-I): one true, the other false. Always opposite.
+- **Contrary** (A-E): cannot both be **true**; both may be false.
+- **Subcontrary** (I-O): cannot both be **false**; both may be true.
+- **Subaltern** (A-I, E-O): if the universal is true, the particular is true.
+
+::: example square
+**Question.** "All birds fly" is false. Which one is surely true?
+
+The contradictory of A is **O**: "Some birds do not fly." E ("No bird flies") is not certain.
+:::
+
+## Syllogism with circles
+
+Two premises, a **middle term** that appears in both, a conclusion.
+
+{{fig:venn}}
+
+**Rules:**
+
+1. The middle term must be distributed at least once.
+2. From two negatives: nothing.
+3. From two particulars: nothing.
+4. One negative premise → negative conclusion.
+5. One particular premise → particular conclusion.
+
+**Method:** draw circles. A conclusion follows only if it is true in **every** possible drawing.
+
+::: example syllogism
+**Question.** All pens are tools. Some tools are red. Does "Some pens are red" follow?
+
+The red part of tools may lie outside pens. **No.** (The middle term "tools" is not distributed.)
+:::
+
+## Common mistakes in arguments (fallacies)
+
+| Fallacy | Meaning |
+|---|---|
+| **Ad hominem** | attacks the person, not the idea |
+| **Straw man** | changes the other's view and attacks that |
+| **Ad populum** | "everybody does it" |
+| **Appeal to authority** | a film star about medicine |
+| **Circular (begging the question)** | the conclusion hides in the premise |
+| **Hasty generalisation** | from too few cases |
+| **Slippery slope** | one step will lead to disaster |
+| **False cause (post hoc)** | after it, therefore because of it |
+| **False dilemma** | only two choices, though more exist |
+| **Red herring** | changes the subject |
+
+## Indian logic: how do we know?
+
+**Pramana** = means of valid knowledge.
+
+| Pramana | Meaning | Example |
+|---|---|---|
+| **Pratyaksha** | perception | I see a tree |
+| **Anumana** | inference | smoke → fire |
+| **Upamana** | comparison | "a gavaya is like a cow"; I recognise it in the forest |
+| **Shabda** | trustworthy word | the doctor says |
+| **Arthapatti** | postulation, the only explanation | Devadatta is fat and does not eat by day → he eats at night |
+| **Anupalabdhi** | non-perception | there is no pot on the floor |
+
+**Who accepts how many?**
+
+| School | Pramanas |
+|---|---|
+| **Charvaka** | 1: perception |
+| **Buddhism, Vaisheshika** | 2: + inference |
+| **Samkhya, Yoga, Jain** | 3: + testimony |
+| **Nyaya** | 4: + comparison |
+| **Prabhakara Mimamsa** | 5: + postulation |
+| **Bhatta Mimamsa, Advaita Vedanta** | **6**: + non-perception |
+
+**Five steps of Nyaya (for others, *parartha*):**
+
+1. **Pratijna** (claim): the hill has fire.
+2. **Hetu** (reason): because it has smoke.
+3. **Udaharana** (rule with example): where there is smoke there is fire, as in a kitchen.
+4. **Upanaya** (application): this hill has such smoke.
+5. **Nigamana** (conclusion): so the hill has fire.
+
+**Terms:** *paksha* = the hill (minor term). *Sadhya* = fire (what is to be proved; major). *Hetu / linga* = smoke (middle). **Vyapti** = the constant relation "where smoke, there fire": the heart of inference. *Sapaksha* = kitchen; *vipaksha* = lake.
+
+**Kinds of anumana:** *purvavat* (cause → effect: clouds → rain), *sheshavat* (effect → cause: swollen river → rain), *samanyatodrishta* (by general experience).
+
+**Hetvabhasa** = false reason: **asiddha** (unproved: "the sky lotus is fragrant"), **viruddha** (proves the opposite: "sound is eternal because it is produced"), **anaikantika / savyabhichara** (goes with both: "the hill has fire because it can be known"), **satpratipaksha** (an equal counter-reason), **badhita** (against perception: "fire is cold").
+
+::: check A friend says: "Don't listen to his plan for the exam; he failed once." Which fallacy?
+**Ad hominem.** The plan may still be good.
+:::
+
+::: exam
+A, E, I, O and their contradiction; two-statement syllogisms; name of a pramana from an example; number of pramanas by school; order of the five steps; fallacies.
+:::
+
+::: mistake
+- **"The opposite of *All* is *None*."** The contradictory of "All" is "Some … not".
+- **Valid = true.** Valid is about form.
+- **"Some A are B" → "Some A are not B".** Not certain.
+:::
+
+::: summary
+- Deduction certain; induction probable.
+- A-O and E-I are contradictory; A-E contrary; I-O subcontrary.
+- Check a syllogism with every possible drawing.
+- Six pramanas; Nyaya 4, Charvaka 1, Advaita 6.
+- Pratijna, hetu, udaharana, upanaya, nigamana.
+- Vyapti: smoke and fire always together.
+:::
