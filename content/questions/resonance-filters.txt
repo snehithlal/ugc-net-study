@@ -1,0 +1,108 @@
+? E At series resonance, the impedance of an RLC circuit is
++ minimum and equal to R
+- maximum
+- zero for any R
+- equal to $X_L+X_C$
+~ $X_L$ and $X_C$ cancel.
+= $Z=\sqrt{R^2+(X_L-X_C)^2}$.
+At resonance the bracket is zero.
+So Z = R, its smallest value.
+? E At parallel resonance, the line current of an ideal RLC circuit is
++ minimum
+- maximum
+- zero for any R
+- infinite
+~ The coil and capacitor currents cancel.
+= They are equal and opposite, so only the current in R is left.
+Impedance is largest and the current smallest.
+? E At resonance, the power factor of an RLC circuit is
++ 1
+- 0
+- 0.707
+- 0.5
+~ Voltage and current are in phase.
+= The reactive parts cancel.
+Only R is seen, so the phase angle is 0 and $\cos0=1$.
+? E A series circuit with a high Q has
++ a narrow bandwidth
+- a wide bandwidth
+- a large resistance
+- no resonance
+~ $BW=f_0/Q$.
+= Q is at the bottom.
+High Q means a small bandwidth and good selectivity.
+? E In series resonance the voltage across the capacitor is
++ Q times the supply voltage
+- equal to the supply voltage
+- zero
+- the supply voltage divided by Q
+~ $V_C=IX_C$ with $I=V/R$.
+= $V_C=\dfrac VR\times X_C$.
+$X_C/R=Q$ at resonance.
+So $V_C=QV$, which may be very high.
+? E Below its resonant frequency, a series RLC circuit is
++ capacitive
+- inductive
+- resistive
+- open
+~ Which reactance is large at low frequency?
+= $X_C=1/\omega C$ is large at low frequency.
+So the capacitor wins and the current leads.
+? E In an RC low-pass filter the output is taken across the
++ capacitor
+- resistor
+- source
+- resistor and capacitor together
+~ At high frequency the output must vanish.
+= At high frequency the capacitor is a short.
+The voltage across a short is zero.
+So output across C passes only low frequencies.
+? E At the cut-off frequency of an RC filter, the output is what part of the input voltage?
++ 0.707
+- 0.5
+- 1
+- 0.1
+~ $R=X_C$ there.
+= $V_o/V_i=X_C/\sqrt{R^2+X_C^2}$.
+With $R=X_C$: $1/\sqrt2=0.707$, that is −3 dB.
+? E At the half-power frequencies of a series resonant circuit, the current is
++ 0.707 of its maximum
+- 0.5 of its maximum
+- equal to its maximum
+- zero
+~ Power goes as current squared.
+= Half power means $I^2$ is half.
+So $I=\sqrt{0.5}\,I_{max}=0.707I_{max}$.
+? M The dynamic impedance of a parallel circuit with C and a coil (L, series resistance R) at resonance is
++ $L/(CR)$
+- $R$
+- $CR/L$
+- $\sqrt{L/C}$
+~ It must become very large when R is small.
+= A small R means a sharp, strong resonance.
+$Z=L/(CR)$ grows when R falls.
+The units also fit: H/(F·Ω) = Ω.
+? M An RC high-pass circuit works as a differentiator when
++ RC is much smaller than the period of the signal
+- RC is much larger than the period
+- R is infinite
+- the frequency is infinite
+~ The capacitor must follow the input quickly.
+= With a small RC, the capacitor voltage is almost the input.
+Its current is $C\,dv/dt$, so the output across R is proportional to the derivative.
+? E A filter that removes one narrow band, such as 50 Hz hum, is a
++ notch (band-stop) filter
+- low-pass filter
+- high-pass filter
+- all-pass filter
+~ Remove only a small part.
+= A low-pass or high-pass filter would remove much more.
+A notch filter stops only a narrow band.
+? E A passive filter cannot
++ give a voltage gain above 1 from an RC network
+- remove high frequencies
+- work without a power supply
+- be made with a capacitor
+~ R and C have no source of energy.
+= An RC network can only divide the voltage.
+To gain more than 1 we need an active part such as an op-amp.

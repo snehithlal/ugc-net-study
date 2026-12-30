@@ -1,0 +1,117 @@
+? E Just after a switch closes, an uncharged capacitor behaves as
++ a short circuit
+- an open circuit
+- a battery of the supply voltage
+- a large resistor
+~ Its voltage cannot jump from zero.
+= Its voltage was 0 and must still be 0.
+A part with 0 V across it is a short circuit.
+? E Just after a switch closes, an inductor with no current behaves as
++ an open circuit
+- a short circuit
+- a battery
+- a capacitor
+~ Its current cannot jump from zero.
+= Its current was 0 and must still be 0.
+No current means an open circuit.
+? E A circuit containing only resistors has a transient of
++ zero length
+- one time constant
+- five time constants
+- infinite length
+~ Is any energy stored?
+= Resistors store no energy.
+So currents change at once when the source changes.
+? E After 5 time constants, a transient is
++ more than 99% complete
+- 63% complete
+- 50% complete
+- exactly complete
+~ $e^{-5}=0.0067$.
+= Only 0.7% of the change is left.
+So it is about 99.3% complete.
+? E In a series RLC circuit, critical damping occurs when
++ $R=2\sqrt{L/C}$
+- $R=\sqrt{L/C}$
+- $R=2\sqrt{C/L}$
+- $R=0$
+~ Set $\alpha=\omega_0$.
+= $\dfrac R{2L}=\dfrac1{\sqrt{LC}}$.
+$R=\dfrac{2L}{\sqrt{LC}}=2\sqrt{L/C}$.
+? E A series RLC circuit with a very small resistance has a response that is
++ underdamped
+- overdamped
+- critically damped
+- not oscillating
+~ Little friction, long swinging.
+= Small R means small $\alpha$, so $\zeta<1$.
+The circuit swings and slowly dies.
+? M In a parallel RLC circuit, making R larger makes the response
++ less damped
+- more damped
+- unchanged
+- first order
+~ $\alpha=1/(2RC)$ for a parallel circuit.
+= R is at the bottom, so a larger R gives a smaller $\alpha$.
+Less current is wasted in R, so it swings longer.
+? E The time constant of an RL circuit is
++ $L/R$
+- $RL$
+- $R/L$
+- $1/(RL)$
+~ Check the units: henry/ohm = second.
+= A larger L resists change more, so it is slower.
+A larger R wastes energy faster, so it is quicker.
+Hence $L/R$.
+? M The 10% to 90% rise time of a first-order circuit is
++ $2.2\tau$
+- $\tau$
+- $0.35\tau$
+- $5\tau$
+~ Find the time for 10% and for 90%.
+= 10%: $t=0.105\tau$. 90%: $t=2.303\tau$.
+Difference: $2.2\tau$.
+? E A diode placed across a relay coil is used to
++ give a path to the coil current when it is switched off
+- make the coil stronger
+- change AC to DC for the coil
+- increase the time constant to infinity
+~ The coil current cannot stop at once.
+= When the switch opens, $L\,di/dt$ makes a high voltage spike.
+The diode lets the current continue in a loop and die slowly.
+The switch or transistor is safe.
+? M The impulse response of a linear circuit is
++ the derivative of its step response
+- the integral of its step response
+- equal to its step response
+- the square of its step response
+~ The impulse is the derivative of the step.
+= $\delta(t)=du/dt$.
+In a linear time-invariant circuit, outputs follow the same rule.
+So $h(t)=ds/dt$.
+? M A circuit has two capacitors in parallel and one resistor. Its order is
++ 1
+- 2
+- 3
+- 0
+~ Can their voltages be different?
+= In parallel, both must have the same voltage.
+So they act as one capacitor.
+One independent store of energy: first order.
+? E Which quantity can change suddenly?
++ the current through a capacitor
+- the voltage across a capacitor
+- the current through an inductor
+- the energy stored in a capacitor
+~ $i=C\,dv/dt$ depends on the slope, not on the value.
+= The voltage, and so the energy, cannot jump.
+But the slope of the voltage can change at once, so the current can jump.
+? E For a series RLC circuit, the damping factor $\alpha$ is
++ $R/(2L)$
+- $1/(2RC)$
+- $2L/R$
+- $1/\sqrt{LC}$
+~ Look at $s^2+(R/L)s+1/LC$.
+= The middle term is $2\alpha$.
+$2\alpha=R/L$, so $\alpha=R/2L$.
+$1/(2RC)$ belongs to the parallel circuit.

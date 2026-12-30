@@ -1,0 +1,109 @@
+? E The Laplace transform of a unit step is
++ $1/s$
+- $1$
+- $1/s^2$
+- $s$
+~ Impulse 1, step 1/s, ramp 1/s².
+= Each integration divides by $s$.
+Impulse is 1. Its integral is the step: $1/s$.
+? E The Laplace transform of a unit impulse is
++ $1$
+- $1/s$
+- $s$
+- $0$
+~ It contains all frequencies equally.
+= $\int\delta(t)e^{-st}dt$ picks the value at $t=0$.
+$e^0=1$.
+? E The Laplace transform of $\cos\omega t$ is
++ $s/(s^2+\omega^2)$
+- $\omega/(s^2+\omega^2)$
+- $s/(s^2-\omega^2)$
+- $1/(s+\omega)$
+~ At $t=0$ cosine is 1. Test with $sF(s)$ at infinity.
+= Cosine has $s$ on top.
+Check: $\lim_{s\to\infty}sF=1=\cos0$.
+Sine would give 0.
+? E If $f(0)=0$, differentiating in time means that $F(s)$ is
++ multiplied by $s$
+- divided by $s$
+- multiplied by $e^{-s}$
+- unchanged
+~ Derivative rule: $sF(s)-f(0)$.
+= With $f(0)=0$ only $sF(s)$ is left.
+? E A delay of T seconds multiplies $F(s)$ by
++ $e^{-sT}$
+- $e^{sT}$
+- $1/T$
+- $sT$
+~ Late means a minus sign.
+= Put $t-T$ in the integral.
+A factor $e^{-sT}$ comes out.
+? M $F(s)=\dfrac{4}{s(s+2)}$. The final value of $f(t)$ is
++ 2
+- 4
+- 0
+- infinity
+~ Multiply by $s$, then put $s=0$.
+= $sF(s)=4/(s+2)$.
+Its pole is at −2, on the left, so the theorem is allowed.
+At $s=0$: $4/2=2$.
+? M The final value theorem **cannot** be used for
++ $\dfrac{1}{s^2+4}$
+- $\dfrac{1}{s(s+1)}$
+- $\dfrac{2}{s+3}$
+- $\dfrac{1}{(s+1)(s+2)}$
+~ Which signal never settles?
+= $1/(s^2+4)$ is a sine wave: $\frac12\sin2t$.
+It never settles to one value.
+Its poles are on the $j\omega$ axis, so the theorem fails.
+? M The inverse of $\dfrac{1}{(s+3)^2}$ is
++ $te^{-3t}$
+- $e^{-3t}$
+- $t^2e^{-3t}$
+- $3te^{-t}$
+~ $1/s^2$ is $t$. Then shift.
+= $1/s^2\to t$.
+Replacing $s$ by $s+3$ multiplies by $e^{-3t}$.
+So $te^{-3t}$.
+? E In the s-domain, a capacitor C with no initial charge has the impedance
++ $1/(sC)$
+- $sC$
+- $C/s$
+- $s/C$
+~ Put $s=j\omega$ and compare.
+= A capacitor has $1/(j\omega C)$.
+Replace $j\omega$ by $s$: $1/(sC)$.
+? E Convolution in time becomes, in the s-domain,
++ multiplication
+- addition
+- division
+- convolution
+~ That is why transfer functions are useful.
+= $\mathcal L\{f*g\}=F(s)G(s)$.
+So output = input × transfer function.
+? M The signals $e^{-at}u(t)$ and $-e^{-at}u(-t)$ have the same $F(s)$. They differ in
++ their region of convergence
+- their poles
+- their zeros
+- nothing
+~ One lies to the right of the pole, the other to the left.
+= Both give $1/(s+a)$.
+The first converges for Re s > −a and the second for Re s < −a.
+? E The region of convergence never contains
++ a pole
+- a zero
+- the origin
+- the real axis
+~ What is $F(s)$ at a pole?
+= At a pole $F(s)$ is infinite, so the integral does not converge.
+Hence no pole lies inside the region.
+? H The inverse Laplace transform of $\dfrac{s+4}{s^2+4s+13}$ is
++ $e^{-2t}\left(\cos3t+\frac23\sin3t\right)$
+- $e^{-2t}\cos3t$
+- $e^{-4t}\cos3t$
+- $e^{-2t}(\cos3t+2\sin3t)$
+~ Complete the square at the bottom.
+= $s^2+4s+13=(s+2)^2+3^2$.
+Top: $s+4=(s+2)+2$.
+$\dfrac{s+2}{(s+2)^2+9}\to e^{-2t}\cos3t$.
+$\dfrac{2}{(s+2)^2+9}=\frac23\cdot\dfrac{3}{(s+2)^2+9}\to\frac23e^{-2t}\sin3t$.

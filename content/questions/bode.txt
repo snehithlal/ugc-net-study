@@ -1,0 +1,106 @@
+? E Each simple pole changes the slope of a Bode magnitude plot by
++ −20 dB/decade
+- +20 dB/decade
+- −40 dB/decade
+- −3 dB/decade
+~ A pole pulls the gain down.
+= Far above the corner, $|H|\propto1/\omega$.
+Ten times the frequency gives one tenth of the gain: −20 dB.
+? E The phase of a simple pole at its corner frequency is
++ −45°
+- −90°
+- 0°
+- −180°
+~ Put $s=j\omega_c$ in $1/(1+s/\omega_c)$.
+= $1/(1+j1)$ has the angle $-\tan^{-1}(1)$.
+That is −45°.
+? E A slope of −20 dB/decade is the same as
++ −6 dB/octave
+- −3 dB/octave
+- −10 dB/octave
+- −20 dB/octave
+~ An octave is a factor of 2.
+= $20\log_{10}2=6$ dB.
+So for a double frequency the change is −6 dB.
+? E The transfer function is defined with all initial conditions equal to
++ zero
+- one
+- infinity
+- the input
+~ We want only the effect of the input.
+= Stored energy would add its own output.
+So initial conditions are taken as zero.
+? E A pole in the right half of the s-plane means that the system is
++ unstable
+- stable
+- very fast and stable
+- always oscillating with constant amplitude
+~ What is $e^{+at}$?
+= A pole at $s=+a$ gives $e^{at}$.
+It grows without limit, so the system is unstable.
+? E The transfer function of a linear system is the Laplace transform of its
++ impulse response
+- step response
+- ramp response
+- input
+~ What is the transform of the impulse?
+= The transform of an impulse is 1.
+So output(s) = H(s) × 1 = H(s).
+Hence the impulse response has H(s) as its transform.
+? E The phase margin is measured at the frequency where the open-loop gain is
++ 0 dB
+- −3 dB
+- 20 dB
+- maximum
+~ Phase margin belongs to the **gain** crossover.
+= Gain crossover is where $|GH|=1$, that is 0 dB.
+There we see how far the phase is from −180°.
+? E A feedback system is stable (minimum phase) when
++ both gain and phase margins are positive
+- both margins are negative
+- the gain margin is zero
+- the phase margin is −45°
+~ A margin is room for safety.
+= Positive margins mean that −1 is not reached.
+Zero margins are the edge and negative ones mean unstable.
+? M A pure time delay in a loop
++ adds phase lag without changing the gain
+- increases the gain only
+- adds phase lead
+- has no effect
+~ $e^{-j\omega T}$.
+= Its size is always 1, so 0 dB.
+Its angle is $-\omega T$, a lag that grows with frequency.
+? M A magnitude plot falls at −40 dB/decade at very high frequency. The system has
++ two more poles than zeros
+- two poles exactly and nothing else
+- two more zeros than poles
+- one pole
+~ Each extra pole gives −20.
+= Final slope = −20 × (poles − zeros).
+−40/−20 = 2 more poles.
+? E A system whose zeros and poles are all in the left half plane is called
++ minimum phase
+- all pass
+- non-minimum phase
+- marginal
+~ It has the smallest possible phase lag for its gain.
+= A zero in the right half plane adds extra phase lag for the same gain.
+Without such zeros, the lag is minimum.
+? E At the corner frequency, the real magnitude curve of a simple pole lies below the straight-line sketch by
++ 3 dB
+- 6 dB
+- 1 dB
+- 20 dB
+~ $|1/(1+j)|$.
+= $1/\sqrt2=0.707$.
+$20\log0.707=-3$ dB.
+? E The poles of a system that decide most of its response are
++ those nearest to the imaginary axis
+- those furthest to the left
+- those at infinity
+- its zeros
+~ Which terms die slowest?
+= A pole far to the left gives a term that dies at once.
+Poles near the axis die slowly and remain.
+They are the dominant poles.

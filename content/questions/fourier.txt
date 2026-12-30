@@ -1,0 +1,106 @@
+? E The Fourier series of an even signal contains
++ only cosine terms and possibly DC
+- only sine terms
+- both sine and cosine terms always
+- no terms
+~ Which of the two is an even function?
+= Cosine is even: $\cos(-x)=\cos x$.
+Sine is odd, so it cannot be part of an even signal.
+? E A signal has half-wave symmetry. Its Fourier series contains
++ only odd harmonics
+- only even harmonics
+- all harmonics
+- only DC
+~ The second half is the first half turned upside down.
+= Even harmonics repeat the same sign after half a period.
+They cannot change sign, so they must be absent.
+Only 1, 3, 5... are left.
+? E The harmonics of an ideal square wave fall in size as
++ $1/n$
+- $1/n^2$
+- $1/\sqrt n$
+- they do not fall
+~ It has sudden jumps.
+= Jumps need strong high frequencies, so the fall is slow: $1/n$.
+A triangular wave has no jumps and falls as $1/n^2$.
+? E Delaying a signal in time changes, in its Fourier transform,
++ only the phase
+- only the magnitude
+- both magnitude and phase
+- nothing
+~ The recipe is the same; only the start is later.
+= $x(t-t_0)\to X(\omega)e^{-j\omega t_0}$.
+$|e^{-j\omega t_0}|=1$, so the size is unchanged.
+? E The Fourier transform of a rectangular pulse is a
++ sinc function
+- rectangular pulse
+- impulse
+- triangle
+~ $\sin x/x$.
+= Integrate $e^{-j\omega t}$ from $-\tau/2$ to $\tau/2$.
+The result is $A\tau\dfrac{\sin(\omega\tau/2)}{\omega\tau/2}$: a sinc.
+? E When a pulse is made shorter in time, its spectrum becomes
++ wider
+- narrower
+- unchanged
+- zero
+~ A click has many frequencies.
+= Scaling: $x(at)\to\frac1aX(\omega/a)$.
+Squeezing time stretches frequency.
+? E Parseval's theorem says that
++ energy is the same in time and in frequency
+- every signal is periodic
+- the spectrum is always real
+- time and frequency are equal
+~ It is about energy.
+= The total energy added over time equals the total over all frequencies.
+No energy is lost by changing the view.
+? E The overshoot near a jump in a Fourier series that does not vanish with more terms is the
++ Gibbs phenomenon
+- Doppler effect
+- Nyquist limit
+- Miller effect
+~ It is about 9% of the jump.
+= Adding terms makes the ripple narrower but not lower.
+The overshoot stays about 9%. This is the Gibbs phenomenon.
+? E Multiplying a signal by $\cos\omega_0t$ moves its spectrum to
++ $\pm\omega_0$
+- zero
+- $2\omega_0$ only
+- infinity
+~ This is modulation.
+= $\cos\omega_0t=\frac12(e^{j\omega_0t}+e^{-j\omega_0t})$.
+Each exponential shifts the spectrum by $\pm\omega_0$.
+? M The spectrum of a continuous periodic signal is
++ a set of separate lines
+- a smooth curve
+- always zero
+- periodic
+~ Periodic in time means ... in frequency.
+= Only frequencies $n\omega_0$ are allowed.
+So the spectrum has separate lines.
+? E Which signal is a power signal?
++ a sine wave that lasts for ever
+- a single rectangular pulse
+- $e^{-t}u(t)$
+- one half cycle of a sine wave
+~ Which one has infinite energy but finite average power?
+= The other three end or die away, so their energy is finite.
+A sine lasting for ever has infinite energy and an average power of $A^2/2$.
+? M The Fourier transform of $e^{-at}u(t)$, $a>0$, is
++ $1/(a+j\omega)$
+- $1/(a-j\omega)$
+- $2a/(a^2+\omega^2)$
+- $a+j\omega$
+~ Take the Laplace transform and put $s=j\omega$.
+= Laplace: $1/(s+a)$.
+With $a>0$ the $j\omega$ axis is in the ROC.
+Put $s=j\omega$: $1/(a+j\omega)$.
+? E The DC term $a_0$ of a Fourier series is the
++ average of the signal over one period
+- peak value
+- RMS value
+- first harmonic
+~ What is left when all waves cancel?
+= All sine and cosine terms average to zero.
+So the average of the signal is $a_0$.

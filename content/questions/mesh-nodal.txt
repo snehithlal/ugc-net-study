@@ -1,0 +1,107 @@
+? E Nodal analysis is based on
++ Kirchhoff's current law
+- Kirchhoff's voltage law
+- the maximum power theorem
+- Faraday's law
+~ What must balance at a junction?
+= At a node, currents entering equal currents leaving.
+That is Kirchhoff's current law.
+? E Mesh analysis is based on
++ Kirchhoff's voltage law
+- Kirchhoff's current law
+- Tellegen's theorem
+- Norton's theorem
+~ What must balance around a closed path?
+= Around a loop, voltage rises equal voltage drops.
+That is Kirchhoff's voltage law.
+? E Mesh analysis can be used only for circuits that are
++ planar
+- non-planar
+- without resistors
+- without voltage sources
+~ Can it be drawn flat?
+= A mesh is a window of a flat drawing.
+If wires must cross, the windows are not defined.
+So the circuit must be planar.
+? E A supernode is formed when
++ a voltage source is connected between two unknown nodes
+- a current source is shared by two meshes
+- three resistors meet
+- a node is grounded
+~ Which current is unknown?
+= The current through a voltage source cannot be written with Ohm's law.
+So both nodes are enclosed and one KCL is written for them together.
+? E A supermesh is formed when two meshes share
++ a current source
+- a voltage source
+- a resistor
+- a capacitor
+~ Which voltage is unknown?
+= The voltage across a current source is not known.
+So we go around both meshes, avoiding that branch.
+? M For a network of N nodes and B branches, the number of independent loop equations is
++ B − N + 1
+- N − 1
+- B + N − 1
+- B − 1
+~ Total branches minus the tree branches.
+= A tree uses N − 1 branches.
+Each remaining branch makes one new loop.
+$B-(N-1)=B-N+1$.
+? E Two neighbouring meshes have clockwise currents $I_1$ and $I_2$. The current in the shared resistor is
++ $I_1-I_2$
+- $I_1+I_2$
+- $I_1I_2$
+- $I_1/I_2$
+~ In the shared branch they flow in opposite directions.
+= Both are clockwise.
+In the common branch, one goes down and the other goes up.
+So they subtract.
+? E Three equal resistors R in star are changed to delta. Each delta resistor is
++ 3R
+- R/3
+- R
+- 9R
+~ Use the sum of products over the opposite resistor.
+= $R^2+R^2+R^2=3R^2$.
+Divide by R: $3R$.
+? E Three equal resistors R in delta are changed to star. Each star resistor is
++ R/3
+- 3R
+- R/2
+- R
+~ Product of two over the sum of three.
+= $\dfrac{R\times R}{R+R+R}=\dfrac R3$.
+? E A 10 V source in series with 5 Ω is equal to a
++ 2 A source in parallel with 5 Ω
+- 2 A source in series with 5 Ω
+- 50 A source in parallel with 5 Ω
+- 0.5 A source in parallel with 5 Ω
+~ The short-circuit current must be the same.
+= Short circuit current: $10/5=2$ A.
+The resistance stays 5 Ω but goes in parallel.
+? E Which element is unilateral?
++ diode
+- resistor
+- inductor
+- capacitor
+~ Which one behaves differently when turned round?
+= R, L and C work the same in both directions.
+A diode conducts in only one direction.
+? M In a circuit with only resistors and independent sources, the node conductance matrix is
++ symmetric
+- always diagonal
+- always zero
+- antisymmetric
+~ The conductance from 1 to 2 equals that from 2 to 1.
+= Entry (1,2) is minus the conductance between nodes 1 and 2.
+Entry (2,1) is the same thing.
+So the matrix is symmetric. Dependent sources can break this.
+? E In the mesh resistance matrix, a diagonal entry is
++ the sum of all resistances in that mesh
+- the shared resistance only
+- the source voltage
+- always zero
+~ Which resistors carry the mesh current $I_1$?
+= $I_1$ passes every resistor of mesh 1.
+So its coefficient is their sum.

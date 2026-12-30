@@ -1,0 +1,110 @@
+? E Z-parameters are found by keeping a port
++ open
+- shorted
+- matched
+- at resonance
+~ Make a current zero.
+= In $V_1=Z_{11}I_1+Z_{12}I_2$, we set one current to zero.
+Zero current means an open port.
+? E Y-parameters are found by keeping a port
++ shorted
+- open
+- matched
+- loaded with 50 Ω
+~ Make a voltage zero.
+= In $I_1=Y_{11}V_1+Y_{12}V_2$, we set one voltage to zero.
+Zero voltage means a short circuit.
+? E The most convenient parameters for networks in cascade are
++ ABCD
+- Z
+- Y
+- h
+~ The output of one is the input of the next.
+= ABCD gives the input quantities in terms of the output ones.
+So the matrices are simply multiplied.
+? E When two networks are joined in parallel at both ports, we add their
++ Y-parameters
+- Z-parameters
+- ABCD parameters
+- h-parameters
+~ In parallel, voltages are common and currents add.
+= $I=I_a+I_b$ with the same V.
+$I=(Y_a+Y_b)V$.
+So Y-parameters add.
+? E A two-port network is reciprocal if
++ $AD-BC=1$
+- $A=D$
+- $AD-BC=0$
+- $B=C$
+~ $A=D$ is another property.
+= $A=D$ means symmetrical.
+The determinant of ABCD equal to 1 means reciprocal.
+? E In terms of h-parameters, a reciprocal network has
++ $h_{12}=-h_{21}$
+- $h_{12}=h_{21}$
+- $h_{11}=h_{22}$
+- $h_{11}h_{22}=1$
+~ Mind the sign.
+= In Z and Y the two are equal.
+In h, one is a voltage ratio and the other a current ratio with the opposite current direction.
+So a minus sign appears.
+? E $h_{21}$ of a common emitter transistor is its
++ short-circuit forward current gain
+- input impedance
+- output admittance
+- reverse voltage gain
+~ $h_{21}=I_2/I_1$ with $V_2=0$.
+= Output current ÷ input current is a current gain.
+$V_2=0$ means the output is shorted for AC.
+It is the same as β.
+? E The unit of $h_{22}$ is
++ siemens
+- ohm
+- it has no unit
+- volt
+~ $h_{22}=I_2/V_2$.
+= Current ÷ voltage is an admittance.
+Its unit is siemens.
+? M For a T network with series arms $Z_a$, $Z_b$ and stem $Z_c$, $Z_{12}$ is
++ $Z_c$
+- $Z_a+Z_c$
+- $Z_a+Z_b$
+- $Z_aZ_b/Z_c$
+~ With $I_1=0$, which voltage appears at port 1?
+= Put current $I_2$ in port 2 and leave port 1 open.
+No current flows in $Z_a$, so $V_1$ is the voltage of the stem: $I_2Z_c$.
+So $Z_{12}=Z_c$.
+? M The ABCD matrix of a single series impedance Z is
++ $\begin{pmatrix}1&Z\\0&1\end{pmatrix}$
+- $\begin{pmatrix}1&0\\Z&1\end{pmatrix}$
+- $\begin{pmatrix}Z&1\\1&0\end{pmatrix}$
+- $\begin{pmatrix}0&Z\\1&1\end{pmatrix}$
+~ The current is the same on both sides.
+= $I_1=-I_2$, so C = 0 and D = 1.
+$V_1=V_2+Z(-I_2)$, so A = 1 and B = Z.
+? M A network has $Z_{11}=Z_{22}=5$ Ω and $Z_{12}=Z_{21}=3$ Ω. It is
++ reciprocal and symmetrical
+- reciprocal only
+- symmetrical only
+- neither
+~ Check two equalities.
+= $Z_{12}=Z_{21}$: reciprocal.
+$Z_{11}=Z_{22}$: symmetrical.
+Both hold.
+? M A single resistor connected in shunt (across the line) has no
++ Y-parameters
+- Z-parameters
+- ABCD parameters
+- h-parameters
+~ Short one port and look at the other.
+= $Z_{11}=Z_{12}=Z_{21}=Z_{22}=R$, so $\Delta Z=0$.
+The Z matrix cannot be inverted.
+So Y-parameters do not exist.
+? E Parameters preferred at microwave frequencies are
++ S-parameters
+- h-parameters
+- Z-parameters
+- ABCD of DC circuits
+~ Open and short circuits are hard to make there.
+= S-parameters are measured with matched loads.
+No open or short is needed.

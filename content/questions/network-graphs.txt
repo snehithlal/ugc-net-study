@@ -1,0 +1,107 @@
+? E A tree of a connected graph contains
++ all nodes and no closed loop
+- all branches
+- all nodes and one closed loop
+- only half of the nodes
+~ The postman reaches every place without going in circles.
+= A tree must join every node.
+It must not have any closed path.
+? E The number of twigs in a tree of a graph with N nodes is
++ N − 1
+- N
+- N + 1
+- B − N + 1
+~ The first branch joins two nodes; each next one adds one node.
+= One branch joins 2 nodes.
+Each new branch adds one more node.
+So N nodes need N − 1 branches.
+? E A fundamental tie-set contains
++ exactly one link
+- exactly one twig
+- no links
+- only links
+~ Which branch closes a loop?
+= A tree has no loop.
+Adding one link closes exactly one loop with some twigs.
+? E A fundamental cut-set contains
++ exactly one twig
+- exactly one link
+- no twigs
+- all twigs
+~ Cutting one tree branch divides the tree.
+= Remove one twig and the tree falls into two parts.
+The cut-set is this twig and all links joining the parts.
+? E The number of fundamental cut-sets is equal to the number of
++ twigs
+- links
+- branches
+- loops
+~ One for each twig.
+= Each cut-set has exactly one twig.
+So there are as many cut-sets as twigs: N − 1.
+? E In a complete incidence matrix, the sum of every column is
++ 0
+- 1
+- −1
+- equal to the number of nodes
+~ Each branch leaves one node and enters another.
+= Each column has one +1 and one −1.
+Their sum is 0.
+? M The number of trees of a graph with reduced incidence matrix A is
++ $\det(AA^T)$
+- $\det(A)$
+- $\det(A^TA)$
+- the number of columns of A
+~ The matrix must be square of size N − 1.
+= A is $(N-1)\times B$, so it has no determinant itself.
+$AA^T$ is square, and its determinant counts the trees.
+? E The dual of an inductor is a
++ capacitor
+- resistor
+- current source
+- short circuit
+~ Compare $v=L\,di/dt$ and $i=C\,dv/dt$.
+= Exchange v and i in $v=L\,di/dt$.
+We get $i=(\ )\,dv/dt$, which is a capacitor.
+? E The dual of a series connection is a
++ parallel connection
+- star connection
+- loop
+- bridge
+~ Same current changes to same voltage.
+= Series: the current is common.
+Exchange current and voltage: the voltage is common, which is parallel.
+? E Only which kind of network has a dual?
++ planar
+- non-planar
+- active
+- one with a transformer
+~ The dual uses the windows of a flat drawing.
+= Each mesh becomes a node of the dual.
+Meshes exist only for flat drawings, so the network must be planar.
+? M When drawing the graph of a circuit, an ideal current source is replaced by
++ an open circuit
+- a short circuit
+- a resistor
+- a link and a twig
+~ Switch the source off.
+= An ideal current source of zero value carries no current.
+So it is an open circuit.
+An ideal voltage source becomes a short.
+? E KCL for a graph in matrix form, with reduced incidence matrix A, is
++ $AI_b=0$
+- $AV_b=0$
+- $A^TI_b=0$
+- $A+I_b=0$
+~ Each row belongs to one node.
+= One row lists the branches at one node with signs.
+Multiplying by branch currents adds up all currents at the node.
+The sum is zero.
+? M The rank of the graph of a connected network of N nodes is
++ N − 1
+- N
+- B
+- B − N
+~ One row of the incidence matrix is extra.
+= The rows add up to zero, so one row depends on the others.
+Only N − 1 rows are independent.

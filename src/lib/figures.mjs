@@ -206,3 +206,46 @@ export const figures = {};
   b += [[120, 66], [120, 134], [230, 66], [230, 134], [120, 24], [120, 176]].map(([x, y]) => dot(x, y)).join('') + t(54, 28, 'VDD', 'text-anchor="end"') + t(54, 180, 'GND', 'text-anchor="end"') + t(88, 104, 'in', 'text-anchor="end"') + t(306, 104, 'out') + t(182, 58, 'pMOS') + t(182, 152, 'nMOS');
   figures.stick = fig(360, 192, b, 'Stick diagram of a CMOS inverter. Red gate over yellow makes the pMOS; red over green makes the nMOS.');
 }
+
+{ // Node with three resistors
+  const b = src(40, 100, '12 V') + ln('M40 84V40H90M140 40H300M40 116V160H300M200 40V78M200 122V160M300 40V78M300 122V160') + res(90, 40, '2 Ω') + res(200, 78, '4 Ω', 1) + res(300, 78, '4 Ω', 1) + dot(200, 40) + dot(200, 160) + t(200, 28, 'V = ?', mid) + gnd(120, 160);
+  figures['two-node'] = fig(360, 186, b, 'One unknown node. Write the three currents that leave it and add them to zero.');
+}
+{ // Graph, tree and co-tree
+  const P = [[20, 80], [65, 20], [110, 80], [65, 140]], E = [[0, 1], [1, 2], [2, 3], [3, 0], [1, 3], [0, 2]];
+  const draw = (o, tw, name) => E.map(([a, c], i) => ln(`M${P[a][0] + o} ${P[a][1]}L${P[c][0] + o} ${P[c][1]}`, !tw ? 'w' : tw.includes(i) ? 'c1' : 'dash')).join('') + P.map(([x, y]) => dot(x + o, y)).join('') + t(65 + o, 168, name, mid);
+  figures['graph-tree'] = fig(360, 176, draw(0, null, 'graph') + draw(118, [0, 1, 2], 'one tree') + draw(236, [0, 4, 1], 'another tree'), 'Blue lines are twigs. Dashed lines are links. One graph has many trees.');
+}
+
+{ // Building a square wave
+  const map = (x, y) => [20 + x * 26, 88 - y * 52], sum = (n) => (x) => { let y = 0; for (let k = 1; k <= n; k += 2) y += 4 / Math.PI * Math.sin(k * x) / k; return y; };
+  const b = ln('M20 88H350') + ln(curve(sum(1), 0, 12.57, map), 'dash') + ln(curve(sum(5), 0, 12.57, map), 'c2') + ln(curve(sum(29), 0, 12.57, map, 700), 'c1') + t(26, 14, 'dashed: 1 sine') + t(130, 14, 'orange: 3 sines') + t(246, 14, 'blue: 15 sines');
+  figures['square-build'] = fig(360, 162, b, 'Add more odd harmonics and the sum comes closer to a square wave. The small spikes at the edges stay.');
+}
+{ // s-plane to z-plane
+  let b = '<rect class="nside" x="20" y="20" width="60" height="120" opacity=".7"/>' + ln('M20 80H150M80 16V146') + t(50, 84, 'stable', mid) + t(80, 160, 's-plane', mid) + ln('M166 80H200M193 74l7 6-7 6', 'arrow') + t(183, 66, 'z = e<tspan dy="-4" font-size="9">sT</tspan>', mid);
+  b += '<circle class="nside" cx="280" cy="80" r="46" opacity=".7"/>' + ln('M220 80H345M280 16V146') + '<circle cx="280" cy="80" r="46" class="c1"/>' + t(280, 100, 'stable', mid) + t(330, 74, '1', mid) + t(280, 160, 'z-plane', mid);
+  figures['s-to-z'] = fig(360, 168, b, 'The left half of the s-plane becomes the inside of the unit circle.');
+}
+{ // Damping
+  const map = (x, y) => [40 + x * 21, 160 - y * 88], R = (z) => (x) => { if (z < 1) { const w = Math.sqrt(1 - z * z); return 1 - Math.exp(-z * x) * (Math.cos(w * x) + z / w * Math.sin(w * x)); } if (z === 1) return 1 - Math.exp(-x) * (1 + x); const r = Math.sqrt(z * z - 1), a = z - r, c = z + r; return 1 - (c * Math.exp(-a * x) - a * Math.exp(-c * x)) / (c - a); };
+  const b = ln('M40 15V160H345') + ln('M40 72H345', 'dash') + ln(curve(R(0.2), 0, 14.5, map), 'c2') + ln(curve(R(1), 0, 14.5, map), 'c1') + ln(curve(R(2.5), 0, 14.5, map), 'w') + t(116, 20, 'underdamped') + t(148, 96, 'critical') + t(200, 116, 'overdamped') + t(300, 176, 'time', mid);
+  figures.damping = fig(360, 184, b, 'Step response. Critical damping is the quickest way to settle without swinging past.');
+}
+{ // Series resonance
+  const map = (x, y) => [40 + x * 145, 160 - y * 125], I = (q) => (x) => 1 / Math.sqrt(1 + q * q * (x - 1 / x) ** 2);
+  const b = ln('M40 15V160H345') + ln(curve(I(12), 0.15, 2.05, map, 400), 'c1') + ln(curve(I(2), 0.15, 2.05, map, 400), 'c2') + ln('M185 30V160', 'dash') + t(185, 176, 'f<tspan dy="3" font-size="9">0</tspan>', mid) + t(206, 52, 'high Q: sharp') + t(262, 92, 'low Q: wide') + t(46, 14, 'current');
+  figures.resonance = fig(360, 184, b, 'Current in a series RLC circuit. It is largest at the resonant frequency.');
+}
+
+{ // Two-port box
+  const b = '<rect class="part" x="120" y="30" width="120" height="100"/>' + ln('M30 50H120M30 110H120M240 50H330M240 110H330') + ln('M62 50H92M84 44l8 6-8 6M298 50H268M276 44l-8 6 8 6', 'arrow') + t(76, 38, 'I<tspan dy="3" font-size="9">1</tspan>', mid) + t(284, 38, 'I<tspan dy="3" font-size="9">2</tspan>', mid) + t(40, 84, 'V<tspan dy="3" font-size="9">1</tspan>', mid) + t(320, 84, 'V<tspan dy="3" font-size="9">2</tspan>', mid) + t(40, 64, '+', mid) + t(40, 106, '−', mid) + t(320, 64, '+', mid) + t(320, 106, '−', mid) + t(180, 84, 'network', mid);
+  figures['two-port-box'] = fig(360, 142, b, 'Both currents are drawn entering the box.');
+}
+{ // Bode plot of one pole
+  const X = (d) => 50 + d * 72, M = (dB) => 24 + -dB * 1.9, P = (a) => 124 + -a * 0.72;
+  const mag = (d) => -10 * Math.log10(1 + 10 ** (2 * (d - 2))), ph = (d) => -Math.atan(10 ** (d - 2)) * 180 / Math.PI;
+  let b = ln('M50 14V100H345M50 116V196H345') + ln(`M${X(0)} ${M(0)}H${X(2)}L${X(3.95)} ${M(-39)}`, 'dash') + ln(curve(mag, 0, 3.95, (d, y) => [X(d), M(y)]), 'c1') + ln(curve(ph, 0, 3.95, (d, y) => [X(d), P(y)]), 'c2') + ln(`M${X(2)} 14V196`, 'dash');
+  b += t(44, 28, '0 dB', 'text-anchor="end" class="sm"') + t(44, 100, '−40', 'text-anchor="end" class="sm"') + t(44, 128, '0°', 'text-anchor="end" class="sm"') + t(44, 192, '−90°', 'text-anchor="end" class="sm"') + t(X(2) + 6, 24, '3 dB below') + t(X(2) + 8, 154, '−45°') + t(286, 46, '−20 dB/decade', mid) + ['0.01', '0.1', '1', '10'].map((s, i) => t(X(i), 210, s, mid + ' class="sm"')).join('') + t(196, 224, 'frequency ÷ corner frequency', mid);
+  figures['bode-one'] = fig(360, 230, b, 'One pole. The dashed ruler lines are close to the real curve everywhere except near the corner.');
+}

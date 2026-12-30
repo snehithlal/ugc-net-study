@@ -1,0 +1,112 @@
+? E The z-transform of the unit impulse $\delta[n]$ is
++ 1
+- $z$
+- $z/(z-1)$
+- 0
+~ Only the number at $n=0$ is not zero.
+= $X(z)=1\cdot z^0=1$, for every $z$.
+? E The z-transform of $a^nu[n]$ is
++ $z/(z-a)$, $|z|>|a|$
+- $z/(z-a)$, $|z|<|a|$
+- $1/(z-a)$, all $z$
+- $z/(z+a)$, $|z|>|a|$
+~ Sum the geometric series $1+az^{-1}+a^2z^{-2}+\dots$
+= The sum is $1/(1-az^{-1})=z/(z-a)$.
+It exists only if $|az^{-1}|<1$, so $|z|>|a|$.
+? E Delaying a sequence by k samples multiplies its z-transform by
++ $z^{-k}$
+- $z^k$
+- $k$
+- $e^{-k}$
+~ $z^{-1}$ means "one step earlier".
+= Each delay gives one factor of $z^{-1}$.
+So k delays give $z^{-k}$.
+? E The left half of the s-plane maps to which part of the z-plane?
++ the inside of the unit circle
+- the outside of the unit circle
+- the unit circle itself
+- the right half
+~ $|z|=e^{\sigma T}$.
+= In the left half $\sigma<0$.
+So $|z|=e^{\sigma T}<1$: inside the circle.
+? E A causal discrete system is stable if all its poles are
++ inside the unit circle
+- in the left half of the z-plane
+- outside the unit circle
+- on the unit circle
+~ $a^n$ must die away.
+= A pole at $a$ gives a term $a^n$.
+It dies away only if $|a|<1$.
+? E The Fourier transform of a sequence is its z-transform evaluated on
++ the unit circle
+- the real axis
+- the origin
+- the imaginary axis
+~ Put $z=e^{j\omega}$.
+= $|e^{j\omega}|=1$ for every $\omega$.
+So these points form the unit circle.
+? E An FIR filter is always
++ stable
+- unstable
+- recursive
+- of order one
+~ Its impulse response ends.
+= Stability needs $\sum|h[n]|$ to be finite.
+A finite list always has a finite sum.
+? E Which method is used to design FIR filters?
++ window method
+- bilinear transformation
+- impulse invariance
+- approximation of derivatives
+~ Cutting an endless response.
+= The other three convert analog filters and give IIR filters.
+A window cuts the ideal response to a finite length: FIR.
+? M The bilinear transformation avoids aliasing but causes
++ frequency warping
+- instability
+- quantisation noise
+- time reversal
+~ An infinite analog axis is squeezed on a finite circle.
+= The full analog frequency axis is mapped once on the unit circle.
+So nothing overlaps, but the scale is bent: $\Omega=\frac2T\tan\frac\omega2$.
+? M The sequence $-a^nu[-n-1]$ has the same X(z) as $a^nu[n]$, but its region of convergence is
++ $|z|<|a|$
+- $|z|>|a|$
+- all z
+- $|z|=1$ only
+~ It is a left-sided sequence.
+= Left-sided sequences converge inside a circle.
+The pole is at $|a|$, so the region is $|z|<|a|$.
+? M To make circular convolution of lengths 4 and 3 equal to linear convolution, the DFT length must be at least
++ 6
+- 4
+- 7
+- 12
+~ $N_1+N_2-1$.
+= Linear convolution has $4+3-1=6$ values.
+So pad both lists with zeros to length 6.
+? E The initial value $x[0]$ of a causal sequence is found from
++ $\lim_{z\to\infty}X(z)$
+- $\lim_{z\to0}X(z)$
+- $\lim_{z\to1}X(z)$
+- $\lim_{z\to1}(z-1)X(z)$
+~ $X(z)=x[0]+x[1]z^{-1}+\dots$
+= When $z$ is very large, all terms with $z^{-1}$ vanish.
+Only $x[0]$ is left. The last option gives the final value.
+? M $y[n]=0.8y[n-1]+x[n]$. The system function is
++ $1/(1-0.8z^{-1})$
+- $1/(1+0.8z^{-1})$
+- $1-0.8z^{-1}$
+- $0.8z^{-1}$
+~ Replace each delay by $z^{-1}$.
+= $Y=0.8z^{-1}Y+X$.
+$Y(1-0.8z^{-1})=X$.
+$H=Y/X=1/(1-0.8z^{-1})$.
+? E A discrete system is stable if its region of convergence includes
++ the unit circle
+- the origin
+- infinity
+- the real axis
+~ $\sum|h[n]|<\infty$.
+= On the unit circle $|z^{-n}|=1$.
+Convergence there means $\sum|h[n]|$ is finite, which is stability.

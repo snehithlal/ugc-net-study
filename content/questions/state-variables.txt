@@ -1,0 +1,110 @@
+? E The natural choice of state variables in a circuit is
++ capacitor voltages and inductor currents
+- capacitor currents and inductor voltages
+- resistor voltages
+- source voltages
+~ Which quantities hold the stored energy?
+= Energy is $\frac12Cv^2$ and $\frac12Li^2$.
+So $v_C$ and $i_L$ describe the energy.
+They also cannot jump.
+? E The poles of a system are the
++ eigenvalues of the matrix A
+- eigenvalues of the matrix B
+- elements of the matrix C
+- rank of the matrix D
+~ $\det(sI-A)=0$.
+= The denominator of $H(s)$ is $\det(sI-A)$.
+Its roots are the poles.
+These are by definition the eigenvalues of A.
+? E The state transition matrix at $t=0$ is
++ the identity matrix
+- the zero matrix
+- the matrix A
+- infinite
+~ $e^0=1$.
+= $\Phi(t)=e^{At}$.
+At $t=0$: $e^0=I$.
+? E The inverse of the state transition matrix $\Phi(t)$ is
++ $\Phi(-t)$
+- $-\Phi(t)$
+- $\Phi(1/t)$
+- $\Phi^T(t)$
+~ Go back in time.
+= $e^{At}e^{-At}=I$.
+So $\Phi^{-1}(t)=e^{-At}=\Phi(-t)$.
+? E The transfer function from the state model is
++ $C(sI-A)^{-1}B+D$
+- $B(sI-A)^{-1}C+D$
+- $C(sI-B)^{-1}A+D$
+- $D(sI-A)B+C$
+~ Follow the signal: input, inside, output.
+= $sX=AX+BU$ gives $X=(sI-A)^{-1}BU$.
+$Y=CX+DU$.
+So $H=C(sI-A)^{-1}B+D$.
+? E The number of state variables of a circuit equals the number of
++ independent energy storing elements
+- resistors
+- meshes
+- sources
+~ Who remembers the past?
+= Only capacitors and inductors store energy.
+Dependent ones (two capacitors in parallel) count once.
+? M For a system with matrix A, the test of controllability uses
++ $[B\ \ AB\ \ A^2B\dots]$
+- $[C\ \ CA\ \ CA^2\dots]$
+- $\det(sI-A)$
+- $e^{At}$
+~ Controllability is about the **input**.
+= The input enters through B.
+AB, A²B... show where it reaches later.
+Full rank means it reaches every state. The one with C tests observability.
+? M A pole-zero cancellation in the transfer function shows that the system is
++ not fully controllable or not fully observable
+- always unstable
+- always stable
+- of higher order
+~ One state has become invisible.
+= The cancelled pole still exists inside the system.
+It cannot be seen in the input-output relation.
+So it is either not controlled or not observed.
+? E An advantage of the state variable method over the transfer function is that it
++ handles many inputs and outputs and initial conditions
+- needs only one equation
+- works only for first-order circuits
+- needs no computer
+~ Think of what the transfer function assumes.
+= The transfer function assumes one input, one output and zero start.
+The state method has no such limits.
+? M For the companion form of $\ddot y+4\dot y+3y=u$, the matrix A is
++ $\begin{pmatrix}0&1\\-3&-4\end{pmatrix}$
+- $\begin{pmatrix}0&1\\3&4\end{pmatrix}$
+- $\begin{pmatrix}0&1\\-4&-3\end{pmatrix}$
+- $\begin{pmatrix}1&0\\-3&-4\end{pmatrix}$
+~ $x_1=y$, $x_2=\dot y$.
+= $\dot x_1=x_2$: first row 0, 1.
+$\dot x_2=-3y-4\dot y+u=-3x_1-4x_2+u$.
+Second row: −3, −4.
+? M If a different set of state variables is chosen for the same system, which one does **not** change?
++ the transfer function
+- the matrix A
+- the matrix B
+- the matrix C
+~ The box is the same; only its inside is described differently.
+= With $x=Pz$, A becomes $P^{-1}AP$, B becomes $P^{-1}B$ and C becomes CP.
+Input and output are the same, so $H(s)$ is unchanged.
+? M If $A=\begin{pmatrix}-1&0\\0&-3\end{pmatrix}$, then $e^{At}$ is
++ $\begin{pmatrix}e^{-t}&0\\0&e^{-3t}\end{pmatrix}$
+- $\begin{pmatrix}e^{t}&0\\0&e^{3t}\end{pmatrix}$
+- $\begin{pmatrix}-t&0\\0&-3t\end{pmatrix}$
+- $\begin{pmatrix}e^{-3t}&0\\0&e^{-t}\end{pmatrix}$
+~ A diagonal matrix is easy.
+= For a diagonal A, each state is alone.
+$x_1$ goes as $e^{-t}$ and $x_2$ as $e^{-3t}$.
+? E In $y=Cx+Du$, the matrix D represents
++ a direct path from input to output
+- the energy stored
+- the feedback
+- the initial state
+~ Which term reaches the output without passing the states?
+= $Du$ takes the input directly to the output.
+In many real systems D = 0.

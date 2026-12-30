@@ -1,0 +1,136 @@
+## The story
+
+::: story The flip book
+A film is not really smooth. It is a set of still pictures shown quickly, 24 in every second. Your computer sees the whole world in this way. It does not know the voltage at every moment. It knows only a list of numbers: 3, 5, 6, 4, 1...
+
+Laplace works on smooth signals. For lists of numbers we need its cousin, the **z-transform**. Its one magic idea is this: **$z^{-1}$ means "the previous number"**. A digital filter in your phone is nothing more than "take this number, add half of the previous one", and the z-transform is the grammar of that language.
+:::
+
+## Definition
+
+$$X(z)=\sum_{n=-\infty}^\infty x[n]z^{-n}$$
+
+Read it as: write each number and hang a label $z^{-n}$ on it to say **when** it came.
+
+::: example a short list
+$x[n]=\{1,2,3\}$ starting at $n=0$: $X(z)=\mathbf{1+2z^{-1}+3z^{-2}}$. That is all.
+:::
+
+## The table to learn
+
+| $x[n]$ | $X(z)$ | ROC |
+|---|---|---|
+| $\delta[n]$ | $1$ | all $z$ |
+| $u[n]$ | $\dfrac{z}{z-1}$ | $\lvert z\rvert>1$ |
+| $a^nu[n]$ | $\dfrac{z}{z-a}$ | $\lvert z\rvert>\lvert a\rvert$ |
+| $-a^nu[-n-1]$ | $\dfrac{z}{z-a}$ | $\lvert z\rvert<\lvert a\rvert$ |
+| $n\,a^nu[n]$ | $\dfrac{az}{(z-a)^2}$ | $\lvert z\rvert>\lvert a\rvert$ |
+| $\cos\omega n\,u[n]$ | $\dfrac{z(z-\cos\omega)}{z^2-2z\cos\omega+1}$ | $\lvert z\rvert>1$ |
+
+$\dfrac z{z-a}$ is the same as $\dfrac1{1-az^{-1}}$. Books use both.
+
+Where does it come from? $1+az^{-1}+a^2z^{-2}+\dots$ is a geometric series. Its sum is $\dfrac1{1-az^{-1}}$ if $|az^{-1}|<1$, which means $|z|>|a|$. So the ROC is not an extra fact; it is the condition for the sum to exist.
+
+## Properties
+
+| Property | List | z |
+|---|---|---|
+| Delay by $k$ | $x[n-k]$ | $z^{-k}X(z)$ |
+| Multiply by $a^n$ | $a^nx[n]$ | $X(z/a)$ |
+| Turn round | $x[-n]$ | $X(1/z)$ |
+| Multiply by $n$ | $nx[n]$ | $-z\dfrac{dX}{dz}$ |
+| Convolution | $x*h$ | $X(z)H(z)$ |
+
+**First value:** $x[0]=\lim_{z\to\infty}X(z)$.
+
+**Last value:** $x[\infty]=\lim_{z\to1}(z-1)X(z)$, only if all poles of $(z-1)X(z)$ are inside the unit circle.
+
+## The unit circle: from s to z
+
+$$z=e^{sT}$$
+
+{{fig:s-to-z}}
+
+| s-plane | z-plane |
+|---|---|
+| left half | **inside** the unit circle |
+| $j\omega$ axis | **on** the unit circle |
+| right half | outside |
+| origin $s=0$ | $z=1$ |
+
+Put $z=e^{j\omega}$ and you get the DTFT: the Fourier transform is the z-transform **on the unit circle**.
+
+## Stability and causality
+
+- **Causal** (does not use the future): $h[n]=0$ for $n<0$; the ROC is **outside** the outermost pole.
+- **Stable:** the ROC **contains the unit circle**, which means $\sum|h[n]|<\infty$.
+- **Causal and stable:** all poles are **inside** the unit circle.
+
+::: example is it stable?
+**Question.** A causal system has $H(z)=\dfrac{z}{z^2-0.7z+0.1}$. Is it stable?
+
+**Step 1.** Factor: $(z-0.5)(z-0.2)$.
+
+**Step 2.** Poles at 0.5 and 0.2. Both are smaller than 1.
+
+**Answer.** **Stable.**
+:::
+
+## Going back
+
+**1. Partial fractions.** Expand $X(z)/z$ (not $X(z)$), then multiply by $z$.
+
+::: example inverse
+**Question.** Invert $X(z)=\dfrac{z}{(z-1)(z-0.5)}$, $|z|>1$.
+
+$\dfrac{X}{z}=\dfrac1{(z-1)(z-0.5)}=\dfrac2{z-1}-\dfrac2{z-0.5}$.
+
+So $X=\dfrac{2z}{z-1}-\dfrac{2z}{z-0.5}$ and $x[n]=\mathbf{2[1-0.5^n]u[n]}$. Check: $x[0]=0$.
+:::
+
+**2. Long division:** gives the numbers one by one.
+**3. Residues.**
+
+## Difference equations and filters
+
+$y[n]=0.5y[n-1]+x[n]$. Each delay becomes $z^{-1}$: $Y=0.5z^{-1}Y+X$, so $H(z)=\dfrac YX=\dfrac1{1-0.5z^{-1}}$.
+
+| | FIR | IIR |
+|---|---|---|
+| Uses old outputs | no | yes |
+| Impulse response | ends | never ends |
+| Poles | only at $z=0$ | anywhere |
+| Stability | always stable | must be checked |
+| Exact linear phase | easy | not possible (causal) |
+| Order for the same sharpness | high | low |
+| Designed by | windows, frequency sampling | impulse invariance, **bilinear** transformation |
+
+**Bilinear transformation:** $s=\dfrac2T\cdot\dfrac{z-1}{z+1}$. It has no aliasing but bends the frequency scale (**warping**): $\Omega=\frac2T\tan\frac\omega2$. We correct it first (**pre-warping**).
+
+**Sampling theorem:** $f_s\ge2f_m$, or the spectra overlap (**aliasing**).
+
+::: recall circular shift and circular convolution
+In a DFT, lists behave as if written round a circle. $x((n-2))_4$ of {1,2,3,4} is {3,4,1,2}. Circular convolution equals normal (linear) convolution if you add zeros up to length $N_1+N_2-1$.
+:::
+
+::: check The impulse response of a filter is {1, 2, 1}. Is it FIR or IIR, and is it stable?
+**FIR**, because the list ends. It is **always stable**, because a finite sum is finite. It is symmetric, so it also has linear phase.
+:::
+
+::: exam
+ROC and stability by assertion-reason, s to z mapping, FIR or IIR methods, circular shift.
+:::
+
+::: mistake
+- **"Stable means poles in the left half."** That is for $s$. For $z$ it is inside the unit circle.
+- **Expanding $X(z)$ directly.** Expand $X(z)/z$.
+- **"The window method gives IIR."** It gives FIR.
+:::
+
+::: summary
+- $a^nu[n]\to z/(z-a)$, $|z|>|a|$. $\delta\to1$. Delay $\to z^{-k}$.
+- $z=e^{sT}$: left half ↔ inside the circle.
+- Stable: ROC contains $|z|=1$. Causal and stable: poles inside.
+- FIR: always stable, linear phase, windows. IIR: bilinear, impulse invariance.
+- $x[0]=\lim_{z\to\infty}X$, $x[\infty]=\lim_{z\to1}(z-1)X$.
+:::
