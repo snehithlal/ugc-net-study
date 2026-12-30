@@ -1,0 +1,130 @@
+? E A thin, high quality gate oxide is grown by
++ dry oxidation
+- wet oxidation
+- sputtering
+- electroplating
+~ Slow and dense, or fast and thick?
+= The gate oxide must be thin and free of defects.
+Dry oxidation is slow and gives dense oxide.
+Wet oxide is used for thick field oxide.
+? E Wet oxidation is faster than dry oxidation because water
++ dissolves much more in SiO₂ than oxygen does
+- is heavier than oxygen
+- cools the wafer
+- removes the oxide
+~ The oxidant must pass through the oxide already formed.
+= The oxidant has to travel through the oxide.
+Water has about 1000 times higher solubility in SiO₂.
+So much more of it reaches the silicon.
+? E New oxide grows at
++ the silicon to oxide interface
+- the top surface of the oxide
+- the middle of the oxide
+- the back of the wafer only
+~ Where does the silicon come from?
+= Silicon stays where it is and oxygen travels.
+They meet at the silicon surface under the oxide.
+So the new oxide forms at the interface.
+? E For a very thick oxide, the thickness grows with time as
++ $\sqrt t$
+- $t$
+- $t^2$
+- $e^t$
+~ Diffusion through a thick layer is slow.
+= For long times $x^2\gg Ax$, so $x^2=Bt$.
+$x=\sqrt{Bt}$: parabolic growth.
+? E For a very thin oxide, growth is limited by
++ the chemical reaction at the surface
+- diffusion through the oxide
+- the size of the furnace
+- the photoresist
+~ There is hardly any oxide to cross.
+= With a thin oxide, oxygen arrives easily.
+The reaction itself is the slow step.
+So the thickness grows linearly with time.
+? E In a positive photoresist, the part exposed to light
++ is removed by the developer
+- becomes harder and stays
+- turns into oxide
+- is not changed
+~ "What shows, goes."
+= Light breaks the long molecules of a positive resist.
+The broken parts dissolve in the developer.
+So the exposed part washes away.
+? E In a negative photoresist, light makes the exposed part
++ cross-linked and hard to dissolve
+- soluble
+- conducting
+- evaporate
+~ The chains join together.
+= Light joins the molecules into a network.
+The network does not dissolve, so the exposed part stays.
+? M To print finer lines with projection lithography, one should
++ use a shorter wavelength or a larger numerical aperture
+- use a longer wavelength
+- use a smaller numerical aperture
+- use a thicker resist
+~ $R=k_1\lambda/NA$.
+= R must become smaller.
+Make $\lambda$ smaller or NA larger.
+? M When the numerical aperture is increased, the depth of focus
++ falls as $1/NA^2$
+- rises as $NA^2$
+- stays the same
+- falls as $1/NA$
+~ $DOF=k_2\lambda/NA^2$.
+= NA is squared at the bottom.
+Doubling NA makes the depth of focus 4 times smaller.
+So the wafer must be extremely flat.
+? E The wavelength used in EUV lithography is
++ 13.5 nm
+- 193 nm
+- 365 nm
+- 436 nm
+~ Extreme ultraviolet is far below 193 nm.
+= 436 is the g-line, 365 the i-line, 193 the ArF laser.
+EUV uses 13.5 nm.
+? E Electron beam lithography is mostly used to
++ make masks
+- print all layers of every chip
+- grow oxide
+- clean wafers
+~ It writes one point at a time.
+= It is very sharp but slow.
+A mask is made once and used many times.
+So e-beam is ideal for making masks.
+? E In contact printing, the main problem is
++ damage to the mask and wafer
+- very poor resolution
+- the need for a lens
+- the use of electrons
+~ The mask touches the wafer.
+= Contact gives a sharp image.
+But dust and scratches damage the mask each time.
+This lowers the yield.
+? E Photoresist is spread on a wafer by
++ spin coating
+- casting
+- sputtering
+- rolling
+~ A drop at the centre and quick rotation.
+= Liquid resist is dropped at the centre.
+The wafer spins at thousands of turns per minute.
+The film becomes thin and even.
+? M Which grows oxide faster under the same conditions?
++ a (111) wafer
+- a (100) wafer
+- both are the same
+- neither forms any oxide
+~ Which surface has more atoms ready to react?
+= The (111) surface has more available bonds per area.
+So the reaction is quicker, mainly for thin oxides.
+? E The purpose of HMDS in lithography is to
++ help the resist stick to the wafer
+- remove the resist
+- make the resist thicker
+- block ultraviolet light
+~ It is applied before the resist.
+= An oxide surface holds water, and resist does not stick to it.
+HMDS makes the surface water-repelling.
+Then the resist sticks well.

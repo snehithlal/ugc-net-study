@@ -1,0 +1,135 @@
+? E Which technique tells the crystal structure of a material?
++ XRD
+- EDX
+- optical microscope
+- four point probe
+~ Which wave has a wavelength near the atom spacing?
+= X-rays have a wavelength of about 0.1 nm.
+Crystal planes diffract them at angles given by Bragg's law.
+These angles tell the structure.
+? E Bragg's law is
++ $n\lambda=2d\sin\theta$
+- $n\lambda=d\cos\theta$
+- $\lambda=h/mv$
+- $n\lambda=2d\tan\theta$
+~ Two extra paths of $d\sin\theta$ each.
+= The wave from the lower plane travels $d\sin\theta$ down and the same up.
+The extra path $2d\sin\theta$ must be a whole number of wavelengths.
+? E A sample for TEM must be
++ extremely thin, below about 100 nm
+- at least 1 mm thick
+- a liquid
+- covered with thick oxide
+~ T stands for transmission.
+= The electrons must pass through the sample.
+Thick material would stop or scatter them all.
+So it is thinned below about 100 nm.
+? E SEM pictures of surface shape are formed mainly with
++ secondary electrons
+- transmitted electrons
+- neutrons
+- visible light
+~ Low energy electrons from the very top.
+= Secondary electrons have low energy, so only those from the top few nm escape.
+Their number changes with the surface slope.
+So they show the shape.
+? E EDX is used to find
++ which elements are present
+- the crystal structure
+- the electrical resistivity
+- the surface height
+~ It measures the energy of X-rays.
+= Each element gives X-rays of its own energies.
+Reading these energies names the elements.
+? E An insulating sample for SEM is coated with gold to
++ stop charge from collecting on it
+- make it heavier
+- make it transparent
+- change its crystal structure
+~ Electrons keep landing on it.
+= The beam adds electrons all the time.
+On an insulator they cannot leave, and the picture is distorted.
+A thin metal film carries them away.
+? M In an XRD pattern, broader peaks mean
++ smaller crystal grains
+- larger crystal grains
+- a heavier element
+- a larger current
+~ $D=0.9\lambda/(\beta\cos\theta)$.
+= $\beta$, the width, is at the bottom of Scherrer's formula.
+A larger width gives a smaller D.
+? E In an XRD pattern, one broad hump without sharp peaks shows that the material is
++ amorphous
+- a perfect single crystal
+- a metal
+- magnetic
+~ No regular planes, no sharp reflections.
+= Sharp peaks need long range order.
+An amorphous material has none, so only a broad hump appears.
+? E The technique that can show single rows of atoms is
++ high resolution TEM
+- SEM
+- optical microscopy
+- EDX
+~ Resolution below 0.1 nm is needed.
+= Atom spacing is about 0.2 to 0.3 nm.
+SEM reaches about 1 nm.
+Only HRTEM, among these, resolves below 0.1 nm.
+? M An XRD instrument shows a peak at $2\theta=40°$. The angle to use in Bragg's law is
++ 20°
+- 40°
+- 80°
+- 50°
+~ Read the axis carefully.
+= The axis is $2\theta$.
+$\theta=40/2=20°$.
+? E Which method needs a conducting sample because it uses tunnelling current?
++ STM
+- AFM
+- XRD
+- FTIR
+~ Current must flow between the tip and the sample.
+= The scanning tunnelling microscope measures a tunnelling current.
+An insulator cannot carry it.
+AFM uses force, so it works for insulators too.
+? M The best technique for measuring a dopant profile at ppm level is
++ SIMS
+- EDX
+- SEM
+- XRD
+~ It counts ions one by one.
+= Doping is parts per million or less.
+EDX sees only above about 0.1%.
+SIMS sputters the surface and weighs the ions, down to ppb.
+? E In electron diffraction, a polycrystalline sample gives
++ sharp rings
+- a few spots only
+- no pattern
+- a single line
+~ Many small crystals in all directions.
+= A single crystal gives spots.
+Many grains turned in all directions turn the spots into rings.
+? E Brighter areas in a backscattered electron image usually contain
++ heavier elements
+- lighter elements
+- holes
+- water
+~ A heavy nucleus bounces more electrons.
+= The chance of being scattered back increases with atomic number.
+So heavy elements look brighter.
+? M The electron wavelength in a microscope becomes shorter when we
++ increase the accelerating voltage
+- decrease the accelerating voltage
+- increase the pressure
+- cool the lens
+~ $\lambda=1.226/\sqrt V$ nm.
+= V is under a root at the bottom.
+A larger V gives a shorter wavelength and finer detail.
+? E EDX cannot normally detect
++ hydrogen
+- silicon
+- gold
+- copper
+~ It needs an inner electron and an outer electron.
+= An X-ray is given when an outer electron falls into an inner shell.
+Hydrogen has only one electron, so this cannot happen.

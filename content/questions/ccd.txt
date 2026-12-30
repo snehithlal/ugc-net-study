@@ -1,0 +1,119 @@
+? E A CCD is basically a row of
++ closely spaced MOS capacitors
+- PN junction diodes in series
+- bipolar transistors
+- inductors
+~ Gate, oxide, silicon, repeated many times.
+= Each element is a gate on oxide on silicon: a MOS capacitor.
+They are so close that charge can move from one to the next.
+? E In a CCD, charge is stored in
++ potential wells under the gates
+- the metal gates
+- the oxide layer
+- a magnetic field
+~ The gate voltage makes a hollow for electrons.
+= A positive gate makes a depletion region in p-type silicon.
+Electrons fall into this low-energy place, called a potential well.
+? E To hold a signal, the MOS capacitors of a CCD work in
++ deep depletion
+- accumulation
+- flat band
+- breakdown
+~ The well must be empty before the signal arrives.
+= Right after the gate voltage is applied, no inversion charge exists.
+The depletion region is deeper than in equilibrium.
+This empty well can receive signal charge.
+? E The information in a CCD is carried by the
++ amount of charge in each packet
+- frequency of the light only
+- direction of the current
+- resistance of the gate
+~ It is an analog device.
+= More light makes more electrons.
+So the size of the packet is the signal.
+? E In a three-phase CCD, the smallest number of gates for one cell is
++ 3
+- 1
+- 2
+- 6
+~ One holds, one receives, one blocks.
+= Charge must not flow backwards.
+With three gates, one always acts as a wall.
+So one cell needs three gates and three clock lines.
+? E Charge made by heat in a CCD, even without light, is called
++ dark current
+- photocurrent
+- displacement current
+- tunnelling current
+~ It is there in the dark.
+= Heat creates electron-hole pairs in the depletion region.
+These electrons enter the wells and look like signal.
+? E Astronomers cool their CCD cameras in order to
++ reduce dark current
+- increase the band gap to zero
+- make the clock faster
+- increase the light
+~ Heat makes unwanted electrons.
+= Dark current falls by about half for each 6 to 8 °C of cooling.
+So long exposures of faint stars become possible.
+? M The clock of a CCD cannot be too slow because
++ dark current fills the wells
+- the gates melt
+- the light becomes weak
+- the oxide grows
+~ What happens to a bucket left in the rain?
+= Heat keeps making electrons.
+If a packet waits too long, these add to it and spoil the signal.
+? E The main advantage of a buried channel CCD is that charge
++ stays away from interface traps
+- moves on the metal surface
+- is stored for years
+- needs no clock
+~ Where are the traps?
+= Traps lie at the oxide to silicon interface.
+A buried channel keeps the charge below the surface.
+So less charge is trapped and the efficiency is higher.
+? M "Fat zero" means that
++ a small background charge is always kept in the wells
+- the clock voltage is zero
+- the oxide is very thick
+- no charge is ever present
+~ Keep the traps busy.
+= Traps catch some of the signal.
+If a small charge always flows, the traps are already full.
+Then the signal loses less.
+? E A CCD can be used as an analog delay line because
++ the charge takes a fixed number of clock periods to reach the output
+- it has a large resistance
+- light travels slowly in it
+- it works only once
+~ $t=n/f_c$.
+= Each clock moves the packet by one stage.
+After $n$ stages it comes out.
+So the delay is $n/f_c$ and can be changed by the clock.
+? E Compared with a CCD, a CMOS image sensor
++ uses less power and is cheaper to make
+- needs three-phase clocks in every row
+- cannot be used in phones
+- has no transistor in the pixel
+~ Which one is in your phone?
+= CMOS sensors are made with the usual chip process.
+Each pixel has its own amplifier, so no long charge transfer is needed.
+So power and cost are lower.
+? M The three processes that move charge between wells are self-induced drift, thermal diffusion and
++ fringing field drift
+- avalanche multiplication
+- recombination
+- tunnelling through oxide
+~ The neighbouring gates help at the edges.
+= At first electrons push each other out (self-induced drift).
+Later, diffusion and the field from the next gate move the rest.
+That last field is called the fringing field.
+? E The CCD was invented by
++ Boyle and Smith
+- Bardeen and Shockley
+- Kilby and Noyce
+- Geim and Novoselov
+~ Nobel Prize in Physics 2009.
+= Willard Boyle and George Smith made it at Bell Labs in 1969.
+Kilby and Noyce are known for the integrated circuit.

@@ -1,0 +1,135 @@
+? E In a stick diagram, polysilicon is usually drawn in
++ red
+- green
+- blue
+- black
+~ Red crossing green makes a transistor.
+= Green: n-diffusion. Blue: metal 1. Black: contact.
+Red: polysilicon.
+? E In a stick diagram, metal 1 is usually drawn in
++ blue
+- red
+- green
+- yellow
+~ Rails for $V_{DD}$ and ground have this colour.
+= Red: poly. Green: n-diffusion. Yellow: p-diffusion.
+Blue: metal 1.
+? E A red line crossing a green line in a stick diagram means
++ an nMOS transistor
+- a contact
+- a pMOS transistor
+- a resistor to ground
+~ A gate over n-diffusion.
+= Red is the polysilicon gate.
+Green is n⁺ source and drain.
+Poly over n-diffusion makes an nMOS transistor.
+? E A stick diagram shows
++ relative positions of layers, without scale
+- exact sizes in micrometres
+- only the truth table
+- the package pins
+~ It is a sketch, not a plan.
+= It tells which layer is used and how things connect.
+Exact sizes are given only in the layout.
+? E In lambda based rules, the minimum channel length is
++ 2λ
+- λ
+- 3λ
+- 10λ
+~ It is the same as the minimum poly width.
+= The gate is a line of polysilicon.
+Its smallest width is 2λ, and this is the channel length.
+? E The main advantage of lambda rules is that a design can be
++ scaled easily to a new process
+- made without masks
+- made smaller than with micron rules
+- built without transistors
+~ Change one number and everything shrinks.
+= All sizes are multiples of λ.
+A new process only needs a new value of λ.
+Micron rules are more compact but must be redone.
+? E The check that compares the layout with the circuit diagram is
++ LVS
+- DRC
+- CMP
+- LPCVD
+~ Layout Versus Schematic.
+= DRC checks widths and gaps.
+LVS checks that the drawing is really the wanted circuit.
+? E In a static CMOS gate, the pull-down network is made of
++ nMOS transistors
+- pMOS transistors
+- resistors
+- diodes
+~ Which one passes a good 0?
+= nMOS passes 0 well, so it connects the output to ground.
+pMOS passes 1 well, so it is used in the pull-up network.
+? E In the pull-down network of a CMOS NAND gate, the nMOS transistors are
++ in series
+- in parallel
+- not used
+- joined to $V_{DD}$
+~ The output is 0 only when all inputs are 1.
+= NAND gives 0 only if every input is 1.
+Current must pass through all nMOS, so they are in series.
+? M The number of transistors in a static CMOS 2-input AND gate is
++ 6
+- 4
+- 2
+- 8
+~ Static CMOS gates invert.
+= AND = NAND + inverter.
+NAND: 4 transistors. Inverter: 2.
+Total 6.
+? M For $F=\overline{(A+B)C}$, the pull-up network has
++ A and B in series, together in parallel with C
+- A and B in parallel, together in series with C
+- all three in series
+- all three in parallel
+~ First find the pull-down, then take the dual.
+= Pull-down: A and B in parallel, in series with C.
+The dual changes parallel to series and series to parallel.
+Pull-up: A and B in series, in parallel with C.
+? M In a CMOS inverter, the pMOS is made wider than the nMOS because
++ holes have lower mobility than electrons
+- holes are heavier than atoms
+- pMOS has no gate
+- the metal is thicker there
+~ Equal current needs a wider slow device.
+= $I\propto\mu W/L$.
+Hole mobility is 2 to 3 times smaller.
+So W is made 2 to 3 times larger for equal rise and fall times.
+? E Two blue lines cross in a stick diagram. They are
++ connected
+- separated by oxide
+- a transistor
+- a design error always
+~ Same layer.
+= Lines of the same layer are the same sheet of metal.
+When they cross, they join.
+? E Poly must extend beyond the edge of the diffusion so that
++ source and drain are not joined if the masks shift slightly
+- the gate looks better
+- the resistance is zero
+- the metal can reach it
+~ Think of a gate that is too short for the corridor.
+= If the gate ends exactly at the edge, a small shift leaves a gap.
+Diffusion there would join source and drain.
+An overlap of 2λ prevents this.
+? E An Euler path in layout helps to
++ draw the diffusion as one unbroken strip
+- reduce the number of inputs
+- remove the pMOS transistors
+- increase the supply voltage
+~ One continuous walk through all transistors.
+= If all transistors can be visited in one walk in the same gate order,
+neighbours can share source and drain regions.
+So the area becomes smaller.
+? E A chip in which only the metal layers are designed for each customer is a
++ gate array
+- full custom chip
+- standard cell chip
+- wafer probe
+~ The transistors are already there.
+= In a gate array, rows of transistors are made in advance.
+Only the wiring is added for each design.

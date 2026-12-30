@@ -1,0 +1,116 @@
+## The story
+
+::: story The same house, half the size
+Suppose you could shrink your house to half its size: rooms, doors, furniture, everything. Four such houses would fit on the same land. You would walk from the kitchen to the bedroom in half the time. You would need less paint and less electricity.
+
+This is exactly what the chip industry did for fifty years. Every two or three years they shrank the transistor. It became **smaller, faster and cheaper at the same time**. Nothing else in human history has improved in that way.
+
+But there is a limit. If you shrink a door to one centimetre, the furniture no longer fits. Small transistors also begin to misbehave. This lesson has both halves: the good news and the bad news.
+:::
+
+## Moore's law
+
+In 1965 Gordon Moore, later a founder of Intel, noticed that the number of transistors on a chip **doubles about every two years** (he first said every year). It is an observation, not a law of physics.
+
+::: example doubling
+**Question.** A chip has 1 billion transistors. By Moore's law, how many after 10 years?
+
+$10/2=5$ doublings. $2^5=32$. So **32 billion**.
+:::
+
+## Constant field scaling (Dennard scaling)
+
+Divide all sizes **and** all voltages by the same factor $S$ ($S>1$, typically 1.4). Multiply the doping by $S$. The electric field inside stays the same, so the transistor works in the same way, only smaller.
+
+| Quantity | Change |
+|---|---|
+| $L,\ W,\ t_{ox},\ x_j$ | $1/S$ |
+| $V_{DD},\ V_T$ | $1/S$ |
+| Doping $N_A$ | $S$ |
+| Electric field | 1 (no change) |
+| $C_{ox}$ per area $=\varepsilon/t_{ox}$ | $S$ |
+| Gate capacitance $C_{ox}WL$ | $1/S$ |
+| Drain current $I_D$ | $1/S$ |
+| Gate delay $CV/I$ | $1/S$ (faster) |
+| Power per gate $VI$ | $1/S^2$ |
+| Area | $1/S^2$ |
+| **Power density** | **1 (no change)** |
+| Power-delay product | $1/S^3$ |
+
+You need not learn it by heart. Work it out: current $\propto C_{ox}\frac WL V^2$, so $S\times1\times\frac1{S^2}=\frac1S$.
+
+## Constant voltage scaling
+
+In practice, the supply voltage was often kept the same (5 V for many years), so that chips could work together.
+
+| Quantity | Change |
+|---|---|
+| Voltage | 1 |
+| Field | $S$ (stronger) |
+| $I_D$ | $S$ |
+| Delay | $1/S^2$ |
+| Power per gate | $S$ |
+| **Power density** | $S^3$ (very hot) |
+
+So constant voltage gives more speed, but the heat and the field become dangerous. Real chips used something in between: **general scaling**, with sizes divided by $S$ and voltages by $U$.
+
+::: check Why did processor clock speeds stop rising near 4 GHz in about 2005?
+Voltages could not be reduced any more, because $V_T$ cannot fall without a large leakage. So power density began to rise, and the chip could not be cooled. Designers turned to many cores.
+:::
+
+## The bad news: short channel effects
+
+When $L$ becomes close to the depletion widths of source and drain, the gate loses full control.
+
+1. **Threshold voltage roll-off:** source and drain help to deplete the channel, so $V_T$ becomes **smaller** as $L$ shrinks.
+2. **DIBL** (drain induced barrier lowering): a high drain voltage lowers the barrier at the source. $V_T$ falls when $V_{DS}$ rises, and leakage grows.
+3. **Velocity saturation:** at high field, carriers stop getting faster (about $10^7$ cm/s). Then $I_D$ grows **linearly** with $(V_{GS}-V_T)$ and not as the square.
+4. **Hot carriers:** energetic electrons near the drain enter the oxide and stay there. $V_T$ slowly shifts with age. Cure: **lightly doped drain (LDD)**.
+5. **Punch-through:** the depletion regions of source and drain meet, and current flows without the gate. Cure: a **halo** implant.
+6. **Subthreshold leakage:** below $V_T$ the current falls only exponentially. The **subthreshold swing** is
+
+$$SS=2.3\frac{kT}{q}\left(1+\frac{C_{dep}}{C_{ox}}\right)\ge60\text{ mV/decade at 300 K}$$
+
+7. **Gate leakage:** an oxide thinner than about 1.5 nm lets electrons tunnel.
+
+(**Narrow width effect:** in a narrow LOCOS device $V_T$ **increases**.)
+
+## How engineers fought back
+
+- **High-k dielectric + metal gate:** HfO₂ ($k\approx22$) in place of SiO₂ (3.9). It can be thicker for the same capacitance, so it does not leak.
+
+$$EOT=t_{high-k}\times\frac{3.9}{k}$$
+
+- **Strained silicon:** stretch or press the crystal for higher mobility.
+- **SOI:** less capacitance and leakage.
+- **FinFET** (from 22 nm): the channel is a thin upright fin, and the gate covers **three sides**. Much better control.
+- **Gate-all-around / nanosheet** (3 to 2 nm class): the gate covers all four sides.
+
+Today a "3 nm" name is a brand of a generation. No part of the transistor is really 3 nm long.
+
+::: example equivalent oxide thickness
+**Question.** A 5 nm HfO₂ layer has $k=19.5$. What is its EOT?
+
+$EOT=5\times3.9/19.5=\mathbf{1\ nm}$. It works like 1 nm of SiO₂ but leaks far less.
+:::
+
+India's SCL in Mohali makes chips mainly on a **180 nm** CMOS line, for space and strategic use.
+
+::: exam
+Tables of scaling ("what happens to delay, power, power density"), Moore's law, DIBL, and the reason for high-k. Recent papers also asked about process nodes.
+:::
+
+::: mistake
+- **"Power density falls in constant field scaling."** It stays the same.
+- **"Doping is divided by S."** It is multiplied.
+- **"$V_T$ rises when the channel gets shorter."** It falls. It rises for a narrow width.
+:::
+
+::: summary
+- Moore: twice the transistors about every two years.
+- Constant field: sizes and voltages $1/S$, doping $S$, delay $1/S$, power $1/S^2$, power density same.
+- Constant voltage: delay $1/S^2$, power density $S^3$.
+- Short channel: $V_T$ roll-off, DIBL, velocity saturation, hot carriers, punch-through.
+- Swing cannot be below 60 mV/decade at 300 K.
+- High-k, FinFET, gate-all-around.
+:::

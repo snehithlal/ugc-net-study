@@ -1,0 +1,132 @@
+? E Diffusion from a constant surface concentration gives a profile that is
++ a complementary error function
+- a Gaussian
+- a straight line
+- a step
+~ Constant source: erfc. Limited source: Gaussian.
+= The surface value stays at $N_0$ all the time.
+Fick's second law with this condition gives erfc.
+? E Drive-in diffusion of a fixed dose gives a profile that is
++ Gaussian
+- a complementary error function
+- constant with depth
+- exponential
+~ The total amount does not change.
+= No new atoms are added; the same amount spreads.
+Fick's law with a fixed dose gives a Gaussian.
+? E During drive-in, the surface concentration
++ falls while the junction moves deeper
+- rises while the junction moves deeper
+- stays constant
+- becomes zero at once
+~ The same butter is spread over thicker bread.
+= The total dose is fixed.
+Atoms move inwards, so fewer remain at the surface.
+$N_s=Q/\sqrt{\pi Dt}$ falls with time.
+? E In ion implantation, the average depth is controlled by the
++ energy of the ions
+- beam current
+- time of implantation
+- thickness of the wafer
+~ A faster arrow goes deeper.
+= More accelerating voltage gives more energy.
+More energy takes the ion deeper.
+Current and time control the dose.
+? E In ion implantation, the dose is controlled by
++ beam current and time
+- ion energy
+- wafer temperature
+- mask thickness
+~ Count the ions.
+= Total charge $=It$.
+Number of ions $=It/q$, spread over area A.
+So current and time set the dose.
+? E After ion implantation, a wafer is annealed to
++ repair damage and activate the dopants
+- remove the dopants
+- grow a new crystal
+- add more ions
+~ The ions knocked atoms out of place.
+= Implanted ions break the crystal and rest between atoms.
+Heating lets atoms return to their places.
+Dopants then sit on lattice sites and become active.
+? M A wafer is tilted by about 7° during implantation to avoid
++ channelling
+- oxidation
+- autodoping
+- undercutting
+~ Look down an avenue of trees: you see far.
+= Along some crystal directions there are open tunnels.
+Ions entering them go much too deep.
+Tilting makes the crystal look random to the beam.
+? E Wet chemical etching of an amorphous layer is usually
++ isotropic
+- anisotropic
+- only downwards
+- only sideways
+~ A liquid touches every side.
+= The liquid attacks equally in all directions.
+So it also cuts under the mask.
+? E Undercutting means that etching
++ also goes sideways under the mask
+- stops too early
+- damages the back of the wafer
+- leaves dust
+~ "Under" the mask edge.
+= An isotropic etch moves sideways as well as down.
+So material below the edge of the mask is lost.
+The line becomes narrower than planned.
+? E The chemical commonly used to etch silicon dioxide is
++ hydrofluoric acid
+- acetone
+- potassium hydroxide
+- hydrogen peroxide
+~ It is the acid that attacks glass.
+= SiO₂ is glass, and HF dissolves it.
+HF hardly attacks silicon, so it stops at the silicon.
+KOH etches silicon and acetone removes resist.
+? E Which method gives both good direction and good selectivity?
++ reactive ion etching
+- wet etching
+- sputter etching
+- barrel plasma etching
+~ It joins physics and chemistry.
+= Sputter etching is directional but not selective.
+Chemical plasma is selective but not directional.
+RIE combines ion bombardment with chemistry, so it has both.
+? M KOH etches a (100) silicon wafer into V-shaped grooves with walls at
++ 54.7°
+- 45°
+- 90°
+- 30°
+~ It is the angle between (100) and (111).
+= KOH etches the (111) planes very slowly.
+So these planes remain as the walls.
+The angle between (100) and (111) is 54.7°.
+? E Compared with diffusion, ion implantation gives
++ better control of the dose
+- a peak always at the surface
+- no crystal damage
+- a cheaper machine
+~ Current and time can be measured exactly.
+= The dose is measured as an electric charge.
+So it is accurate to about 1%.
+The other options are advantages of diffusion or are false.
+? E Fast diffusing, unwanted impurities such as gold move mainly by the
++ interstitial mechanism
+- substitutional mechanism
+- drift mechanism
+- photoelectric mechanism
+~ They slip between the atoms.
+= A small path between lattice atoms needs little energy.
+Gold, copper and iron move in this way.
+Dopants such as boron mostly replace silicon atoms and are slower.
+? M A self-aligned gate process uses which layer as the mask for the source and drain implant?
++ the polysilicon gate
+- the metal wiring
+- the wafer back side
+- the field oxide only
+~ The gate protects what is under it.
+= The gate is made first.
+It blocks the ions from the channel.
+So source and drain line up with the gate edges automatically.

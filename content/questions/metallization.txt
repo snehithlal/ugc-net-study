@@ -1,0 +1,176 @@
+? E The bird's beak is seen in
++ LOCOS isolation
+- shallow trench isolation
+- wire bonding
+- ion implantation
+~ Oxygen creeps under the edge of a nitride mask.
+= In LOCOS the active area is covered by nitride.
+Oxygen moves a little sideways under the edge and lifts it.
+The oxide shape there looks like a bird's beak.
+? E In LOCOS, the layer that protects silicon from oxidation is
++ silicon nitride
+- aluminium
+- photoresist
+- polysilicon
+~ Oxygen cannot pass through it.
+= Oxidation is done near 1000 °C, so resist would burn.
+Oxygen and water hardly pass through Si₃N₄.
+So nitride is the mask.
+? E Movement of metal atoms caused by a high current density is called
++ electromigration
+- junction spiking
+- latch-up
+- channelling
+~ Electrons push the atoms along.
+= Moving electrons hit metal atoms and push them.
+Over years, gaps open and the wire fails.
+This is electromigration.
+? E Junction spiking is a problem of
++ aluminium contacts on silicon
+- copper wires in oxide
+- gold wire bonds
+- photoresist
+~ Silicon dissolves in this metal.
+= Hot aluminium takes silicon from the contact.
+Aluminium fills the holes and forms spikes.
+Adding about 1% silicon or a TiN barrier prevents it.
+? E Copper replaced aluminium in chips mainly because it has
++ lower resistivity and better resistance to electromigration
+- a lower melting point
+- easier dry etching
+- a lighter weight
+~ Roads must be fast and must last.
+= $\rho$: copper 1.7, aluminium 2.7 µΩ·cm, so less RC delay.
+Copper atoms are also harder to push.
+It is actually harder to etch, so damascene is used.
+? E Copper wiring on chips is patterned by the
++ damascene process
+- lift-off of resist only
+- wet etching of copper with HF
+- Czochralski process
+~ Cut the trench first, then fill it.
+= Copper is hard to etch in plasma.
+So trenches are etched in the oxide first.
+They are filled with copper and polished flat.
+? E A barrier layer such as TaN around copper is needed because copper
++ diffuses quickly into silicon and oxide
+- is a poor conductor
+- evaporates at room temperature
+- is magnetic
+~ Copper is a fast interstitial diffuser.
+= Copper moves easily through SiO₂ and silicon.
+It makes deep traps and spoils transistors.
+The TaN layer keeps it inside the wire.
+? E Latch-up in CMOS is caused by
++ parasitic pnp and npn transistors forming an SCR
+- a thick gate oxide
+- too little light
+- electromigration
+~ Four layers p-n-p-n: which device is that?
+= The wells and substrate form hidden pnp and npn transistors.
+Each drives the base of the other, as in an SCR.
+Once triggered, they short the supply.
+? E Latch-up can be reduced by
++ guard rings and more substrate contacts
+- removing all contacts
+- a higher supply voltage
+- a thinner package
+~ Keep the parasitic bases from turning on.
+= Guard rings collect stray carriers.
+Contacts keep wells and substrate at fixed voltages.
+Then the parasitic transistors do not turn on.
+? M In n-well CMOS on a p-type wafer, the n-well holds the
++ pMOS transistors
+- nMOS transistors
+- resistors only
+- bond pads
+~ A pMOS needs n-type silicon under it.
+= nMOS is built directly in the p-type wafer.
+pMOS has p⁺ source and drain, so its body must be n-type.
+So it sits in the n-well.
+? E Joining the die to the package leads with thin wires is called
++ wire bonding
+- die attach
+- dicing
+- encapsulation
+~ Read the words.
+= Dicing cuts, die attach glues, encapsulation seals.
+Thin gold, aluminium or copper wires are joined in wire bonding.
+? M Thermosonic bonding uses
++ heat and ultrasonic vibration with pressure
+- only a high temperature
+- only glue
+- laser light
+~ "Thermo" + "sonic".
+= Thermocompression uses heat and pressure.
+Ultrasonic uses vibration and pressure.
+Thermosonic uses all of them at a moderate temperature, about 150 °C.
+? E Low-k dielectrics are used between wires to reduce
++ capacitance, and so delay and power
+- resistance of the wires
+- the melting point
+- the thickness of the wafer
+~ $C=\varepsilon A/d$.
+= Lower permittivity gives lower capacitance.
+Delay is RC and power is $CV^2f$.
+Both become smaller.
+? M The current density in a wire is doubled at the same temperature. By Black's equation (n = 2) its lifetime becomes
++ one quarter
+- one half
+- double
+- unchanged
+~ $MTTF\propto J^{-2}$.
+= Put 2J in place of J.
+$1/(2J)^2=1/(4J^2)$.
+So the life is one quarter.
+? E Compared with LOCOS, shallow trench isolation gives
++ higher component density
+- lower component density
+- a longer bird's beak
+- no need for oxide
+~ Straight narrow walls save space.
+= STI has vertical trenches and no bird's beak.
+So less area is wasted and density is higher.
+? E A gold-silicon eutectic is used for
++ fixing the die to the package
+- masking an implant
+- gate insulation
+- growing a crystal
+~ It melts at a low temperature of about 363 °C.
+= Gold and silicon together melt at 363 °C.
+Pressed under the die, the melt freezes into a strong, heat-conducting joint.
+? E The flip chip method joins the die to the package using
++ solder bumps
+- long gold wires
+- photoresist
+- a quartz crucible
+~ The chip is turned face down.
+= The pads carry small solder bumps.
+The die is turned over and the bumps are melted on the package.
+Paths are short and many connections fit.
+? M The process that makes a wafer surface flat after filling trenches is
++ chemical mechanical polishing
+- spin coating
+- hard baking
+- sputtering
+~ CMP.
+= A pad and a chemical slurry polish the wafer.
+High places are removed and the surface becomes flat.
+This is needed for STI and damascene.
+? E In a self-aligned MOS process, the source and drain line up with the gate because
++ the gate itself blocks the implant
+- the operator aligns them by hand
+- the metal is deposited first
+- the oxide is transparent
+~ What acts as the mask?
+= The polysilicon gate is made first.
+Ions cannot pass through it.
+So source and drain begin exactly at its edges.
+? E Which isolation uses a junction kept in reverse bias?
++ junction isolation
+- trench isolation
+- SOI
+- LOCOS
+~ The name says it.
+= A reverse-biased PN junction blocks current.
+An n-type island in p-type material is isolated in this way.

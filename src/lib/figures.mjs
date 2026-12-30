@@ -174,3 +174,35 @@ export const figures = {};
   b += t(280, 14, 'voltage on: dark', mid) + plate(204, 'polariser', 0) + plate(324, 'polariser', 1) + [234, 252, 270, 288, 306].map((x) => mol(x, 69, 8, 2.5)).join('') + ln('M190 69h12', 'arrow');
   figures.lcd = fig(360, 140, b, 'Without voltage the molecules twist the light by 90° and it passes. With voltage they stop twisting it, and it is blocked.');
 }
+
+{ // Czochralski puller
+  let b = ln('M120 60V170Q120 188 140 188H220Q240 188 240 170V60') + '<path class="pside" d="M126 104h108v64q0 14 -16 14h-76q-16 0 -16 -14z"/>' + '<path class="nside" d="M176 34h8v14l22 14v46h-52V62l22-14z"/>' + ln('M180 8V34') + ln('M198 22V6M192 12l6-6 6 6', 'arrow');
+  b += t(214, 14, 'pull up slowly') + t(214, 44, 'seed') + t(214, 82, 'single crystal') + t(180, 150, 'melted silicon', mid) + t(252, 130, 'quartz') + t(252, 145, 'crucible') + [70, 100, 130, 160].map((y) => `<circle class="hole" cx="102" cy="${y}" r="5"/>`).join('') + t(88, 118, 'heater', 'text-anchor="end"');
+  figures.cz = fig(360, 200, b, 'Czochralski growth. The seed is pulled up while the crystal and the crucible turn in opposite directions.');
+}
+{ // Photolithography
+  const base = (x, top) => `<rect class="part" x="${x}" y="110" width="96" height="34"/><rect class="nside" x="${x}" y="98" width="96" height="12"/>` + top;
+  let b = base(10, '<rect class="pside" x="10" y="86" width="96" height="12"/>') + ln('M10 58h32M74 58h32') + [50, 58, 66].map((x) => ln(`M${x} 36V80`, 'arrow')).join('') + t(58, 28, 'UV light', mid) + t(58, 162, '1. expose', mid);
+  b += base(132, '<rect class="pside" x="132" y="86" width="32" height="12"/><rect class="pside" x="196" y="86" width="32" height="12"/>') + t(180, 76, 'positive resist', mid) + t(180, 162, '2. develop', mid);
+  b += `<rect class="part" x="254" y="110" width="96" height="34"/><rect class="nside" x="254" y="98" width="32" height="12"/><rect class="nside" x="318" y="98" width="32" height="12"/>` + t(302, 88, 'window in oxide', mid) + t(302, 162, '3. etch, strip', mid);
+  figures.litho = fig(360, 170, b, 'With positive resist, the part that sees light washes away. Then the oxide below is etched.');
+}
+
+{ // LOCOS and STI
+  let b = '<rect class="part" x="10" y="70" width="160" height="60"/><path class="nside" d="M10 52H52C66 56 74 66 92 70 74 74 66 86 52 90H10zM170 52H140C130 56 122 66 108 70 122 74 130 86 140 90H170z"/><rect class="pside" x="78" y="56" width="44" height="10"/>';
+  b += t(100, 46, 'nitride', mid) + t(90, 150, 'LOCOS: bird’s beak', mid) + t(90, 112, 'silicon', mid);
+  b += '<rect class="part" x="190" y="60" width="160" height="70"/><path class="nside" d="M214 60h26l-4 46h-18zM300 60h26l-4 46h-18z"/>' + t(270, 150, 'STI: straight trenches', mid) + t(270, 90, 'device', mid) + t(227, 50, 'oxide', mid) + t(313, 50, 'oxide', mid);
+  figures['locos-sti'] = fig(360, 160, b, 'LOCOS oxide creeps sideways under the nitride. A trench does not, so devices can sit closer.');
+}
+
+{ // CCD charge transfer
+  const row = (y, h, label, q) => { let r = `<rect class="part" x="40" y="${y}" width="240" height="6"/>`, d = `M40 ${y + 14}`; h.forEach((v, i) => { r += `<rect class="pside" x="${46 + i * 80}" y="${y - 8}" width="68" height="8"/>`; d += `V${y + 14 + v}H${120 + i * 80}`; }); d += `V${y + 14}`; q.forEach(([i, a]) => { r += `<rect class="nside" x="${41 + i * 80}" y="${y + 14 + h[i] - a}" width="79" height="${a}"/>`; }); return r + ln(d) + t(290, y + 24, label); };
+  const b = [0, 1, 2].map((i) => t(80 + i * 80, 12, `gate ${i + 1}`, mid)).join('') + row(26, [34, 6, 6], '1. stored', [[0, 22]]) + row(92, [34, 34, 6], '2. shared', [[0, 11], [1, 11]]) + row(158, [6, 34, 6], '3. moved', [[1, 22]]);
+  figures.ccd = fig(360, 214, b, 'Open the next well, then close the first. The packet of electrons (blue) moves one step to the right.');
+}
+{ // CMOS inverter stick diagram
+  const L = (d, c, w = 5) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}"/>`;
+  let b = L('M60 24H300', '#2b7bea') + L('M60 176H300', '#2b7bea') + L('M100 66H250', '#d8a800') + L('M100 134H250', '#1f9d4d') + L('M175 46V154', '#e0342b') + L('M120 24V66M120 134V176M230 66V134M230 100H300', '#2b7bea') + L('M95 100H175', '#e0342b') + '<path d="M190 100H222" class="dash"/>';
+  b += [[120, 66], [120, 134], [230, 66], [230, 134], [120, 24], [120, 176]].map(([x, y]) => dot(x, y)).join('') + t(54, 28, 'VDD', 'text-anchor="end"') + t(54, 180, 'GND', 'text-anchor="end"') + t(88, 104, 'in', 'text-anchor="end"') + t(306, 104, 'out') + t(182, 58, 'pMOS') + t(182, 152, 'nMOS');
+  figures.stick = fig(360, 192, b, 'Stick diagram of a CMOS inverter. Red gate over yellow makes the pMOS; red over green makes the nMOS.');
+}

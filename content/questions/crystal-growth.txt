@@ -1,0 +1,149 @@
+? E In the Czochralski method, the crucible is made of
++ quartz
+- steel
+- copper
+- aluminium
+~ It must survive 1414 °C and not poison the silicon.
+= Metals would melt or contaminate the silicon.
+Quartz is SiO₂ and stands the heat.
+It adds only some oxygen.
+? E The main unwanted impurity in Czochralski silicon is
++ oxygen
+- gold
+- sodium
+- chlorine
+~ What is the crucible made of?
+= The crucible is SiO₂.
+Hot silicon slowly dissolves it.
+So oxygen enters the crystal, about $10^{18}$ cm⁻³.
+? E The purest silicon crystals, used in power devices, are grown by
++ the float zone method
+- the Czochralski method
+- wet oxidation
+- sputtering
+~ Which method has no crucible?
+= Impurities come mainly from the crucible.
+The float zone method has none.
+So its crystals are purer and have high resistivity.
+? E The melting point of silicon is about
++ 1414 °C
+- 660 °C
+- 937 °C
+- 3000 °C
+~ 660 is aluminium and 937 is germanium.
+= Aluminium melts at 660 °C and germanium at about 937 °C.
+Silicon melts at about 1414 °C.
+? E If the pull rate in Czochralski growth is increased, the crystal becomes
++ thinner
+- thicker
+- purer in oxygen only
+- polycrystalline sand
+~ Less time to freeze.
+= The faster it is pulled, the less silicon can freeze at each height.
+So the diameter becomes smaller.
+? M An impurity with a segregation coefficient less than 1
++ prefers to stay in the melt
+- prefers to enter the solid
+- is spread equally
+- evaporates at once
+~ $k=C_S/C_L$.
+= $k<1$ means $C_S<C_L$.
+The solid has less than the liquid.
+So the impurity stays in the melt, and the melt gets richer.
+? E Zone refining is used to
++ remove impurities from a rod
+- add dopants to a wafer
+- grow oxide
+- cut wafers
+~ A molten zone sweeps along.
+= Most impurities have $k<1$, so they stay in the molten zone.
+The zone carries them to one end of the rod.
+That end is cut off.
+? E Growing a crystal layer that follows the pattern of the substrate is called
++ epitaxy
+- lithography
+- annealing
+- metallisation
+~ Greek: "epi" = on, "taxis" = arrangement.
+= The new atoms settle in line with the atoms below.
+The layer continues the same crystal.
+This is epitaxy.
+? E Molecular beam epitaxy needs
++ ultra-high vacuum
+- high pressure steam
+- a molten salt bath
+- open air
+~ Beams of atoms must travel without hitting gas.
+= Atoms fly from hot cells straight to the substrate.
+Any gas would scatter or contaminate them.
+So the vacuum is about $10^{-10}$ torr.
+? M The Miller indices of a plane that cuts the axes at 2a, 3a and is parallel to z are
++ (320)
+- (230)
+- (23∞)
+- (321)
+~ Intercepts, then upside down, then clear fractions.
+= Intercepts: 2, 3, ∞.
+Turn upside down: 1/2, 1/3, 0.
+Multiply by 6: 3, 2, 0. So (320).
+? E The wafer orientation preferred for MOS devices is
++ (100)
+- (111)
+- (110)
+- (321)
+~ Fewest broken bonds at the oxide interface.
+= The (100) surface has fewer dangling bonds.
+So it has the fewest interface traps.
+MOS devices need a clean interface.
+? M The number of atoms in one unit cell of silicon is
++ 8
+- 4
+- 2
+- 14
+~ Diamond structure: FCC plus four atoms inside.
+= FCC gives 4 atoms.
+The diamond structure has 4 more inside the cell.
+Total 8.
+? E Growing one semiconductor on a different one is called
++ heteroepitaxy
+- homoepitaxy
+- autodoping
+- gettering
+~ "Hetero" = different.
+= Same material: homoepitaxy.
+Different material, such as AlGaAs on GaAs: heteroepitaxy.
+? M During epitaxy, dopants from the substrate enter the new layer. This is called
++ autodoping
+- segregation
+- sputtering
+- passivation
+~ The layer is doped "by itself".
+= At high temperature dopants leave the substrate, by diffusion and through the gas.
+They enter the growing layer without being invited.
+This is autodoping.
+? E Liquid encapsulated growth of GaAs uses a layer of B₂O₃ to stop the loss of
++ arsenic
+- gallium
+- boron
+- oxygen
+~ Which of the two evaporates easily?
+= Arsenic has a high vapour pressure and would escape.
+A layer of liquid B₂O₃ covers the melt.
+It keeps the arsenic in.
+? E A missing atom in a crystal is called a
++ vacancy
+- dislocation
+- grain boundary
+- stacking fault
+~ An empty room is vacant.
+= One missing atom is a point defect called a vacancy.
+A dislocation is a line defect. The other two are plane defects.
+? E Trichlorosilane is used in making pure silicon because it
++ is a liquid that can be purified by distillation
+- is a solid that is easy to cut
+- conducts electricity well
+- is found in sand
+~ How do we clean a liquid?
+= Solid silicon is hard to purify.
+Turned into liquid SiHCl₃, it can be boiled and condensed again and again.
+Then hydrogen turns it back into silicon.

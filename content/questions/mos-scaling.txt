@@ -1,0 +1,121 @@
+? E In constant field scaling by a factor S, the supply voltage is
++ divided by S
+- multiplied by S
+- unchanged
+- divided by S²
+~ Field = voltage ÷ distance must stay the same.
+= Distances become 1/S.
+To keep V/distance the same, the voltage must also become 1/S.
+? E In constant field scaling, the channel doping is
++ multiplied by S
+- divided by S
+- unchanged
+- multiplied by S²
+~ Depletion widths must also shrink.
+= Depletion width goes as $\sqrt{V/N}$.
+V becomes 1/S and the width must become 1/S.
+So N must be multiplied by S.
+? M In constant field scaling, the power density
++ stays the same
+- falls as 1/S²
+- rises as S
+- rises as S³
+~ Divide the power per gate by the area per gate.
+= Power per gate: $1/S^2$.
+Area per gate: $1/S^2$.
+Divide: 1. It does not change.
+? M In constant voltage scaling, the power density changes by
++ S³
+- 1
+- 1/S²
+- S
+~ Current goes up by S and area goes down by S².
+= $I_D\propto C_{ox}\frac WLV^2$: S times.
+Power $=VI$: S times.
+Area: $1/S^2$. Power density: $S\div\frac1{S^2}=S^3$.
+? M In constant field scaling, the gate delay is
++ divided by S
+- divided by S²
+- unchanged
+- multiplied by S
+~ Delay = CV/I.
+= C: 1/S. V: 1/S. I: 1/S.
+$\frac{(1/S)(1/S)}{1/S}=1/S$.
+? E DIBL stands for
++ drain induced barrier lowering
+- doping induced band leakage
+- direct ion beam lithography
+- drain insulated by layer
+~ A high drain voltage pulls down the barrier near the source.
+= In a short channel, the drain field reaches the source.
+It lowers the barrier that holds the electrons back.
+So $V_T$ falls and leakage rises.
+? E As the channel length becomes very short, the threshold voltage of a MOSFET
++ falls
+- rises
+- stays the same
+- becomes infinite
+~ Source and drain help to deplete the channel.
+= Part of the depletion charge is supplied by source and drain.
+The gate has less to do.
+So a smaller gate voltage is enough: $V_T$ roll-off.
+? M With velocity saturation, the drain current in saturation varies with $(V_{GS}-V_T)$
++ almost linearly
+- as the square
+- as the cube
+- not at all
+~ Speed no longer grows with field.
+= Current = charge × speed.
+Charge goes as $(V_{GS}-V_T)$ and the speed is now fixed.
+So the current is linear, not square.
+? E The lowest possible subthreshold swing of a normal MOSFET at 300 K is about
++ 60 mV/decade
+- 26 mV/decade
+- 120 mV/decade
+- 6 mV/decade
+~ $2.3\,kT/q$.
+= $kT/q=26$ mV.
+$2.3\times26=60$ mV for each ten times change of current.
+? E High-k gate dielectrics are used in order to
++ reduce gate leakage while keeping the capacitance high
+- reduce the capacitance to zero
+- make the gate transparent
+- increase the channel length
+~ A thicker layer leaks less.
+= $C=\varepsilon/t$.
+With a larger $\varepsilon$, the layer can be thicker for the same C.
+Tunnelling falls quickly with thickness, so leakage is small.
+? E In a FinFET, the gate covers the channel on
++ three sides
+- one side
+- no side
+- the bottom only
+~ The channel stands up like the fin of a fish.
+= The fin has a left side, a right side and a top.
+The gate wraps over all three.
+So it controls the channel better.
+? E Lightly doped drain (LDD) structures are used to reduce
++ hot carrier effects
+- the oxide capacitance
+- the wafer cost
+- electromigration
+~ Lower the peak field near the drain.
+= Hot carriers are made by a very high field near the drain.
+A lightly doped region spreads the voltage over a longer distance.
+The field falls, and fewer hot carriers appear.
+? M Punch-through happens when
++ the source and drain depletion regions meet
+- the gate oxide breaks
+- the metal line opens
+- the threshold voltage is too high
+~ The two regions grow towards each other in a short channel.
+= Raising the drain voltage widens its depletion region.
+In a short channel it can reach that of the source.
+Current then flows without gate control.
+? E Moore's law is about
++ the number of transistors on a chip
+- the melting point of silicon
+- the speed of light in fibre
+- the resistance of copper
+~ It is an observation from 1965.
+= Gordon Moore saw that the transistor count doubles about every two years.

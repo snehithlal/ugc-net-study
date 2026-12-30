@@ -1,0 +1,122 @@
+? E Thermal evaporation is done in high vacuum so that atoms
++ travel straight without hitting gas molecules
+- become heavier
+- turn into ions
+- react with oxygen
+~ Think of the mean free path.
+= Gas molecules would scatter and react with the atoms.
+In high vacuum the mean free path is longer than the chamber.
+So atoms arrive straight and the film is clean.
+? E Which method can deposit an insulating target material directly?
++ RF sputtering
+- DC sputtering
+- resistive heating in a copper boat
+- electroplating
+~ Charge must not build up on the target.
+= In DC sputtering, positive charge collects on an insulator and stops the ions.
+An RF field reverses many times a second and removes this charge.
+? E In sputtering, atoms leave the target because of
++ impact of energetic ions
+- melting by a flame
+- a chemical solution
+- light from a laser printer
+~ Snooker balls.
+= Argon ions are accelerated to the target.
+Their impact knocks out target atoms.
+These settle on the wafer.
+? E The gas normally used for sputtering is
++ argon
+- oxygen
+- chlorine
+- hydrogen
+~ Heavy and does not react.
+= The gas must not react with the film.
+It must be heavy enough to knock out atoms.
+Argon is inert, heavy and cheap.
+? E For depositing an alloy with its composition unchanged, it is better to use
++ sputtering
+- thermal evaporation from one boat
+- wet etching
+- spin drying
+~ In evaporation each metal leaves at its own speed.
+= On heating, the metal with higher vapour pressure leaves first.
+So the film differs from the alloy.
+Sputtering knocks atoms out in nearly the same ratio.
+? E A film formed by the reaction of gases on a hot surface is made by
++ chemical vapour deposition
+- sputtering
+- electron beam evaporation
+- casting
+~ Reaction means chemistry.
+= Evaporation and sputtering only move atoms.
+In CVD a chemical reaction creates the film on the surface.
+? E Which CVD works at the lowest temperature?
++ plasma enhanced CVD
+- atmospheric CVD
+- low pressure CVD
+- vapour phase epitaxy
+~ Something other than heat gives the energy.
+= Plasma breaks the gas molecules.
+So the wafer needs only about 200 to 400 °C.
+It is used after aluminium is already on the wafer.
+? E The unit of sheet resistance is
++ ohms per square
+- ohm centimetre
+- siemens
+- ohm per volt
+~ $R_s=\rho/t$ and $R=R_s\times$ number of squares.
+= $\rho/t$ has the unit Ω·cm/cm = Ω.
+We write Ω/□ to show that it is multiplied by the number of squares.
+? M Two square films are made of the same material and thickness. One has sides 10 times longer. Its resistance between opposite edges is
++ the same
+- 10 times larger
+- 10 times smaller
+- 100 times larger
+~ $R=R_sL/W$.
+= For any square $L=W$, so $R=R_s$.
+The size does not matter.
+? E Laser trimming of a thin film resistor
++ increases its resistance
+- decreases its resistance
+- does not change its resistance
+- turns it into a capacitor
+~ A cut makes the path narrower.
+= The laser removes a part of the film.
+Current must pass through a narrower path.
+$R=R_sL/W$ with smaller W is larger.
+? E The four point probe uses separate probes for current and voltage to
++ remove the effect of contact resistance
+- double the current
+- heat the sample
+- measure capacitance
+~ Almost no current flows in the voltage probes.
+= The voltmeter draws almost no current.
+So there is no voltage drop at its contacts.
+Contact resistance does not disturb the result.
+? M The film deposited one atomic layer in each cycle belongs to
++ atomic layer deposition
+- thermal evaporation
+- LPCVD
+- screen printing
+~ The name tells it.
+= Two gases are let in one after the other.
+Each reacts only with the surface until it is full.
+So exactly one layer grows per cycle.
+? E Electron beam evaporation is preferred for
++ materials with a high melting point
+- plastics only
+- liquids
+- gases
+~ The heat is concentrated in a small spot.
+= The beam can heat a spot above 3000 °C.
+The cooled crucible does not melt or contaminate.
+So tungsten and tantalum can be evaporated.
+? E Magnetron sputtering is faster because its magnet
++ traps electrons near the target and makes more ions
+- attracts the target atoms
+- heats the wafer
+- removes the argon
+~ More ions, more hits.
+= Trapped electrons spiral near the target and ionise more argon.
+More ions strike the target.
+So the deposition rate rises.
