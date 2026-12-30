@@ -1,0 +1,206 @@
+{
+ "pn-junction": [
+  {
+   "type": "course",
+   "title": "PN junction diode, IIT Roorkee (NPTEL)",
+   "url": "https://nptel.ac.in/courses/117107095/lesson/143692"
+  },
+  {
+   "type": "course",
+   "title": "PN junctions under bias, IIT Madras (NPTEL)",
+   "url": "https://nptel.ac.in/courses/113106065/lesson/96916"
+  },
+  {
+   "type": "course",
+   "title": "Solid State Devices lectures: videos and notes, IIT Madras",
+   "url": "https://ee.iitm.ac.in/anjan/teaching_ssd.html"
+  }
+ ],
+ "mos-inverter": [
+  {
+   "type": "video",
+   "title": "CMOS inverter: voltage transfer characteristic",
+   "url": "https://www.youtube.com/watch?v=giPQZpftHe8"
+  },
+  {
+   "type": "video",
+   "title": "CMOS inverter switching threshold",
+   "url": "https://www.youtube.com/watch?v=7wiCjNpO_c8"
+  },
+  {
+   "type": "video",
+   "title": "MOSFET I/V, threshold voltage and transconductance",
+   "url": "https://www.youtube.com/watch?v=UjCRNUmfOIE"
+  },
+  {
+   "type": "article",
+   "title": "The MOSFET as a switch",
+   "url": "https://www.electronics-tutorials.ws/combination/transmission-gate.html"
+  }
+ ],
+ "network-theorems": [
+  {
+   "type": "video",
+   "title": "Maximum power transfer using Thevenin equivalents",
+   "url": "https://www.youtube.com/watch?v=3qo-XTLhX88"
+  },
+  {
+   "type": "video",
+   "title": "Maximum power transfer, AC and DC",
+   "url": "https://www.youtube.com/watch?v=o5ADYGyEG24"
+  },
+  {
+   "type": "article",
+   "title": "Thevenin's theorem, step by step",
+   "url": "https://www.electronics-tutorials.ws/dccircuits/dcp_7.html"
+  },
+  {
+   "type": "article",
+   "title": "Maximum power transfer",
+   "url": "https://www.electronics-tutorials.ws/dccircuits/dcp_9.html"
+  }
+ ],
+ "op-amps": [
+  {
+   "type": "video",
+   "title": "Inverting and non-inverting op-amps",
+   "url": "https://www.youtube.com/watch?v=idJEMYhrIfs"
+  },
+  {
+   "type": "video",
+   "title": "Inverting and non-inverting amplifiers, basic circuits",
+   "url": "https://www.youtube.com/watch?v=EOZyofNXWXc"
+  },
+  {
+   "type": "article",
+   "title": "Op-amp basics",
+   "url": "https://www.electronics-tutorials.ws/opamp/opamp_1.html"
+  }
+ ],
+ "instrumentation-amp": [
+  {
+   "type": "article",
+   "title": "Three op-amp instrumentation amplifiers",
+   "url": "https://www.allaboutcircuits.com/technical-articles/learn-about-three-op-amp-instrumentation-amplifiers/"
+  }
+ ],
+ "flip-flops-counters": [
+  {
+   "type": "video",
+   "title": "JK flip-flop counters explained",
+   "url": "https://www.youtube.com/watch?v=u8OHTacrKP4"
+  },
+  {
+   "type": "video",
+   "title": "Synchronous counters in 10 minutes",
+   "url": "https://www.youtube.com/watch?v=vD4sGbwwf3o"
+  },
+  {
+   "type": "video",
+   "title": "2-bit ripple counter",
+   "url": "https://www.youtube.com/watch?v=yUpYy3HuSmc"
+  },
+  {
+   "type": "article",
+   "title": "Synchronous counters",
+   "url": "https://www.electronics-tutorials.ws/counter/count_3.html"
+  }
+ ],
+ "8086-architecture": [
+  {
+   "type": "article",
+   "title": "Internal architecture of the 8086 (NPTEL notes)",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/117104072/micro/lecture29/lec29_1.htm"
+  },
+  {
+   "type": "article",
+   "title": "Memory segmentation in the 8086",
+   "url": "https://www.geeksforgeeks.org/computer-organization-architecture/memory-segmentation-8086-microprocessor/"
+  },
+  {
+   "type": "article",
+   "title": "8086 addressing modes",
+   "url": "https://www.geeksforgeeks.org/computer-organization-architecture/addressing-modes-8086-microprocessor/"
+  }
+ ],
+ "transmission-lines": [
+  {
+   "type": "video",
+   "title": "Microwave engineering playlist: lines and Smith chart",
+   "url": "https://www.youtube.com/playlist?list=PLgwJf8NK-2e6A4Mtxud6xPHE1UecxWsHW"
+  },
+  {
+   "type": "video",
+   "title": "Reflection on a transmission line",
+   "url": "https://www.youtube.com/watch?v=xz_Z8mdtY9o"
+  },
+  {
+   "type": "article",
+   "title": "Reflection coefficient and standing waves",
+   "url": "https://www.allaboutcircuits.com/technical-articles/rf-transmission-line-theory-reflection-coefficient-and-standing-waves/"
+  },
+  {
+   "type": "article",
+   "title": "VSWR formulas",
+   "url": "https://www.electronics-notes.com/articles/antennas-propagation/vswr-return-loss/vswr-calculations-formulas-equations.php"
+  }
+ ],
+ "am-fm": [
+  {
+   "type": "article",
+   "title": "Amplitude modulation",
+   "url": "https://www.tutorialspoint.com/analog_communication/analog_communication_amplitude_modulation.htm"
+  },
+  {
+   "type": "article",
+   "title": "FM bandwidth: solved examples",
+   "url": "https://www.allaboutcircuits.com/technical-articles/estimating-fm-bandwidth-solved-examples/"
+  },
+  {
+   "type": "article",
+   "title": "Angle modulation (NPTEL notes, PDF)",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/106106097/pdf/Lecture23-24_AngleModulation.pdf"
+  }
+ ],
+ "control-stability": [
+  {
+   "type": "course",
+   "title": "Control systems, full course (NPTEL)",
+   "url": "https://nptel.ac.in/courses/107106081"
+  },
+  {
+   "type": "video",
+   "title": "Routh-Hurwitz criteria",
+   "url": "https://www.youtube.com/watch?v=cyannwIgg1E"
+  },
+  {
+   "type": "video",
+   "title": "Routh-Hurwitz stability criterion, lecture",
+   "url": "https://www.youtube.com/watch?v=EJMznJZZEbw"
+  }
+ ],
+ "transducers-bridges": [
+  {
+   "type": "video",
+   "title": "Strain gauge, basic concept",
+   "url": "https://www.youtube.com/watch?v=eYmLb_jrrto"
+  },
+  {
+   "type": "article",
+   "title": "Wheatstone bridge",
+   "url": "https://www.electronics-tutorials.ws/blog/wheatstone-bridge.html"
+  },
+  {
+   "type": "article",
+   "title": "Strain gauges in detail (NPTEL notes, PDF)",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/112106139/pdf/2_11.pdf"
+  }
+ ],
+ "teaching-aptitude": [
+  {
+   "type": "article",
+   "title": "Teaching aptitude: concepts, levels and methods",
+   "url": "https://www.oliveboard.in/blog/teaching-aptitude-for-ugc-net-concepts-levels-methods-important-questions/"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { topics, ready } from '../lib/content.mjs';
+import { url } from '../lib/url.mjs';
+const sheets = ready.map((t) => ({ slug: t.slug, title: t.title, html: (t.lesson.html.match(/<section class="note summary">[\s\S]*?<\/section>/) || [''])[0].replace(/<h3>.*?<\/h3>/, '') }));
+---
+<Layout title="Revise" page="revise">
+  <h1>Revise</h1>
+  <section><h2>Topics to look at again</h2><p>After you finish a topic, it comes back here after 2, 7, 21 and 45 days.</p><ul id="due" class="due"></ul></section>
+  <section><h2>Questions to try again</h2><div class="chips" role="group" aria-label="Which questions"><button type="button" data-set="wrong" aria-pressed="true">Got wrong</button><button type="button" data-set="saved" aria-pressed="false">Saved</button></div><div id="again"></div></section>
+  <section><h2>One-minute sheets</h2>{sheets.map((s) => <details class="sheet"><summary>{s.title}</summary><div class="prose" set:html={s.html} /><p><a href={url(`learn/${s.slug}/`)}>Open the lesson</a></p></details>)}</section>
+  <script type="application/json" id="titles" set:html={JSON.stringify(Object.fromEntries(topics.map((t) => [t.slug, t.title])))} />
+</Layout>

@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { units } from '../lib/content.mjs';
+---
+<Layout title="My progress" page="progress">
+  <h1>My progress</h1>
+  <section class="stats" id="stats" hidden></section>
+  <section><h2>Topics finished</h2><ul class="bars">{units.map((u) => <li><span>{u.title}</span><meter data-topics={u.topics.map((t) => t.slug).join(' ')} min="0" max={u.topics.length} value="0" aria-label={`${u.title}: topics finished`}></meter><b class="n">0 of {u.topics.length}</b></li>)}</ul></section>
+  <section><h2>Move to another phone or computer</h2><p>Your progress is stored in this browser only. Clearing browser data removes it. Save a backup now and then, and open it on the other device.</p>
+    <p class="row"><button class="btn" id="export" type="button">Save a backup file</button><label class="btn quiet">Open a backup file<input id="import" type="file" accept="application/json,.json" hidden /></label></p></section>
+  <section id="flags" hidden><h2>Mistakes you reported</h2><p>Copy this list and send it to whoever looks after the site.</p><textarea rows="5" readonly></textarea><button class="btn quiet" type="button" id="copyflags">Copy the list</button></section>
+  <section><h2>Start again</h2><p>This removes all answers, notes and progress from this device.</p><button class="btn danger" id="reset" type="button">Erase my progress</button></section>
+</Layout>

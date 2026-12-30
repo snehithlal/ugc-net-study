@@ -1,0 +1,72 @@
+? E Which of these is an active (self-generating) transducer?
++ Thermocouple
+- Strain gauge
+- LVDT
+- Thermistor
+= A thermocouple makes its own voltage from heat. The others need a supply.
+? E An LVDT is mainly used to measure
++ displacement
+- temperature
+- light intensity
+- humidity
+= A moving iron core changes the coupling between the coils.
+? E When a Wheatstone bridge is balanced, the current in the detector is
++ zero
+- maximum
+- equal to the supply current
+- half the supply current
+= Both detector ends are at the same voltage.
+? E The two secondary coils of an LVDT are joined in
++ series opposition
+- series aiding
+- parallel
+- star connection
+= The output is the difference, so it is zero at the centre.
+? E The resistance of an NTC thermistor, when heated,
++ falls sharply
+- rises linearly
+- stays constant
+- rises sharply
+= NTC means negative temperature coefficient.
+? M A dummy gauge is placed in a bridge to
++ cancel the effect of temperature
+- double the strain being measured
+- supply power to the active gauge
+- increase the bridge voltage
+= It feels the same temperature but no strain, so the temperature effect cancels in neighbouring arms.
+? M Semiconductor strain gauges have a high gauge factor mainly because of
++ the piezoresistive effect
+- a large change in length
+- a large change in area
+- the Seebeck effect
+= Their resistivity changes strongly with strain. The size terms $1+2\nu$ are small.
+? M A piezoelectric sensor is not suitable for measuring
++ a steady force
+- vibration
+- sudden shock
+- a fast-changing pressure
+= The charge made by a steady force leaks away.
+? M A thermocouple works on the
++ Seebeck effect
+- Hall effect
+- Peltier effect
+- photoelectric effect
+= Two different metals joined at two temperatures produce a voltage. Peltier is the reverse effect.
+? M Balance in a Wheatstone bridge is not affected by a change in
++ the supply voltage
+- any one arm
+- the ratio arms
+- the unknown resistor
+= The condition $R_1/R_2=R_3/R_4$ has no supply voltage in it.
+? H Compared with a quarter bridge, a full bridge with the same gauges and supply gives an output
++ four times as large
+- twice as large
+- the same
+- half as large
+= Quarter: $EG_f\varepsilon/4$. Full: $EG_f\varepsilon$.
+? H A metal gauge has Poisson's ratio 0.3 and no change in resistivity. Its gauge factor is
++ 1.6
+- 1.3
+- 0.6
+- 2.6
+= $G_f=1+2\nu=1+0.6=1.6$.

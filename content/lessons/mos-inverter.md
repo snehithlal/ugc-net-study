@@ -1,0 +1,124 @@
+## The big idea
+
+::: idea
+A MOSFET is a **tap for electrons**. The gate is the handle. Turn it past a certain point, the **threshold voltage**, and electrons flow from source to drain.
+
+A CMOS inverter uses two taps. One connects the output to the supply, the other to ground. The input opens one and shuts the other, so the output is always the opposite of the input.
+:::
+
+::: recall what the letters mean
+**M**etal, **O**xide, **S**emiconductor: a gate, a thin glass (SiO₂) layer, and silicon. The glass stops DC current entering the gate, so the gate acts only through its electric field.
+
+An **nMOS** has N-type source and drain in a P-type body and turns on with a **high** gate. A **pMOS** is the reverse and turns on with a **low** gate.
+:::
+
+## How the channel forms (nMOS)
+
+Raise the gate voltage slowly and watch the P-type surface under it:
+
+1. **Accumulation** ($V_G<0$): holes gather at the surface. No path for electrons.
+2. **Depletion** (small positive $V_G$): holes are pushed away. Only fixed negative ions remain.
+3. **Strong inversion** ($V_G\ge V_T$): electrons are pulled to the surface. The P-type surface now behaves like N-type. This thin layer is the **channel**.
+
+Strong inversion begins when the surface potential reaches $2\phi_F$, where $\phi_F = V_{th}\ln(N_A/n_i)$ and $V_{th}=kT/q$.
+
+## Threshold voltage
+
+$$V_T = \phi_{ms} - \frac{Q_{ox}}{C_{ox}} + 2\phi_F + \frac{\sqrt{2\varepsilon_s q N_A(2\phi_F)}}{C_{ox}}$$
+
+Read it as four small payments:
+
+- $\phi_{ms}$: difference between gate and silicon work functions
+- $Q_{ox}/C_{ox}$: cancels charge trapped in the oxide
+- $2\phi_F$: bends the bands enough to invert the surface
+- last term: supports the depletion charge
+
+The oxide capacitance per area is $C_{ox}=\varepsilon_{ox}/t_{ox}$, with $\varepsilon_{ox}=3.9\varepsilon_0$.
+
+**What lowers $V_T$ for nMOS?** A thinner oxide and lighter body doping. **What raises it?** Heavier body doping, thicker oxide, or a reverse source-to-body voltage. That last one is the **body effect**:
+
+$$V_T = V_{T0}+\gamma\left(\sqrt{2\phi_F+V_{SB}}-\sqrt{2\phi_F}\right)$$
+
+::: example oxide capacitance
+**Question.** Find $C_{ox}$ for a 20 nm oxide.
+
+$\varepsilon_{ox} = 3.9\times8.85\times10^{-14} = 3.45\times10^{-13}$ F/cm, and $t_{ox} = 20$ nm $= 2\times10^{-6}$ cm.
+
+$C_{ox} = 3.45\times10^{-13}/2\times10^{-6} = 1.726\times10^{-7}$ F/cm² $= \mathbf{172.6\ nF/cm^2}$.
+
+This exact number was asked in November 2017.
+:::
+
+## Three regions of operation
+
+Call $V_{ov}=V_{GS}-V_T$ the **overdrive**: how far past threshold the handle is turned. Let $\beta = \mu_nC_{ox}W/L$.
+
+| Region | Condition | Current |
+|---|---|---|
+| Cut-off | $V_{GS}<V_T$ | about 0 |
+| Triode (linear) | $V_{DS}<V_{ov}$ | $\beta[V_{ov}V_{DS}-V_{DS}^2/2]$ |
+| Saturation | $V_{DS}\ge V_{ov}$ | $\frac{\beta}{2}V_{ov}^2$ |
+
+In saturation the channel is **pinched off** at the drain end. Extra $V_{DS}$ no longer adds current (ideally).
+
+Transconductance in saturation: $g_m=\beta V_{ov}=\sqrt{2\beta I_D}$.
+
+::: example find the region, then the current
+**Question.** $V_T=1$ V, $\beta=2$ mA/V², $V_{GS}=3$ V, $V_{DS}=5$ V.
+
+**Step 1.** $V_{ov}=3-1=2$ V.
+
+**Step 2.** Is $V_{DS}\ge V_{ov}$? $5\ge2$, yes. **Saturation.**
+
+**Step 3.** $I_D=\frac{2}{2}\times2^2=\mathbf{4\ mA}$.
+
+Now set $V_{DS}=1$ V. Then $1<2$, so it is triode: $I_D = 2[2\times1-0.5]=\mathbf{3\ mA}$.
+:::
+
+## The CMOS inverter
+
+{{fig:cmos-inverter}}
+
+- Input **low**: pMOS on, nMOS off. Output is pulled to $V_{DD}$.
+- Input **high**: nMOS on, pMOS off. Output is pulled to 0 V.
+
+At rest one transistor is always off, so no current flows from supply to ground. That is why CMOS uses so little **static** power.
+
+{{fig:cmos-vtc}}
+
+## Switching point
+
+The switching threshold $V_M$ is where $V_{in}=V_{out}$. Both transistors are then in saturation, so their currents are equal:
+
+$$V_M=\frac{V_{Tn}+r(V_{DD}-|V_{Tp}|)}{1+r},\qquad r=\sqrt{\frac{\beta_p}{\beta_n}}$$
+
+If $\beta_n=\beta_p$ and the thresholds match, $V_M=V_{DD}/2$. Holes move about 2 to 3 times slower than electrons, so the **pMOS is made 2 to 3 times wider** to match.
+
+::: example switching point
+$V_{DD}=5$ V, $V_{Tn}=|V_{Tp}|=1$ V, $\beta_p=\beta_n/4$. Then $r=0.5$.
+
+$V_M=(1+0.5\times4)/1.5=\mathbf{2.0\ V}$. A stronger nMOS pulls the switching point **down**.
+:::
+
+## Power
+
+Each time the output charges and discharges a load $C_L$, energy is lost as heat:
+
+$$P_{dyn}=\alpha C_LV_{DD}^2f$$
+
+$\alpha$ is the fraction of clock cycles in which the output charges (1 for a clock-like signal). Because of the **square**, lowering $V_{DD}$ saves the most power.
+
+::: mistake
+- **Mixing the two conditions.** Saturation needs $V_{DS}\ge V_{GS}-V_T$, not $V_{DS}\ge V_{GS}$.
+- **Forgetting the 1/2** in the saturation formula.
+- **"MOSFET saturation is like BJT saturation."** It is the opposite. A MOSFET amplifies in saturation; a BJT amplifies in the active region.
+- **"CMOS uses no power."** It uses little static power, but switching power grows with frequency.
+:::
+
+::: summary
+- Gate above $V_T$ makes an electron channel in an nMOS.
+- Thin oxide and light body doping lower $V_T$; body bias raises it.
+- Saturation: $I_D=\frac{\beta}{2}(V_{GS}-V_T)^2$ when $V_{DS}\ge V_{GS}-V_T$.
+- Equal strengths give $V_M=V_{DD}/2$; make the pMOS wider.
+- $P_{dyn}=\alpha C_LV_{DD}^2f$.
+:::

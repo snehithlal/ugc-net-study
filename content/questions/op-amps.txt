@@ -1,0 +1,72 @@
+? E The virtual ground in an inverting amplifier means that the inverting input
++ is at nearly 0 V but carries no current to ground
+- is joined to ground by a wire
+- is at nearly 0 V and sinks a large current to ground
+- is at the same voltage as the output
+= Feedback holds it at 0 V. The current turns away into the feedback resistor.
+? E The gain of a voltage follower is
++ 1
+- 0
+- infinite
+- −1
+= All of the output is fed back, so $V_o=V_{in}$. It is used as a buffer.
+? E If a square wave is given to an op-amp integrator, the output is a
++ triangular wave
+- square wave
+- sine wave
+- train of spikes
+= The integral of a constant is a ramp. A constant that flips sign gives ramps up and down.
+? E An ideal op-amp has
++ infinite input resistance and zero output resistance
+- zero input resistance and infinite output resistance
+- infinite input resistance and infinite output resistance
+- zero input resistance and zero output resistance
+= It takes nothing from the source and can drive any load.
+? E The unit of slew rate is
++ V/µs
+- V·µs
+- MHz
+- dB
+= It is how fast the output voltage can change.
+? M The rule that both op-amp inputs are at equal voltage holds only when
++ there is negative feedback and the output is not saturated
+- there is positive feedback and the output is saturated
+- there is no feedback at all
+- the input is a DC voltage
+= Without negative feedback nothing makes the output correct the difference.
+? M The input resistance of an ideal inverting amplifier circuit equals
++ $R_1$
+- infinity
+- $R_f$
+- $R_1+R_f$
+= The far end of $R_1$ is a virtual ground, so the source sees only $R_1$.
+? M A practical integrator has a resistor across the capacitor in order to
++ limit the DC gain and stop drift into saturation
+- increase the slew rate of the op-amp
+- convert it into a differentiator
+- raise the gain at high frequency
+= At DC a capacitor is open and gain is enormous. A small offset would push the output to the supply. The resistor limits this.
+? M A differentiator circuit is used less often because
++ it amplifies high-frequency noise
+- it cannot work with sine waves
+- it needs two power supplies
+- it has zero gain at high frequency
+= Its gain $\omega RC$ rises with frequency, and noise contains high frequencies.
+? M CMRR of a difference amplifier should be high so that it
++ rejects hum and noise common to both inputs
+- amplifies the signals common to both inputs
+- has a low differential gain
+- works without a power supply
+= $CMRR=A_d/A_{cm}$. High means it responds to the difference and ignores what is common.
+? H An op-amp has a gain-bandwidth product of 1 MHz. Two identical stages of gain 10 replace one stage of gain 100. The overall bandwidth is
++ about 64 kHz, much more than 10 kHz
+- exactly 10 kHz, the same as one stage
+- about 1 kHz, less than one stage
+- exactly 100 kHz, that of one small stage
+= Each gain-10 stage has 100 kHz. Two in a row shrink it by $\sqrt{2^{1/2}-1}=0.644$, giving 64 kHz.
+? H The output of an op-amp log amplifier depends on temperature because
++ $V_T=kT/q$ appears in the diode equation
+- the resistor value is infinite
+- the open-loop gain is constant
+- the slew rate is zero
+= $V_o=-V_T\ln(V_{in}/RI_0)$. Both $V_T$ and $I_0$ change with temperature.

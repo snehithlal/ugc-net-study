@@ -1,0 +1,23 @@
+{
+  "name": "electronic-science-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "node scripts/check.mjs && astro build && node scripts/offline.mjs",
+    "preview": "astro preview",
+    "check": "node scripts/check.mjs",
+    "update": "node scripts/update.mjs",
+    "start": "astro dev"
+  },
+  "dependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "^6.0.1",
+    "astro": "^7.5.5",
+    "katex": "^0.19.5",
+    "marked": "^18.4.5"
+  },
+  "engines": {
+    "node": ">=26"
+  }
+}

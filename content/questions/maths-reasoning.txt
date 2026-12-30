@@ -1,0 +1,72 @@
+? E Find the next term: 2, 6, 12, 20, 30, ?
++ 42
+- 40
+- 38
+- 44
+= Differences are 4, 6, 8, 10, so the next is 12: $30+12=42$. Also $n(n+1)$.
+? E Find the next term: 1, 1, 2, 3, 5, 8, ?
++ 13
+- 11
+- 12
+- 15
+= Each term is the sum of the two before it: $5+8=13$.
+? E If MANGO is written as NBOHP, then APPLE is written as
++ BQQMF
+- BQQNF
+- ZOOKD
+- BPPMF
+= Each letter moves one step forward.
+? E Which letter pair completes the series: AZ, BY, CX, ?
++ DW
+- DV
+- EW
+- DX
+= The first letter moves forward and the second moves back. Opposite letters add to 27.
+? E A person walks 3 km north, turns right and walks 4 km. How far is he from the start?
++ 5 km
+- 7 km
+- 1 km
+- 12 km
+= $\sqrt{3^2+4^2}=5$.
+? M Find the next term: 7, 26, 63, 124, ?
++ 215
+- 216
+- 217
+- 189
+= These are $2^3-1,\ 3^3-1,\ 4^3-1,\ 5^3-1$. Next: $6^3-1=215$.
+? M In a class, Asha is 7th from the top and 28th from the bottom. How many students are there?
++ 34
+- 35
+- 36
+- 33
+= $7+28-1=34$. Asha was counted twice, so subtract 1.
+? M Find the wrong number: 3, 8, 15, 24, 34, 48
++ 34
+- 15
+- 24
+- 48
+= The rule is $n^2-1$: 3, 8, 15, 24, **35**, 48.
+? M Pointing to a man, Rani says, "He is the son of my grandfather's only son." The man is Rani's
++ brother
+- father
+- uncle
+- cousin
+= Her (paternal) grandfather's only son is her father. Her father's son is her brother.
+? M If 1 January of an ordinary year is a Monday, then 31 December of that year is a
++ Monday
+- Tuesday
+- Sunday
+- Wednesday
+= An ordinary year has 365 days, 52 weeks and 1 day. The last day is the same weekday as the first.
+? H Find the next term: 2, 3, 5, 7, 11, 13, ?
++ 17
+- 15
+- 16
+- 19
+= These are prime numbers. 15 and 16 are not prime.
+? H A clock shows 6:30. The angle between the hands is
++ 15°
+- 0°
+- 30°
+- 45°
+= $|30\times6-5.5\times30|=|180-165|=15°$.

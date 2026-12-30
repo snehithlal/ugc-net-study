@@ -1,0 +1,132 @@
+## The big idea
+
+::: idea
+Put a ball in a bowl and push it. It rolls about and comes to rest. That is **stable**. Balance a ball on an upturned bowl and it rolls away. That is **unstable**. On a flat table it just stays wherever you leave it. That is **marginal**.
+
+We want to know which one our system is, without solving hard equations. The **Routh-Hurwitz test** does this with simple arithmetic.
+:::
+
+::: recall poles and the characteristic equation
+A closed loop with negative feedback has $T(s)=\dfrac{G}{1+GH}$. Setting the bottom to zero, $1+GH=0$, gives the **characteristic equation**. Its roots are the **poles**. Each pole $s=\sigma+j\omega$ adds a term like $e^{\sigma t}$ to the output, so the sign of $\sigma$ decides everything.
+:::
+
+## Where are the poles?
+
+{{fig:stability-types}}
+
+| Poles | Behaviour |
+|---|---|
+| All in the left half plane | **stable** |
+| Any in the right half plane | **unstable** |
+| Simple (not repeated) on the $j\omega$ axis, rest on the left | **marginally stable** |
+| Repeated on the $j\omega$ axis | **unstable** |
+
+**BIBO stable** means every bounded input gives a bounded output.
+
+## A quick first check
+
+For $a_ns^n+\dots+a_1s+a_0=0$ to be stable, all coefficients must be **present** and have the **same sign**.
+
+If this fails, the system is not stable and you are done. If it passes, you still have to do the Routh test, except for first and second order, where this check is enough.
+
+::: example quick rejection
+$s^3+2s^2-3s+4=0$ has a negative term. **Unstable.**
+
+$s^3+2s^2+4=0$ has no $s$ term. **Not stable.**
+:::
+
+## The Routh array
+
+For $a_3s^3+a_2s^2+a_1s+a_0$:
+
+| Row | | |
+|---|---|---|
+| $s^3$ | $a_3$ | $a_1$ |
+| $s^2$ | $a_2$ | $a_0$ |
+| $s^1$ | $\dfrac{a_2a_1-a_3a_0}{a_2}$ | 0 |
+| $s^0$ | $a_0$ | |
+
+**Rule: the number of sign changes in the first column equals the number of poles in the right half plane.**
+
+::: example unstable cubic
+$s^3+s^2+2s+8=0$.
+
+First column: 1, 1, $(1\times2-1\times8)/1=-6$, 8.
+
+Signs: +, +, −, +. That is **2 changes**, so 2 poles are on the right. **Unstable**, even though every coefficient is positive.
+:::
+
+**Shortcut for a cubic** (all coefficients positive): stable if
+
+$$a_2a_1>a_3a_0$$
+
+That is: **middle two multiplied > outer two multiplied**.
+
+## Finding the range of gain K
+
+::: example the classic exam question
+**Question.** $G(s)=\dfrac{K}{s(s+2)(s+4)}$ with unity feedback. For which $K$ is it stable?
+
+**Step 1.** $1+G=0$ gives $s(s+2)(s+4)+K=0$, so $s^3+6s^2+8s+K=0$.
+
+**Step 2.** Inner product > outer product: $6\times8>K$.
+
+**Step 3.** Also $K>0$. So $\mathbf{0<K<48}$.
+
+**Step 4.** At $K=48$ it swings forever. The frequency comes from the $s^2$ row: $6s^2+48=0$, so $\omega=\sqrt8=\mathbf{2.83\ rad/s}$.
+:::
+
+## Two special cases
+
+**Case 1: a zero in the first column, but not the whole row.** Replace it with a tiny positive number $\varepsilon$ and carry on. Then look at the signs.
+
+**Case 2: a whole row of zeros.** Some roots are placed symmetrically, often on the $j\omega$ axis. Make an **auxiliary equation** from the row above, differentiate it, and use those numbers.
+
+::: example a real exam question
+**Question (November 2017).** $s^4+s^3+s^2+s+K=0$. When is it stable?
+
+$s^4$ row: 1, 1, K. $s^3$ row: 1, 1. $s^2$ row: $(1-1)/1=0$ and K. Put $\varepsilon$ for the 0.
+
+$s^1$ row: $(\varepsilon-K)/\varepsilon$, which is about $-K/\varepsilon$: a huge **negative** number when $K>0$. When $K<0$, the last row is negative. So it is **unstable for every K**.
+:::
+
+## Other stability tools
+
+- **Root locus:** the path of the closed-loop poles as $K$ goes from 0 to infinity. Branches start at open-loop **poles** and end at open-loop **zeros**.
+- **Nyquist:** $N=Z-P$ (clockwise encirclements of $-1$). Stable when $Z=0$.
+- **Gain margin:** how much more gain before instability, read where the phase is −180°.
+- **Phase margin:** $180°+$ phase, read where the gain is 0 dB. For minimum-phase systems both margins must be positive.
+
+Routh tells you **whether** a system is stable (absolute stability). It does not show directly how close to the edge you are.
+
+## Steady-state error
+
+The **type** is the number of open-loop poles at $s=0$ (unity feedback).
+
+| Input | Type 0 | Type 1 | Type 2 |
+|---|---|---|---|
+| Unit step | $1/(1+K_p)$ | 0 | 0 |
+| Unit ramp | ∞ | $1/K_v$ | 0 |
+| Unit parabola | ∞ | ∞ | $1/K_a$ |
+
+Here $K_p=\lim G$, $K_v=\lim sG$, $K_a=\lim s^2G$ as $s\to0$. These hold only if the closed loop is **stable**.
+
+::: example ramp error
+$G=\dfrac{25}{s(s+5)}$. $K_v=25/5=5$. Error $=1/5=\mathbf{0.2}$.
+:::
+
+::: mistake
+- **"All positive means stable."** True only up to second order.
+- **Testing $G(s)$ instead of $1+G(s)H(s)$.**
+- **Counting negative numbers** instead of sign **changes**.
+- **Forgetting $K>0$** in the range.
+- **Finding steady-state error of an unstable system.**
+:::
+
+::: summary
+- Stable: every closed-loop pole on the left.
+- Sign changes in the first column = poles on the right.
+- Cubic: inner product > outer product.
+- Row of zeros: use the auxiliary equation.
+- Type 1 with a ramp: error $1/K_v$.
+:::

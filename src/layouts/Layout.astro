@@ -1,0 +1,49 @@
+---
+import '@fontsource-variable/atkinson-hyperlegible-next/index.css';
+import 'katex/dist/katex.min.css';
+import '../styles/site.css';
+import { base, url } from '../lib/url.mjs';
+const { title, page = '', desc = 'Simple lessons, solved past papers and practice for UGC NET Electronic Science.' } = Astro.props;
+const nav = [
+  ['home', '', 'Home', 'M3 11 12 4l9 7v9h-6v-6H9v6H3Z'],
+  ['learn', 'learn/', 'Learn', 'M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4Zm16 0h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6Z'],
+  ['practice', 'practice/', 'Practice', 'M4 20l1-5L16 4l4 4L9 19Z'],
+  ['papers', 'papers/', 'Papers', 'M6 3h9l4 4v14H6ZM9 12h7M9 16h7'],
+  ['revise', 'revise/', 'Revise', 'M4 12a8 8 0 1 1 3 6M4 20v-5h5'],
+];
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>{title} | Electronic Science Guide</title>
+  <meta name="description" content={desc} />
+  <meta name="theme-color" content="#e4eff2" />
+  <link rel="icon" href={url('icon.svg')} type="image/svg+xml" />
+  <link rel="apple-touch-icon" href={url('icon-192.png')} />
+  <link rel="manifest" href={url('manifest.webmanifest')} />
+  <script is:inline>
+    // Set the theme before the page is drawn, so it never flashes white at night.
+    (function () { var s = {}; try { s = JSON.parse(localStorage.getItem('esg:v1')) || {}; } catch (e) {}
+      var t = s.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'day');
+      document.documentElement.dataset.theme = t; document.documentElement.dataset.size = s.size || 'm'; })();
+  </script>
+</head>
+<body data-page={page} data-base={base}>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href={url()}><img src={url('icon.svg')} alt="" width="30" height="30" /><span>Electronic Science Guide</span></a>
+    <nav aria-label="Main">{nav.map(([id, href, name, d]) => <a href={url(href)} aria-current={page === id ? 'page' : undefined}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={d} /></svg>{name}</a>)}</nav>
+    <div class="tools">
+      <a class="icon" href={url('search/')} aria-label="Search topics"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 5 5" /></svg></a>
+      <button class="icon" id="size" type="button" aria-label="Change text size"><b aria-hidden="true">Aa</b></button>
+      <button class="icon" id="theme" type="button" aria-label="Switch day and night"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2" /></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" /></svg></button>
+    </div>
+  </header>
+  <main id="main"><slot /></main>
+  <footer class="foot"><a href={url('plan/')}>Study plan</a><a href={url('progress/')}>My progress and backup</a><span>Not linked with UGC or NTA. Check dates and rules on <a href="https://ugcnet.nta.nic.in">ugcnet.nta.nic.in</a>.</span></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script>import '../scripts/app.js';</script>
+</body>
+</html>

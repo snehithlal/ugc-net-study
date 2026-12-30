@@ -1,0 +1,323 @@
+Q1 | crystal-growth | E
+In zone refining, the distribution coefficient $K$, with $C_S$ and $C_L$ the impurity concentrations in the solid and liquid, is
+1) $C_S/C_L$
+2) $C_L/C_S$
+3) $1+C_S/C_L$
+4) $1-C_S/C_L$
+= 1 It compares the solid with the liquid. When $K<1$ impurities prefer the melt, so a moving molten zone sweeps them to one end.
+
+Q2 | metal-semiconductor | M
+The barrier height of a metal-semiconductor contact can be found from a plot of
+1) $1/C$ against V
+2) $1/C^2$ against V
+3) $1/C$ against I
+4) $1/C^2$ against I
+= 2 For a uniformly doped Schottky contact, $1/C^2$ is a straight line against reverse voltage. Its intercept gives the built-in potential, and from that the barrier height.
+
+Q3 | transient | M
+Two coils have the same resistance and time constants $\tau_1$ and $\tau_2$. Joined in series (no coupling), their time constant is
+1) $\tau_1+\tau_2$
+2) $(\tau_1+\tau_2)/2$
+3) $\tau_1/\tau_2$
+4) $\tau_1\times\tau_2$
+= 2 $\tau=\dfrac{L_1+L_2}{2R}=\dfrac{L_1/R+L_2/R}{2}=\dfrac{\tau_1+\tau_2}{2}$.
+
+Q5 | jfet | E
+A JFET has an amplification factor of 40 and a transconductance of 100 µS. Its dynamic drain resistance is
+1) 200 Ω
+2) 400 Ω
+3) 200 kΩ
+4) 400 kΩ
+= 4 $r_d=\mu/g_m=40/(100\times10^{-6})=400$ kΩ.
+
+Q6 | mos-inverter | H
+An nMOS capacitor has $N_A=10^{17}$ cm⁻³ and a 20 nm oxide with $\varepsilon_{ox}=3.9\varepsilon_0$. Its oxide and flat-band capacitances (nF/cm²) are about
+1) 142 and 172
+2) 172 and 142
+3) 71 and 86
+4) 86 and 71
+= 2 $C_{ox}=\dfrac{3.9\times8.85\times10^{-14}}{20\times10^{-7}}=172.6$ nF/cm².
+At flat band the silicon adds a second capacitor in series, so the total must be **smaller**. Only option 2 fits both facts.
+
+Q8 | boolean-kmap | M
+If $(11X1Y)_8=(12C9)_{16}$, find X and Y.
+1) 1 and 5
+2) 3 and 1
+3) 5 and 7
+4) 7 and 5
+= 2 Write 12C9 in binary: 0001 0010 1100 1001.
+Group in threes from the right: 001 001 011 001 001, which is 11311 in octal. So X = 3 and Y = 1.
+
+Q9 | 8086-architecture | E
+Which 8086 flag decides whether a request on INTR will be served?
+1) Direction flag
+2) Interrupt enable flag
+3) Trap flag
+4) Overflow flag
+= 2 INTR is maskable. It is served only when IF = 1. `STI` sets it and `CLI` clears it.
+
+Q10 | 8086-interfacing | M
+The timer in the 8155 has
+1) a 14-bit counter and 4 modes
+2) a 16-bit counter and 8 modes
+3) a 14-bit counter and 8 modes
+4) a 16-bit counter and 4 modes
+= 1 The 8155 has 256 bytes of RAM, three ports and a 14-bit timer. The two bits left over from 16 choose one of 4 modes.
+
+Q13 | antennas | M
+A transmitting antenna is 100 m high and the receiving antenna is 16 m high. The line-of-sight distance is
+1) 25 km
+2) 57.68 km
+3) 27.68 km
+4) 114 km
+= 2 $d=4.12(\sqrt{100}+\sqrt{16})=4.12\times14=57.68$ km. The power and frequency given in the question are not needed.
+
+Q16 | digital-modulation | M
+In digital companding, the signal is
+1) changed to PCM first and then sampled
+2) sampled and then changed to linear PCM
+3) sampled and then changed to non-linear PCM
+4) never sampled
+= 2 It is sampled and coded into linear PCM first. The compression is then done digitally on that code.
+
+Q17 | smps-ups | E
+A buck converter changes
+1) AC to DC
+2) AC to AC
+3) DC to DC
+4) DC to AC
+= 3 It lowers a DC voltage: $V_o=DV_i$, where $D$ is the duty cycle.
+
+Q18 | wave-optics | M
+A He-Ne laser at 633 nm has a line width of 0.002 nm. Its coherence length is about
+1) 40 cm
+2) 5 cm
+3) 20 cm
+4) 10 cm
+= 3 $L=\lambda^2/\Delta\lambda=\dfrac{(633\times10^{-9})^2}{0.002\times10^{-9}}=0.20$ m, or 20 cm.
+
+Q20 | control-stability | H
+A system has the characteristic polynomial $s^4+s^3+s^2+s+k$. It is
+1) stable for every k
+2) stable for positive k
+3) unstable for every k
+4) unstable only for positive k
+= 3 The $s^2$ row starts with 0, so put $\varepsilon$ there. The $s^1$ row becomes $(\varepsilon-k)/\varepsilon$, a large negative number for $k>0$.
+For $k<0$ the last row is negative. So it is never stable.
+
+Q21 | fermi-carriers | E
+The conductivity of a semiconductor depends on (a) doping density, (b) carrier mobility, (c) length, (d) shape.
+1) a, b and c
+2) b, c and d
+3) a and c
+4) a and b
+= 4 $\sigma=q(n\mu_n+p\mu_p)$. Length and shape change the **resistance**, not the conductivity.
+
+Q22 | zener-tunnel | E
+A Zener diode has (a) a sharp breakdown at low forward voltage, (b) a sharp breakdown at low reverse voltage, (c) use in voltage regulation, (d) a negative resistance region.
+1) a, c and d
+2) b, c and a
+3) a and b
+4) b and c
+= 4 Breakdown happens in reverse, and the steady voltage there is used for regulation. Negative resistance belongs to the tunnel diode.
+
+Q23 | resonance-filters | M
+At resonance: (a) current in a series RLC circuit is maximum, (b) voltage across C in a series RLC is minimum, (c) current in a series RLC is minimum, (d) impedance of a parallel RLC is maximum.
+1) a, b and d
+2) b and d
+3) a and d
+4) a and b
+= 3 In series resonance the reactances cancel, so impedance is lowest and current highest. The voltage across C can then be $Q$ times the supply. A parallel circuit is the opposite: highest impedance.
+
+Q24 | two-port | M
+Which are true for h-parameters? (a) $h_{11}$ is input impedance with the output shorted. (b) $h_{21}$ is current gain with the output shorted. (c) $h_{12}$ is found with the input shorted. (d) $h_{22}$ is output admittance with the input open.
+1) a, b and c
+2) a, c and d
+3) a, b and d
+4) all four
+= 3 $h_{12}=V_1/V_2$ is measured with the input **open** ($I_1=0$), so (c) is wrong.
+
+Q25 | pn-junction | E
+The capacitance of a reverse-biased PN junction (a) increases with reverse bias, (b) increases when reverse bias is reduced, (c) does not change with bias, (d) is used in the varactor.
+1) a, c and d
+2) b, c and d
+3) b and d
+4) a and c
+= 3 Less reverse bias means a thinner depletion region and more capacitance. The varactor uses this effect.
+
+Q26 | oscillators | E
+An oscillator needs (a) negative feedback, (b) positive feedback, (c) the Barkhausen criterion, (d) a noise signal to start.
+1) b, d and c
+2) a, d and c
+3) a and c
+4) b, a and c
+= 1 Tiny noise is amplified, returned in phase by positive feedback, and grows until the loop gain settles at 1.
+
+Q28 | combinational | E
+A multiplexer (a) sends one of many inputs to one output, (b) sends one input to many outputs, (c) can change parallel data to serial, (d) is a combinational circuit.
+1) a, b and d
+2) b, c and d
+3) a, c and d
+4) b and c
+= 3 (b) describes a demultiplexer. If the select lines count up, parallel inputs come out one by one, which is serial.
+
+Q33 | resonance-filters | H
+A series inverter gives 1 kW at resonance with $R_L=10$ Ω, $f=20$ kHz and $Q=3.85$. Which are right? (a) $L=306.37$ µH (b) $C=0.2067$ µF (c) $L=3.06$ µH (d) $C=20.67$ µF
+1) a and b
+2) b and c
+3) c and d
+4) a and d
+= 1 $L=\dfrac{QR}{2\pi f}=\dfrac{3.85\times10}{2\pi\times20000}=306.4$ µH.
+$C=\dfrac{1}{(2\pi f)^2L}=0.2067$ µF.
+
+Q34 | data-communication | M
+For SONET OC-1: (a) the rate is 51.84 Mbps, (b) the payload is 40.112 Mbps, (c) the rate is 50.112 Mbps, (d) the payload is 50.112 Mbps.
+1) a and b
+2) b and c
+3) c and d
+4) a and d
+= 4 The full rate is 51.84 Mbps. Removing the transport overhead (3 of 90 columns) leaves $51.84\times87/90=50.112$ Mbps.
+
+Q38 | waveguides | H
+For the TE11 mode in an air-filled circular waveguide of radius 5 cm: (a) $k_c=38.62$ rad/m, (b) $f_c=1.758$ GHz, (c) $k_c=36.82$ rad/m, (d) $f_c=2.758$ GHz.
+1) a and b
+2) b and c
+3) c and d
+4) a and d
+= 2 $k_c=1.841/0.05=36.82$ rad/m. $f_c=\dfrac{ck_c}{2\pi}=\dfrac{3\times10^8\times36.82}{2\pi}=1.758$ GHz.
+
+Q40 | electrostatics | M
+The force between the plates of a capacitor with charge Q and area A is proportional to (a) Q, (b) 1/Q, (c) Q², (d) 1/A.
+1) a and d
+2) b and d
+3) c and d
+4) a, c and d
+= 3 $F=\dfrac{Q^2}{2\varepsilon A}$. One plate sits in the field of the **other** plate only, $Q/(2\varepsilon A)$.
+
+Q41 | amplifiers | E
+Match the highest efficiency: (a) class B, (b) class A, (c) class C, (d) half wave rectifier, with (i) 100%, (ii) 78.5%, (iii) 50%, (iv) 40.6%.
+1) a-i, b-ii, c-iii, d-iv
+2) a-ii, b-iii, c-i, d-iv
+3) a-ii, b-iv, c-iii, d-i
+4) a-iv, b-i, c-iii, d-ii
+= 2 Class B 78.5%, class A (with transformer) 50%, class C close to 100%, half wave rectifier 40.6%.
+
+Q45 | 8051-timers-serial | E
+Match (a) PCON, (b) TMOD, (c) TCON, (d) PSW with (i) status information, (ii) timer control, (iii) idle and power-down bits, (iv) timer modes.
+1) a-i, b-iii, c-iv, d-ii
+2) a-iii, b-iv, c-ii, d-i
+3) a-ii, b-i, c-iii, d-iv
+4) a-iv, b-ii, c-i, d-iii
+= 2 Read the names: **P**ower **CON**trol, **T**imer **MOD**e, **T**imer **CON**trol, **P**rogram **S**tatus **W**ord.
+
+Q47 | data-communication | E
+Match the bands (a) UHF, (b) MF, (c) Ka, (d) C with (i) 300 to 3000 kHz, (ii) 26 to 40 GHz, (iii) 4 to 8 GHz, (iv) 300 to 3000 MHz.
+1) a-i, b-ii, c-iv, d-iii
+2) a-iv, b-ii, c-i, d-iii
+3) a-iii, b-i, c-ii, d-iv
+4) a-iv, b-i, c-ii, d-iii
+= 4 MF is 300 kHz to 3 MHz (AM radio). UHF is 300 MHz to 3 GHz (TV, mobile). C and Ka are microwave bands.
+
+Q48 | digital-modulation | M
+Match (a) superheterodyne receiver, (b) PCM, (c) delta modulation, (d) FM with (i) granular noise, (ii) image frequency, (iii) frequency discrimination, (iv) quantisation noise.
+1) a-iii, b-i, c-ii, d-iv
+2) a-iii, b-iv, c-i, d-ii
+3) a-ii, b-i, c-iv, d-iii
+4) a-ii, b-iv, c-i, d-iii
+= 4 Granular noise is special to delta modulation: the output keeps hopping up and down when the input is nearly flat.
+
+Q49 | optical | M
+Match (a) Mach-Zehnder, (b) on-off keying, (c) stimulated Raman scattering, (d) dispersion with (i) direct modulation, (ii) stimulated emission, (iii) pulse broadening, (iv) indirect modulator.
+1) a-iv, b-ii, c-iii, d-i
+2) a-iv, b-i, c-ii, d-iii
+3) a-i, b-ii, c-iii, d-iv
+4) a-ii, b-i, c-iii, d-iv
+= 2 A Mach-Zehnder modulator sits outside the laser, so it is indirect. Switching the laser itself is direct modulation.
+
+Q50 | motion-force | E
+Match (a) tachogenerator, (b) LVDT, (c) synchro, (d) servo motor with (i) electrical to mechanical, (ii) rotating transformer, (iii) displacement to voltage, (iv) rotary motion to electrical.
+1) a-iii, b-iv, c-i, d-ii
+2) a-iv, b-iii, c-i, d-ii
+3) a-iv, b-iii, c-ii, d-i
+4) a-iii, b-iv, c-ii, d-i
+= 3 A tachogenerator turns speed into voltage. A synchro is a transformer whose coupling changes with angle.
+
+Q51 | fermi-carriers | E
+Silicon is doped with phosphorus: (a) 2 × 10¹², (b) 4 × 10¹⁴, (c) 3 × 10¹³, (d) 2 × 10¹⁵ cm⁻³. Arrange by decreasing conductivity.
+1) a, b, c, d
+2) d, b, c, a
+3) b, a, d, c
+4) d, c, a, b
+= 2 More donors give more free electrons and more conductivity. At these low levels mobility hardly changes.
+
+Q53 | amplifiers | M
+Arrange by increasing voltage gain: (a) common base, (b) common collector, (c) common emitter, (d) op-amp.
+1) b, a, c, d
+2) d, c, a, b
+3) a, b, c, d
+4) c, d, b, a
+= 1 The common collector has a gain just below 1 and an open-loop op-amp about 10⁵. CB and CE are close to each other; textbooks usually list CE as higher. Only option 1 has the right ends.
+
+Q55 | 8086-interfacing | M
+Put the DMA block transfer in order: (a) the count goes down after each byte until it is zero, (b) the DMA controller takes the bus and transfers, (c) the processor stops, frees the buses and sends HLDA, (d) the DMA controller sends HOLD.
+1) d, b, c, a
+2) d, c, b, a
+3) d, c, a, b
+4) c, d, b, a
+= 2 Ask (HOLD), get permission (HLDA), transfer, and count down.
+
+Q57 | antennas | E
+Arrange the layers of the ionosphere from highest to lowest: (a) F2, (b) D, (c) F1, (d) E.
+1) a, c, d, b
+2) b, c, d, a
+3) a, b, d, c
+4) c, b, a, d
+= 1 From the ground up they are D, E, F1, F2. The question asks for the reverse.
+
+Q59 | optical | M
+Arrange these optical bands by increasing wavelength: (a) L, (b) C, (c) E, (d) O.
+1) d, c, b, a
+2) c, b, a, d
+3) b, c, a, d
+4) a, b, c, d
+= 1 O (1260 to 1360 nm), E (1360 to 1460), S, C (1530 to 1565), L (1565 to 1625).
+
+Q65 | 8086-architecture | M
+Assertion (A): The address bus of the 8086 is 20 bits. Reason (R): The registers of the 8086 are 16 bits.
+1) Both are true and R explains A
+2) Both are true but R does not explain A
+3) A is true but R is false
+4) A is false but R is true
+= 2 Both are facts, but a 16-bit register is not the **reason** for a 20-bit bus. It is the reason that segments are needed.
+
+Q71 | combinational | E
+How many select lines does a multiplexer with 16 inputs need?
+1) 4
+2) 2
+3) 8
+4) 16
+= 1 $2^4=16$.
+
+Q72 | combinational | E
+Which circuit changes BCD to seven-segment code?
+1) Multiplexer
+2) Demultiplexer
+3) Decoder
+4) Encoder
+= 3 It takes a short code and drives several output lines. That is a decoder.
+
+Q73 | combinational | M
+In a BCD subtractor using 9's complement, if the sum is not a valid BCD digit, which number is added?
+1) 1000
+2) 0001
+3) 0110
+4) 0111
+= 3 Adding 6 (0110) skips the six codes, 1010 to 1111, that BCD does not use.
+
+Q75 | memories | M
+Which ROM size can square a 3-bit number?
+1) 8 address lines, 9 data lines
+2) 3 address lines, 6 data lines
+3) 3 address lines, 9 data lines
+4) 8 address lines, 6 data lines
+= 2 The input is 3 bits, so 3 address lines. The largest result is $7^2=49$, which needs 6 bits.

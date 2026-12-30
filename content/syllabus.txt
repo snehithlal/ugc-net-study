@@ -1,0 +1,430 @@
+# u1 | 1 | 2 | Semiconductor devices
+energy-bands | Energy bands and effective mass
+- Atoms packed in a crystal spread their single energy levels into bands. The gap between the valence band and the conduction band is $E_g$: 1.12 eV for Si, 0.66 eV for Ge, 1.42 eV for GaAs (300 K).
+- Effective mass packs the crystal's push and pull into one number: $m^* = \hbar^2/(d^2E/dk^2)$. A sharply curved band means a light, fast electron.
+- GaAs has a direct gap, so it emits light well. Si and Ge have indirect gaps, so they do not.
+fermi-carriers | Density of states, Fermi level and carrier concentration
+- Fermi function: $f(E)=1/(1+e^{(E-E_F)/kT})$. At $E=E_F$ it is always exactly 1/2 (above 0 K).
+- $n = N_c e^{-(E_c-E_F)/kT}$, $p = N_v e^{-(E_F-E_v)/kT}$, and $np=n_i^2$ in equilibrium.
+- Donors move $E_F$ up towards the conduction band; acceptors move it down.
+- Conductivity: $\sigma = q(n\mu_n+p\mu_p)$. It depends on doping and mobility, not on size or shape.
+pn-junction | PN junction diode
+- P side positive means forward bias; the current grows exponentially.
+zener-tunnel | Breakdown, Zener and tunnel diodes
+- Zener breakdown: heavy doping, below about 5 V, tunnelling, negative temperature coefficient.
+- Avalanche breakdown: lighter doping, above about 6 V, impact ionisation, positive temperature coefficient.
+- A tunnel diode is doped so heavily that carriers tunnel straight through. Its current falls between the peak and valley voltages: that is negative resistance.
+metal-semiconductor | Schottky and ohmic contacts
+- For n-type, a metal work function larger than the semiconductor's gives a rectifying Schottky contact; smaller gives an ohmic contact.
+- Ideal barrier height: $\phi_B = \phi_m - \chi$.
+- Schottky diodes store no minority charge, so they switch very fast, with a low drop of about 0.2 to 0.3 V.
+- $1/C^2$ plotted against reverse voltage is a straight line, and its intercept gives the built-in potential.
+jfet | JFET
+- Voltage controlled: the reverse-biased gate squeezes the channel.
+- In saturation, $I_D = I_{DSS}(1-V_{GS}/V_P)^2$.
+- $g_m = g_{m0}(1-V_{GS}/V_P)$ with $g_{m0}=2I_{DSS}/|V_P|$.
+- Amplification factor: $\mu = g_m r_d$.
+mosfet-basics | MOSFET characteristics and equivalent circuit
+- Cut-off: $V_{GS}<V_T$. Triode: $V_{DS}<V_{GS}-V_T$. Saturation: $V_{DS}\ge V_{GS}-V_T$.
+- Saturation current: $I_D=\frac12\mu_nC_{ox}\frac{W}{L}(V_{GS}-V_T)^2$.
+- The gate is insulated by oxide, so its input resistance is extremely high.
+- Read the full MOS transistor lesson in Unit 2 for the method and examples.
+low-dimensional | Quantum wells, wires, dots and HEMT
+- Count the free directions: well 2, wire 1, dot 0.
+- Density of states: a staircase for a well, sharp lines for a dot.
+- HEMT: electrons sit in undoped GaAs, away from the donors in AlGaAs, so they are hardly scattered and move very fast.
+solar-cell | Solar cells
+- Light makes electron-hole pairs and the junction field separates them.
+- Fill factor: $FF = V_mI_m/(V_{oc}I_{sc})$. Efficiency: $\eta = V_{oc}I_{sc}FF/P_{in}$.
+- $V_{oc} = \frac{kT}{q}\ln(I_L/I_0+1)$.
+led-lcd | LED, LCD and flexible displays
+- LED wavelength: $\lambda(\mu m) = 1.24/E_g(eV)$.
+- LEDs make light. LCDs only block or pass light, so they need a backlight or reflected light.
+- Direct-gap materials such as GaAs and GaN are used for LEDs.
+emerging-materials | Graphene, carbon nanotubes, ZnO and SiC
+- Graphene is one atom thick, has very high mobility and no band gap.
+- A nanotube is metal or semiconductor depending on how the sheet is rolled (chirality).
+- SiC (about 3.2 eV for 4H) and ZnO (about 3.3 eV) are wide-gap: SiC suits high power, ZnO suits UV devices and sensors.
+
+# u2 | 2 | 2 | IC fabrication and VLSI
+crystal-growth | Crystal growth and epitaxy
+- Czochralski: slowly pull a seed out of molten silicon. Float zone gives purer silicon with less oxygen.
+- Distribution coefficient: $k = C_S/C_L$. Most impurities have $k<1$, so they stay in the melt.
+- Epitaxy grows a thin crystal layer that copies the substrate. MBE gives atomic-layer control.
+oxidation-lithography | Oxidation and lithography
+- Growing 1 unit of oxide uses about 0.44 units of silicon.
+- Dry oxidation is slow and dense (gate oxide). Wet is fast (thick field oxide).
+- Deal-Grove: $x^2 + Ax = B(t+\tau)$. Linear for thin oxide, parabolic for thick.
+- Positive resist: the exposed part washes away. Negative resist: the exposed part stays.
+doping-etching | Diffusion, ion implantation and etching
+- Constant source diffusion gives an erfc profile; a limited source gives a Gaussian.
+- Ion implantation controls dose and depth separately at low temperature, but needs annealing.
+- Wet etching usually undercuts (isotropic); dry RIE cuts straight walls (anisotropic).
+metallization | Isolation, metallisation and bonding
+- Isolation: reverse-biased junction, LOCOS, shallow trench.
+- Copper has lower resistance than aluminium and resists electromigration better.
+- Packaging steps: dicing, die attach, wire bonding, encapsulation.
+thin-films | Thin film deposition and devices
+- Physical methods: evaporation, e-beam, sputtering. Chemical methods: CVD, PECVD, ALD.
+- Sputtering handles alloys and high melting point materials well.
+- Sheet resistance: $R_s=\rho/t$ in ohms per square, and $R=R_sL/W$.
+characterization | XRD, TEM, SEM and EDX
+- XRD tells crystal structure: $n\lambda = 2d\sin\theta$.
+- SEM shows the surface; TEM looks through a very thin sample in much finer detail.
+- EDX tells which elements are present.
+mos-inverter | MOS transistor, threshold voltage and CMOS inverter
+- A gate voltage above threshold makes a channel; two such switches make an inverter.
+mos-scaling | MOS scaling
+- Constant-field scaling by $S$: sizes and voltages are divided by $S$, doping is multiplied by $S$.
+- Then delay falls by $S$, power per gate falls by $S^2$, and power density stays the same.
+- Short-channel problems: DIBL, velocity saturation, hot carriers, threshold roll-off.
+ccd | Charge-coupled devices
+- A CCD is a row of MOS capacitors passing packets of charge along, like people passing buckets.
+- Charge is held in potential wells under deep depletion.
+- What is left after $n$ transfers with efficiency $\eta$ is $\eta^n$.
+vlsi-layout | Stick diagrams and layout rules
+- Usual stick colours: green n-diffusion, yellow or brown p-diffusion, red polysilicon, blue metal.
+- Red crossing green makes an nMOS transistor.
+- Lambda rules give sizes as multiples of $\lambda$, so one layout can shrink to a new process.
+
+# u3 | 3 | 2 | Network theory
+network-theorems | Network theorems
+- Shrink any linear circuit to one battery and one resistor.
+mesh-nodal | Mesh and nodal analysis
+- Mesh uses KVL and needs $B-N+1$ equations. Nodal uses KCL and needs $N-1$.
+- Pick whichever needs fewer equations.
+- Supernode: a voltage source between two nodes. Supermesh: a current source shared by two meshes.
+network-graphs | Network graphs
+- Twigs $= N-1$, links $= B-N+1$.
+- Number of trees $= \det(AA^T)$ with the reduced incidence matrix.
+- Each cut-set has one twig; each tie-set has one link.
+laplace | Laplace transform
+- $u(t)\to 1/s$, $e^{-at}\to 1/(s+a)$, $\sin\omega t\to \omega/(s^2+\omega^2)$.
+- Initial value: $\lim_{s\to\infty}sF(s)$. Final value: $\lim_{s\to0}sF(s)$, only if the signal settles.
+- Derivative: $sF(s)-f(0)$.
+fourier | Fourier series and transform
+- Even signals have only cosines (and DC); odd signals only sines. Half-wave symmetry leaves only odd harmonics.
+- A rectangular pulse in time gives a sinc in frequency.
+- A time shift changes phase only, not magnitude.
+z-transform | Z-transform
+- $X(z)=\sum x[n]z^{-n}$, and $a^nu[n]\to z/(z-a)$ for $|z|>|a|$.
+- It does for sampled signals what Laplace does for continuous ones: $z=e^{sT}$.
+- A causal system is stable if all poles lie inside the unit circle.
+transient | AC and transient analysis
+- Time constants: $\tau=RC$ and $\tau = L/R$. After $5\tau$ the change is over 99% done.
+- $x(t)=x(\infty)+[x(0)-x(\infty)]e^{-t/\tau}$.
+- Capacitor voltage and inductor current cannot jump.
+resonance-filters | Resonance and passive filters
+- $f_0 = 1/(2\pi\sqrt{LC})$. Series resonance: maximum current. Parallel resonance: maximum impedance.
+- Series $Q = \omega_0L/R$; bandwidth $= f_0/Q$.
+- RC cut-off: $f_c = 1/(2\pi RC)$, where the output is 0.707 of the input.
+two-port | Two-port parameters
+- Z uses open-circuit tests, Y uses short-circuit tests, h is mixed (BJT models), ABCD suits cascades.
+- Reciprocal: $Z_{12}=Z_{21}$, $Y_{12}=Y_{21}$, $h_{12}=-h_{21}$, $AD-BC=1$.
+- Series connection adds Z, parallel adds Y, cascade multiplies ABCD.
+bode | Transfer functions, poles, zeros and Bode plots
+- Each pole bends the slope by $-20$ dB/decade; each zero by $+20$.
+- A single pole gives $-45^\circ$ at its corner and $-90^\circ$ finally.
+- $-20$ dB/decade is the same as $-6$ dB/octave.
+state-variables | State variable analysis
+- $\dot x = Ax+Bu$, $y=Cx+Du$. Transfer function: $C(sI-A)^{-1}B+D$.
+- Choose capacitor voltages and inductor currents as states.
+- The eigenvalues of $A$ give the poles.
+
+# u4 | 4 | 2 | Analog circuits
+rectifiers-regulators | Rectifiers and regulators
+- Half wave: efficiency 40.6%, ripple 1.21. Full wave: 81.2%, ripple 0.48.
+- PIV: $V_m$ for half wave and bridge, $2V_m$ for centre tap.
+- 78xx is positive, 79xx is negative, LM317 is adjustable: $V_o = 1.25(1+R_2/R_1)$.
+bjt-biasing | BJT and FET biasing
+- $I_C = \beta I_B$, $I_E = I_B+I_C$, $\alpha=\beta/(1+\beta)$.
+- Voltage-divider bias is steady because it hardly depends on $\beta$.
+- Stability factor $S = \partial I_C/\partial I_{CO}$: smaller is better. Fixed bias has $S=1+\beta$.
+amplifiers | Amplifier configurations and classes
+- CE: high voltage and current gain, 180° shift. CC: voltage gain about 1, high input resistance. CB: current gain about 1, good at high frequency.
+- Maximum efficiency: class A with transformer 50%, class B 78.5%, class C near 100%.
+- Class AB removes crossover distortion.
+feedback | Feedback amplifiers
+- Negative feedback: $A_f = A/(1+A\beta)$. Bandwidth rises by the same factor that gain falls.
+- Series mixing raises input resistance; voltage sampling lowers output resistance.
+- It also reduces distortion and makes gain steadier.
+oscillators | Oscillators
+- Barkhausen: $|A\beta|=1$ and total loop phase 0° or 360°. This needs positive feedback; noise starts it.
+- RC phase shift: $f=1/(2\pi RC\sqrt6)$, gain 29. Wien bridge: $f=1/(2\pi RC)$, gain 3.
+- Hartley: two inductors, one capacitor. Colpitts: two capacitors, one inductor. Crystal: most stable.
+op-amps | Operational amplifiers
+- With negative feedback the two inputs sit at the same voltage and take no current.
+comparators-schmitt | Comparators and Schmitt trigger
+- A Schmitt trigger is a comparator with positive feedback and two switching levels.
+- Hysteresis: $V_H = V_{UT}-V_{LT}$. It stops noise from causing false switching.
+- Inverting type, $R_1$ to ground: $V_{UT},V_{LT}=\pm\frac{R_1}{R_1+R_2}V_{sat}$.
+instrumentation-amp | Instrumentation amplifiers
+- Three op-amps: two input buffers and one difference amplifier.
+- Gain $1+2R/R_G$ (with a unity-gain second stage), set by one resistor.
+- Very high input resistance and CMRR, so it suits bridges and ECG.
+multivibrators | Multivibrators and wave shaping
+- Astable: no stable state, free-running. Monostable: one, makes a fixed pulse. Bistable: two, a flip-flop.
+- 555 astable: $f = 1.44/((R_A+2R_B)C)$. 555 monostable: $T=1.1RC$.
+- Clippers cut a waveform; clampers shift its DC level.
+pll | Phase-locked loop
+- Phase detector, low-pass filter and VCO in a loop.
+- Lock range is at least as wide as capture range.
+- Uses: FM demodulation, FSK decoding, frequency synthesis.
+active-filters | Active filters
+- Op-amps give gain, and no inductors are needed.
+- Roll-off is 20 dB/decade for each order.
+- Butterworth: flattest passband. Chebyshev: ripple but a sharper cut. Bessel: most linear phase.
+vf-converters | V/F and F/V converters
+- V/F: output frequency is proportional to input voltage. F/V is the reverse.
+- A frequency survives a long noisy wire better than a voltage does.
+- LM331 is a common chip.
+
+# u5 | 5 | 2 | Digital electronics
+logic-families | Logic families
+- Fastest classic family: ECL, because its transistors never saturate. Lowest static power: CMOS.
+- Schottky TTL is fast because a Schottky clamp prevents saturation.
+- $NM_H=V_{OH}-V_{IH}$, $NM_L=V_{IL}-V_{OL}$. Never leave CMOS inputs floating.
+boolean-kmap | Number systems, Boolean algebra and K-maps
+- De Morgan: $\overline{AB}=\bar A+\bar B$, $\overline{A+B}=\bar A\,\bar B$.
+- K-map groups have 1, 2, 4, 8 or 16 cells; bigger groups remove more variables.
+- NAND and NOR are universal. Consensus: $AB+\bar AC+BC=AB+\bar AC$.
+combinational | Multiplexers, decoders and adders
+- A $2^n$-to-1 multiplexer needs $n$ select lines.
+- A decoder turns $n$ inputs into up to $2^n$ outputs. BCD to seven segment is a decoder.
+- BCD addition: if a digit sum is above 9 or carries, add 0110.
+flip-flops-counters | Flip-flops and counters
+- One flip-flop remembers one bit; $n$ of them count up to $2^n$ states.
+shift-registers | Shift registers, ring and Johnson counters
+- Types: SISO, SIPO, PISO, PIPO.
+- Ring counter: $n$ flip-flops give $n$ states. Johnson: $2n$ states.
+- Shifting left by one doubles a binary number, if no bit falls off.
+memories | Memories
+- Capacity in bits = $2^{\text{address lines}}\times$ data lines.
+- SRAM: flip-flop cell, fast, no refresh. DRAM: one transistor and one capacitor, dense, needs refresh.
+- EPROM is erased by UV; EEPROM electrically, byte by byte; flash in blocks.
+adc-dac | A/D and D/A converters
+- Flash: fastest, needs $2^n-1$ comparators. Successive approximation: $n$ clocks. Dual slope: slow, accurate, used in multimeters.
+- DAC resolution: $V_{FS}/(2^n-1)$.
+- The R-2R ladder needs only two resistor values.
+state-machines | State machines
+- Moore: output depends on state only. Mealy: on state and input.
+- Mealy often needs fewer states; Moore output is steadier.
+- $n$ flip-flops give up to $2^n$ states.
+pld-fpga | PLD, CPLD and FPGA
+- PROM: fixed AND, programmable OR. PAL: programmable AND, fixed OR. PLA: both programmable.
+- FPGAs use look-up tables and are large and flexible; CPLDs are smaller with predictable delay.
+- SRAM-based FPGAs lose their program when power goes off.
+hdl | Digital design using HDL
+- VHDL: the entity describes pins, the architecture describes behaviour. Verilog uses modules.
+- Styles: dataflow, behavioural, structural.
+- In Verilog use `<=` (non-blocking) for clocked logic and `=` (blocking) for combinational.
+
+# u6 | 6 | 2 | 8086 and 8051
+8086-architecture | 8086 architecture and addressing
+- Segment × 10H + offset = 20-bit physical address.
+8086-instructions | 8086 instructions and programming
+- Groups: data transfer, arithmetic, logic, string, branch, flag control.
+- `MUL BL` gives AX = AL × BL. `DIV BL` leaves the quotient in AL and the remainder in AH.
+- `LOOP` decreases CX and jumps if CX is not zero.
+8086-interfacing | 8086 interrupts and interfacing
+- Vector table: 256 entries of 4 bytes, 00000H to 003FFH. Vector address = type × 4.
+- NMI is type 2. INTR is accepted only when IF = 1.
+- Support chips: 8255 parallel ports, 8259 interrupts, 8257/8237 DMA, 8253 timer, 8251 serial.
+8051-architecture | 8051 architecture and registers
+- 8-bit CPU, 4 KB ROM, 128 bytes RAM, four 8-bit ports, two 16-bit timers, one serial port.
+- Register banks 00H to 1FH, bit-addressable RAM 20H to 2FH.
+- SP is 07H after reset. PCON has the idle and power-down bits.
+8051-instructions | 8051 instructions and addressing modes
+- Modes: immediate `#`, register, direct, register indirect `@R0`, indexed `MOVC A,@A+DPTR`.
+- `MOV` internal RAM, `MOVX` external RAM, `MOVC` code memory.
+- `DJNZ` decreases and jumps; `CJNE` compares and jumps if not equal.
+8051-timers-serial | 8051 timers and serial port
+- TMOD picks the mode; TCON starts the timers and holds their flags.
+- One machine cycle = 12 clocks, so 1 µs at 12 MHz.
+- Mode 1 is 16-bit. Mode 2 is 8-bit auto-reload, used for baud rate: TH1 = FDH gives 9600 baud at 11.0592 MHz.
+8051-interfacing | 8051 interfacing
+- MAX232 converts TTL levels to RS232 levels.
+- LCD: RS chooses command or data, and EN latches it.
+- Stepper: steps per turn = 360° ÷ step angle.
+
+# u7 | 7 | 2 | Electromagnetics and microwaves
+electrostatics | Vector calculus and electrostatics
+- Gauss: $\nabla\cdot D=\rho_v$. Poisson: $\nabla^2V=-\rho/\varepsilon$. Laplace: $\nabla^2V=0$.
+- Field of a point charge falls as $1/r^2$, of a line as $1/r$, and of an infinite sheet not at all.
+- Force between capacitor plates: $F=Q^2/(2\varepsilon A)$.
+magnetostatics | Magnetostatics and induction
+- Long straight wire: $H=I/(2\pi r)$.
+- $\nabla\cdot B=0$: there are no single magnetic poles.
+- Faraday: $e=-N\,d\phi/dt$. The minus sign is Lenz's law.
+maxwell | Maxwell's equations and Poynting theorem
+- $\nabla\times E=-\partial B/\partial t$, $\nabla\times H=J+\partial D/\partial t$.
+- The displacement current $\partial D/\partial t$ was Maxwell's addition.
+- Poynting vector $E\times H$ is power per square metre.
+plane-waves | Plane waves
+- Free space impedance: $377\,\Omega$. In a non-magnetic dielectric: $377/\sqrt{\varepsilon_r}$.
+- Skin depth: $\delta=1/\sqrt{\pi f\mu\sigma}$. Higher frequency, thinner skin.
+- In a good conductor $\sigma\gg\omega\varepsilon$, and E leads H by 45°.
+wave-optics | Polarisation, interference and diffraction
+- Circular polarisation: equal amplitudes, 90° apart.
+- Brewster angle: $\tan\theta_B=n_2/n_1$; the parallel component is not reflected.
+- Coherence length: $\lambda^2/\Delta\lambda$.
+transmission-lines | Transmission lines
+- A wave reflects at the end of a line unless the load matches the line.
+waveguides | Waveguides
+- A hollow guide has no TEM mode. TE10 is dominant in rectangular guide: $f_c=c/2a$.
+- $v_pv_g=c^2$ in an air-filled guide.
+- In circular guide TE11 is dominant: $k_c=1.841/a$.
+antennas | Antennas
+- Hertzian dipole directivity 1.5. Half-wave dipole 1.64 (2.15 dBi), about 73 Ω.
+- Effective area: $A_e=G\lambda^2/4\pi$.
+- Friis: $P_r=P_tG_tG_r(\lambda/4\pi d)^2$. Radio line of sight: $d=4.12(\sqrt{h_t}+\sqrt{h_r})$ km, heights in metres.
+microwave-devices | Microwave devices
+- Reflex klystron: one cavity, low-power oscillator. TWT: wide-band amplifier. Magnetron: high-power crossed-field oscillator.
+- Gunn: transferred electrons in GaAs, no junction. IMPATT: avalanche plus transit time, powerful but noisy.
+- PIN diode: switch and attenuator.
+radar | Radar
+- Range: $R=ct/2$; 1 µs of delay is 150 m.
+- $R_{max}\propto P_t^{1/4}$, so doubling the range needs 16 times the power.
+- Unambiguous range: $c/(2\,PRF)$. Doppler shift: $2v/\lambda$.
+
+# u8 | 8 | 2 | Communication
+am-fm | AM and FM
+- AM changes the height of a carrier; FM changes its frequency.
+receivers | Superheterodyne receiver
+- Every station is mixed down to one fixed IF (455 kHz for AM, 10.7 MHz for FM).
+- Image frequency: $f_{si}=f_s+2f_{IF}$ (local oscillator above the signal).
+- The RF stage rejects the image; the IF stage gives selectivity.
+noise | Noise
+- Thermal noise: $V_n=\sqrt{4kTRB}$, available power $kTB$.
+- $F=(S/N)_{in}/(S/N)_{out}$ and $T_e=(F-1)T_0$.
+- Friis: $F=F_1+\frac{F_2-1}{G_1}+\dots$, so the first stage matters most.
+information-theory | Information theory
+- Information: $I=\log_2(1/p)$. Entropy: $H=\sum p\log_2(1/p)$, largest when all symbols are equally likely.
+- Shannon: $C=B\log_2(1+S/N)$, with S/N as a ratio, not in dB.
+- Huffman coding gives shorter codes to likelier symbols.
+error-coding | Error detection and correction
+- Detect $t$ errors: $d_{min}\ge t+1$. Correct $t$: $d_{min}\ge 2t+1$.
+- Hamming code: $2^r\ge m+r+1$.
+- Parity catches odd numbers of errors; CRC catches bursts.
+digital-modulation | PCM, ASK, FSK, PSK and QAM
+- Nyquist rate is $2f_m$. PCM bit rate is $nf_s$. Each extra bit adds about 6 dB of SNR.
+- Delta modulation suffers slope overload and granular noise.
+- At the same bit rate, QPSK needs half the bandwidth of BPSK.
+multiplexing | Multiplexing and multiple access
+- FDM shares by frequency, TDM by time, CDMA by code.
+- FDM needs guard bands; TDM needs synchronisation.
+- T1: 24 channels, 1.544 Mbps. E1: 32 slots, 2.048 Mbps.
+data-communication | Data communication
+- Bit rate = baud × $\log_2M$.
+- Simplex: one way. Half duplex: both ways in turns. Full duplex: both at once.
+- SONET OC-1 runs at 51.84 Mbps.
+mobile-satellite | Mobile and satellite communication
+- Cluster size: $N=i^2+ij+j^2$. Reuse distance: $D=R\sqrt{3N}$.
+- Geostationary height is about 35,786 km; up and down takes about 250 ms.
+- The uplink uses the higher frequency, for example 6 GHz up and 4 GHz down.
+optical | Optical communication
+- $NA=\sqrt{n_1^2-n_2^2}$ and $V=\frac{2\pi a}{\lambda}NA$; single mode if $V<2.405$.
+- Lowest loss near 1550 nm (about 0.2 dB/km); zero dispersion near 1300 nm in ordinary fibre.
+- Lasers use stimulated emission, LEDs spontaneous. APDs have internal gain, PINs do not.
+iot | IoT basics
+- Layers: sensing, network, processing, application.
+- Short range: BLE, Zigbee. Long range, low power: LoRaWAN, NB-IoT.
+- MQTT is publish and subscribe over TCP; CoAP is lightweight over UDP.
+
+# u9 | 9 | 2 | Power electronics and control
+power-devices | SCR, DIAC, TRIAC and power transistors
+- An SCR has three junctions. The gate turns it on, but it turns off only when current falls below the holding current.
+- A TRIAC conducts both ways; a DIAC is used to trigger it.
+- Latching current is larger than holding current.
+scr-triggering | SCR triggering and protection
+- A snubber (R and C in series) across the SCR limits $dv/dt$.
+- A series inductor limits $di/dt$.
+- Pulse trains suit inductive loads because their current builds slowly.
+motors | AC and DC motors
+- DC motor: $N\propto (V-I_aR_a)/\phi$. Use armature voltage below rated speed and field above it.
+- Synchronous speed: $120f/P$. Slip: $(N_s-N)/N_s$.
+- A series motor has high starting torque; never run it without load.
+smps-ups | SMPS, choppers and UPS
+- Buck: $V_o=DV_i$. Boost: $V_o=V_i/(1-D)$. Buck-boost: $DV_i/(1-D)$, inverted.
+- An SMPS is small and efficient but noisy; a linear supply is quiet but wastes heat.
+- An online UPS has no transfer time.
+block-diagrams | Open and closed loop, block diagrams, signal flow
+- Closed loop with negative feedback: $T=G/(1+GH)$.
+- Mason: $T=\sum P_k\Delta_k/\Delta$.
+- Sensitivity to $G$: 1 for open loop, $1/(1+GH)$ for closed loop.
+control-stability | Stability and the Routh-Hurwitz test
+- A system is stable if every closed-loop pole is in the left half plane.
+pid | On-off, P, PI, PD and PID controllers
+- P is quick but leaves an offset. I removes the offset but can overshoot. D predicts and damps but amplifies noise.
+- PID: $K_p+K_i/s+K_ds$.
+- On-off control always swings around the set point, as in a fridge.
+
+# u10 | 10 | 2 | Transducers and instrumentation
+transducers-bridges | Transducers, strain gauges and the Wheatstone bridge
+- A transducer turns a physical quantity into an electrical one.
+motion-force | Measuring displacement, velocity, force and torque
+- LVDT: displacement to voltage, no rubbing contact, very fine resolution.
+- Tachogenerator: speed to voltage. Synchro: angle.
+- A load cell uses strain gauges to measure force.
+process-measurement | Measuring temperature, pressure, flow, humidity and pH
+- RTD: accurate, positive coefficient. Thermistor: very sensitive, usually negative. Thermocouple: wide range, makes its own voltage.
+- Pirani and ionisation gauges measure vacuum. A rotameter measures flow.
+- $pH=-\log_{10}[H^+]$; each unit is about 59 mV at 25 °C.
+ac-bridges | Measuring R, L and C with bridges
+- Maxwell: medium Q coils. Hay: high Q. Anderson: low Q. Schering: capacitance. Wien: frequency.
+- Kelvin double bridge: very low resistance. Megger: very high.
+- AC balance needs both magnitudes and angles to match.
+electrical-measurement | Measuring voltage, current, power and phase
+- PMMC reads the average (DC only). Moving iron reads RMS.
+- Ammeter shunt: $R_{sh}=R_m/(n-1)$. Voltmeter multiplier: $R_s=R_m(n-1)$.
+- Two wattmeters measure three-phase power.
+instruments-cro | Multimeters, CRO, DSO and spectrum analyser
+- A CRO shows voltage against time; a spectrum analyser shows amplitude against frequency.
+- Rise time and bandwidth: $t_rB=0.35$.
+- Lissajous: $f_y/f_x$ = horizontal tangencies ÷ vertical tangencies.
+biomedical | ECG, EEG and blood pressure
+- ECG: about 1 mV, 0.05 to 150 Hz. EEG: about 10 to 100 µV, 0.5 to 100 Hz.
+- Einthoven: Lead I + Lead III = Lead II.
+- They need an amplifier with high CMRR to reject 50 Hz hum.
+mems-iot | MEMS and sensors for IoT
+- MEMS put tiny moving parts on silicon: accelerometers, gyroscopes, pressure sensors.
+- Bulk micromachining cuts into the wafer; surface micromachining builds on top.
+- IoT sensors must be small, cheap and very low power.
+
+# p1 | 11 | 1 | Teaching and research aptitude
+teaching-aptitude | Teaching aptitude
+- Teaching moves from memory to understanding to reflection.
+research-aptitude | Research aptitude
+- Fundamental research builds theory, applied research solves a practical problem, action research fixes a local one.
+- Type I error: rejecting a true null hypothesis. Type II: accepting a false one.
+- Usual steps: problem, review, hypothesis, design, data, analysis, report. APA and MLA are referencing styles.
+comprehension | Reading comprehension
+- Read the questions first, then the passage.
+- Answer only from the passage, not from what you know.
+- Words like always, never and only often mark a wrong option.
+communication-skills | Communication
+- Parts: sender, encoding, message, channel, decoding, receiver, feedback, noise.
+- Intrapersonal is with yourself; interpersonal is with others.
+- Barriers: physical, semantic (meaning), psychological, cultural.
+maths-reasoning | Mathematical reasoning
+- Series, percentages, ratio, average, time and work.
+logical-reasoning | Logical reasoning
+- Deductive goes from general to certain; inductive from cases to probable.
+- Square of opposition: A and O contradict each other, and so do E and I.
+- Indian logic (pramanas): perception, inference, comparison, testimony, postulation, non-apprehension.
+data-interpretation | Data interpretation
+- Read the title and units first.
+- Percentage change = change ÷ original × 100.
+- In a pie chart, 1% = 3.6°.
+ict | Information and communication technology
+- 1 byte = 8 bits; 1 KB = 1024 bytes in memory sizes.
+- RAM forgets at power off; ROM does not.
+- SWAYAM offers online courses, SWAYAM PRABHA is TV channels, NDLI is a digital library.
+environment | People, development and environment
+- There are 17 Sustainable Development Goals, with a 2030 target.
+- Greenhouse gases include CO2, methane, nitrous oxide and water vapour.
+- Ozone in the stratosphere protects us; near the ground it is a pollutant.
+higher-education | Higher education system
+- Ancient centres: Takshashila, Nalanda, Vikramashila, Vallabhi.
+- NAAC grades institutions; NIRF ranks them. UGC became a statutory body by an Act of 1956.
+- NEP 2020 targets a 50% gross enrolment ratio by 2035. Policy facts change, so check the latest ones before the exam.

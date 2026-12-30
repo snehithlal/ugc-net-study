@@ -1,0 +1,72 @@
+? E A linear system is stable when all closed-loop poles lie in the
++ left half of the s-plane
+- right half of the s-plane
+- upper half of the s-plane
+- real axis only
+= A pole with a negative real part gives $e^{-at}$, which dies away.
+? E The number of right-half-plane poles equals the number of
++ sign changes in the first column of the Routh array
+- negative numbers in the first column
+- rows in the Routh array
+- zeros in the first column
+= Count changes from + to − and from − to +, not the negative entries.
+? E Simple (not repeated) poles on the imaginary axis, with the rest on the left, make a system
++ marginally stable
+- stable
+- unstable
+- critically damped
+= The output keeps swinging with constant size.
+? E The characteristic equation of a negative feedback system is
++ $1+G(s)H(s)=0$
+- $1-G(s)H(s)=0$
+- $G(s)=0$
+- $G(s)/H(s)=1$
+= It is the denominator of $T=G/(1+GH)$ set to zero.
+? E The steady-state error of a type 1 stable system to a unit step is
++ zero
+- infinity
+- $1/K_v$
+- 0.5
+= One integrator removes the error for a constant input.
+? M The system $s^3+4s^2+6=0$ is not stable because
++ the $s$ term is missing
+- the $s^3$ coefficient is 1
+- the constant term is positive
+- it has fewer than four terms, which is never allowed
+= A stable polynomial needs every power of $s$ present with the same sign.
+? M A complete row of zeros in the Routh array means
++ some roots are placed symmetrically about the origin
+- the system is always stable
+- a mistake was made in the calculation
+- all the roots are at the origin
+= Use the auxiliary equation from the row above to find these roots.
+? M Root locus branches start at open-loop
++ poles and end at open-loop zeros
+- zeros and end at open-loop poles
+- poles and end at the origin
+- zeros and end at infinity only
+= At $K=0$ the closed-loop poles equal the open-loop poles. As $K\to\infty$ they go to zeros (some at infinity).
+? M Gain margin is read at the frequency where the phase is
++ −180°
+- −90°
+- 0°
+- −45°
+= It tells how much gain can still be added before $|GH|=1$ at −180°.
+? M The Routh-Hurwitz test directly tells us
++ whether the system is stable, not how stable it is
+- the exact position of every pole
+- the phase margin in degrees
+- the rise time of the step response
+= It gives absolute stability. Margins come from Bode or Nyquist plots.
+? H Adding a pole to the open loop on the left half plane usually
++ pushes the root locus to the right and lowers stability
+- pulls the root locus to the left and raises stability
+- does not change the root locus
+- removes the steady-state error for every input
+= Added zeros pull the locus to the left; added poles push it to the right.
+? H Assertion (A): Integral control removes the steady-state error to a step. Reason (R): Integral control adds a pole at the origin.
++ Both are true and R explains A
+- Both are true but R does not explain A
+- A is true but R is false
+- A is false but R is true
+= The extra pole raises the system type by one. A type 1 system has zero error to a step.

@@ -1,0 +1,72 @@
+? E The reflection coefficient of a matched line is
++ 0
+- 1
+- −1
+- infinite
+= $Z_L=Z_0$ makes the top of $(Z_L-Z_0)/(Z_L+Z_0)$ zero.
+? E A line ended in a short circuit has a voltage reflection coefficient of
++ −1
+- +1
+- 0
+- +0.5
+= $(0-Z_0)/(0+Z_0)=-1$. The voltage at a short must be zero, so the returning wave cancels the going one.
+? E The smallest possible value of VSWR is
++ 1
+- 0
+- −1
+- 0.5
+= $S=(1+|\Gamma|)/(1-|\Gamma|)$. With $\Gamma=0$ it is 1.
+? E The distance between two neighbouring voltage maxima on a line is
++ λ/2
+- λ
+- λ/4
+- 2λ
+= The pattern repeats every half wavelength. A maximum and the next minimum are λ/4 apart.
+? E A line is distortionless when
++ $R/L=G/C$
+- $R/C=G/L$
+- $RL=GC$
+- $R=G$
+= Then attenuation and speed are the same for all frequencies.
+? M A λ/4 lossless line is shorted at the far end. Its input looks like
++ an open circuit
+- a short circuit
+- a resistance $Z_0$
+- a resistance $2Z_0$
+= $Z_{in}=Z_0^2/Z_L$ and $Z_L=0$, so it is infinite.
+? M A shorted lossless line shorter than λ/4 behaves like
++ an inductor
+- a capacitor
+- a resistor
+- an open circuit
+= $Z_{in}=jZ_0\tan\beta l$ is positive reactance for $\beta l<90°$.
+? M One full turn around the Smith chart means moving along the line by
++ λ/2
+- λ
+- λ/4
+- 2λ
+= $\Gamma$ turns by $2\beta l$. For 360° this needs $l=\lambda/2$.
+? M If the length of a lossless line is doubled, its characteristic impedance
++ stays the same
+- doubles
+- becomes half
+- becomes four times
+= $Z_0=\sqrt{L/C}$ uses values per metre, so length does not matter.
+? M A purely reactive load gives a VSWR of
++ infinity
+- 1
+- 0
+- 2
+= A reactance absorbs no power, so everything returns: $|\Gamma|=1$.
+? H The input impedance of a line is 100 Ω when the far end is open and 25 Ω when it is shorted (magnitudes, lossless). $Z_0$ is
++ 50 Ω
+- 62.5 Ω
+- 75 Ω
+- 125 Ω
+= $Z_0=\sqrt{Z_{oc}Z_{sc}}=\sqrt{2500}=50$ Ω.
+? H The first voltage **minimum** is found exactly at the load. The load is
++ a resistance smaller than $Z_0$
+- a resistance larger than $Z_0$
+- a pure inductance
+- equal to $Z_0$
+= A minimum at the load means $\Gamma$ is real and negative, so $Z_L$ is real and below $Z_0$.

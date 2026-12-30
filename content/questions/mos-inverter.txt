@@ -1,0 +1,72 @@
+? E The gate current of a MOSFET at DC is almost zero because
++ the gate is insulated by silicon dioxide
+- the gate is made of a perfect conductor
+- the channel has equal electrons and holes
+- the substrate is connected to ground
+= Oxide is an insulator. The gate acts only through its electric field.
+? E The channel of an enhancement nMOS in strong inversion is made of
++ electrons
+- holes
+- donor ions
+- acceptor ions
+= A positive gate pulls electrons to the P-type surface until it behaves like N-type.
+? E In a CMOS inverter with a high input
++ nMOS is on and pMOS is off
+- nMOS is off and pMOS is on
+- both transistors are on
+- both transistors are off
+= A high gate turns on the nMOS, which pulls the output to ground. The pMOS needs a low gate.
+? E Static power of an ideal CMOS inverter is nearly zero because
++ one transistor is always off at a steady input
+- the supply voltage is very small
+- the load capacitor blocks the supply
+- both transistors have zero resistance
+= With one switch open there is no path from supply to ground.
+? E Which change lowers the threshold voltage of an nMOS?
++ Thinner gate oxide
+- Heavier body doping
+- Larger reverse body bias
+- Thicker gate oxide
+= A thinner oxide raises $C_{ox}$, so less gate voltage is needed to hold the same depletion charge.
+? M The pMOS in an inverter is usually made wider than the nMOS because
++ holes have lower mobility than electrons
+- holes have a larger charge than electrons
+- pMOS has a thicker gate oxide
+- pMOS needs a larger static current
+= Current is proportional to $\mu W/L$. Extra width makes up for the lower $\mu_p$.
+? M If the nMOS in a CMOS inverter is made much stronger than the pMOS, the switching threshold
++ moves towards ground
+- moves towards the supply voltage
+- stays at half the supply
+- becomes equal to the supply
+= A strong nMOS wins the fight at a lower input voltage, so the output falls earlier.
+? M The body effect in an nMOS appears when
++ the source is at a higher voltage than the body
+- the drain is at a higher voltage than the source
+- the gate is at a lower voltage than the source
+- the oxide is thinner than the depletion layer
+= A positive $V_{SB}$ widens the depletion region, so $V_T$ increases by $\gamma(\sqrt{2\phi_F+V_{SB}}-\sqrt{2\phi_F})$.
+? M At the switching point of a CMOS inverter, where $V_{in}=V_{out}$
++ both transistors are in saturation
+- both transistors are in the triode region
+- nMOS is in triode and pMOS is cut off
+- both transistors are cut off
+= For the nMOS, $V_{DS}=V_{GS}>V_{GS}-V_T$, so it is saturated. The same holds for the pMOS.
+? M Which method saves the most dynamic power?
++ Halving the supply voltage
+- Halving the clock frequency
+- Halving the load capacitance
+- Halving the activity factor
+= $P=\alpha CV^2f$. Halving $V$ cuts power to one quarter; the others only halve it.
+? H Strong inversion begins when the surface potential equals
++ $2\phi_F$
+- $\phi_F$
+- $\phi_F/2$
+- $4\phi_F$
+= At $2\phi_F$, the surface has as many electrons as the bulk has holes.
+? H In saturation, a real MOSFET current still rises slightly with $V_{DS}$ because of
++ channel length modulation
+- gate oxide leakage
+- the body effect
+- velocity overshoot in the contacts
+= The pinch-off point moves towards the source, so the effective channel gets shorter: $I_D\propto(1+\lambda V_{DS})$.

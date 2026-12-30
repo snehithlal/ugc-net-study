@@ -1,0 +1,72 @@
+? E To find the Thevenin resistance of a circuit with only independent sources, we
++ short voltage sources and open current sources
+- open voltage sources and short current sources
+- short both kinds of source
+- open both kinds of source
+= An ideal voltage source set to zero is a wire. An ideal current source set to zero is a break.
+? E The Thevenin voltage is the
++ open-circuit voltage at the terminals
+- voltage across the load when connected
+- short-circuit voltage at the terminals
+- sum of all source voltages
+= Remove the load and find the voltage between the open terminals.
+? E Superposition cannot be used directly to find
++ power
+- voltage
+- branch current
+- node potential
+= Power depends on $I^2$. In general $(I_1+I_2)^2\ne I_1^2+I_2^2$.
+? E At maximum power transfer in a DC circuit, the efficiency is
++ 50%
+- 100%
+- 75%
+- 25%
+= The source resistance equals the load, so half the power is lost inside the source.
+? E The Norton equivalent of a circuit is a
++ current source in parallel with a resistance
+- current source in series with a resistance
+- voltage source in parallel with a resistance
+- voltage source in series with a resistance
+= $I_N=V_{TH}/R_{TH}$ in parallel with the same $R_{TH}$.
+? M A source has $Z_{TH}=R+jX$. If the load can be any impedance, maximum power needs
++ $Z_L=R-jX$
+- $Z_L=R+jX$
+- $Z_L=\sqrt{R^2+X^2}$
+- $Z_L=R$ only
+= The conjugate cancels the reactance and then the resistances match.
+? M A source has $Z_{TH}=6+j8\ \Omega$. If the load must be a pure resistance, it should be
++ 10 Ω
+- 6 Ω
+- 8 Ω
+- 14 Ω
+= $R_L=|Z_{TH}|=\sqrt{36+64}=10$ Ω.
+? M Which theorem holds even for nonlinear networks?
++ Tellegen's theorem
+- Superposition theorem
+- Reciprocity theorem
+- Norton's theorem
+= Tellegen's theorem uses only Kirchhoff's laws, which do not care what the elements are.
+? M While using superposition, dependent sources must be
++ left in the circuit unchanged
+- replaced by short circuits
+- replaced by open circuits
+- replaced by their internal resistance
+= A dependent source is controlled by the circuit itself, so it cannot be switched off by hand.
+? M The Thevenin resistance of a circuit with dependent sources can be found from
++ open-circuit voltage ÷ short-circuit current
+- short-circuit current ÷ open-circuit voltage
+- open-circuit voltage × short-circuit current
+- load voltage ÷ source current
+= $R_{TH}=V_{oc}/I_{sc}$. A test source at the terminals also works.
+? H The reciprocity theorem applies to a network that is
++ linear, bilateral and has one independent source
+- nonlinear with one independent source
+- linear and contains dependent sources
+- active with several independent sources
+= Only then can the source and the ammeter be swapped without changing the reading.
+? H A network has only resistors and a dependent source, with no independent source. Its Thevenin voltage is
++ zero
+- equal to the dependent source value
+- infinite
+- impossible to define
+= Nothing drives the circuit, so the open-circuit voltage is zero. Only $R_{TH}$ remains, found with a test source.

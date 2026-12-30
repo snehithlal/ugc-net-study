@@ -1,0 +1,135 @@
+## The big idea
+
+::: idea
+The 8086 is a **16-bit** processor: its registers hold 16 bits. But its memory is 1 MB, which needs a **20-bit** address. How can a 16-bit register point to a 20-bit place?
+
+Think of an apartment address. "Block 12, flat 34" needs two small numbers instead of one big one. The 8086 uses a **segment** (the block) and an **offset** (the flat).
+:::
+
+::: recall hexadecimal
+One hex digit is 4 bits, so 16 bits are 4 hex digits and 20 bits are 5. A = 10, B = 11, up to F = 15. After F comes 10H. Multiplying by 10H just adds a zero at the end.
+:::
+
+## Two units working together
+
+- **BIU (Bus Interface Unit):** fetches instructions and data. It has the segment registers, the instruction pointer (IP), the address adder and a **6-byte queue**.
+- **EU (Execution Unit):** decodes and executes. It has the ALU, the general registers and the flags.
+
+While the EU works, the BIU fetches the next bytes into the queue. This overlap is **pipelining**. A jump empties the queue, so jumps cost extra time.
+
+The **8088** has the same inside, but an 8-bit data bus and a **4-byte** queue.
+
+## Key numbers
+
+| Feature | 8086 |
+|---|---|
+| Data bus | 16 bits |
+| Address bus | 20 bits, so $2^{20}$ = 1 MB |
+| I/O space | 64 K ports |
+| Segment size | up to 64 KB |
+| Pins | 40 |
+| Flags in use | 9 |
+
+## Registers
+
+**General (16-bit, each splits into two 8-bit halves):**
+- **AX** accumulator (arithmetic, I/O)
+- **BX** base (addresses)
+- **CX** counter (loops, shifts)
+- **DX** data (multiply, divide, port address)
+
+**Pointers and index:** SP, BP, SI, DI. **Segment:** CS, DS, SS, ES.
+
+**Default pairs to memorise:**
+
+| Purpose | Segment : offset |
+|---|---|
+| Next instruction | CS : IP |
+| Data | DS : BX, SI, DI or a direct address |
+| Stack | SS : SP or BP |
+| String destination | ES : DI |
+
+## Physical address
+
+$$\text{Physical address}=\text{Segment}\times10H+\text{Offset}$$
+
+{{fig:segment-offset}}
+
+::: example next instruction address
+CS = 2000H, IP = 0345H.
+
+20000H + 0345H = **20345H**.
+:::
+
+::: example the last byte of a segment
+DS = 3000H. The segment starts at 30000H. The largest offset is FFFFH, so it ends at 30000H + FFFFH = **3FFFFH**.
+:::
+
+A segment can start only at an address **divisible by 16**. Segments may **overlap**, so many segment:offset pairs can point to the same byte.
+
+## Flags
+
+**Six status flags** report a result: carry (CF), parity (PF), auxiliary carry (AF), zero (ZF), sign (SF), overflow (OF).
+
+**Three control flags** are set by the programmer: trap (TF, single step), interrupt enable (IF), direction (DF, string direction).
+
+- **AF** shows a carry from bit 3 to bit 4. It is used for BCD.
+- **PF** is 1 when the **low 8 bits** have an even number of 1s.
+- **IF** controls only the INTR pin. NMI is never blocked by it.
+
+::: example set the flags
+Add 7FH + 01H in 8 bits. The result is 80H.
+
+- Bit 7 is 1, so **SF = 1**. The result is not zero, so ZF = 0.
+- 127 + 1 cannot fit in a signed byte, so **OF = 1**.
+- No carry out of bit 7, so CF = 0. A carry from bit 3, so AF = 1.
+- 80H has one 1, an odd number, so PF = 0.
+:::
+
+## Addressing modes
+
+| Mode | Example | Where is the data? |
+|---|---|---|
+| Immediate | `MOV AX, 1234H` | in the instruction |
+| Register | `MOV AX, BX` | in a register |
+| Direct | `MOV AX, [1234H]` | at the given offset |
+| Register indirect | `MOV AX, [SI]` | offset in SI, DI, BX (or BP) |
+| Based | `MOV AX, [BX+4]` | BX or BP + number |
+| Indexed | `MOV AX, [SI+4]` | SI or DI + number |
+| Based indexed | `MOV AX, [BX+SI]` | base + index |
+| Relative based indexed | `MOV AX, [BX+SI+4]` | base + index + number |
+
+::: example effective and physical address
+`MOV AX, [BX+SI+10H]` with DS = 1000H, BX = 0200H, SI = 0030H.
+
+**Step 1.** Offset = 0200H + 0030H + 0010H = 0240H.
+
+**Step 2.** BX is used, so the segment is DS.
+
+**Step 3.** Address = 10000H + 0240H = **10240H**.
+
+If BP replaced BX, the segment would be **SS**.
+:::
+
+## Minimum and maximum mode
+
+- **MN/MX̄ = 1**, minimum mode: one processor, which makes its own control signals.
+- **MN/MX̄ = 0**, maximum mode: more than one processor. The **8288** bus controller makes the control signals.
+
+The lower 16 address lines share pins with data (AD0 to AD15). **ALE** goes high to say "this is an address now", and an 8282 latch stores it.
+
+::: mistake
+- **"The queue is 8 bytes."** It is 6 in the 8086 and 4 in the 8088.
+- **Multiplying the segment by 10 decimal.** It is 10H, which is 16.
+- **"Segments never overlap."** They can.
+- **BP uses DS.** No. BP goes with **SS**.
+- **Two memory operands in one MOV.** `MOV [SI], [DI]` is not allowed.
+:::
+
+::: summary
+- 16-bit data, 20-bit address, 1 MB memory, 6-byte queue.
+- Address = segment × 10H + offset.
+- CS:IP, DS:BX/SI/DI, SS:SP/BP, ES:DI.
+- 9 flags: 6 status and 3 control (TF, IF, DF).
+- Minimum mode when MN/MX̄ = 1. ALE latches the address.
+:::

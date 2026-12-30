@@ -1,0 +1,24 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { units, ready } from '../lib/content.mjs';
+---
+<Layout title="Practice" page="practice">
+  <div id="setup">
+    <h1>Practice</h1>
+    <div class="modes">
+      <button class="mode" type="button" data-mode="daily"><b>Today's five</b><small>Five mixed questions. Takes about five minutes.</small></button>
+      <button class="mode" type="button" data-mode="mock2"><b>Paper 2 mock</b><small>100 questions in 120 minutes.</small></button>
+      <button class="mode" type="button" data-mode="mock1"><b>Paper 1 mock</b><small>50 questions in 60 minutes.</small></button>
+    </div>
+    <p class="fine">Mocks use only the topics that have full lessons, so they do not cover the whole syllabus yet.</p>
+    <form id="custom" class="custom">
+      <h2>Make your own test</h2>
+      <label>Topic<select name="topic"><option value="2">All Paper 2 topics</option><option value="1">All Paper 1 topics</option>{units.map((u) => { const r = ready.filter((t) => t.unit === u.id); return r.length > 0 && <optgroup label={u.title}>{r.map((t) => <option value={t.slug}>{t.title}</option>)}</optgroup>; })}</select></label>
+      <label>Questions<select name="count"><option>10</option><option>20</option><option>30</option><option>50</option></select></label>
+      <label>Answers<select name="show"><option value="now">Show after each question</option><option value="end">Show at the end, with a timer</option></select></label>
+      <button class="btn">Start test</button>
+    </form>
+    <section id="history" hidden><h2>Your last tests</h2><ul class="past-tests"></ul></section>
+  </div>
+  <div id="quiz" hidden></div>
+</Layout>

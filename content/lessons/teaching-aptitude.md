@@ -1,0 +1,134 @@
+## The big idea
+
+::: idea
+Good teaching is not pouring water into a pot. It is more like **helping a plant grow**. The teacher gives light, water and support, but the growing happens in the learner.
+
+Most Paper 1 questions test this one attitude. When two options look right, choose the one where the **learner is active**.
+:::
+
+## What teaching is
+
+Teaching is a **planned, two-way activity** that brings a lasting change in the learner's behaviour, meaning knowledge, skill or attitude.
+
+It has three kinds of **variables**:
+
+- **Independent:** the teacher (plans and acts)
+- **Dependent:** the student (changes because of teaching)
+- **Intervening:** content, methods, motivation (come in between)
+
+**Three phases** (Jackson):
+1. **Pre-active:** planning before class
+2. **Interactive:** the actual class
+3. **Post-active:** checking and reflecting afterwards
+
+::: example spot the phase
+A teacher writes objectives on Sunday evening: **pre-active**. She asks questions in class on Monday: **interactive**. She studies the test results on Friday: **post-active**.
+:::
+
+## Three levels of teaching
+
+{{fig:teaching-levels}}
+
+| | Memory | Understanding | Reflective |
+|---|---|---|---|
+| Linked with | Herbart | Morrison | Hunt |
+| Aim | recall facts | see meaning and relations | solve problems, think critically |
+| Teacher | dominant | active, with students | guide |
+| Student | mostly passive | active | most active |
+| Test | recall, short objective items | objective and essay items | essay, problem solving |
+
+::: example one topic, three levels
+Topic: Ohm's law.
+- **Memory:** "State Ohm's law."
+- **Understanding:** "Why does current fall when resistance rises?"
+- **Reflective:** "This lamp does not obey Ohm's law. Find out why."
+:::
+
+## Bloom's taxonomy
+
+Learning happens in three **domains**: **cognitive** (head), **affective** (heart), **psychomotor** (hand).
+
+The cognitive levels (revised in 2001), from low to high:
+
+**Remember → Understand → Apply → Analyse → Evaluate → Create**
+
+In the original 1956 version, the top was *Evaluation*, just above *Synthesis*.
+
+## Learners
+
+**Adolescent learners** need guidance, identity and approval from friends. They learn well with activity and encouragement.
+
+**Adult learners** (*andragogy*, Malcolm Knowles):
+- direct their own learning
+- bring experience
+- want to know **why** and to use it soon
+- are driven more from inside than by marks
+
+**Individual differences** come from both heredity and environment. A good teacher varies the method instead of expecting everyone to learn alike.
+
+**Zone of proximal development** (Vygotsky): the gap between what a learner can do alone and what she can do with help. The help is **scaffolding**, and it is removed slowly.
+
+## Methods
+
+| Teacher-centred | Learner-centred |
+|---|---|
+| Lecture | Discussion, seminar |
+| Demonstration | Project, problem solving |
+| Team teaching | Brainstorming, role play, case study |
+
+- **Lecture** suits large groups and covers much in little time.
+- **Project** method is linked with **Kilpatrick** and Dewey: learning by doing.
+- **Brainstorming**: many ideas first, judging later.
+- **Flipped classroom**: watch the lesson at home, practise in class.
+- **Maxims:** known to unknown, simple to complex, concrete to abstract, particular to general.
+
+::: example choose the method
+Class of 200, one hour, a new theory: **lecture**, with questions. Class of 15, a topic with many opinions: **discussion**. A skill such as soldering: **demonstration, then practice**.
+:::
+
+## What affects teaching
+
+Teacher (knowledge, attitude), learner (readiness, interest), support material, facilities, environment and institution. The most important single need for learning is a learner who is **motivated and ready**.
+
+**Teaching aids** help when they are simple, relevant and used at the right moment. **Edgar Dale's cone of experience** puts direct, purposeful experience at the base and words at the top.
+
+## Evaluation
+
+| Type | When | Why |
+|---|---|---|
+| **Placement** | before starting | what do they know already? |
+| **Formative** | during teaching | improve learning, give feedback |
+| **Diagnostic** | when problems persist | find the cause |
+| **Summative** | at the end | give a grade |
+
+- **Norm-referenced:** compared with other students (rank, percentile).
+- **Criterion-referenced:** compared with a fixed standard (a driving test).
+- A good test is **valid** (measures what it should), **reliable** (gives steady results) and **objective** (same mark from any examiner).
+
+A test can be reliable without being valid. A clock that is always ten minutes fast is reliable, but wrong.
+
+**Choice Based Credit System (CBCS):** students choose core, elective and skill courses, earn **credits**, and get grade points. **SGPA** is for one semester and **CGPA** for all of them.
+
+**Online:** SWAYAM (courses), SWAYAM PRABHA (TV channels), MOOCs. **Computer based tests** give quick, objective results.
+
+::: example SGPA
+Course A: 4 credits, grade point 8. Course B: 2 credits, grade point 9. Course C: 4 credits, grade point 7.
+
+SGPA $=(4\times8+2\times9+4\times7)/10=78/10=\mathbf{7.8}$.
+:::
+
+::: mistake
+- **Formative and summative swapped.** *Formative* forms the learner, while it is still going on.
+- **Choosing punishment, scolding or ignoring** in classroom situation questions. Choose understanding, talking or changing the method.
+- **"Reflective level: the teacher is most active."** The student is.
+- **"Intelligence alone decides learning."** Motivation and environment matter too.
+:::
+
+::: summary
+- Phases: pre-active, interactive, post-active.
+- Levels: memory (Herbart), understanding (Morrison), reflective (Hunt).
+- Bloom: remember, understand, apply, analyse, evaluate, create.
+- Formative during, summative at the end, diagnostic for causes.
+- Norm = compare with people; criterion = compare with a standard.
+- When unsure, pick the learner-centred option.
+:::

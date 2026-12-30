@@ -1,0 +1,5 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { url } from '../lib/url.mjs';
+---
+<Layout title="Page not found"><h1>This page is not here</h1><p class="lede">The link may be old. Search for the topic, or go back to the list.</p><p class="row"><a class="btn" href={url('learn/')}>See all topics</a><a class="btn quiet" href={url('search/')}>Search</a></p></Layout>

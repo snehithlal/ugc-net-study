@@ -1,0 +1,117 @@
+## The big idea
+
+::: idea
+Shake one end of a rope tied to a wall. A wave runs along it and **bounces back**. Now imagine the rope ends in a perfect shock absorber: nothing returns.
+
+A cable behaves the same way at high frequency. If the load does not suit the line, part of the wave comes back. A **matched** load absorbs everything.
+:::
+
+::: recall when is a wire a transmission line?
+When its length is a fair fraction of a wavelength (often more than about $\lambda/10$). Wavelength is $\lambda=v/f$. At 50 Hz it is 6000 km, so house wiring is just wire. At 3 GHz it is 10 cm, so even a short track counts.
+:::
+
+## Line constants
+
+Each metre of line has resistance $R$, inductance $L$, conductance $G$ and capacitance $C$.
+
+$$\gamma=\alpha+j\beta=\sqrt{(R+j\omega L)(G+j\omega C)}$$
+
+$$Z_0=\sqrt{\frac{R+j\omega L}{G+j\omega C}}$$
+
+- $\alpha$ is the attenuation (how fast it fades), in Np/m
+- $\beta=2\pi/\lambda$ is the phase change per metre
+- $Z_0$ is the **characteristic impedance**
+
+**Lossless line** ($R=G=0$): $Z_0=\sqrt{L/C}$, $\beta=\omega\sqrt{LC}$, $v=1/\sqrt{LC}$.
+
+**Distortionless line:** $\dfrac{R}{L}=\dfrac{G}{C}$. All frequencies fade equally and travel at the same speed.
+
+$Z_0$ does **not** depend on the length of the line.
+
+::: example characteristic impedance
+$L=0.25$ µH/m, $C=100$ pF/m.
+
+$Z_0=\sqrt{\dfrac{0.25\times10^{-6}}{100\times10^{-12}}}=\sqrt{2500}=\mathbf{50\ \Omega}$.
+
+Speed $=1/\sqrt{LC}=1/\sqrt{2.5\times10^{-17}}=\mathbf{2\times10^8\ m/s}$.
+:::
+
+## Reflection coefficient
+
+$$\Gamma=\frac{Z_L-Z_0}{Z_L+Z_0}$$
+
+| Load | $\Gamma$ | What happens |
+|---|---|---|
+| Matched, $Z_L=Z_0$ | 0 | no reflection |
+| Short, $Z_L=0$ | −1 | all returns, voltage flipped |
+| Open, $Z_L=\infty$ | +1 | all returns, not flipped |
+| Pure reactance | $\lvert\Gamma\rvert=1$ | all returns, phase shifted |
+
+Fraction of **power** reflected is $|\Gamma|^2$. Return loss is $-20\log_{10}|\Gamma|$ dB.
+
+## VSWR
+
+The going and returning waves add in some places and cancel in others. The pattern stands still, so it is a **standing wave**.
+
+{{fig:standing-wave}}
+
+$$S=\frac{V_{max}}{V_{min}}=\frac{1+|\Gamma|}{1-|\Gamma|},\qquad |\Gamma|=\frac{S-1}{S+1}$$
+
+$S$ runs from 1 (perfect) to infinity (total reflection). Two maxima are $\lambda/2$ apart. A maximum and the next minimum are $\lambda/4$ apart.
+
+For a purely resistive load, $S=Z_L/Z_0$ or $Z_0/Z_L$, whichever is above 1.
+
+::: example from load to VSWR
+$Z_0=50$ Ω, $Z_L=150$ Ω.
+
+**Step 1.** $\Gamma=(150-50)/(150+50)=0.5$.
+
+**Step 2.** $S=1.5/0.5=\mathbf{3}$. Check: $150/50=3$.
+
+**Step 3.** Reflected power $=0.5^2=\mathbf{25\%}$. The load gets 75%.
+:::
+
+## Input impedance
+
+For a lossless line of length $l$:
+
+$$Z_{in}=Z_0\frac{Z_L+jZ_0\tan\beta l}{Z_0+jZ_L\tan\beta l}$$
+
+You rarely need the full formula. Learn these cases:
+
+- $l=\lambda/2$: $Z_{in}=Z_L$. The line repeats the load.
+- $l=\lambda/4$: $Z_{in}=Z_0^2/Z_L$. The line **inverts** the load. A short looks open, and an open looks short.
+- Shorted line: $Z_{in}=jZ_0\tan\beta l$, inductive when shorter than $\lambda/4$.
+- Open line: $Z_{in}=-jZ_0\cot\beta l$, capacitive when shorter than $\lambda/4$.
+
+**Finding $Z_0$ by measurement:** $Z_0=\sqrt{Z_{oc}Z_{sc}}$.
+
+::: example quarter-wave transformer
+**Question.** Match a 200 Ω load to a 50 Ω line.
+
+Insert a $\lambda/4$ piece with $Z_{0}'=\sqrt{50\times200}=\mathbf{100\ \Omega}$.
+
+Check: $Z_{in}=100^2/200=50$ Ω. It matches, but only near one frequency.
+:::
+
+## Matching tools
+
+- **Quarter-wave transformer:** for real loads
+- **Stub:** a short piece of line, open or shorted, placed in parallel to cancel the reactance
+- **Smith chart:** a map of impedance on the $\Gamma$ circle. The centre is a perfect match. One full turn is $\lambda/2$. Moving towards the generator is clockwise.
+
+::: mistake
+- **Swapping the terms in $\Gamma$.** The load comes first: $Z_L-Z_0$.
+- **Using $\Gamma$ for power.** Power needs $|\Gamma|^2$.
+- **"One turn of the Smith chart is $\lambda$."** It is $\lambda/2$.
+- **"VSWR can be below 1."** Never.
+- **"A longer cable has a bigger $Z_0$."** Length does not matter.
+:::
+
+::: summary
+- $Z_0=\sqrt{L/C}$ for a lossless line, not affected by length.
+- $\Gamma=(Z_L-Z_0)/(Z_L+Z_0)$: short −1, open +1, matched 0.
+- $S=(1+|\Gamma|)/(1-|\Gamma|)$; reflected power $|\Gamma|^2$.
+- $\lambda/2$ repeats, $\lambda/4$ inverts: $Z_0^2/Z_L$.
+- Match with $\sqrt{Z_0Z_L}$. Distortionless: $R/L=G/C$.
+:::

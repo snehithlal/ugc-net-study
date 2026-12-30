@@ -1,0 +1,127 @@
+## The big idea
+
+::: idea
+A **transducer** is a translator. It turns something physical, like heat, force or movement, into an electrical signal that a circuit can read.
+
+Often the change is tiny, like one part in a thousand. The **Wheatstone bridge** is like a balance scale: it ignores the big common weight and shows only the small difference.
+:::
+
+::: recall resistance of a wire
+$R=\rho L/A$. Stretch a wire and it becomes longer and thinner. Both make $R$ rise. That one idea explains the strain gauge.
+:::
+
+## Kinds of transducers
+
+- **Active (self-generating):** makes its own voltage. Thermocouple, piezoelectric crystal, photovoltaic cell, tachogenerator.
+- **Passive:** needs an outside supply. Strain gauge, RTD, thermistor, LVDT, capacitive sensor, LDR.
+- **Primary:** senses first (a Bourdon tube turns pressure into movement). **Secondary:** converts that movement to a signal (an LVDT).
+
+| Transducer | What changes | Measures |
+|---|---|---|
+| Potentiometer | resistance | displacement |
+| Strain gauge | resistance | strain, force, pressure |
+| RTD, thermistor | resistance | temperature |
+| LVDT | magnetic coupling | displacement |
+| Capacitive | capacitance | displacement, level, pressure |
+| Piezoelectric | charge | **changing** force, vibration |
+| Thermocouple | voltage (Seebeck effect) | temperature |
+| Hall sensor | voltage | magnetic field, current |
+
+A piezoelectric crystal cannot measure a **steady** force, because its charge leaks away.
+
+## Strain gauge
+
+**Strain** is the fraction by which something stretches: $\varepsilon=\Delta L/L$. It has no unit. **Microstrain** means $10^{-6}$.
+
+$$G_f=\frac{\Delta R/R}{\varepsilon}=1+2\nu+\frac{\Delta\rho/\rho}{\varepsilon}$$
+
+- $1$ comes from the wire getting longer
+- $2\nu$ comes from it getting thinner ($\nu$ is Poisson's ratio)
+- the last term comes from resistivity changing: the **piezoresistive** effect
+
+Metal gauges have $G_f\approx2$. **Semiconductor gauges reach 100 or more**, but they are sensitive to temperature and less linear.
+
+::: example resistance change
+**Question.** $R=120$ Ω, $G_f=2$, strain = 500 microstrain. Find $\Delta R$.
+
+$\Delta R=G_f\,\varepsilon\,R=2\times500\times10^{-6}\times120=\mathbf{0.12\ \Omega}$.
+
+An ordinary ohmmeter would miss this. We need a bridge.
+:::
+
+## Wheatstone bridge
+
+{{fig:bridge}}
+
+Balanced when
+
+$$\frac{R_1}{R_2}=\frac{R_3}{R_4}$$
+
+At balance the meter reads zero, and the supply voltage does **not** matter.
+
+::: example find the unknown
+$R_1=100$ Ω, $R_2=250$ Ω, $R_3=40$ Ω. $R_4=R_3R_2/R_1=40\times250/100=\mathbf{100\ \Omega}$.
+:::
+
+**Off balance**, with four equal arms and small changes:
+
+| Active gauges | Output |
+|---|---|
+| 1 (quarter bridge) | $V_o\approx\dfrac{E}{4}G_f\varepsilon$ |
+| 2 (half bridge) | $\dfrac{E}{2}G_f\varepsilon$ |
+| 4 (full bridge) | $E\,G_f\varepsilon$ |
+
+In half and full bridges, gauges that stretch and gauges that shrink are put in neighbouring arms so that their effects add. Temperature affects all of them alike, so it **cancels**. A **dummy gauge** does the same job in a quarter bridge.
+
+::: example bridge output
+$E=10$ V, $G_f=2$, $\varepsilon=1000$ microstrain, one active gauge.
+
+$V_o=\frac{10}{4}\times2\times10^{-3}=\mathbf{5\ mV}$. With four active gauges it is 20 mV.
+
+An **instrumentation amplifier** then boosts it.
+:::
+
+## LVDT
+
+A **linear variable differential transformer** has one primary coil, two secondary coils and a moving iron core.
+
+- The secondaries are joined in **series opposition**, so the output is $V_{s1}-V_{s2}$.
+- Core at the centre: output is (nearly) zero. This is the **null position**.
+- Core moves: output grows **linearly**, and its **phase** tells the direction.
+- No rubbing contact, so it lasts long and resolves very fine movement.
+- It needs AC and is affected by stray magnetic fields.
+
+::: example LVDT sensitivity
+Output 6 V for a movement of 3 mm. Sensitivity $=6/3=\mathbf{2\ V/mm}$. A reading of 0.5 V means 0.25 mm.
+:::
+
+## Temperature sensors
+
+| | RTD | Thermistor | Thermocouple |
+|---|---|---|---|
+| Material | platinum | metal oxides | two different metals |
+| Resistance with heat | rises | usually falls (NTC) | not used |
+| Strength | accurate, stable, linear | very sensitive | widest range, no supply |
+| Weakness | costly, slow | very nonlinear, small range | small voltage, needs a reference junction |
+
+RTD: $R_T=R_0(1+\alpha T)$. **Pt100** is 100 Ω at 0 °C with $\alpha\approx0.00385$ per °C.
+
+::: example Pt100
+At 50 °C: $R=100(1+0.00385\times50)=\mathbf{119.25\ \Omega}$.
+:::
+
+::: mistake
+- **Calling a strain gauge active.** It needs a supply, so it is passive.
+- **Forgetting that microstrain is $10^{-6}$.**
+- **Using a piezo sensor for a steady load.**
+- **Confusing the words:** *active gauge* in a bridge means "the one being strained", not "self-generating".
+- **"The supply voltage changes the balance point."** It does not.
+:::
+
+::: summary
+- Active makes its own voltage; passive needs a supply.
+- $G_f=(\Delta R/R)/\varepsilon$: about 2 for metal, over 100 for semiconductor.
+- Balance: $R_1/R_2=R_3/R_4$.
+- Output: quarter $E/4$, half $E/2$, full $E$, each times $G_f\varepsilon$.
+- LVDT: series opposition, null at the centre, phase gives direction.
+:::
