@@ -1,0 +1,93 @@
+## The story
+
+::: story The melted chocolate
+In 1945 an engineer named Percy Spencer was standing beside a working radar tube. He felt something soft in his pocket. His chocolate bar had **melted**. Curious, he put some corn beside the tube. It jumped into popcorn. The microwave oven was born, and the tube was a **magnetron**.
+
+Why do we need special tubes and diodes at all? At several gigahertz, an electron needs time to cross an ordinary transistor or valve. Before it arrives, the signal has already changed its sign. This is the **transit time** problem. The brilliant idea of microwave devices was not to fight it but to **use** it.
+:::
+
+## Bands
+
+| Band | GHz | Band | GHz |
+|---|---|---|---|
+| L | 1 to 2 | Ku | 12 to 18 |
+| S | 2 to 4 | K | 18 to 27 |
+| C | 4 to 8 | Ka | 27 to 40 |
+| X | 8 to 12 | V, W | 40 to 75, 75 to 110 |
+
+Microwaves: 1 to 300 GHz (wavelength 30 cm to 1 mm).
+
+## Tubes: velocity modulation
+
+Let the signal speed up some electrons and slow down others. After some distance the fast ones catch the slow ones and they form **bunches**. Bunches passing a cavity give their energy to it.
+
+**O-type (linear beam):** E along the beam. Klystron, TWT.
+**M-type (crossed field):** E and B at right angles. Magnetron.
+
+| Tube | Job | Facts |
+|---|---|---|
+| **Two-cavity klystron** | **amplifier** | buncher + catcher cavity; efficiency up to 58% in theory (about 40% real); narrow band |
+| **Reflex klystron** | **low-power oscillator** | **one cavity**; a negative **repeller** sends the electrons back; best transit time $n+\frac34$ cycles; 10 to 500 mW; local oscillator |
+| **TWT** | **wide-band amplifier** | a **helix** slows the wave to the speed of the beam; they exchange energy all along; satellites; gain $=-9.54+47.3CN$ dB |
+| **Magnetron** | **high-power oscillator** | crossed fields; **π mode**; radar and ovens (2.45 GHz) |
+
+{{fig:reflex}}
+
+**Reflex klystron in words:** electrons pass the cavity gap once. The repeller turns them back like a ball thrown up. If they return in bunches after $n+\frac34$ cycles, they give energy to the cavity. Changing the repeller voltage changes the frequency a little (**electronic tuning**). Best efficiency about 23%.
+
+**Magnetron:** electrons leave the central cathode; the magnetic field bends them. They form a turning "wheel with spokes" that passes the cavities. Above the **Hull cut-off** magnetic field they do not reach the anode directly.
+
+## Solid state sources
+
+| Device | Principle | Facts |
+|---|---|---|
+| **Gunn diode** | **transferred electron effect** | **no junction**; n-type GaAs or InP; at about 3.3 kV/cm electrons move to a slower valley, so speed falls: negative resistance; **low noise**; $f=v/L$ |
+| **IMPATT** | **imp**act **a**valanche + **t**ransit **t**ime | highest power among them, **noisy** |
+| TRAPATT | trapped plasma | higher efficiency, below 10 GHz, noisy |
+| BARITT | thermionic injection | low noise, low power |
+| **Tunnel diode** | tunnelling | very low power, low noise |
+
+**Gunn frequency:** $f=\dfrac{v}{L}$ with $v\approx10^7$ cm/s.
+
+::: example Gunn diode
+**Question.** The active length is 10 µm. Find the frequency.
+
+$f=\dfrac{10^7}{10\times10^{-4}}=10^{10}$ Hz $=\mathbf{10\ GHz}$.
+:::
+
+## Control and detection
+
+- **PIN diode:** an **I**ntrinsic layer between P and N. For microwaves it is a resistor controlled by DC current: about 1 Ω in forward bias, open in reverse. Uses: **switch, attenuator, phase shifter, limiter**.
+- **Crystal (point contact) detector and Schottky diode:** no stored charge, so they follow microwaves. Output voltage ∝ **power** (**square law**) for small signals. Used in detectors and mixers.
+- **Varactor:** a voltage-controlled capacitor. Tuning, **parametric amplifier** (very low noise).
+- **MESFET, HEMT:** microwave transistors.
+
+## Bench parts
+
+- **Isolator** (one way), **circulator** (port 1 → 2 → 3 → 1); both use **ferrite** and Faraday rotation.
+- **Directional coupler:** takes a small sample. Coupling $C=10\log\dfrac{P_1}{P_4}$, directivity $D=10\log\dfrac{P_4}{P_3}$.
+- **Magic tee:** E and H arms; used in mixers and duplexers.
+- **Slotted line:** finds VSWR by moving a probe. **Bolometer** (thermistor or barretter) measures power.
+
+::: check You need a local oscillator of 20 mW and a radar transmitter of 1 MW. Which devices?
+A **Gunn diode** (or reflex klystron) and a **magnetron** (or klystron amplifier).
+:::
+
+::: exam
+Match each device with its principle or job: magnetron (M-type, high power oscillator), TWT (wide band), Gunn (no junction), IMPATT (noisy), PIN (switch).
+:::
+
+::: mistake
+- **"The Gunn diode has a PN junction."** It has none.
+- **"The magnetron is O-type."** It is M-type.
+- **"The reflex klystron is an amplifier."** It is an oscillator.
+:::
+
+::: summary
+- Transit time limits ordinary devices.
+- Klystron: velocity modulation. Reflex: one cavity, low power oscillator, $n+3/4$.
+- TWT: helix, wide band amplifier. Magnetron: crossed field, high power.
+- Gunn: transferred electrons, no junction, low noise. IMPATT: powerful, noisy.
+- PIN: switch, attenuator. Crystal and Schottky: detectors.
+- Bands: L S C X Ku K Ka.
+:::

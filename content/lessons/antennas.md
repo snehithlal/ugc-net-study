@@ -1,0 +1,112 @@
+## The story
+
+::: story The two arms that opened
+Take a pair of wires with an open end. A current goes to the end, finds nowhere to go, and returns. Almost nothing escapes, because the two wires cancel each other's field.
+
+Now slowly bend the two ends apart, like a person opening both arms. The two currents no longer oppose each other. Suddenly the wave does not come back. It **leaves**. It goes into the room, through the wall, over the city. That open pair of arms is a **dipole antenna**. In 1901 Marconi used a long wire held up by a kite to catch three small clicks sent across the Atlantic Ocean. All wireless life began there.
+:::
+
+An **antenna** changes a guided wave into a free wave, and back. **Reciprocity:** the same antenna has the same pattern and gain when it sends and when it receives.
+
+## Retarded potential and the three zones
+
+A change in the current is noticed at distance $r$ only after the time $r/c$. So we use the current of the past: the **retarded potential** $[I]=I_0\cos\omega(t-r/c)$.
+
+The field of a small dipole has three parts:
+
+| Part | Name | Matters |
+|---|---|---|
+| $1/r^3$ | electrostatic | very near |
+| $1/r^2$ | induction | near |
+| **$1/r$** | **radiation** | far |
+
+Induction and radiation fields are equal at $r=\lambda/2\pi\approx\lambda/6$. The **far field** begins at $r=2D^2/\lambda$ for a large antenna of size $D$.
+
+## The words of antennas
+
+- **Isotropic antenna:** radiates equally in all directions. It does not exist; it is a reference.
+- **Radiation intensity** $U$ (W per steradian). For isotropic: $U_0=P/4\pi$.
+- **Directivity** $D=\dfrac{U_{max}}{U_{av}}$.
+- **Gain** $G=\eta D$ (includes losses). **dBi**: over isotropic. **dBd**: over a half-wave dipole; dBi = dBd + 2.15.
+- **Effective aperture** $A_e=\dfrac{G\lambda^2}{4\pi}$.
+- **Beam width (HPBW):** angle between half-power points. Narrow beam = high gain: $D\approx\dfrac{41253}{\theta_E\theta_H}$ (degrees).
+- **Radiation resistance:** the resistance that would use the same power as is radiated. **Efficiency** $\eta=\dfrac{R_r}{R_r+R_l}$.
+- **Front to back ratio, side lobes, polarisation, bandwidth.**
+- **EIRP** $=P_tG_t$.
+
+{{fig:dipole-pattern}}
+
+## Basic antennas
+
+| Antenna | $R_r$ | Directivity |
+|---|---|---|
+| **Hertzian (short) dipole**, length $l$ | $80\pi^2(l/\lambda)^2$ | **1.5** (1.76 dBi) |
+| **Half-wave dipole** | **73 Ω** | **1.64** (2.15 dBi) |
+| **Quarter-wave monopole** (Marconi), over ground | **36.5 Ω** | 3.28 (5.15 dBi) |
+| Small loop | $31171(A/\lambda^2)^2$ | 1.5 |
+| **Folded dipole** | $4\times73=\mathbf{292}$ Ω | 1.64 |
+
+The pattern of a dipole is a **doughnut**: strongest at right angles to the wire, zero along the wire. A real half-wave dipole is made about 5% shorter: length (m) $\approx143/f$(MHz).
+
+::: example radiation resistance
+**Question.** A short dipole is $\lambda/20$ long. Find $R_r$.
+
+$80\pi^2(1/20)^2=790/400=\mathbf{1.97\ \Omega}$. So small that most power is lost in the wire: short antennas are inefficient.
+:::
+
+## Friis equation
+
+$$P_r=P_tG_tG_r\left(\frac\lambda{4\pi d}\right)^2$$
+
+**Free space loss** in dB: $32.45+20\log d_{km}+20\log f_{MHz}$. Double the distance: 6 dB less.
+
+::: example Friis
+**Question.** $P_t=10$ W, both gains 1, $\lambda=1$ m, $d=1$ km. Find the received power.
+
+$\left(\dfrac1{4\pi\times1000}\right)^2=6.33\times10^{-9}$. $P_r=\mathbf{63.3\ nW}$.
+:::
+
+## Families
+
+- **Yagi-Uda:** one driven dipole, one **reflector** (longer, behind), several **directors** (shorter, in front). TV antenna. Narrow band.
+- **Log periodic:** very wide band.
+- **Helical:** axial mode gives **circular polarisation**; used for satellites, because Faraday rotation does not matter.
+- **Parabolic dish:** $G=\eta\left(\dfrac{\pi D}\lambda\right)^2$, beam width $\approx70\lambda/D$ degrees. **Cassegrain** has a second small reflector.
+- **Horn:** standard for measuring gain.
+- **Patch (microstrip):** flat, light, cheap; low gain and narrow band; phones, GPS.
+- **Slot, loop, rhombic, discone** (wide band).
+
+**Arrays:** $n$ antennas in a line. **Broadside:** all in phase; the beam is perpendicular to the line. **End-fire:** phase steps of $-\beta d$; the beam is along the line. **Phased array:** the beam is turned by changing phases, with no movement.
+
+**Loading:** a top hat or coil raises the **effective height** of a short antenna. **Balun:** joins a balanced dipole to an unbalanced coaxial cable.
+
+## How radio waves travel
+
+- **Ground wave:** below 2 MHz, vertical polarisation (AM radio).
+- **Sky wave:** 3 to 30 MHz, returned by the **ionosphere**. Layers from below: D, E, F1, F2. $f_c=9\sqrt{N_{max}}$. **MUF** $=f_c\sec\theta$. **Skip distance**, fading.
+- **Space wave (line of sight):** above 30 MHz (FM, TV, mobile).
+
+$$d=4.12(\sqrt{h_t}+\sqrt{h_r})\text{ km},\quad h\text{ in metres}$$
+
+::: check An antenna is vertical at the transmitter. How should you hold the receiving antenna?
+**Vertical** too. If they are at right angles, almost nothing is received.
+:::
+
+::: exam
+Directivities in dB or as ratio, folded dipole $n^2$, line of sight, order of ionosphere layers, which antenna is wide or narrow band.
+:::
+
+::: mistake
+- **Writing 1.64 dB.** 1.64 is a ratio; it is 2.15 dB.
+- **Reflector shorter than the dipole.** It is longer; directors are shorter.
+- **"An antenna's gain creates power."** It only gathers it in one direction.
+:::
+
+::: summary
+- Far field falls as $1/r$. Reciprocity holds.
+- Short dipole 1.5, half-wave 1.64 and 73 Ω, monopole 36.5 Ω, folded 292 Ω.
+- $A_e=G\lambda^2/4\pi$. Friis: $(\lambda/4\pi d)^2$.
+- Dish: $\eta(\pi D/\lambda)^2$.
+- Broadside: in phase. End-fire: along the line.
+- $d=4.12(\sqrt{h_t}+\sqrt{h_r})$ km.
+:::

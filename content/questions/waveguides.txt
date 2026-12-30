@@ -1,0 +1,103 @@
+? E The dominant mode of a rectangular waveguide (a > b) is
++ TE₁₀
+- TM₁₁
+- TE₀₁
+- TEM
+~ The lowest cut-off frequency.
+= $f_c=c/2a$ with the widest side.
+No other mode has a lower value.
+? E Which mode cannot exist in a hollow waveguide?
++ TEM
+- TE₁₀
+- TM₁₁
+- TE₁₁
+~ It needs two conductors.
+= TEM needs a potential difference between two separate conductors.
+A hollow pipe has only one.
+? E A waveguide behaves as a
++ high-pass filter
+- low-pass filter
+- band-stop filter
+- all-pass filter
+~ Long waves do not fit.
+= Below the cut-off frequency the wave dies out.
+Above it the wave travels.
+? E The dominant mode of a circular waveguide is
++ TE₁₁
+- TE₁₀
+- TM₀₁
+- TE₀₁
+~ The smallest root is 1.841.
+= TE₁₁: 1.841. TM₀₁: 2.405. TE₀₁: 3.832.
+The smallest root gives the lowest cut-off.
+? E In an air-filled waveguide, the product of phase and group velocities is
++ $c^2$
+- $c$
+- $2c$
+- $c/2$
+~ $c/F\times cF$.
+= F cancels: $c\times c$.
+? E The guide wavelength is
++ longer than the free-space wavelength
+- shorter than the free-space wavelength
+- equal to it
+- always equal to 2a
+~ $\lambda_g=\lambda/F$ and F is below 1.
+= Dividing by a number below 1 makes it larger.
+? E In a TE mode, which component is zero?
++ $E_z$
+- $H_z$
+- $E_x$
+- $H_x$
+~ Transverse Electric: E is only across.
+= E has no part along the direction of travel z.
+So $E_z=0$.
+? M The lowest TM mode in a rectangular guide is
++ TM₁₁
+- TM₁₀
+- TM₀₁
+- TM₀₀
+~ Neither number may be zero.
+= $E_z\propto\sin(m\pi x/a)\sin(n\pi y/b)$.
+If m or n is zero, everything vanishes.
+So the lowest is TM₁₁.
+? M As the frequency comes close to cut-off from above, the group velocity
++ goes to zero
+- goes to infinity
+- stays equal to c
+- becomes negative
+~ $v_g=c\sqrt{1-(f_c/f)^2}$.
+= At $f=f_c$ the root is zero.
+The wave only bounces from side to side.
+? E A waveguide closed at both ends by metal plates becomes a
++ cavity resonator
+- directional coupler
+- circulator
+- horn antenna
+~ A closed box has its own notes.
+= Waves are reflected at both ends and form standing waves.
+Only certain frequencies fit: a resonator with high Q.
+? M The wave impedance of a TE mode in an air-filled guide is
++ greater than 377 Ω
+- less than 377 Ω
+- equal to 377 Ω
+- zero
+~ $377/F$.
+= F is below 1, so dividing gives a larger value.
+For TM modes it is $377F$, which is smaller.
+? E Two different modes with the same cut-off frequency are called
++ degenerate
+- dominant
+- evanescent
+- hybrid
+~ TE₁₁ and TM₁₁ in a rectangular guide.
+= The formula for $f_c$ is the same for TE$_{mn}$ and TM$_{mn}$.
+Such pairs are degenerate.
+? E A device that lets microwave power pass in only one direction is
++ an isolator
+- a cavity
+- a horn
+- a matched load
+~ It uses ferrite.
+= A ferrite isolator passes the forward wave and absorbs the returning one.
+It protects the source from reflections.

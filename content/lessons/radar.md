@@ -1,0 +1,116 @@
+## The story
+
+::: story The bat's shout
+A bat flies in a completely dark cave and never hits the wall. It shouts, and listens to the **echo**. A quick echo means that the wall is near. A late echo means it is far. If the echo has a higher note, the insect is coming closer.
+
+**Radar** does the same with radio waves: **RA**dio **D**etection **A**nd **R**anging. In 1940 it told Britain about enemy aircraft 100 km away, in darkness and fog. Today it guides planes, warns of cyclones, catches fast drivers and parks cars. It answers four questions: *is something there, how far, in which direction, and how fast?*
+:::
+
+## Range
+
+The pulse travels to the target **and back**:
+
+$$R=\frac{ct}2$$
+
+**1 µs = 150 m.** (12.36 µs for one nautical mile, 1.852 km.)
+
+::: example an echo
+**Question.** An echo comes back after 200 µs. How far is the target?
+
+$200\times150=\mathbf{30\ km}$.
+:::
+
+## Pulse radar numbers
+
+- $\tau$: pulse width. **PRF**: pulses per second. $T=1/PRF$.
+- **Duty cycle** $=\tau\times PRF$. $P_{av}=P_{peak}\times\text{duty}$.
+- **Maximum unambiguous range:** the echo must return before the next pulse.
+
+$$R_{un}=\frac{c}{2\,PRF}$$
+
+- **Range resolution** (smallest distance between two targets that can be separated) $=\dfrac{c\tau}2$. The same distance is about the **blind range** near the radar.
+- **Pulse compression** (chirp): long pulse for energy, but good resolution.
+
+{{fig:radar-pulse}}
+
+::: example pulse radar
+**Question.** Peak power 500 kW, pulse 2 µs, PRF 500 Hz. Find the average power, unambiguous range and resolution.
+
+**Step 1.** Duty $=2\times10^{-6}\times500=0.001$. $P_{av}=\mathbf{500\ W}$.
+
+**Step 2.** $R_{un}=\dfrac{3\times10^8}{1000}=\mathbf{300\ km}$.
+
+**Step 3.** Resolution $=150\times2=\mathbf{300\ m}$.
+:::
+
+## The radar range equation
+
+$$P_r=\frac{P_tG^2\lambda^2\sigma}{(4\pi)^3R^4}\qquad R_{max}=\left[\frac{P_tG^2\lambda^2\sigma}{(4\pi)^3S_{min}}\right]^{1/4}$$
+
+$\sigma$ is the **radar cross section**: how large the target *looks*. $S_{min}$ is the weakest signal that can be detected.
+
+**The fourth root is the important part.** The wave spreads twice, going and returning ($R^2\times R^2$).
+
+- To **double the range**, power must be **16 times**.
+- Doubling the antenna diameter (at fixed λ) makes G 4 times, $G^2$ 16 times: range **doubles**.
+
+::: example more power
+**Question.** The power of a radar is increased 3 times. By what factor does the range grow?
+
+$3^{1/4}=\mathbf{1.32}$.
+:::
+
+**Stealth aircraft** have shapes and coatings that make $\sigma$ very small.
+
+## Block diagram
+
+Trigger → **modulator** → transmitter (**magnetron** or klystron) → **duplexer** → antenna. Echo → duplexer → low noise amplifier → mixer (with local oscillator) → IF amplifier → detector → video amplifier → display.
+
+**Duplexer:** one antenna for both jobs. It uses **TR** and **ATR** switches (gas tubes) and protects the receiver while the transmitter is on.
+
+**Displays:** **A-scope** (distance only), **PPI** (map seen from above, with a turning line), B-scope, RHI (height).
+
+## Doppler radar
+
+If the target moves towards the radar with speed $v_r$, the frequency rises:
+
+$$f_d=\frac{2v_r}\lambda=\frac{2v_rf}c$$
+
+Use only the part of the speed along the line of sight: $v\cos\theta$.
+
+- **CW radar:** continuous wave; measures **speed** but not distance (police radar).
+- **FM-CW:** changing frequency; measures distance too (**altimeter**).
+- **MTI** (moving target indicator): removes echoes that do not move (hills, buildings: **clutter**) with a **delay line canceller**.
+- **Blind speed:** the Doppler shift equals a multiple of the PRF, so the moving target looks still: $v_b=\dfrac{n\lambda\,PRF}2$. Changing the PRF (staggering) solves it.
+
+::: example speeding car
+**Question.** A 10 GHz radar sees a car coming at 30 m/s. Find the Doppler shift.
+
+$\lambda=3$ cm. $f_d=2\times30/0.03=\mathbf{2\ kHz}$.
+:::
+
+**Tracking radar:** lobe switching, conical scan, **monopulse** (one pulse is enough).
+
+**Bands:** L for long range air watch, S for airports, X for ships and fire control, Ka and 77 GHz for cars. Weather radar: S and C.
+
+::: check Why does a police radar not show how far your car is?
+It is a **CW** radar. The wave has no beginning or end, so there is nothing to measure the time from.
+:::
+
+::: exam
+$R=ct/2$, fourth-power law, unambiguous range, duty cycle, and what the duplexer and MTI do.
+:::
+
+::: mistake
+- **Forgetting the 2.** The wave goes and returns.
+- **"Double the power, double the range."** Only 1.19 times.
+- **Higher PRF for longer range.** Higher PRF makes the unambiguous range shorter.
+:::
+
+::: summary
+- $R=ct/2$: 150 m per µs.
+- $R_{un}=c/2PRF$; resolution $c\tau/2$; $P_{av}=P\tau PRF$.
+- $R_{max}\propto P_t^{1/4}$.
+- $f_d=2v/\lambda$; blind speed $n\lambda PRF/2$.
+- Duplexer: one antenna. MTI: removes clutter. PPI: map.
+:::

@@ -1,0 +1,103 @@
+? E An echo returns after 100 µs. The target is at a distance of
++ 15 km
+- 30 km
+- 10 km
+- 150 km
+~ 150 m for each µs.
+= $100\times150=15000$ m = 15 km.
+30 km is the total path, there and back.
+? E To double the maximum range of a radar by changing only the power, the power must be
++ 16 times
+- 2 times
+- 4 times
+- 8 times
+~ $R\propto P^{1/4}$.
+= $2=k^{1/4}$.
+$k=2^4=16$.
+? E The part that lets one antenna be used for sending and receiving is the
++ duplexer
+- modulator
+- mixer
+- display
+~ It switches between the two.
+= While sending, it blocks the receiver from the strong pulse.
+While listening, it leads the echo to the receiver.
+? E The smallest distance between two targets that a pulse radar can separate depends on
++ the pulse width
+- the peak power
+- the PRF
+- the antenna height
+~ $c\tau/2$.
+= If the two echoes overlap, they look like one.
+A shorter pulse separates closer targets.
+? E A radar that measures speed only, with a continuous wave, uses the
++ Doppler effect
+- Hall effect
+- photoelectric effect
+- skin effect
+~ The note of an approaching ambulance.
+= A moving target changes the frequency of the echo.
+The change is proportional to its speed.
+? E MTI radar is used to
++ remove echoes from objects that do not move
+- increase the pulse width
+- measure temperature
+- jam other radars
+~ Moving Target Indicator.
+= Hills and buildings give the same echo each time.
+Subtracting one echo from the next leaves only moving targets.
+? E The display that shows a map around the radar is the
++ PPI
+- A-scope
+- CRO in X-Y mode only
+- bar graph
+~ Plan Position Indicator.
+= A bright line turns with the antenna.
+Distance is measured from the centre and direction by the angle.
+? M If the PRF is increased, the maximum unambiguous range
++ decreases
+- increases
+- stays the same
+- becomes infinite
+~ $c/2PRF$.
+= More pulses per second means less time to wait for an echo.
+So far echoes arrive after the next pulse.
+? E The radar cross section of a target describes
++ how strongly it reflects radar waves
+- its real geometrical area only
+- its weight
+- its speed
+~ How big does it look?
+= It is the area of an ideal reflector that would give the same echo.
+A stealth aircraft is large but has a very small σ.
+? M A target flies exactly across the line of sight (at right angles). Its Doppler shift is
++ zero
+- maximum
+- half of the maximum
+- negative
+~ Use the speed towards the radar.
+= $f_d=2v\cos\theta/\lambda$.
+$\cos90°=0$.
+? M "Blind speed" is a speed at which
++ the Doppler shift is a multiple of the PRF, so the target seems still
+- the target is invisible to light
+- the antenna stops
+- the transmitter fails
+~ Like a wheel in a film that seems to stand still.
+= Between two pulses the phase changes by a full number of turns.
+So the echo looks unchanged and MTI removes it.
+? E The transmitter tube of many high-power pulse radars is the
++ magnetron
+- reflex klystron
+- crystal diode
+- tunnel diode
+~ High-power oscillator.
+= A magnetron can give pulses of hundreds of kilowatts to megawatts.
+? E An aircraft radio altimeter commonly uses
++ FM-CW radar
+- a simple CW radar
+- a PPI display
+- an MTI canceller
+~ It needs distance, and it is near.
+= The frequency changes with time.
+The difference between sent and received frequency gives the delay, and so the height.

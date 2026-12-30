@@ -1,0 +1,118 @@
+? E Which device is a low-power microwave oscillator with a single cavity?
++ reflex klystron
+- two-cavity klystron
+- TWT
+- magnetron
+~ The electrons are sent back to the same cavity.
+= The repeller returns the beam, so the same cavity bunches and catches.
+? E Which tube is a wide-band microwave amplifier used in satellites?
++ travelling wave tube
+- magnetron
+- reflex klystron
+- Gunn diode
+~ No resonant cavity, so no narrow band.
+= The helix is not resonant.
+The wave and the beam travel together, so a wide band is amplified.
+? E The microwave oven uses a
++ magnetron
+- Gunn diode
+- TWT
+- PIN diode
+~ High power at 2.45 GHz.
+= Hundreds of watts are needed at low cost.
+A magnetron gives this easily.
+? E The Gunn diode is made of
++ n-type GaAs without a PN junction
+- a silicon PN junction
+- a germanium point contact
+- three layers of silicon
+~ It works by the bulk of the material.
+= The effect comes from electrons moving between two valleys of the conduction band.
+No junction is needed.
+? E The process in a klystron by which electrons form bunches is called
++ velocity modulation
+- amplitude modulation
+- impact ionisation
+- tunnelling
+~ Some are speeded up and some slowed down.
+= The signal in the first cavity changes the speeds.
+Fast electrons catch slow ones and bunches appear.
+? E An IMPATT diode works by
++ avalanche multiplication and transit time
+- tunnelling only
+- the transferred electron effect
+- thermionic emission in vacuum
+~ Read the name.
+= IMPact Avalanche Transit Time.
+The two delays together give 180° between voltage and current: negative resistance.
+? E At microwave frequencies a PIN diode is mostly used as a
++ switch or attenuator
+- high-power oscillator
+- wide-band amplifier
+- frequency counter
+~ DC current controls its resistance.
+= Forward current fills the I layer and its resistance becomes about 1 Ω.
+Without current it is nearly open. So it switches or weakens signals.
+? E The helix in a TWT is used to
++ slow the wave to the speed of the electron beam
+- heat the cathode
+- make a magnetic field
+- reflect the electrons
+~ They must walk together.
+= The wave runs along the wire at c, but forward it advances slowly.
+So wave and electrons keep together and exchange energy.
+? M For the largest power, the electrons of a reflex klystron must return after
++ $n+\frac34$ cycles
+- $n$ cycles
+- $n+\frac12$ cycles
+- $n+\frac14$ cycles
+~ The bunch must be slowed most strongly.
+= The bunch forms around the electron that passed when the gap voltage was zero and falling.
+It gives the most energy if it returns at the peak retarding field, $n+\frac34$ cycles later.
+? E Which solid state source gives more power but is noisy?
++ IMPATT
+- Gunn
+- tunnel diode
+- BARITT
+~ Avalanche is a random process.
+= Avalanche multiplication is random, so it makes noise.
+But it handles large power.
+? E A crystal detector at low power gives an output voltage proportional to the
++ input power
+- input voltage
+- square root of the power
+- frequency
+~ Square law.
+= For small signals the diode current goes as V².
+V² is proportional to power.
+? E Which device sends microwave power from port 1 to 2, 2 to 3, and 3 to 1?
++ circulator
+- isolator
+- attenuator
+- slotted line
+~ It goes round.
+= A ferrite circulator passes power only in one turning direction.
+It lets one antenna send and receive.
+? M In a magnetron, the electric and magnetic fields are
++ perpendicular to each other
+- parallel
+- both zero
+- both along the electron beam
+~ Crossed field tube.
+= E is radial from cathode to anode and B is along the axis.
+They cross at right angles, so it is an M-type tube.
+? E The X band covers about
++ 8 to 12 GHz
+- 2 to 4 GHz
+- 4 to 8 GHz
+- 12 to 18 GHz
+~ S, C, X, Ku.
+= S: 2 to 4. C: 4 to 8. X: 8 to 12. Ku: 12 to 18 GHz.
+? M Reducing the active length of a Gunn diode makes its frequency
++ higher
+- lower
+- unchanged
+- zero
+~ $f=v/L$.
+= The domain needs less time to cross a shorter length.
+So the frequency rises.

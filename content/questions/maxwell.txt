@@ -1,0 +1,104 @@
+? E The term that Maxwell added to Ampere's law is the
++ displacement current
+- conduction current
+- eddy current
+- Hall current
+~ Think of the gap in a capacitor.
+= Between the plates no charge flows, but D is changing.
+$\partial D/\partial t$ acts as a current: displacement current.
+? E $\nabla\times\vec E=-\partial\vec B/\partial t$ is
++ Faraday's law
+- Gauss's law
+- Ampere's law
+- Coulomb's law
+~ A changing magnetic field makes a voltage.
+= The left side is the turning of E and the right side is the change of B.
+This is induction: Faraday's law.
+? E For static fields, $\nabla\times\vec E$ equals
++ zero
+- $\rho/\varepsilon$
+- J
+- $-\nabla V$
+~ Nothing changes with time.
+= $\partial B/\partial t=0$ for static fields.
+So the curl of E is zero.
+? E The direction of the Poynting vector is the direction of
++ power flow
+- the electric field
+- the magnetic field
+- the current
+~ $\vec E\times\vec H$.
+= It is perpendicular to both E and H.
+It points where the wave carries its energy.
+? E The unit of the Poynting vector is
++ W/m²
+- W
+- J/m³
+- V/m
+~ (V/m) × (A/m).
+= V/m × A/m = VA/m² = W/m².
+? E The speed of an electromagnetic wave in a medium is
++ $1/\sqrt{\mu\varepsilon}$
+- $\sqrt{\mu\varepsilon}$
+- $\sqrt{\mu/\varepsilon}$
+- $\mu\varepsilon$
+~ In free space it must give c.
+= $1/\sqrt{4\pi\times10^{-7}\times8.854\times10^{-12}}=3\times10^8$ m/s.
+$\sqrt{\mu/\varepsilon}$ is the impedance.
+? M A medium behaves as a good conductor when
++ $\sigma\gg\omega\varepsilon$
+- $\sigma\ll\omega\varepsilon$
+- $\sigma=\omega\varepsilon$
+- $\sigma=0$
+~ Which current must be larger?
+= Conduction current goes as $\sigma$ and displacement current as $\omega\varepsilon$.
+In a good conductor, conduction is much larger.
+? E At the surface of a perfect conductor, the tangential electric field is
++ zero
+- maximum
+- equal to the normal field
+- infinite
+~ E inside is zero and tangential E is continuous.
+= Inside a perfect conductor E = 0.
+Tangential E is the same on both sides.
+So outside at the surface it is zero.
+? E Poynting's theorem expresses the conservation of
++ energy
+- charge
+- momentum
+- magnetic poles
+~ Power entering = stored + lost.
+= Every term of the theorem is a power.
+It says that no power is lost without account.
+? E $\nabla\cdot\vec D=\rho_v$ in integral form is
++ $\oint\vec D\cdot d\vec s=Q$
+- $\oint\vec D\cdot d\vec l=Q$
+- $\oint\vec E\cdot d\vec l=0$
+- $\oint\vec B\cdot d\vec s=0$
+~ Divergence becomes a surface integral.
+= Apply the divergence theorem to $\nabla\cdot D$.
+Volume integral of $\rho$ is the charge Q.
+? M In the space between the plates of a charging ideal capacitor, the displacement current is
++ equal to the conduction current in the wires
+- zero
+- twice the wire current
+- half of the wire current
+~ Current must be continuous around the circuit.
+= $I_d=\varepsilon A\,dE/dt=C\,dV/dt$.
+This is exactly the current that charges the capacitor.
+? M Without the displacement current term, Ampere's law would disagree with
++ the continuity equation
+- Coulomb's law
+- Ohm's law
+- Lenz's law
+~ Take the divergence of both sides.
+= $\nabla\cdot(\nabla\times H)=0$ would force $\nabla\cdot J=0$.
+But when charge collects, $\nabla\cdot J=-\partial\rho/\partial t$ is not zero.
+? E For sinusoidal fields, $\partial/\partial t$ is replaced by
++ $j\omega$
+- $1/j\omega$
+- $\omega^2$
+- $-j\omega$
+~ Differentiate $e^{j\omega t}$.
+= $\frac{d}{dt}e^{j\omega t}=j\omega e^{j\omega t}$.
+So each time derivative becomes $j\omega$.

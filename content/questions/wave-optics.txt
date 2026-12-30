@@ -1,0 +1,105 @@
+? E A wave with two equal perpendicular components that are 90° out of phase is
++ circularly polarised
+- linearly polarised
+- unpolarised
+- elliptically polarised with unequal axes
+~ Equal sizes and 90°.
+= The tip of E keeps the same length and turns.
+It traces a circle.
+? E When light goes from air into glass, which one does not change?
++ frequency
+- speed
+- wavelength
+- direction (in general)
+~ It is fixed by the source.
+= The source decides how many waves are made each second.
+Speed and wavelength both become smaller in glass.
+? E At the Brewster angle, the reflected light is
++ completely polarised
+- unpolarised
+- zero for every polarisation
+- circularly polarised
+~ One of the two components is not reflected.
+= The parallel component has zero reflection there.
+Only the perpendicular component is reflected, so the light is linearly polarised.
+? E Total internal reflection can happen only when light goes from
++ a denser to a rarer medium
+- a rarer to a denser medium
+- air to glass
+- vacuum to water
+~ $\sin\theta_c=n_2/n_1$ must be below 1.
+= $n_2/n_1<1$ needs $n_1>n_2$.
+So the light must start in the denser medium.
+? E Two sources give a steady interference pattern only if they are
++ coherent
+- very bright
+- of different colours
+- polarised at right angles
+~ The phase difference must stay constant.
+= If the phase difference changes at random, bright and dark places move and average out.
+? E In Young's experiment, the distance between the slits is doubled. The fringe width becomes
++ half
+- double
+- four times
+- unchanged
+~ $w=\lambda D/d$.
+= d is at the bottom.
+Double d gives half the width.
+? E The bending of waves round an obstacle is called
++ diffraction
+- refraction
+- reflection
+- dispersion
+~ It is strong when the size is close to the wavelength.
+= Refraction is bending at the boundary of two media.
+Bending round edges is diffraction.
+? M Unpolarised light of intensity $I_0$ passes through two polaroids with axes at 45°. The output is
++ $I_0/4$
+- $I_0/2$
+- $I_0/8$
+- $I_0/\sqrt2$
+~ Half at the first, then Malus.
+= After the first: $I_0/2$.
+$\cos^245°=1/2$.
+$I_0/2\times1/2=I_0/4$.
+? M An anti-reflection coating should have a thickness (inside the film) of
++ a quarter wavelength
+- a half wavelength
+- one wavelength
+- two wavelengths
+~ The two reflections must be opposite.
+= Light goes down and up: 2 × λ/4 = λ/2.
+The two reflected waves are then opposite and cancel.
+? E Only transverse waves can show
++ polarisation
+- interference
+- diffraction
+- reflection
+~ Sound cannot do it.
+= Polarisation is about the direction of vibration across the path.
+A longitudinal wave vibrates along the path, so it has no such choice.
+? M A quarter-wave plate changes linearly polarised light at 45° into
++ circularly polarised light
+- unpolarised light
+- light of another colour
+- light of double intensity
+~ It adds 90° between two equal parts.
+= At 45° the two components are equal.
+The plate delays one by 90°.
+Equal and 90° apart: circular.
+? E A telescope with a larger lens can separate closer stars because
++ its diffraction angle is smaller
+- it has more colours
+- its lens is heavier
+- light moves faster in it
+~ $\theta=1.22\lambda/D$.
+= D is at the bottom.
+A larger D gives a smaller limiting angle.
+? M Two waves have $E_x=2\cos\omega t$ and $E_y=2\cos(\omega t+180°)$. Their sum is
++ linearly polarised
+- circularly polarised
+- elliptically polarised
+- zero
+~ $E_y=-E_x$ at every moment.
+= The two are always in a fixed ratio (−1).
+So the tip of E moves along a straight line.

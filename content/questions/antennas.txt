@@ -1,0 +1,114 @@
+? E The radiation resistance of a half-wave dipole is about
++ 73 Ω
+- 36.5 Ω
+- 292 Ω
+- 377 Ω
+~ The monopole has half, the folded dipole four times.
+= Half-wave dipole: 73 Ω.
+Quarter-wave monopole: 36.5 Ω.
+Folded dipole: 292 Ω.
+? E The far field of an antenna falls with distance as
++ $1/r$
+- $1/r^2$
+- $1/r^3$
+- it is constant
+~ Power density falls as $1/r^2$.
+= Power density goes as E².
+Power spreads over $4\pi r^2$, so it falls as $1/r^2$.
+Hence E falls as $1/r$.
+? E An antenna that radiates equally in all directions is called
++ isotropic
+- directional
+- dipole
+- Yagi
+~ It exists only on paper.
+= "Iso" = equal, "tropic" = direction.
+It is used as the reference for dBi.
+? E In a Yagi antenna, the reflector is
++ longer than the driven element
+- shorter than the driven element
+- of the same length as the directors
+- connected to the feeder
+~ It stands behind.
+= A longer element is inductive and sends the wave back.
+Directors are shorter (capacitive) and pull it forward.
+? E An antenna suited to satellite signals because it gives circular polarisation is the
++ helical antenna
+- half-wave dipole
+- Marconi antenna
+- Yagi antenna
+~ A coil in the shape of a spring.
+= In axial mode, the field turns as the wave leaves.
+Rotation in the ionosphere then does no harm.
+? E The effective area of an antenna with gain G is
++ $G\lambda^2/4\pi$
+- $4\pi G/\lambda^2$
+- $G\lambda/2\pi$
+- $4\pi\lambda^2G$
+~ It must have the unit m².
+= λ² gives m² and G has no unit.
+The standard result is $A_e=G\lambda^2/4\pi$.
+? M The distance between a transmitter and a receiver in free space is doubled. The received power falls by
++ 6 dB
+- 3 dB
+- 12 dB
+- 2 dB
+~ $1/d^2$.
+= Power becomes 1/4.
+$10\log4=6$ dB.
+? E The dipole pattern is zero
++ along the axis of the wire
+- at right angles to the wire
+- in all directions
+- at 45° to the wire
+~ Doughnut: where is the hole?
+= Looking along the wire, no cross-wise current is seen.
+So nothing is radiated along the axis.
+? E A phased array turns its beam by
++ changing the phases of the elements
+- turning the antenna with a motor
+- changing the power supply
+- changing the length of the cable to ground
+~ No moving parts.
+= Delaying one element after another makes the waves add in a new direction.
+So the beam moves electronically.
+? M The diameter of a dish antenna is doubled at the same frequency. Its gain rises by
++ 6 dB
+- 3 dB
+- 2 dB
+- 12 dB
+~ $G\propto(D/\lambda)^2$.
+= The square of 2 is 4.
+$10\log4=6$ dB.
+? E Short-wave radio reaches far countries by
++ reflection from the ionosphere
+- line of sight
+- ground wave only
+- optical fibre
+~ 3 to 30 MHz.
+= These waves are bent back by the ionosphere (sky wave).
+They can go round the earth in several hops.
+? M In a broadside array, the elements are fed
++ in phase
+- with 180° between neighbours
+- with a phase step equal to $\beta d$
+- with random phases
+~ All walk in step.
+= If all are in phase, their waves add in the direction at right angles to the line.
+A phase step of $\beta d$ gives end-fire.
+? E A very short dipole has low efficiency because
++ its radiation resistance is much smaller than its loss resistance
+- its gain is infinite
+- it has no current
+- it radiates at the wrong frequency
+~ $\eta=R_r/(R_r+R_l)$.
+= $R_r$ goes as $(l/\lambda)^2$, so it is tiny.
+Most of the power is then lost as heat in the wire.
+? E The device joining a balanced antenna to an unbalanced cable is a
++ balun
+- circulator
+- duplexer
+- mixer
+~ **Bal**anced to **un**balanced.
+= A dipole is balanced and a coaxial cable is not.
+A balun stops current from flowing on the outside of the cable.

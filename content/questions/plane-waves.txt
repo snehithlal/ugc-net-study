@@ -1,0 +1,101 @@
+? E The intrinsic impedance of free space is about
++ 377 Ω
+- 50 Ω
+- 75 Ω
+- 73 Ω
+~ $120\pi$.
+= $\sqrt{\mu_0/\varepsilon_0}=120\pi=377$ Ω.
+73 Ω is the resistance of a half-wave dipole.
+? E In a uniform plane wave, E and H are
++ perpendicular to each other and to the direction of travel
+- parallel to each other
+- parallel to the direction of travel
+- at 45° to each other
+~ Transverse electromagnetic.
+= $E\times H$ gives the direction of travel.
+All three are at right angles.
+? E When the frequency increases, the skin depth of a conductor
++ decreases
+- increases
+- stays the same
+- becomes infinite
+~ $\delta=1/\sqrt{\pi f\mu\sigma}$.
+= f is at the bottom under a root.
+So a higher frequency gives a thinner skin.
+? E At one skin depth inside a conductor, the field has fallen to
++ 37% of its surface value
+- 50%
+- 10%
+- 63%
+~ $e^{-1}$.
+= $e^{-\alpha\delta}=e^{-1}=0.368$.
+? E In a good conductor, E and H of a wave differ in phase by
++ 45°
+- 0°
+- 90°
+- 180°
+~ $\eta=\sqrt{j\omega\mu/\sigma}$.
+= The root of j has an angle of 45°.
+So E leads H by 45°.
+? E The phase constant β and the wavelength λ are related by
++ $\beta=2\pi/\lambda$
+- $\beta=\lambda/2\pi$
+- $\beta=2\pi\lambda$
+- $\beta=1/\lambda$
+~ One wavelength is a phase change of 2π.
+= $\beta\lambda=2\pi$.
+? E Energy in a wave travels with the
++ group velocity
+- phase velocity
+- drift velocity
+- escape velocity
+~ The speed of the envelope.
+= The phase velocity is only the speed of a crest and may be larger than c in a waveguide.
+Energy and information move with the group velocity.
+? M Sea water shields radio waves. For communication with submarines one uses
++ very low frequencies
+- microwaves
+- visible red light only
+- ultra high frequencies
+~ Which waves go deepest?
+= $\delta\propto1/\sqrt f$.
+A very low frequency has a large skin depth, so it reaches further down.
+? E A plane wave meets a perfect conductor at right angles. The reflection coefficient of E is
++ −1
+- 0
+- +1
+- 0.5
+~ Tangential E at the surface must be zero.
+= $\eta_2=0$: $\Gamma=(0-\eta_1)/(0+\eta_1)=-1$.
+The reflected wave cancels E at the surface.
+? E The wave $E=E_0\cos(\omega t+\beta z)$ travels in the direction
++ −z
+- +z
+- +x
+- it does not move
+~ To keep the phase constant as t grows, z must ...
+= $\omega t+\beta z$ constant: when t increases, z must decrease.
+So it moves in −z.
+? M If a medium has a phase velocity that changes with frequency, it is
++ dispersive
+- lossless
+- isotropic
+- homogeneous
+~ A pulse contains many frequencies.
+= Different frequencies move with different speeds.
+The pulse spreads: dispersion.
+? E At high frequency, the resistance of a wire is higher than its DC resistance because of
++ the skin effect
+- the Hall effect
+- thermal expansion
+- the photoelectric effect
+~ Which part of the wire carries the current?
+= The current is pushed to a thin layer at the surface.
+A smaller area means more resistance.
+? M The attenuation constant of a wave is 1 Np/m. In decibels per metre this is
++ 8.69
+- 1
+- 20
+- 4.34
+~ $20\log_{10}e$.
+= $20\times0.4343=8.686$ dB.

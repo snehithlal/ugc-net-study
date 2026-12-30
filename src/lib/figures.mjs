@@ -411,3 +411,38 @@ export const figures = {};
   const b = [22, 42, 62].map((r) => `<circle cx="100" cy="78" r="${r}" class="c1"/>`).join('') + ln('M118 65l4 9 5-8M138 60l4 9 5-8M157 55l4 9 6-8', 'c1') + '<circle class="part" cx="100" cy="78" r="9"/>' + '<circle class="dot" cx="100" cy="78" r="3"/>' + t(100, 158, 'current towards you', mid) + ln('M210 20V140H345') + ln(curve((x) => 1 / x, 0.42, 4, (x, y) => [210 + x * 33, 140 - y * 46]), 'c2') + t(216, 18, 'H') + t(345, 156, 'distance', 'text-anchor="end"') + t(262, 80, 'H = I/2πr');
   figures['wire-field'] = fig(360, 164, b, 'Field lines are circles round the wire. They get further apart, because H falls as 1/r.');
 }
+
+{ // Displacement current
+  const b = ln('M20 80H140M220 80H340') + '<rect class="part" x="138" y="34" width="8" height="92"/><rect class="part" x="214" y="34" width="8" height="92"/>' + [50, 70, 90, 110].map((y) => ln(`M150 ${y}H208M202 ${y - 4}l6 4-6 4`, 'c1')).join('') + ln('M40 66H110M104 61l6 5-6 5M250 66H320M314 61l6 5-6 5', 'arrow') + t(76, 56, 'charges move', mid) + t(286, 56, 'charges move', mid) + t(180, 146, 'E grows: displacement current', mid) + t(180, 26, 'gap', mid);
+  figures.displacement = fig(360, 154, b, 'No charge crosses the gap, but the growing field there acts exactly like the same current.');
+}
+{ // EM wave
+  const P = (z, x, y) => [40 + z * 24 + y * 0.45, 86 - x + y * 0.42]; let e = '', h = '', eb = '', hb = '';
+  for (let i = 0; i <= 200; i++) { const z = i / 200 * 11.5, s = Math.sin(z * 1.1); const a = P(z, s * 52, 0), c = P(z, 0, s * 60); e += (i ? 'L' : 'M') + a.map((q) => q.toFixed(1)).join(' '); h += (i ? 'L' : 'M') + c.map((q) => q.toFixed(1)).join(' '); if (i % 8 === 0) { const o = P(z, 0, 0); eb += `M${o.join(' ')}L${a.join(' ')}`; hb += `M${o.join(' ')}L${c.join(' ')}`; } }
+  const b = `<path class="c1" d="${eb}" style="stroke-width:1;opacity:.5"/><path class="c2" d="${hb}" style="stroke-width:1;opacity:.5"/>` + ln('M30 86H345M338 81l7 5-7 5') + ln(e, 'c1') + ln(h, 'c2') + t(60, 26, 'E') + t(100, 124, 'H') + t(345, 76, 'direction of travel', 'text-anchor="end"');
+  figures['em-wave'] = fig(360, 144, b, 'E (blue) and H (orange) are at right angles. They grow and fall together while the pattern moves forward.');
+}
+{ // Polarisation shapes
+  const ax = (x) => ln(`M${x - 48} 64H${x + 48}M${x} 16V112`);
+  const b = ax(62) + ln('M30 96L94 32M88 33l6-1-1 6', 'c1') + ax(180) + '<circle cx="180" cy="64" r="36" class="c1"/>' + ln('M211 38l5 8 4-9', 'c1') + ax(298) + '<ellipse cx="298" cy="64" rx="42" ry="22" class="c1"/>' + ln('M334 46l5 8 3-9', 'c1') + t(62, 132, 'linear', mid) + t(180, 132, 'circular', mid) + t(298, 132, 'elliptical', mid) + t(62, 146, 'in phase', mid + ' class="sm"') + t(180, 146, 'equal and 90° apart', mid + ' class="sm"') + t(298, 146, 'all other cases', mid + ' class="sm"');
+  figures.polar = fig(360, 152, b, 'The path of the tip of E, seen from the front.');
+}
+{ // TE10 field
+  let b = '<rect class="part" x="40" y="30" width="180" height="90"/>'; for (let i = 1; i < 12; i++) { const x = 40 + i * 15, h = 40 * Math.sin(i * Math.PI / 12); b += ln(`M${x} ${75 + h}V${75 - h}M${x - 3} ${75 - h + 5}l3-5 3 5`, 'c1'); }
+  b += ln('M40 134H220M46 129l-6 5 6 5M214 129l6 5-6 5M236 30V120M231 36l5-6 5 6M231 114l5 6 5-6') + t(130, 150, 'a (wide side)', mid) + t(244, 79, 'b') + t(268, 60, 'E is strongest') + t(268, 76, 'in the middle and') + t(268, 92, 'zero at the walls');
+  figures.te10 = fig(370, 158, b, 'Front view of the TE₁₀ mode: one half-wave of E fits across the wide side.');
+}
+
+{ // Dipole pattern
+  let d = ''; for (let i = 0; i <= 120; i++) { const a = i / 120 * 2 * Math.PI, r = Math.abs(Math.sin(a)) < 0.01 ? 0 : 78 * (Math.cos(Math.PI / 2 * Math.cos(a)) / Math.sin(a)); d += (i ? 'L' : 'M') + (180 + Math.abs(r) * Math.sin(a)).toFixed(1) + ' ' + (92 - Math.abs(r) * Math.cos(a)).toFixed(1); }
+  const b = ln(d, 'c1') + ln('M180 30V88M180 96V154', 'c2') + t(188, 34, 'antenna') + t(290, 88, 'strongest') + t(290, 102, 'sideways') + t(196, 170, 'nothing along the wire') + ln('M264 92H284M278 87l6 5-6 5');
+  figures['dipole-pattern'] = fig(360, 178, b, 'Side view of a half-wave dipole pattern. Turned round the wire, it is a doughnut.');
+}
+{ // Reflex klystron
+  const b = '<rect class="part" x="30" y="62" width="16" height="50"/><rect class="part" x="130" y="30" width="60" height="40"/><rect class="part" x="130" y="104" width="60" height="40"/><rect class="pside" x="312" y="50" width="12" height="74"/>' + ln('M46 87H290C306 87 306 79 290 79H200M208 74l-8 5 8 5', 'c1') + [220, 232, 262].map((x) => `<circle class="elec" cx="${x}" cy="87" r="3.500"/>`).join('') + t(38, 128, 'cathode', mid) + t(160, 160, 'one cavity', mid) + t(318, 142, 'repeller (−)', mid) + t(160, 24, 'gap', mid);
+  figures.reflex = fig(360, 168, b, 'The negative repeller turns the electrons back. They return in bunches and feed the same cavity.');
+}
+{ // Radar pulses
+  const b = ln('M20 100H345M338 95l7 5-7 5') + ln('M40 100V30H50V100M250 100V30H260V100', 'c1') + ln('M134 100V74H144V100', 'c2') + t(45, 22, 'pulse', mid) + t(255, 22, 'next pulse', mid) + t(139, 66, 'echo', mid) + ln('M45 116H139M51 111l-6 5 6 5M133 111l6 5-6 5') + t(92, 132, 't: R = ct/2', mid) + ln('M45 146H255M51 141l-6 5 6 5M249 141l6 5-6 5') + t(180, 162, 'T = 1/PRF: the echo must return within this time', mid);
+  figures['radar-pulse'] = fig(360, 170, b, 'A short pulse goes out, then the radar listens.');
+}
