@@ -25,7 +25,7 @@ const search = 'https://www.youtube.com/results?search_query=' + encodeURICompon
       {t.lesson ? <Fragment set:html={t.lesson.html} /> : <><p class="soon">The full lesson for this topic is not written yet. These notes cover the points asked most often.</p><ul class="notes">{t.notes.map((n) => <li set:html={n} />)}</ul></>}
       <span id="readend"></span>
     </section>
-    {t.past.length > 0 && <section id="past"><h2>Past questions, solved</h2><p>Try each one first. Then tap the eye.</p><Fragment set:html={t.past.map((q, i) => questionCard(q, i + 1)).join('')} /></section>}
+    {t.past.length > 0 && <section id="past"><h2>Past questions, solved</h2><p>Try each one first. Stuck? Open the hint. The solution shows every step.</p><Fragment set:html={t.past.map((q, i) => questionCard(q, i + 1)).join('')} /></section>}
     {t.practice.length > 0 && <section id="practice"><h2>Practice questions</h2>
       <div class="chips" role="group" aria-label="Show questions">{[['all', 'All'], ['E', 'Easy'], ['M', 'Medium'], ['H', 'Hard'], ['wrong', 'Got wrong'], ['new', 'Not tried']].map(([v, n]) => <button type="button" data-show={v} aria-pressed={v === 'all' ? 'true' : 'false'}>{n}</button>)}</div>
       <p id="score" class="fine" aria-live="polite"></p>

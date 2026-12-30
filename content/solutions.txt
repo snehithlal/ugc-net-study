@@ -1,0 +1,1214 @@
+@2025-12-q51
+~ Fill factor says how much of the box $V_{oc}\times I_{sc}$ a real cell can deliver.
+Given: $I_{sc}=100$ mA, $V_{oc}=0.8$ V, FF = 0.7. Asked: maximum power.
+Formula: $P_{max}=FF\times V_{oc}\times I_{sc}$.
+Put the values: $0.7\times0.8\times100$ mA.
+$0.8\times100=80$ and $80\times0.7=56$ mW.
+Units check: volt × milliampere = milliwatt.
+@2025-12-q52
+~ Mobility and diffusion are linked by the Einstein relation $D/\mu=kT/q$.
+Given: $\mu_p=500$ cm²/V·s. The doping is extra information, so do not let it confuse you.
+At 300 K, $kT/q=0.0259$ V.
+$D=\mu\times kT/q=500\times0.0259$.
+$D=12.95$ cm²/s.
+@2025-12-q53
+~ Drift speed = mobility × field. Then time = distance ÷ speed.
+Keep everything in cm: $1\,\mu m=10^{-4}$ cm.
+Speed: $v=\mu_nE=1350\times100=1.35\times10^5$ cm/s.
+Time: $t=10^{-4}/(1.35\times10^5)=7.4\times10^{-10}$ s.
+$7.4\times10^{-10}$ s = 0.74 ns.
+@2025-12-q54
+~ The charge on both sides of a junction must be equal.
+Charge balance: $N_Ax_p=N_Dx_n$.
+Make $N_D$ the subject: $N_D=N_Ax_p/x_n$.
+So for a given charge, $N_D$ goes as $1/x_n$: more doping, thinner layer.
+Option 4 says $N_A$ grows with $x_n$ alone and options 1 and 2 also break the balance, so option 3 is the direct meaning.
+@2025-12-q55
+~ $V_T=V_{FB}+2\phi_F+|Q_d|/C_{ox}$. Only $C_{ox}$ is missing.
+Oxide thickness: 10 nm $=10^{-6}$ cm.
+$C_{ox}=\varepsilon_{ox}/t_{ox}=3.45\times10^{-13}/10^{-6}=3.45\times10^{-7}$ F/cm².
+Voltage across the oxide: $3.32\times10^{-8}/3.45\times10^{-7}=0.096$ V.
+Add the three parts: $-0.561+0.658+0.096=0.193$ V.
+The nearest option is 0.18 V.
+@2025-12-q56
+~ Depletion charge per area = charge on one ion × doping × width.
+Change the width to cm: $0.415\,\mu m=0.415\times10^{-4}$ cm.
+Formula: $Q=qN_AW$.
+$Q=1.6\times10^{-19}\times5\times10^{15}\times0.415\times10^{-4}$.
+Numbers: $1.6\times5\times0.415=3.32$. Powers: $-19+15-4=-8$.
+$Q=3.32\times10^{-8}$ C/cm².
+@2025-12-q58
+~ An nMOS switch cannot pass a voltage higher than its gate voltage minus $V_T$.
+Start with M1. Its gate is at 1.8 V, so its source stops at $1.8-0.4=1.4$ V.
+This 1.4 V is the gate voltage of M2.
+M2 loses one more threshold: $1.4-0.4=1.0$ V.
+A common slip is to subtract $V_T$ only once and choose 1.4 V.
+@2025-12-q59
+~ A Bode plot shows gain and phase against **frequency**, for steady sine waves.
+Gain margin and phase margin are read directly from it, so options 1 and 2 are uses.
+Those margins tell us about stability, so option 3 is also a use.
+Transient behaviour (rise time, overshoot) happens in **time**, and a Bode plot has no time axis.
+So option 4 is the one it does not show.
+@2025-12-q60
+~ IIR filters are copied from analog filters. FIR filters are made by cutting a long response.
+Derivative approximation, impulse invariance and bilinear transformation all start from an analog filter. They give IIR filters.
+The window technique multiplies an endless impulse response by a finite window.
+The result has a finite length, so it is an **FIR** filter.
+@2025-12-q61
+~ A circular shift by +2 moves every sample two places to the right, and the end comes back to the start.
+Write the samples: 1, 2, 3, 4.
+Move two places right: positions 2 and 3 now hold 1 and 2.
+The last two, 3 and 4, fall off and return to positions 0 and 1.
+Result: {3, 4, 1, 2}.
+@2025-12-q62
+~ Ask which name you met in circuits and which you met in signals.
+Superposition, Norton's and reciprocity are used to solve circuits.
+Parseval's theorem belongs to Fourier analysis. It says energy is the same in time and in frequency.
+So Parseval's is the odd one out.
+@2025-12-q63
+~ Each energy-storing part gives 20 dB per decade.
+One R and one C make a first-order filter.
+First order means a slope of −20 dB per decade (ten times in frequency).
+An octave is two times in frequency: $20\log_{10}2=6$ dB, so the same slope is −6 dB per octave.
+Options 2 and 3 say the same thing, so both are right.
+@2025-12-q64
+~ When the base resistor hardly matters, take the base at 0 V and go down through one diode drop.
+The condition $R_E\gg R_B/\beta$ means the drop across $R_B$ can be ignored. The base is at about 0 V.
+The emitter is one diode drop below the base: −0.7 V.
+Voltage across the emitter resistor: $-0.7-(-15)=14.3$ V.
+$I_E=14.3/2.7$ kΩ $=5.3$ mA.
+@2025-12-q65
+~ Stages in a chain multiply. Decibels add.
+Total gain: $10\times20\times40=8000$.
+In dB: $20\log_{10}8000$.
+$\log_{10}8000=\log8+\log1000=0.9+3=3.9$.
+$20\times3.9=78$ dB.
+@2025-12-q66
+~ Class A conducts all the time, so it wastes the most power.
+With a resistor as load, the best efficiency is 25%.
+With a **transformer** as load, it can reach 50%.
+The question names no transformer, so we take the basic circuit: 25%.
+Class B gives 78.5%. Both 25% and 50% appear here, so please check the official key.
+@2025-12-q67
+~ Write what each AND gate gives, then add them because they enter an OR gate.
+First AND gate: $\bar x\bar yz$.
+Second AND gate: $\bar xyz$.
+Third AND gate: $\bar yz$.
+OR means plus: $F=\bar x\bar yz+\bar xyz+\bar yz$.
+The question does not ask for a simpler form. If it did: $z(\bar x+\bar y)$.
+@2025-12-q68
+~ Neighbouring cells of a K-map may differ in only one bit.
+Try the order 00, 01, 10, 11. From 01 to 10 both bits change, so it is wrong.
+Try 00, 01, 11, 10. Each step changes one bit. This is Gray code.
+Rows **and** columns both need this order.
+Only option 3 has it in both places.
+@2025-12-q69
+~ One flip-flop stores one bit.
+The register holds 4 bits.
+So it needs 4 flip-flops, whatever their type (JK, D or SR).
+Serial or parallel only changes how data enters and leaves.
+@2025-12-q70
+~ In Gray code, the first bit is copied and each other bit is an XOR of two neighbours.
+$G_3=B_3$: copied, so no gate.
+$G_2=B_3\oplus B_2$, $G_1=B_2\oplus B_1$, $G_0=B_1\oplus B_0$: three gates.
+In general, $n$ bits need $n-1$ XOR gates.
+@2025-12-q71
+~ Remember the 8051 as "128 and 4", and be careful with the units.
+RAM inside the chip: 128 **bytes**.
+ROM inside the chip: 4 **kilobytes**.
+Options 1 and 4 say KB for RAM and option 3 says MB for ROM, so they are wrong.
+@2025-12-q72
+~ The program counter must be wide enough to point to any program address.
+The 8051 can address 64 KB of program memory.
+$64\text{ KB}=2^{16}$ bytes.
+So the program counter has 16 bits.
+@2025-12-q73
+~ `DB` means "define byte". Each letter in quotes takes one byte.
+Count the letters in INDIA: I, N, D, I, A.
+Five letters use 5 bytes in ASCII.
+The C language adds an ending zero, but an 8051 assembler does not. So it stays 5.
+@2025-12-q74
+~ One port has no pull-up inside, because it also carries the address and data.
+Port 0 doubles as the AD0 to AD7 bus, so its pins are **open drain**.
+An open drain pin can pull down to 0 but cannot make a 1 by itself.
+So Port 0 needs outside pull-up resistors, usually 10 kΩ.
+Ports 1, 2 and 3 have pull-ups inside.
+@2025-12-q75
+~ Poynting's theorem is an energy balance for a volume of space.
+In words: power leaving = rate of decrease of stored energy − power lost as heat.
+So the three terms are: leaving power, stored energy decreasing, and ohmic loss.
+An inductor **stores** energy and gives it back. It does not dissipate it.
+So "inductive power dissipated" is not a term.
+@2025-12-q76
+~ Gradient: differentiate by $x$, then by $y$, then by $z$, keeping the other letters fixed.
+$\partial U/\partial x=2xy+yz=y(2x+z)$.
+$\partial U/\partial y=x^2+xz=x(x+z)$.
+$\partial U/\partial z=xy$.
+Put them together with $\hat a_x,\hat a_y,\hat a_z$. Only option 1 has all three.
+@2025-12-q77
+~ Look at two things: the phase difference and the two sizes.
+$E_x$ is a cosine and $E_y$ is a sine of the same angle, so they are 90° apart.
+Same or opposite phase would be linear. So it is not linear.
+90° with **equal** sizes is circular. Here the sizes are 3 and 4.
+Unequal sizes make an ellipse, so it is elliptical.
+@2025-12-q78
+~ Use Gauss's law: flux coming out = charge inside.
+So electric flux has the same unit as charge, the coulomb.
+Flux **density** is flux per area.
+Unit: C/m².
+@2025-12-q79
+~ Total AM power = carrier power × (1 + m²/2).
+Given: $P_c=2$ kW, $m=0.9$.
+$m^2=0.81$ and $m^2/2=0.405$.
+$P=2\times1.405=2.81$ kW.
+Check: at full modulation the total would be 3 kW, so 2.81 is sensible.
+@2025-12-q80
+~ The image lies on the other side of the local oscillator, two IFs away from the station.
+High-side tuning: $f_{LO}=2400+455=2855$ kHz.
+A signal at $2855+455$ kHz also gives 455 kHz after mixing.
+Image $=f_s+2f_{IF}=2400+910=3310$ kHz.
+@2025-12-q81
+~ Find $f_m$ and $\Delta f$, then use Carson's rule.
+$\sin(2000\pi t)$ means $2\pi f_m=2000\pi$, so $f_m=1000$ Hz = 1 kHz.
+Deviation: $\Delta f=k_f\times$ peak message $=100\times1=100$ kHz.
+Carson: $BW=2(\Delta f+f_m)=2(100+1)=202$ kHz.
+@2025-12-q82
+~ "Inversion" means upside down compared with normal.
+Normally the lower level has more atoms: $n_1>n_2$.
+Inverted means the upper level has more: $n_2>n_1$.
+A laser needs this, so that light is amplified and not absorbed.
+@2025-12-q83
+~ Surge = a rare emergency, not daily work.
+A surge happens in a fault such as a short circuit. It is allowed only a few times, so it is **non-repetitive**.
+SCRs work on the AC mains, so the fault current is half **sine** waves.
+Together: non-repetitive with a sine wave.
+@2025-12-q84
+~ Weakening the field makes a DC motor run faster than its rated speed.
+Option 1 is right: field control works above rated speed.
+Option 2 is right: at rated flux the iron is already near saturation.
+Option 3 is right: power stays constant and torque falls.
+Option 4 is wrong: the field winding has a large inductance, so its current reverses slowly. Reversing is done through the armature.
+@2025-12-q85
+~ A TRIAC is the part inside a fan regulator.
+It conducts both ways and equals two SCRs in anti-parallel. Options 1 and 4 are true.
+It is widely used for AC power control. Option 2 is true.
+It handles mains lamps, fans and heaters, so it is not a low power device.
+@2025-12-q86
+~ A transfer function is defined with one particular transform.
+It is (Laplace of output) ÷ (Laplace of input), with zero initial conditions. Option 1 is right.
+The highest power of $s$ below gives the order. Option 3 is right.
+It belongs to the system and not to the input. Option 4 is right.
+Option 2 uses the Fourier transform. That ratio is called the **frequency response**.
+@2025-12-q87
+~ Heart signals are slow. Kilohertz cannot be right.
+Option 2 is in kHz and option 4 goes to 2000 Hz, so both are too high.
+Between options 1 and 3, look at the low end.
+The slow ST part of the wave needs a response down to 0.05 Hz.
+So the range is 0.05 Hz to about 120 Hz.
+@2025-12-q88
+~ $\tan\phi=\sqrt3\,(W_1-W_2)/(W_1+W_2)$.
+Equal readings mean $W_1-W_2=0$.
+Then $\tan\phi=0$, so $\phi=0°$.
+Power factor $=\cos0°=1$, unity.
+Remember the other case: one meter reads **zero** at a power factor of 0.5.
+@2025-12-q89
+~ Each inductance bridge has its own range of Q.
+Maxwell's bridge: medium Q, about 1 to 10.
+Hay's bridge: high Q, above 10.
+Anderson's bridge: low Q.
+So the answer is medium.
+@2025-12-q90
+~ Rise times combine like the sides of a right triangle.
+Shown² = signal² + scope²: $15^2=12^2+t^2$.
+$t=\sqrt{225-144}=\sqrt{81}=9$ µs for the CRO itself.
+Bandwidth $=0.35/t=0.35/(9\times10^{-6})$.
+$=38.9$ kHz, about 39 kHz.
+@2025-12-q91
+~ Judge A alone, then R alone, then ask "does R give the reason for A?"
+R: more doping gives a thinner depletion layer. True.
+A: p⁺ is the heavily doped side, so its layer is thin and the n side is wide. True.
+A is true **because of** R. So R explains A.
+@2025-12-q92
+~ Judge A, judge R, then join them with the word "because".
+A: diffusion furnaces run near 1000 °C. True.
+R: at room temperature atoms can hardly move, so diffusivity is negligible. True.
+"High temperature is needed **because** nothing moves at room temperature" makes sense.
+So R explains A.
+@2025-12-q93
+~ A discrete system is stable if its ROC contains the unit circle $|z|=1$.
+R states exactly this rule. True.
+A: the ROC is $|z|>1/2$. Since 1 is greater than 1/2, the unit circle is inside it. Stable, so A is true.
+We used R to prove A, so R explains A.
+@2025-12-q94
+~ A VCO gives a frequency set by a voltage. That is what V/F conversion means.
+R: a voltage on pin 5 of the 555 changes its switching levels and its frequency. So it works as a VCO. True.
+A: a circuit whose frequency follows a voltage is a V/F converter. True.
+A follows from R, so R explains A.
+@2025-12-q95
+~ Check whether both statements talk about the same thing.
+A: a state table and a state diagram hold the same information, so each can be drawn from the other. True.
+R: an excitation table is the characteristic table read backwards. True.
+A is about a whole circuit and R is about one flip-flop. R is not the reason for A.
+@2025-12-q96
+~ Full duplex means sending and receiving at the same time.
+A: the 8051 has separate transmit and receive buffers, both named SBUF. True.
+R: the port pins can be set one bit at a time. True.
+Bit addressing has nothing to do with full duplex. So R does not explain A.
+@2025-12-q97
+~ One statement may be a definition and the other only an example.
+A is the definition of polarisation. True.
+R describes when it becomes elliptical: unequal parts, 90° apart. True.
+An example does not give the reason for a definition. So R does not explain A.
+@2025-12-q98
+~ Both can be true for different reasons.
+A: a wide depletion layer catches more photons, and the field collects the carriers quickly. True.
+R: $C=\varepsilon A/W$, so a wider layer has a smaller capacitance. True.
+A is about absorbing light and R is about capacitance. R is not the reason for A.
+@2025-12-q101
+~ Write the band gap beside each name, then sort.
+InSb 0.17, Si 1.12, GaAs 1.42, AlAs 2.16, GaN 3.4 eV.
+Increasing order: C, A, D, E, B.
+Shortcut: InSb is the smallest and GaN the largest. Only option 1 starts with C and ends with B.
+@2025-12-q102
+~ The gate is made first and then used as the mask for source and drain.
+Oxide must come before polysilicon, because the gate sits on the oxide: A, B.
+Lithography marks the pattern before etching cuts it: C, D.
+Source and drain come last and line up with the finished gate: E.
+Order: A, B, C, D, E.
+@2025-12-q103
+~ Follow only the nMOS: it goes off, then saturated, then linear.
+$V_{in}=0$: nMOS off. That is A.
+$V_{in}$ just above $V_T$: nMOS saturated while pMOS is still linear. That is B.
+Middle: both saturated. That is C.
+Higher: nMOS linear and pMOS saturated (D). Finally the pMOS is off (E).
+@2025-12-q104
+~ Convolution: fold, shift, multiply, add.
+You must draw the signals before you can fold one: C, A.
+Then multiply the overlapping parts: B.
+Then add up the area: D.
+Order: C, A, B, D.
+@2025-12-q107
+~ Go from words to picture to table to gates.
+Draw the state diagram: A.
+Remove states that repeat: C.
+Give each remaining state a binary code: E.
+Choose the type of flip-flop: D. Only then can you write its input equations: B.
+Order: A, C, E, D, B.
+@2025-12-q108
+~ Default priority from the highest: INT0, TF0, INT1, TF1, serial.
+Remember "0 before 1, and outside before timer".
+The question wants **increasing** priority, so read it backwards.
+TF1, INT1, TF0, INT0 is B, D, A, C.
+@2025-12-q109
+~ Remember the word **ODIT**.
+Bit 11 is Overflow, bit 10 Direction, bit 9 Interrupt, bit 8 Trap.
+From left to right means from bit 11 down.
+Order: A, B, C, D.
+@2025-12-q110
+~ Start with the general formula and simplify it for each case.
+Lossy dielectric: nothing can be dropped, so it is the long formula A.
+Free space: the wave moves at $c$, so $\beta=\omega/c$, which is B.
+Good conductor: $\sigma$ is huge, so it becomes $\sqrt{\omega\mu\sigma/2}$, which is D.
+Lossless dielectric: $\sigma=0$, so $\omega\sqrt{\mu\varepsilon}$, which is C.
+Order: A, B, D, C.
+@2025-12-q111
+~ $\lambda=1.24/E_g$: a bigger gap gives a shorter wavelength.
+The question wants increasing wavelength, so list the gaps from large to small.
+2.5, 2.2, 1.92, 1.62, 1.4 eV.
+That is E, D, C, B, A.
+@2025-12-q112
+~ Do the sender first, then undo it at the receiver.
+Sender: sample and quantise (A), then turn into code (D).
+Receiver: read the code (B), hold each value (C), then smooth it with a low-pass filter (E).
+Order: A, D, B, C, E.
+@2025-12-q113
+~ Put a typical number beside each item.
+Armature resistance: less than 1 Ω. Efficiency: about 85%.
+Back EMF: a little less than the supply, about 205 V. Terminal voltage: 220 V.
+Speed: about 1000 rpm or more.
+Order: D, E, B, A, C.
+@2025-12-q114
+~ Devices with stored minority carriers are slow to turn off.
+MOSFET: no stored carriers, so it is the fastest.
+IGBT: a MOSFET driving a BJT, so it is next.
+Power BJT: must clear its base charge, so it is slower.
+SCR: the slowest. Order: B, A, C, D.
+@2025-12-q116
+~ Use $v=\mu E$, and remember that slow carriers are easier to disturb.
+(A) At low temperature carriers are slow, so charged impurities bend their path. True.
+(B) Same reason. True.
+(C) $v=\mu E$, so when mobility falls the speed falls too. (C) is false and (D) is true.
+(E) At very high fields the speed stops rising. True.
+Correct set: A, B, D, E.
+@2025-12-q117
+~ Find one surely wrong statement and cross out options with it.
+(C) Wet etching attacks in all directions, so it is **isotropic**. (C) is false. This removes option 4.
+(A) Diffusion also needs heat to let atoms move. "Only a gradient" is false. This removes options 1 and 2.
+Option 3 is left: B and E. Annealing repairs implant damage, and the bird's beak belongs to LOCOS. Both are true.
+@2025-12-q120
+~ Synchronous = one shared clock. Asynchronous = each stage clocks the next.
+(C) Counters remember their count, so they are **sequential**. False. This removes option 3.
+(D) One common clock belongs to **synchronous** counters. False. This removes option 4.
+(B) Counters count pulses. True, so option 1 is incomplete.
+Answer: A and B.
+@2025-12-q121
+~ Test the easy facts first: how many timers does the 8051 have?
+(B) The 8051 has **two** timers. False. This removes options 1 and 3.
+(D) RS = 0 means command and RS = 1 means data. False. This removes option 4.
+Option 2 is left: A, C and E, and all are true.
+@2025-12-q122
+~ VSWR is the largest voltage divided by the smallest voltage on the line.
+(B) is the definition. True.
+(D) Largest ÷ smallest can never be below 1. False.
+(C) $I_{min}/I_{max}$ is upside down. False.
+(A) The circle through the load on a Smith chart gives VSWR. True.
+@2025-12-q123
+~ Delta modulation sends only one bit per sample: "up" or "down".
+With one small step per sample it must sample very fast to follow the signal. So (B) is true and (A) is false.
+Many samples per second use a large bandwidth. (C) is true.
+It needs only a comparator and an integrator, so the hardware is simple. (D) is true and (E) is false.
+@2025-12-q124
+~ Ask of each system: "does it look at its own output?"
+(A) Open loop does not compare. True.
+(B) Fixed-timer lights do not look at the traffic, so they are open loop. False.
+(C) Closed loop uses feedback. True. (D) A washing machine only follows its timer. True.
+(E) Stability problems come from feedback, so they are a closed-loop matter. False.
+@2025-12-q125
+~ Look for a "cannot" or a "must". Such strong words are often false.
+(C) Wien's bridge **can** measure capacitance as well as frequency. False.
+(D) Owen's balance has **no** frequency term. False.
+(A), (B) and (E) are standard facts. True.
+Answer: A, B and E.
+@2025-12-q126
+~ Match the easiest pair first.
+(D) Drift velocity is $\mu_nE$: D-IV. This leaves options 2 only, since 1 has D-II, 3 has D-I and 4 has D-III.
+Check the rest. Einstein: $D/\mu=kT/q$, A-III.
+Diffusion length: $\sqrt{D\tau}$, B-II. Diffusion current: $qD\,dn/dx$, C-I.
+@2025-12-q127
+~ The Fermi level stays closer to the band that has more carriers.
+Intrinsic: equal numbers, so the middle. C-I. This leaves options 3 and 4.
+Degenerate n: so many electrons that the level goes above the conduction band edge. D-II.
+So option 4. Check: n-type is just below the conduction band, p-type just above the valence band.
+@2025-12-q128
+~ CMOS is famous for one thing: almost no static power.
+C-I. Only option 2 has it.
+Check: narrow trenches save area, so high density: A-III.
+Junction isolation wastes area: B-IV. Bipolar ICs burn power all the time: D-II.
+@2025-12-q129
+~ Periodic goes with **series**. Aperiodic goes with **transform**.
+(A) Continuous and periodic: continuous-time Fourier series, I.
+(B) Continuous and aperiodic: continuous-time Fourier transform, III.
+(C) Discrete and periodic: discrete-time series, II.
+(D) Discrete and aperiodic: discrete-time transform, IV.
+@2025-12-q130
+~ Start with cosine and sine. Cosine has $s$ on top.
+(C) Cosine: $s/(s^2+\omega_0^2)$, IV. (D) Sine: $\omega_0/(s^2+\omega_0^2)$, I.
+Only option 2 has C-IV and D-I.
+Check: a right-sided signal has its region to the right (Re s > −a), so A-II. The left-sided one is B-III.
+@2025-12-q131
+~ Begin with the one you are sure of.
+Crystal = most stable: A-III. Options 3 and 4 remain.
+PLL is used for frequency synthesis: B-IV. That is option 3.
+Check: speed gives pulses, so F/V measures speed, C-I. A phase shift oscillator uses RC parts, D-II.
+@2025-12-q132
+~ A MUX with $n-1$ select lines can do any $n$-variable function if the last variable (and maybe its inverse) is fed to the inputs.
+(D) The minterms are all the odd numbers, so F = D. An 8×1 MUX is enough and no inverter is needed. D-I.
+(C) All odd numbers of three variables, so F = C. A 4×1 MUX is enough. C-II.
+(B) Pairs (0,1), (2,3), (4,5), (6,7): in the pair 2, 3 only 2 is present, which needs $\bar C$. So a 4×1 MUX and a NOT gate. B-III.
+(A) In the pair 4, 5 only 4 is present, which needs $\bar D$. So an 8×1 MUX and a NOT gate. A-IV.
+@2025-12-q133
+~ The names give it away: ECL = Emitter Coupled Logic.
+A-IV. Options 2 and 3 remain, and both have B-I (a multi-emitter transistor is the TTL input).
+Rail to rail means the output reaches 0 V and the full supply. CMOS does this: C-II.
+So option 3. Pass transistors make XOR with very few parts: D-III.
+@2025-12-q134
+~ Read the signs: `#` = number itself, `@` = address inside.
+`MOV DPTR,#4521H` has #, so immediate: A-II.
+`MOVC A,@A+DPTR` adds two things, so indexed: B-III.
+`MOV A,R0` uses the register itself: C-IV.
+`MOV A,@R0` uses the address in R0: register indirect, D-I.
+@2025-12-q135
+~ Put each load into the general formula.
+(A) The long formula is the general one: IV.
+(B) $Z_L=0$: only $jZ_0\tan\beta l$ is left. III.
+(C) $Z_L=\infty$: $Z_0/(j\tan\beta l)=-jZ_0\cot\beta l$. I.
+(D) $Z_L=Z_0$: top and bottom are equal, so $Z_0$. II.
+@2025-12-q136
+~ Divergence turns into a closed **surface** integral. Curl turns into a closed **line** integral.
+(A) Charge density $\rho_v$ appears only in I.
+(B) The right side is zero: II.
+(C) E around a loop and changing B: III.
+(D) H around a loop with current: IV.
+@2025-12-q137
+~ If the message is outside the sine, it is AM type. If it is inside the angle, it is FM or PM.
+(A) Has "1 +", so the carrier is present: AM, III.
+(B) No "1", so no carrier: DSB-SC, IV.
+(C) The message itself is in the angle: PM, I.
+(D) The **integral** of the message is in the angle: FM, II.
+@2025-12-q138
+~ BJT = current controlled. MOSFET = voltage controlled.
+A-IV and B-III. Only option 1 has both.
+IGBT joins the two: voltage controlled and strong. C-II.
+DIAC is left: five layers. D-I.
+@2025-12-q139
+~ Start with what kind of picture each one is.
+Nyquist uses polar plots: A-I. Only option 3 has it.
+Bode plots use ordinary rectangular axes: B-II.
+Phase margin is extra **phase**: C-III. Gain margin is a **gain** ratio: D-IV.
+@2025-12-q140
+~ Cardio = heart. Encephalo = brain.
+ECG: heart muscle, A-II. EEG: brain, B-IV. Only option 2 has both.
+Sphygmomanometer measures blood pressure: C-III.
+A pressure far from 120/80 is a warning sign: D-I.
+@2025-12-q141
+~ Learn the four steps by their largest gate count.
+SSI: up to about 10. MSI: up to 100.
+LSI: 100 to 10,000. VLSI: above 10,000.
+100 to 10,000 is LSI. Some books use slightly different limits.
+@2025-12-q142
+~ Moore's law has two numbers: how much, and how long.
+It says **doubles**, not triples. This removes options 1 and 4.
+The time is about **two** years.
+@2025-12-q143
+~ SCL is a mature strategic fab, not a leading commercial one.
+Its main process line is 180 nm CMOS.
+It makes chips for space and defence, where being reliable matters more than being tiny.
+@2025-12-q144
+~ A smaller number means a newer technology.
+Compare 32, 14, 7 and 3.
+3 nm is the smallest, so it is the most advanced of these.
+@2025-12-q145
+~ Think of the heat. Billions of transistors must use almost no power at rest.
+BJT and NMOS logic draw current even when idle, so the chip would melt.
+BiCMOS costs more and is used for special mixed chips.
+CMOS uses almost no static power, so processors use CMOS.
+@2025-12-q146
+~ The field in a junction has the shape of a triangle. Its area is the voltage.
+Area of a triangle: $V_0=\frac12E_{max}W$.
+So $E_{max}=2V_0/W$.
+$W=0.457\,\mu m=0.457\times10^{-4}$ cm.
+$E_{max}=1.592/(0.457\times10^{-4})=3.48\times10^4$ V/cm.
+The minus sign only shows direction. The nearest option is $-3.4\times10^4$.
+@2025-12-q147
+~ The depletion layer is the insulator of a capacitor: $C=\varepsilon A/W$.
+$\varepsilon=11.8\times8.85\times10^{-14}=1.04\times10^{-12}$ F/cm.
+$W=0.457\times10^{-4}$ cm and $A=10^{-4}$ cm².
+$C=1.04\times10^{-12}\times10^{-4}/(0.457\times10^{-4})=2.29\times10^{-12}$ F.
+$2.29\times10^{-12}=229\times10^{-14}$, which is option 1.
+@2025-12-q148
+~ Test each formula with easy values of V.
+$V=0$ must give $I=0$. All four pass.
+Large positive V must give a large **positive** current. Options 1, 2 and 4 fail.
+Option 3 passes. For negative V it settles at $-I_S$, which is also right.
+@2025-12-q149
+~ $f=1/(2\pi\sqrt{LC})$.
+$LC=0.273\times10^{-3}\times2.286\times10^{-12}=6.24\times10^{-16}$.
+Square root: $2.5\times10^{-8}$.
+$f=1/(2\pi\times2.5\times10^{-8})=4\times10^7/(2\pi)=2\times10^7/\pi$ Hz.
+That is $20/\pi$ MHz.
+@2025-12-q150
+~ The total width is shared in the opposite way to the doping.
+$x_n=W\,N_A/(N_A+N_D)=0.457\times\dfrac{10^{18}}{1.005\times10^{18}}=0.455$ µm.
+$x_p=0.457-0.455=0.002$ µm.
+Fast check: the two must add up to 0.457. Options 2 and 4 fail at once.
+Option 3 adds up, but the split is too even for a 200 to 1 doping ratio.
+@2018-07-q4
+~ Split the fraction into simple parts. Each part has a known inverse.
+Write $\frac{5s+3}{s(s+1)}=\frac As+\frac B{s+1}$.
+For A, cover $s$ and put $s=0$ in the rest: $A=3/1=3$.
+For B, cover $(s+1)$ and put $s=-1$: $B=(-5+3)/(-1)=2$.
+$1/s\to u(t)$ and $1/(s+1)\to e^{-t}$.
+$f(t)=3u(t)+2e^{-t}$. Check: $f(0)=5$, and $\lim_{s\to\infty}sF(s)=5$ too.
+@2018-07-q7
+~ The word "Schottky" tells you about a Schottky diode joined to the transistor.
+In standard TTL the transistor saturates and stores charge. Clearing the charge takes time.
+The Schottky diode between base and collector stops deep saturation.
+With no stored charge there is almost no saturation delay.
+@2018-07-q9
+~ AC is a carry out of the lower 4 bits. Which number system uses 4 bits per digit and needs correcting?
+AC is set by a carry from bit 3 to bit 4.
+Four bits hold one decimal digit in BCD.
+`DAA` checks AC to correct a BCD sum.
+The 8086 has the same thing under the name AF.
+@2018-07-q10
+~ Count the opcode, then count the address.
+`JMP` needs an opcode: 1 byte.
+2034H is a 16-bit address: 2 bytes.
+Total: 3 bytes.
+@2018-07-q15
+~ A short antenna behaves like a capacitor. Loading makes it look longer.
+A series coil or a "top hat" is added to a short antenna.
+The coil cancels the capacitance and the current along the antenna becomes more even.
+It now works like a taller antenna, so its **effective height** rises.
+@2018-07-q18
+~ Single mode begins at $V=2.405$, where $V=\frac{2\pi a}{\lambda}NA$.
+$NA=\sqrt{n_1^2-n_2^2}=\sqrt{2.1904-2.1756}=\sqrt{0.0148}=0.1216$.
+Put $V=2.405$ and solve for $\lambda$: $\lambda_c=\frac{2\pi a\,NA}{2.405}$.
+$=\frac{6.283\times4.2\times0.1216}{2.405}=1.334$ µm.
+That is 1334 nm.
+@2018-07-q21
+~ Transconductance is the slope of $I_D$ against $V_{GS}$. Differentiate.
+$I_D=I_{DSS}(1-V_{GS}/V_P)^2$.
+The size of the slope is $\frac{2I_{DSS}}{|V_P|}(1-V_{GS}/V_P)$.
+It is largest at $V_{GS}=0$, where the bracket is 1.
+So $g_{m0}=2I_{DSS}/|V_P|$.
+@2018-07-q22
+~ TEM waves travel on two-conductor lines, such as coax or a pair of wires.
+Two wires can carry even DC, which has zero frequency.
+So there is no lower limit. The cut-off frequency is zero.
+A hollow waveguide has a cut-off, but it cannot carry TEM at all.
+@2018-07-q23
+~ A limiter removes changes of amplitude. Which detector does that by itself?
+The Foster-Seeley and slope detectors also respond to amplitude changes, so they need a limiter.
+The **ratio detector** has a large capacitor that holds the total voltage steady.
+It ignores fast amplitude noise, so it needs no separate limiter.
+@2018-07-q27
+~ A flash converter needs $2^n-1$ comparators.
+(b) 4 bits: $16-1=15$. True.
+(c) 8 bits: $256-1=255$, not 256. False.
+(d) 3 bits: $8-1=7$, not 8. False.
+(a) Dual slope averages out noise, so it is accurate. True.
+Answer: a and b.
+@2018-07-q28
+~ CMOS wins on power, not on speed against bipolar logic.
+(a) says CMOS is faster than BJT logic. ECL is faster, so (a) is false.
+Every option except 2 contains (a).
+So the answer is b, c and d. An open CMOS input can drift to any level, so (b) is true.
+@2018-07-q29
+~ Recall three numbers: queue 6 bytes, registers 16 bits, address 20 bits.
+(a) The queue is 6 bytes, not 8. False.
+(c) Segments may overlap. False.
+(b) True. (d) A start address is segment × 10H, that is × 16, so it divides by 16. True.
+Answer: b and d.
+@2018-07-q30
+~ CALL stores the return address on the stack. RET takes it back.
+RET pops the address from the stack into the program counter. So (d) is true.
+The program then continues in the caller. So (b) is true.
+Nothing is cleared and the accumulator is not used. (a) and (c) are false.
+@2018-07-q33
+~ One bit = 6 dB, and bandwidth grows with the number of bits.
+(a) One more bit halves the step: 6 dB better. True.
+(b) Quantisation noise depends on step size, not on the sampling rate. False.
+(d) 4 levels = 2 bits, 64 levels = 6 bits. Bandwidth rises 6/2 = 3 times, not 4. False.
+(c) Digital codes resist noise. True. Answer: a and c.
+@2018-07-q37
+~ A magnetron powers microwave ovens and radar.
+It gives high power, so (c) is true and (b) is false.
+It makes its own oscillation, so (d) is true.
+Its electric and magnetic fields cross, so it is **M-type**. (a) is false.
+Answer: c and d.
+@2018-07-q41
+~ The capacitance and the load form an RC low-pass filter: $B=1/(2\pi RC)$.
+Turn it round: $R=1/(2\pi CB)$.
+$CB=5\times10^{-12}\times50\times10^6=2.5\times10^{-4}$.
+$2\pi\times2.5\times10^{-4}=1.571\times10^{-3}$.
+$R=636.6$ Ω. The nearest option is 635.5 Ω.
+@2018-07-q43
+~ With no overlap, $B=1/(2\tau)$. Dispersion per km = spreading ÷ length.
+$B=1/(2\times0.1\times10^{-6})=5\times10^6$ Hz = 5 MHz. (a) is true and (c) is false.
+0.1 µs = 100 ns.
+$100/15=6.67$ ns/km. (b) is true and (d) is false.
+@2018-07-q44
+~ The z-transform is the Laplace transform of the sampled world.
+(a) True and (b) false: it is for sampled systems, not continuous ones.
+(d) $z=e^{sT}$ maps every s-plane point to the z-plane. So (d) is false.
+(c) Because of this map, stability ideas carry over. True.
+Answer: a and c.
+@2018-07-q67
+~ Write the current gain of each: $\alpha$, $\beta$, $\beta+1$, $\beta^2$.
+CB: $\alpha$, just below 1. This is the smallest.
+CE: $\beta$. CC: $\beta+1$, slightly larger.
+Darlington: about $\beta^2$, the largest.
+Order: b, a, d, c.
+@2018-07-q75
+~ Fix the two ends first: ECL burns the most and CMOS the least.
+ECL: 25 to 50 mW. CMOS: far below 1 mW at rest.
+Options with b first and d last: only option 2.
+Middle check: RTL about 12 mW, TTL about 10 mW.
+@2018-07-q79
+~ Judge A, judge R, then join them with "because".
+A: between peak and valley, current falls as voltage rises. True.
+R: after the valley, normal diode current grows exponentially. True.
+The negative resistance comes from fewer empty states for tunnelling, not from the current **after** the valley.
+Both are true, but R does not explain A.
+@2018-07-q81
+~ The same pins carry an address first and data later.
+A: ALE tells the outside latch to store the address. True.
+R: ALE is high exactly when the pins hold a valid address. True.
+That is why the latch uses it, so R explains A.
+@2018-07-q89
+~ Small numbers need fewer digits.
+R: neighbouring samples are alike, so their difference is small. True.
+A: DPCM codes this small difference, so it needs fewer bits. True.
+A happens because of R. So R explains A.
+@2018-07-q91
+~ What slows a transistor? Clearing the charge stored in saturation.
+A: ECL is the fastest classic family. True.
+R: its transistors never saturate. True.
+No saturation means no waiting, which is the reason for the speed. R explains A.
+@2018-07-q96
+~ Sensitivity to the forward path is $1/(1+GH)$.
+If $|1+GH|$ is more than 1, sensitivity falls. This is the usual case.
+At some frequencies GH may be negative and $|1+GH|$ less than 1. Then it rises.
+So feedback can do either.
+@2018-07-q97
+~ A good servant obeys you and ignores small disturbances.
+It must follow the command: sensitive to input, (d).
+It must not care if a part ages: insensitive to parameters, (b).
+Answer: b and d.
+@2018-07-q98
+~ Type 1 system with a ramp: error $=1/K_v$.
+$K_v=\lim_{s\to0}s\,G(s)=\frac{25}{0+5}=5$.
+$e_{ss}=1/5=0.2$ rad.
+The text we could read did not name the input. A step would give zero error for type 1, so we took a unit ramp.
+@2018-07-q100
+~ With no feedback, output gain = forward gain.
+$M=G$.
+If G changes by 1%, M also changes by 1%.
+Sensitivity = 1% ÷ 1% = 1.
+@2017-01-p2-q1
+~ A donor level can hold an electron with either of two spins. This puts a 2 in the formula.
+Ionised donors = donors that have given their electron away.
+The number must lie between 0 and $N_D$, so the bottom must be 1 **plus** something. Options 2 and 4 are out.
+The two spin choices give the factor 2. That is option 1.
+@2017-01-p2-q5
+~ The two bits count what the queue is doing. Doing nothing is 00.
+00: no operation. 01: first byte of an opcode taken.
+10: queue emptied. 11: next byte taken (written as QS1 QS0).
+No operation is QS0 = 0, QS1 = 0.
+@2017-01-p2-q8
+~ "Balanced" means the carrier cancels out.
+The modulator multiplies the message by the carrier.
+This gives sum and difference frequencies: two sidebands.
+The carrier is balanced out, so the output is DSB (suppressed carrier).
+To get SSB you need one more step, such as a filter.
+@2017-01-p2-q9
+~ $m_f=\Delta f/f_m$.
+$\Delta f$ stays the same.
+$f_m$ is on the bottom and becomes double.
+So $m_f$ becomes half.
+@2017-01-p2-q11
+~ All parts are in one loop, so their resistances add.
+When the diode conducts, current goes through $R_S$, then $R_f$, then $R_L$.
+Series total: $R_S+R_f+R_L$.
+Peak current = $V_m$ ÷ total.
+@2017-01-p2-q12
+~ Pass band = let through. Stop band = block.
+(c) High attenuation in the pass band would kill the wanted signal. Wrong.
+(d) Low attenuation in the stop band would let unwanted signals in. Wrong.
+(a) and (b) are left, and both are good properties.
+@2017-01-p2-q14
+~ Copy the first bit, then XOR each neighbouring pair.
+110011 has 6 bits, so there are 5 neighbouring pairs.
+Each pair needs one XOR gate: 5 XOR gates.
+So (c) and (d). The Gray code is 101010.
+@2017-01-p2-q20
+~ Remember the journey: from poles to zeros as K grows from 0 to ∞.
+Start: K = 0 at the poles, (a).
+End: K = ∞ at the zeros, (c).
+If there are fewer zeros than poles, the extra branches go to infinity.
+@2017-01-p2-q22
+~ An impulse contains every frequency equally. A constant contains only zero frequency.
+$\delta(t)\to1$: c-ii. Only option 1 has it.
+Check: a constant 1 gives a spike at $\omega=0$, a-iv.
+$u(t)$ gives $\pi\delta(\omega)+1/j\omega$, b-i. $|t|$ gives $-2/\omega^2$, d-iii.
+@2017-01-p2-q23
+~ The tunnel diode is also called the Esaki diode.
+Esaki: c-ii. Only option 2 has it.
+Kilby made the first IC in 1958: b-iii.
+Shockley: BJT. Lilienfeld: the early idea of the field-effect transistor.
+@2017-01-p2-q24
+~ Learn six chips: 00 NAND, 02 NOR, 04 NOT, 08 AND, 32 OR, 86 XOR.
+7400 is NAND: a-iv. 7402 is NOR: b-i.
+Only option 2 has both.
+Check: 7408 AND, 7432 OR.
+@2017-01-p2-q25
+~ Count up: port A, port B, port C, control.
+A = 00, B = 01, C = 10, control = 11.
+Control is iv, port A is ii, port B is i, port C is iii.
+That is option 2.
+@2017-01-p2-q27
+~ Air is almost vacuum, so 1. Water is very high, 80.
+a-iv and d-iii leave options 1 and 4.
+Glass is 4 to 7: c-ii.
+So option 4, and alcohol is 25.
+@2017-01-p2-q29
+~ Find the easiest one: $10\log(P_{in}/P_{out})$ is a loss in dB.
+Attenuation: b-i. Options 3 and 4 remain.
+NA/λ is part of the V number, which counts the modes: a-iv. So option 3.
+Check: $dt/d\lambda$ is delay that changes with wavelength, dispersion.
+@2017-01-p2-q30
+~ Lead = faster. Lag = attenuates. Rate = damping.
+Lead widens the bandwidth: b-i. Options 1 and 2 remain.
+Lag works by attenuating high frequencies: a-ii. So option 2.
+Lag-lead has two poles, so second order. Rate feedback adds damping.
+@2017-01-p2-q31
+~ Trimming means cutting a small piece away.
+A: thin film resistors can be adjusted after making them. True.
+R: a laser cuts a notch. The path gets narrower and the resistance rises. True.
+R tells exactly how A is done, so R explains A.
+@2017-01-p2-q38
+~ Judge each part alone, then test "because".
+A: PI is $K_p+K_i/s$. The $1/s$ is a new pole at zero, so order and type both rise by one. True.
+R: a higher type removes more steady-state error. True.
+R tells the **benefit**, not the cause of the added pole. So R does not explain A.
+Some answer keys may mark option 1, because the wording is loose.
+@2017-01-p2-q41
+~ Write the gaps: Ge 0.66, SiC about 3, diamond 5.5, AlN 6.2 eV.
+Smallest is Ge: a comes first. Options 1 and 2 remain.
+SiC (3) is smaller than diamond (5.5): a, c, b, d.
+@2017-01-p2-q44
+~ Liquid, then carbon, then metals.
+Sea water: about 4 S/m, the smallest.
+Graphite: about $10^4$ to $10^5$ S/m.
+Bronze: about $10^7$. Tungsten: about $1.8\times10^7$ S/m.
+Order: a, b, c, d.
+@2017-01-p2-q45
+~ Better shielding and less loss allow higher frequency.
+Open parallel wires radiate, so they are the worst: b first.
+Flexible coax has more loss than rigid coax: d, then c.
+A waveguide handles the highest frequencies: a last. Order: b, d, c, a.
+@2017-01-p2-q46
+~ Wave number = $\omega$ ÷ speed.
+$k_0=\omega/c$.
+$c=1/\sqrt{\mu_0\varepsilon_0}$, so $1/c=\sqrt{\mu_0\varepsilon_0}$.
+$k_0=\omega\sqrt{\mu_0\varepsilon_0}$.
+@2017-01-p2-q47
+~ We compare with an ideal antenna that shines equally in every direction.
+That ideal antenna is called **isotropic**.
+The unit dBi means "dB over isotropic".
+Comparison with a half-wave dipole is written dBd, which is less usual.
+@2017-01-p2-q48
+~ $\nabla^2E+k^2E=0$ is a wave at a single frequency.
+Poisson's equation has charge on the right side, so it is not that.
+The diffusion equation has a first derivative in time, so it is not that.
+This form is the **Helmholtz** equation, for the vector E.
+@2017-01-p2-q49
+~ The number 1.64 is a ratio. The options are in dB.
+Directivity of a half-wave dipole = 1.64.
+$10\log_{10}1.64=2.15$ dB.
+Option 4 is the trap: it writes the ratio with a dB sign. 1.76 dB belongs to the short dipole (1.5).
+@2017-01-p2-q50
+~ An antenna that must be an exact length works only near one frequency.
+Discone and helical antennas are known for wide bandwidth.
+A folded dipole is wider than a plain dipole.
+A Marconi antenna is a resonant quarter wave, so it is narrow band.
+@2017-11-q1
+~ "Distribution" compares the **solid** with the **liquid**.
+Definition: $K=C_S/C_L$.
+If $K<1$, impurities prefer the liquid.
+So a moving molten zone sweeps the impurities to one end.
+@2017-11-q2
+~ For a Schottky contact, $1/C^2$ against reverse voltage is a straight line.
+Depletion width grows as the root of voltage, so $C\propto1/\sqrt{V}$.
+Then $1/C^2\propto V$, which is a straight line.
+Where the line meets the voltage axis gives the built-in potential, and from it the barrier height.
+@2017-11-q3
+~ $\tau=L/R$ for a coil. In series, inductances add and resistances add.
+$L_1=\tau_1R$ and $L_2=\tau_2R$.
+Total L: $(\tau_1+\tau_2)R$. Total R: $2R$.
+$\tau=\frac{(\tau_1+\tau_2)R}{2R}=\frac{\tau_1+\tau_2}2$.
+@2017-11-q5
+~ $\mu=g_m\times r_d$.
+Turn it round: $r_d=\mu/g_m$.
+$r_d=40/(100\times10^{-6})$.
+$=4\times10^5$ Ω = 400 kΩ.
+@2017-11-q6
+~ At flat band, a second capacitor (the silicon) is in series with the oxide. Series makes the total smaller.
+Oxide thickness: 20 nm $=20\times10^{-7}$ cm.
+$C_{ox}=\frac{3.9\times8.85\times10^{-14}}{20\times10^{-7}}=172.6$ nF/cm².
+The flat-band value must be smaller than this.
+Only option 2 has 172 first and a smaller second number.
+@2017-11-q8
+~ Go through binary: hex uses groups of 4 bits, octal uses groups of 3.
+12C9 = 0001 0010 1100 1001.
+Join the bits and cut threes from the **right**: 001 001 011 001 001.
+Read each group: 1 1 3 1 1.
+Compare with 11X1Y: X = 3, Y = 1.
+@2017-11-q9
+~ INTR can be blocked. One flag is its gate.
+IF = 1: INTR is served. IF = 0: INTR is ignored.
+`STI` sets IF and `CLI` clears it.
+The trap flag is for single stepping, so do not mix them.
+@2017-11-q10
+~ The 8155 timer register is 16 bits, but not all of them count.
+Two of the 16 bits choose the mode.
+Two bits give $2^2=4$ modes.
+The other 14 bits are the counter.
+@2017-11-q13
+~ Line of sight: $d=4.12(\sqrt{h_t}+\sqrt{h_r})$ km with heights in metres.
+$\sqrt{100}=10$ and $\sqrt{16}=4$.
+$10+4=14$.
+$4.12\times14=57.68$ km.
+Any power or frequency given is extra information.
+@2017-11-q16
+~ "Digital companding" means the squeezing is done on numbers, after coding.
+First the signal is sampled.
+Then it is coded into ordinary **linear** PCM.
+Only then does a digital circuit compress the code.
+In analog companding the squeezing comes before coding.
+@2017-11-q17
+~ Buck means "bring down". It is a chopper.
+A chopper works on DC and gives DC.
+Buck: $V_o=DV_i$, lower than the input.
+AC to DC is a rectifier and DC to AC is an inverter.
+@2017-11-q18
+~ Coherence length $=\lambda^2/\Delta\lambda$.
+$\lambda^2=(633\times10^{-9})^2=4.0\times10^{-13}$ m².
+$\Delta\lambda=0.002\times10^{-9}=2\times10^{-12}$ m.
+$4.0\times10^{-13}/2\times10^{-12}=0.2$ m.
+0.2 m = 20 cm.
+@2017-11-q20
+~ Make the Routh array. If a row starts with 0, write a tiny $\varepsilon$.
+Rows: $s^4$: 1, 1, k. $s^3$: 1, 1.
+$s^2$: $(1\times1-1\times1)/1=0$, so write $\varepsilon$; the next entry is k.
+$s^1$: $(\varepsilon-k)/\varepsilon=1-k/\varepsilon$. For $k>0$ this is a large **negative** number, so there are sign changes.
+$s^0$: k. For $k<0$ this is negative.
+So no value of k is stable.
+@2017-11-q21
+~ Conductivity belongs to the **material**. Resistance belongs to the piece.
+$\sigma=q(n\mu_n+p\mu_p)$.
+It has carrier numbers (doping) and mobility. So (a) and (b).
+Length and shape change resistance $R=L/(\sigma A)$, not $\sigma$.
+@2017-11-q22
+~ A Zener diode does its work in **reverse** bias.
+(a) says forward breakdown. False.
+(b) Reverse breakdown. True. (c) Its steady voltage is used in regulators. True.
+(d) Negative resistance belongs to the **tunnel** diode. False.
+@2017-11-q23
+~ Series resonance: small impedance, big current. Parallel resonance: the opposite.
+In series, $X_L$ and $X_C$ cancel. Z is smallest, so current is largest: (a) is true and (c) is false.
+Voltage across C is Q times the supply, which is large. (b) is false.
+In parallel, impedance is largest: (d) is true.
+@2017-11-q24
+~ $V_1=h_{11}I_1+h_{12}V_2$ and $I_2=h_{21}I_1+h_{22}V_2$.
+$h_{11}$ and $h_{21}$ are found with $V_2=0$, output shorted. (a) and (b) are true.
+$h_{12}$ and $h_{22}$ are found with $I_1=0$, input **open**.
+So (c) says shorted and is false, and (d) is true.
+@2017-11-q25
+~ $C=\varepsilon A/W$, and W grows with reverse bias.
+More reverse bias: wider W and smaller C. (a) is false.
+Less reverse bias: thinner W and larger C. (b) is true.
+C does change, so (c) is false. The varactor uses this change, so (d) is true.
+@2017-11-q26
+~ An oscillator feeds itself in step with its own signal.
+Feedback must help, so it is **positive**. (a) is false and (b) is true.
+Barkhausen: loop gain 1 and loop phase 0°. (c) is true.
+Tiny noise gives the first push. (d) is true.
+@2017-11-q28
+~ Multiplexer = many to one. Demultiplexer = one to many.
+(a) True. (b) describes a demultiplexer, so it is false.
+(c) Count through the select lines and the parallel inputs come out one by one. True.
+(d) It has no memory. True.
+@2017-11-q33
+~ For series resonance, $Q=2\pi fL/R$ and $f=1/(2\pi\sqrt{LC})$.
+$L=QR/(2\pi f)=38.5/(125664)=306.4$ µH. (a) is true and (c) is false.
+$(2\pi f)^2=1.579\times10^{10}$.
+$C=1/(1.579\times10^{10}\times306.4\times10^{-6})=0.2067$ µF. (b) is true and (d) is false.
+@2017-11-q34
+~ Payload = total − overhead.
+OC-1 runs at 51.84 Mbps. (a) is true.
+3 of every 90 columns are transport overhead.
+$51.84\times87/90=50.112$ Mbps for the payload. (d) is true.
+@2017-11-q38
+~ For TE11 in a circular guide, $k_c=1.841/a$.
+$a=0.05$ m, so $k_c=1.841/0.05=36.82$ rad/m. (c) is true.
+$f_c=ck_c/(2\pi)=3\times10^8\times36.82/6.283$.
+$=1.758\times10^9$ Hz. (b) is true.
+@2017-11-q40
+~ Force = charge on one plate × field made by the **other** plate.
+Field of one plate: $Q/(2\varepsilon A)$.
+Force: $Q\times\frac{Q}{2\varepsilon A}=\frac{Q^2}{2\varepsilon A}$.
+So it goes as $Q^2$ and as $1/A$: (c) and (d).
+@2017-11-q41
+~ Class B is 78.5% and class C is close to 100%.
+a-ii and c-i. Only option 2 has both.
+Check: class A with a transformer is 50%, and a half wave rectifier is 40.6%.
+@2017-11-q45
+~ Read each name in full.
+PCON = Power CONtrol: idle and power-down bits, a-iii. Only option 2 has it.
+TMOD = Timer MODe, b-iv. TCON = Timer CONtrol, c-ii.
+PSW = Program Status Word, d-i.
+@2017-11-q47
+~ MF is AM radio. C band is satellite TV.
+MF: 300 to 3000 **kHz**, b-i. Options 3 and 4 remain.
+C: 4 to 8 GHz, d-iii. So option 4.
+Check: UHF is 300 to 3000 MHz and Ka is 26 to 40 GHz.
+@2017-11-q48
+~ Superheterodyne goes with "image frequency".
+a-ii. Options 3 and 4 remain.
+PCM rounds each sample, so quantisation noise: b-iv. So option 4.
+Granular noise belongs to delta modulation. A discriminator detects FM.
+@2017-11-q49
+~ Mach-Zehnder sits **outside** the laser, so it is an indirect modulator.
+a-iv. Options 1 and 2 remain.
+Dispersion spreads pulses: d-iii. So option 2.
+On-off keying switches the laser directly: b-i.
+@2017-11-q50
+~ A servo motor turns electrical power into movement.
+d-i. Options 3 and 4 remain.
+A tachogenerator turns rotation into voltage: a-iv. So option 3.
+LVDT: displacement to voltage. Synchro: a rotating transformer.
+@2017-11-q51
+~ More dopant atoms give more electrons and more conductivity.
+Put the numbers in the same power: a = 0.02, b = 4, c = 0.3, d = 20 (all × 10¹⁴).
+Decreasing order: d, b, c, a.
+@2017-11-q53
+~ Fix the ends: an emitter follower has the smallest voltage gain and an op-amp the largest.
+CC: just below 1, so b comes first. Op-amp: about 10⁵, so d comes last.
+Only option 1 has b first and d last.
+CB and CE are close to each other. Books usually list CE as higher.
+@2017-11-q55
+~ Ask, get permission, do the work, count.
+(d) The DMA controller asks: HOLD.
+(c) The processor frees the buses and answers: HLDA.
+(b) The controller transfers. (a) The count goes down to zero.
+Order: d, c, b, a.
+@2017-11-q57
+~ From the ground up: D, E, F1, F2.
+The question asks from highest to lowest, so read it backwards.
+F2, F1, E, D is a, c, d, b.
+@2017-11-q59
+~ Learn the line: O, E, S, C, L.
+O starts at 1260 nm and L ends at 1625 nm.
+In our list: O (d), E (c), C (b), L (a).
+Order: d, c, b, a.
+@2017-11-q65
+~ Test "because": is the bus 20 bits **because** the registers are 16 bits?
+A: the 8086 has 20 address lines. True.
+R: its registers are 16 bits. True.
+16-bit registers do not cause a 20-bit bus. They are the reason segments are needed.
+So R does not explain A.
+@2017-11-q71
+~ $2^n$ inputs need $n$ select lines.
+Find $n$ with $2^n=16$.
+$2^4=16$, so $n=4$.
+@2017-11-q72
+~ A decoder turns a short code into many output lines.
+BCD is a 4-bit code. A display needs 7 lines.
+Few lines in, many lines out: decoder.
+An encoder does the opposite.
+@2017-11-q73
+~ BCD uses 10 of the 16 codes of 4 bits. Six codes are wasted.
+When a result falls in the unused codes 1010 to 1111, we must jump over six.
+Six in binary is 0110.
+@2017-11-q75
+~ Address lines = bits in. Data lines = bits needed for the largest answer.
+Input is a 3-bit number: 3 address lines. Options 2 and 3 remain.
+Largest input is 7 and $7^2=49$.
+$2^5=32$ is too small and $2^6=64$ is enough, so 6 data lines.
+@2016-07-q1
+~ $g_m$ = change in drain current ÷ change in gate voltage.
+$\Delta I_D=1.3-1=0.3$ mA.
+$\Delta V_{GS}=-5-(-5.2)=0.2$ V.
+$g_m=0.3/0.2=1.5$ mA/V.
+$1.5$ mA/V = 1500 µA/V = 1500 µmho.
+@2016-07-q9
+~ `DAA` corrects the answer so that it reads as a decimal sum.
+55H + 25H = 7AH.
+The lower digit is A, above 9, so DAA adds 06H.
+7AH + 06H = 80H.
+Fast check: 55 + 25 = 80 in ordinary decimal.
+@2016-07-q10
+~ ALE = Address Latch Enable. The name is the answer.
+Pins AD0 to AD7 carry the low address first and data later.
+ALE tells an outside latch to store the address before it disappears.
+The 8086 uses ALE in the same way.
+@2016-07-q15
+~ Side frequencies are carrier ± message.
+Use the same unit: 1 MHz = 1000 kHz.
+Upper: $1000+5=1005$ kHz.
+Lower: $1000-5=995$ kHz.
+@2016-07-q19
+~ Extra poles slow the response and push the system towards instability.
+A new pole adds phase lag, so the phase margin becomes smaller.
+A smaller margin means more swinging, so the overshoot increases.
+Adding a **zero** usually does the opposite.
+@2016-07-q22
+~ Look at the curve in three parts: peak, valley, rise.
+Peak: made by tunnelling current.
+Valley: a small **excess** current remains.
+Rise: ordinary thermal (diode) current.
+All three together: option 3.
+@2016-07-q24
+~ The question asks for the **incorrect** ones. Underline that word.
+$V_{TH}$ is measured with the terminals **open**. So (a) is incorrect and (b) is correct.
+A voltage source is switched off by a **short**. So (c) is incorrect and (d) is correct.
+Incorrect: a and c.
+@2016-07-q28
+~ Two ramps, a zero check and a clock count.
+Integrator: makes the up and down slopes, (c).
+Comparator: finds when the slope reaches zero, (b).
+Counter: measures the time, (d).
+A differentiator is not needed, so (a) is out.
+@2016-07-q29
+~ A doorbell can ring at any time.
+Outside devices send them: (d) is true.
+They can come at any moment, not in step with the clock: asynchronous, (b) is true and (c) is false.
+Many can be blocked, such as INTR. "Never maskable" is false.
+@2016-07-q30
+~ Immediate: the number itself. Direct: look once. Indirect: look twice.
+(a) Immediate 60: gives 60. Yes.
+(b) Direct 30: word 30 holds 50. No.
+(c) Indirect 20: word 20 holds 40, then word 40 holds 60. Yes.
+(d) Indirect 30: word 30 holds 50, then word 50 holds 70. No.
+@2016-07-q33
+~ Thick layer: more light caught. Thin layer: quicker crossing.
+Changing the thickness changes how much light is absorbed: quantum efficiency, (a).
+It also changes the crossing time: frequency response, (b).
+(c) and (d) use the word "never", and both are false.
+@2016-07-q35
+~ After mixing, the image also lands on the IF. It is too late to separate them there.
+So the IF stage cannot reject the image: (c) is true and (b) is false.
+It must be removed before the mixer, in the RF stage: (a) is true and (d) is false.
+Option 3 says a and c are correct.
+Option 2 also happens to be true, so the wording is weak. Option 3 is the direct answer.
+@2016-07-q36
+~ Check the easy one: PCM is a digital method, so (d) is true.
+Options 1 and 3 remain.
+(c) Sampling faster does not remove noise. False. This removes option 1.
+(b) PWM pulses are often wide, so they use more power than narrow PPM pulses. True.
+(a) PAM needs a **low-pass** filter, so it is false.
+@2016-07-q40
+~ Type number = how many integrators. More integrators follow harder inputs.
+Type 0, step: leaves an error $1/(1+K_p)$. (a) is false.
+Type 0, ramp: falls behind for ever, infinite. (b) is true.
+Type 1, step: zero error. (c) is true and (d) is false.
+@2016-07-q45
+~ A constant is written inside the instruction: immediate.
+b-i. Only option 2 has it.
+Check: a pointer holds an address, indirect, a-iv.
+Move a program by changing only its base, c-ii. Step through an array with an index, d-iii.
+@2016-07-q51
+~ CB has a current gain below 1.
+CB: $\alpha$, so b comes first. Only option 3 starts with b.
+Then CE: $\beta$, and CC: $\beta+1$.
+An op-amp takes almost no input current, so its current gain is enormous.
+@2016-07-q53
+~ Learn four numbers: Ge 0.66, Si 1.12, GaAs 1.42, GaN 3.4 eV.
+Smallest first: Ge (b), Si (a), GaAs (d), GaN (c).
+Order: b, a, d, c.
+@2016-07-q54
+~ ECL uses the most and CMOS the least.
+b first and a last: only option 3.
+Between them: TTL uses more than plain MOS.
+@2016-07-q57
+~ P is the lowest band and W the highest here.
+P: below 1 GHz. C: 4 to 8 GHz.
+Q: about 33 to 50 GHz. W: 75 to 110 GHz.
+Order: b, d, c, a.
+@2016-07-q59
+~ More modes = more spreading = less bandwidth.
+Multimode step index: rays arrive at very different times. The worst, c.
+Graded index: evens out the times, a.
+Single mode: only one path. The best, b.
+@2016-07-q69
+~ Check the direction of the index change.
+A: outer rays travel further but in a "faster" glass, so all arrive together. True.
+R says the index **increases** away from the axis. In fact it decreases.
+Lower index means higher speed. So R is false.
+@2016-07-q71
+~ *Sphygmos* is the Greek word for pulse.
+Manometer: any gas or liquid pressure. Viscometer: thickness of a liquid. Air bubbler: liquid level.
+The arm cuff for blood pressure is the **sphygmomanometer**.
+@2016-07-q72
+~ Electrodes on the skin pick up tiny electrical signals.
+An ECG amplifier measures the **voltage** between two electrodes.
+It draws this voltage against time, about 1 mV high.
+@2016-07-q73
+~ Acidity is measured on the pH scale.
+The instrument has the scale in its name: pH meter.
+Hygrometers measure humidity. A chromatograph separates mixtures.
+@2016-07-q74
+~ Heart is about 1 mV. Brain is far smaller.
+An ECG at the skin is about 1 mV.
+An EEG is about 10 to 100 µV, so 0.001 mV fits neither.
+@2016-07-q75
+~ Look at the middle letter: E-**R**-G.
+R stands for retino: the retina of the eye.
+ECG: heart. EEG: brain. EMG: muscles.
+@2017-11-p2-q1
+~ The free carriers leave. What cannot move stays.
+Electrons and holes near the junction meet and vanish.
+The donor and acceptor ions are locked in the crystal, so they stay **fixed**.
+@2017-11-p2-q3
+~ In a full wave rectifier the diodes take turns.
+One diode (or pair) works in the positive half and the other in the negative half.
+Each conducts for one half of the input cycle.
+@2017-11-p2-q8
+~ Selectivity selects. Sensitivity hears weak signals. Fidelity copies faithfully.
+The question is about rejecting unwanted stations.
+That is choosing one and refusing the others: selectivity.
+@2017-11-p2-q9
+~ Most of the light is trapped inside, so expect a very small answer.
+Refractive index: $n=\sqrt{\varepsilon_r}=\sqrt{12.9}=3.59$.
+$\eta\approx\frac1{n(n+1)^2}$.
+$(4.59)^2=21.1$ and $3.59\times21.1=75.7$.
+$1/75.7=0.0132=1.3\%$.
+@2017-11-p2-q10
+~ Sensitive means that a small voltage moves the contact by a long distance.
+Sensitivity improves when each cm of wire has a **smaller** voltage.
+A longer wire spreads the same voltage over more centimetres.
+So lengthen the wire. (Reducing the current also helps, but the longer wire is the standard answer.)
+@2017-11-p2-q11
+~ Unipolar means only one kind of carrier, the majority.
+(b) is true and (a) is false.
+The gate junction is reverse biased, so almost no current enters: high input impedance, (c) is true.
+Negative resistance belongs to the tunnel diode.
+@2017-11-p2-q12
+~ Check each theorem against its condition.
+(a) Tellegen works for any lumped network. True.
+(b) Reciprocity needs linear and bilateral parts. True.
+(c) and (d) Thevenin and Norton need a linear two-terminal network. True.
+All four are right.
+@2017-11-p2-q14
+~ Registers that hold an **address** are 16 bits in the 8085.
+Stack pointer and program counter hold addresses: 16 bits.
+The accumulator and W hold data: 8 bits.
+Answer: a and b.
+@2017-11-p2-q17
+~ Sensitivity = peak voltage ÷ peak deviation.
+Peak = half of peak to peak: $1.2/2=0.6$ V. (a) is true and (c) is false.
+$0.6\text{ V}/10{,}000\text{ Hz}=6\times10^{-5}$ V/Hz.
+$=60$ µV/Hz. (d) is true.
+@2017-11-p2-q19
+~ Type 0 leaves some error for a step. Type 1 leaves none.
+Type 0: $e_{ss}=R/(1+K_p)$. (a) is true and (b) is false.
+Type 1: $K_p$ is infinite, so the error is 0. (c) is true and (d) is false.
+@2017-11-p2-q38
+~ You cannot draw a line thinner than your brush. For light, the brush is its wavelength.
+A: smaller features need a finer method. True.
+R: ordinary UV has a wavelength of hundreds of nm, so nanometre features blur. "Easily used" is false.
+So A is true and R is false.
+@2017-11-p2-q39
+~ Read the first word: **parallel** in.
+A: parallel-in means all bits load together, not one at a time. False.
+R: a serial-in serial-out register gives the data back after $n$ clocks. It is a delay. True.
+So A is false and R is true.
+@2017-11-p2-q42
+~ The HEMT is used in satellite dishes because it is quiet and strong.
+A: it uses a modulation-doped GaAs-AlGaAs junction. True.
+R says high noise and low gain. It is exactly the opposite. False.
+@2017-11-p2-q43
+~ Think of raindrops on a tin roof.
+A: shot noise is random change of current in active devices. True.
+R: current is made of separate charges, like drops. True.
+The drops are the reason for the noise. So R explains A.
+@2017-11-p2-q46
+~ Same power, but the current is shared by $n$ wires.
+Current at the terminals becomes $I/n$.
+Power $=I^2Z$ must stay the same, so Z must rise by $n^2$.
+Check: $n=2$ gives $4\times73=292$ Ω, the well-known folded dipole.
+@2017-11-p2-q47
+~ Both antennas have the same doughnut pattern.
+Short dipole: directivity 1.5. Small loop: also 1.5.
+Ratio 1:1.
+@2017-11-p2-q48
+~ A patch is small and flat, like the one inside a phone.
+A small area gives **low gain**.
+It works as a sharp resonator, so its band is **narrow**.
+@2017-11-p2-q50
+~ The ionosphere twists the direction of a linear wave.
+This twisting is the **Faraday effect**.
+A linear antenna would lose signal when the wave is turned.
+A helix is circularly polarised, so twisting does not matter.

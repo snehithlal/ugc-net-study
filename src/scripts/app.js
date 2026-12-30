@@ -26,19 +26,28 @@ paint();
 function reveal(card, open) {
   const sol = $('.sol', card), eye = $('.eye', card); sol.hidden = !open;
   $$('.opts button', card).forEach((b, i) => b.classList.toggle('right', open && i === +card.dataset.a));
-  if (eye) { eye.setAttribute('aria-expanded', open); $('span', eye).textContent = open ? 'Hide answer' : 'Show answer'; }
+  const r = $('.read', card); r.href = `${base}learn/${card.dataset.topicOf}/`; r.hidden = $('.topic')?.dataset.slug === card.dataset.topicOf;
+  if (open) names().then((n) => { if (n[card.dataset.topicOf]) r.textContent = `Read the lesson: ${n[card.dataset.topicOf][0]}`; }, () => {});
+  if (eye) { eye.setAttribute('aria-expanded', open); $('span', eye).textContent = open ? 'Hide solution' : 'Show solution'; }
 }
-function mark(card, choice) {
-  $$('.opts button', card).forEach((b, i) => { b.classList.toggle('wrong', i === choice && choice !== +card.dataset.a); b.setAttribute('aria-pressed', i === choice); });
-  const ok = choice === +card.dataset.a, v = $('.verdict', card); v.textContent = ok ? 'Correct.' : `You chose option ${choice + 1}. Read why below, then try it again later.`; v.className = 'verdict ' + (ok ? 'ok' : 'no');
+let recapP; const names = () => (recapP ||= fetch(base + 'recap.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }));
+async function theory(card, open) {
+  const box = $('.theory', card), out = $('.recap', card); box.hidden = !open; $('.hint', card).setAttribute('aria-expanded', open); $('.hint', card).textContent = open ? 'Hide hint' : 'Hint';
+  if (!open || out.innerHTML) return;
+  try { const [t, h] = (await names())[card.dataset.topicOf]; const own = $('.idea', card); out.innerHTML = `<details ${own ? '' : 'open'}><summary>Short theory: ${esc(t)}</summary>${h}</details>`; } catch { recapP = null; out.innerHTML = '<p class="empty">The theory did not load. Check your connection, then tap Hint again.</p>'; }
+}
+function mark(card, choice, final) {
+  $$('.opts button', card).forEach((b, i) => { if (i === choice && choice !== +card.dataset.a) b.classList.add('wrong'); b.setAttribute('aria-pressed', i === choice); });
+  const ok = choice === +card.dataset.a, v = $('.verdict', card); v.textContent = ok ? 'Correct.' : final ? `You chose option ${choice + 1}.` : 'Not this one. Open the hint, then try again.'; v.className = 'verdict ' + (ok ? 'ok' : 'no');
 }
 function record(id, choice, ok) { const p = S.q[id] || { n: 0 }; S.q[id] = { c: choice, ok, n: p.n + 1, t: Date.now() }; const d = today(); S.days[d] = (S.days[d] || 0) + 1; save(); }
 function dress(card) { const st = S.q[card.dataset.q]; $('.save', card).setAttribute('aria-pressed', !!S.saved[card.dataset.q]); card.classList.toggle('did', !!st); card.dataset.state = st ? (st.ok ? 'ok' : 'wrong') : 'new'; }
 document.addEventListener('click', (e) => {
   const card = e.target.closest('.q'); if (!card || card.closest('#quiz .exam')) return;
   const id = card.dataset.q, opt = e.target.closest('.opts button');
-  if (opt && $('.sol', card).hidden) { const c = +opt.dataset.i; record(id, c, c === +card.dataset.a); mark(card, c); reveal(card, true); dress(card); card.dispatchEvent(new CustomEvent('tried', { bubbles: true })); }
-  else if (e.target.closest('.eye')) { const open = $('.sol', card).hidden; if (!open) { $('.verdict', card).textContent = ''; $$('.opts button', card).forEach((b) => { b.classList.remove('wrong'); b.removeAttribute('aria-pressed'); }); } reveal(card, open); }
+  if (opt && $('.sol', card).hidden) { const c = +opt.dataset.i, ok = c === +card.dataset.a; if (!card.dataset.tried) { card.dataset.tried = 1; record(id, c, ok); dress(card); } mark(card, c); if (ok) reveal(card, true); card.dispatchEvent(new CustomEvent('tried', { bubbles: true })); }
+  else if (e.target.closest('.hint')) theory(card, $('.theory', card).hidden);
+  else if (e.target.closest('.eye')) { const open = $('.sol', card).hidden; if (!open) { $('.verdict', card).textContent = ''; delete card.dataset.tried; $$('.opts button', card).forEach((b) => { b.classList.remove('wrong'); b.removeAttribute('aria-pressed'); }); } reveal(card, open); }
   else if (e.target.closest('.save')) { if (S.saved[id]) delete S.saved[id]; else S.saved[id] = Date.now(); save(); dress(card); toast(S.saved[id] ? 'Saved. Find it under Revise.' : 'Removed from saved.'); }
   else if (e.target.closest('.flag')) { S.flags[id] = $('.ask', card).textContent.trim().slice(0, 120); save(); toast('Noted. The list is on the My progress page.'); }
 });
@@ -86,7 +95,7 @@ if (topic) {
     let show = 'all', limit = 10;
     const fits = (c) => show === 'all' || (show === 'wrong' || show === 'new' ? c.dataset.state === show : c.dataset.level === show);
     const draw = () => { const m = cards.filter(fits); cards.forEach((c) => { c.hidden = true; }); m.slice(0, limit).forEach((c) => { c.hidden = false; }); $('#more').hidden = m.length <= limit; $('#more').textContent = `Show ${Math.min(10, m.length - limit)} more`; $('#nomatch').hidden = !!m.length; score(); };
-    const score = () => { const t = cards.filter((c) => c.dataset.state !== 'new'), ok = t.filter((c) => c.dataset.state === 'ok'); $('#score').textContent = t.length ? `${t.length} of ${cards.length} tried, ${ok.length} correct.` : `${cards.length} questions. Tap an option to try, or the eye to see the answer.`; };
+    const score = () => { const t = cards.filter((c) => c.dataset.state !== 'new'), ok = t.filter((c) => c.dataset.state === 'ok'); $('#score').textContent = t.length ? `${t.length} of ${cards.length} tried, ${ok.length} correct.` : `${cards.length} questions. Tap an option to try. The hint has the theory and the solution shows each step.`; };
     const lastDid = cards.findLastIndex((c) => c.dataset.state !== 'new'); limit = Math.max(10, Math.ceil((lastDid + 2) / 10) * 10);
     $$('.chips button', $('#practice')).forEach((b) => { b.onclick = () => { show = b.dataset.show; limit = 10; $$('.chips button', $('#practice')).forEach((x) => x.setAttribute('aria-pressed', x === b)); draw(); }; });
     $('#more').onclick = () => { const first = cards.filter(fits)[limit]; limit += 10; draw(); first?.scrollIntoView({ block: 'start' }); };
@@ -118,10 +127,10 @@ if (page === 'practice') {
       const per = {}; res.forEach((r) => { const p = (per[r.q.topic] ||= [0, 0]); p[1]++; if (r.c === r.q.answer) p[0]++; });
       const pc = ok / qs.length; const names = Object.fromEntries(qs.map((q) => [q.topic, q.name]));
       box.innerHTML = `<h1 tabindex="-1">${ok} of ${qs.length} correct</h1><p class="lede">${pc >= .8 ? 'Strong result. Move on to a new topic.' : pc >= .5 ? 'Good base. Read the solutions of the wrong ones below.' : 'These topics need another read. Start with the solutions below.'}${T.exam ? ` Marks: ${ok * 2} of ${qs.length * 2}.` : ''}</p><ul class="bars">${Object.entries(per).map(([s, [a, o]]) => `<li><a href="${base}learn/${s}/">${esc(names[s] || s)}</a><meter min="0" max="${o}" value="${a}"></meter><b class="n">${a} of ${o}</b></li>`).join('')}</ul><p class="row"><a class="btn" href="${base}practice/">Take another test</a><a class="btn quiet" href="${base}revise/">Go to revision</a></p><h2>Solutions</h2>${res.map((r, i) => questionCard(r.q, i + 1)).join('')}`;
-      $$('.q', box).forEach((c, i) => { dress(c); if (res[i].c != null) mark(c, res[i].c); else $('.verdict', c).textContent = 'You did not answer this one.'; reveal(c, true); }); scrollTo(0, 0); $('h1', box).focus(); };
+      $$('.q', box).forEach((c, i) => { dress(c); if (res[i].c != null) mark(c, res[i].c, true); else $('.verdict', c).textContent = 'You did not answer this one.'; reveal(c, true); }); scrollTo(0, 0); $('h1', box).focus(); };
     const draw = () => { const i = T.at, q = qs[i], pick = T.picks[q.id];
       box.innerHTML = `<div class="${T.exam ? 'exam' : 'learnmode'}"><div class="qbar"><b>${esc(T.name)}</b><span id="clock" ${T.exam ? '' : 'hidden'}></span><button class="link" id="quit" type="button">${T.exam ? 'Submit test' : 'Finish'}</button></div><progress max="${qs.length}" value="${Object.keys(T.picks).length}"></progress>${questionCard(q, `${i + 1} of ${qs.length}`, { eye: !T.exam })}<div class="step"><button class="btn quiet" id="back" type="button" ${i ? '' : 'disabled'}>Back</button><button class="btn" id="next" type="button">${i === qs.length - 1 ? (T.exam ? 'Submit test' : 'See result') : 'Next question'}</button></div>${T.exam ? `<details class="pal"><summary>All questions</summary><div>${qs.map((x, j) => `<button type="button" data-j="${j}" class="${T.picks[x.id] != null ? 'has' : ''}" ${j === i ? 'aria-current="true"' : ''}>${j + 1}</button>`).join('')}</div></details>` : ''}</div>`;
-      const card = $('.q', box); dress(card); if (pick != null) { if (T.exam) $$('.opts button', card)[pick].setAttribute('aria-pressed', 'true'); else { mark(card, pick); reveal(card, true); } }
+      const card = $('.q', box); dress(card); if (pick != null) { if (T.exam) $$('.opts button', card)[pick].setAttribute('aria-pressed', 'true'); else { card.dataset.tried = 1; mark(card, pick, pick !== q.answer); reveal(card, true); } }
       if (T.exam) { $$('.opts button', card).forEach((o) => { o.onclick = () => { const c = +o.dataset.i; if (T.picks[q.id] === c) delete T.picks[q.id]; else T.picks[q.id] = c; save(); $$('.opts button', card).forEach((x) => x.setAttribute('aria-pressed', +x.dataset.i === T.picks[q.id])); $('progress', box).value = Object.keys(T.picks).length; }; }); $('.save', card).onclick = () => { if (S.saved[q.id]) delete S.saved[q.id]; else S.saved[q.id] = Date.now(); save(); dress(card); }; }
       else card.addEventListener('tried', () => { T.picks[q.id] = S.q[q.id].c; save(); $('progress', box).value = Object.keys(T.picks).length; });
       const go = (j) => { T.at = j; save(); draw(); scrollTo(0, 0); };

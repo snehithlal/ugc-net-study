@@ -38,14 +38,15 @@ function shuffled(list, seed) {
 //   ? E|M|H question      (easy, medium, hard)
 //   + right option
 //   - wrong option  (three of them)
-//   = explanation         (may run over several lines)
+//   ~ hint               (optional: the idea to use)
+//   = solution           (one step on each line)
 export function parseQuestions(txt, topic) {
   return txt.split(/^(?=\? )/m).filter((b) => b.startsWith('? ')).map((b) => {
-    const m = b.match(/^\? ([EMH]) ([\s\S]*?)\n\+ (.*)\n- (.*)\n- (.*)\n- (.*)\n= ([\s\S]*)$/);
+    const m = b.match(/^\? ([EMH]) ([\s\S]*?)\n\+ (.*)\n- (.*)\n- (.*)\n- (.*)\n(?:~ (.*)\n)?= ([\s\S]*)$/);
     if (!m) throw new Error(`Bad question in ${topic}: ${b.slice(0, 90)}`);
     const id = `${topic}-${hash(m[2])}`;
     const mix = shuffled([m[3], m[4], m[5], m[6]], id);
-    return { id, topic, level: m[1], q: m[2].trim(), options: mix.map((x) => x[0]), answer: mix.findIndex((x) => x[1] === 0), sol: m[7].trim() };
+    return { id, topic, level: m[1], q: m[2].trim(), options: mix.map((x) => x[0]), answer: mix.findIndex((x) => x[1] === 0), hint: m[7], sol: m[8].trim() };
   });
 }
 
@@ -69,6 +70,11 @@ function generated(topic) {
   return out;
 }
 
+// solutions.txt: step-by-step working for past questions. "@id", then "~ idea", then one step on each line.
+const steps = Object.fromEntries((has('solutions.txt') ? read('solutions.txt') : '').split(/^@/m).slice(1).map((b) => {
+  const [id, ...l] = b.trim().split('\n'); return [id.trim(), { hint: l[0].startsWith('~ ') ? l.shift().slice(2) : undefined, sol: l.join('\n') }];
+}));
+
 // Paper file format: blocks separated by blank lines
 //   Q4 | topic-slug | M
 //   question
@@ -79,22 +85,24 @@ function parsePaper(p) {
   return read('papers', p.id + '.txt').trim().split(/\n\s*\n/).map((b) => {
     const m = b.match(/^Q(\d+) \| ([\w-]+) \| ([EMH])\n([\s\S]*?)\n1\) (.*)\n2\) (.*)\n3\) (.*)\n4\) (.*)\n= ([1-4]) ([\s\S]*)$/);
     if (!m) throw new Error(`Bad question in paper ${p.id}: ${b.slice(0, 90)}`);
-    return { id: `${p.id}-q${m[1]}`, no: +m[1], paper: p.id, source: `${p.title}, Q${m[1]}`, topic: m[2], level: m[3], q: m[4], options: m.slice(5, 9), answer: +m[9] - 1, sol: m[10].trim() };
+    return { id: `${p.id}-q${m[1]}`, no: +m[1], paper: p.id, source: `${p.title}, Q${m[1]}`, topic: m[2], level: m[3], q: m[4], options: m.slice(5, 9), answer: +m[9] - 1, ...(steps[`${p.id}-q${m[1]}`] || { sol: m[10].trim() }) };
   });
 }
 
-const html = (x) => ({ ...x, q: inline(x.q), options: x.options.map(inline), sol: inline(x.sol).replace(/\n/g, '<br>') });
+const html = (x) => ({ ...x, q: inline(x.q), options: x.options.map(inline), hint: x.hint && inline(x.hint), sol: x.sol.split('\n').map((l) => l.trim()).filter(Boolean).map(inline) });
 export const pastQuestions = papers.flatMap(parsePaper).map(html);
+export const stepIds = Object.keys(steps);
 
 export const topics = units.flatMap((u) => u.topics.map((t) => {
   const lesson = has('lessons', t.slug + '.md') ? markdown(read('lessons', t.slug + '.md')) : null;
   const own = has('questions', t.slug + '.txt') ? parseQuestions(read('questions', t.slug + '.txt'), t.slug) : [];
   const order = { E: 0, M: 1, H: 2 };
   const practice = [...own, ...generated(t.slug)].map(html).sort((a, b) => order[a.level] - order[b.level]);
+  const recap = lesson ? (lesson.html.match(/<section class="note summary"><h3>[\s\S]*?<\/h3>([\s\S]*?)<\/section>/) || [])[1] : `<ul>${t.notes.map((n) => `<li>${inline(n)}</li>`).join('')}</ul>`;
   const words = lesson ? lesson.html.replace(/<annotation[\s\S]*?<\/annotation>|<svg[\s\S]*?<\/svg>|<[^>]+>/g, ' ').split(/\s+/).length : 0;
   const first = lesson && lesson.html.match(/<section class="note (?:story|idea)">[\s\S]*?<p>([\s\S]*?)<\/p>/);
   const excerpt = first ? first[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : '';
-  return { ...t, minutes: Math.max(1, Math.round(words / 160)), excerpt, unit: u.id, unitNo: u.no, unitTitle: u.title, unitLabel: unitLabel(u), paper: u.paper, lesson, practice, links: links[t.slug] || [],
+  return { ...t, recap, minutes: Math.max(1, Math.round(words / 160)), excerpt, unit: u.id, unitNo: u.no, unitTitle: u.title, unitLabel: unitLabel(u), paper: u.paper, lesson, practice, links: links[t.slug] || [],
     notes: t.notes.map(inline), past: pastQuestions.filter((q) => q.topic === t.slug) };
 }));
 export const bySlug = Object.fromEntries(topics.map((t) => [t.slug, t]));

@@ -3,12 +3,14 @@ const EYE = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.
 const STAR = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>';
 const LEVEL = { E: 'Easy', M: 'Medium', H: 'Hard' };
 export function questionCard(q, n, { eye = true } = {}) {
-  return `<article class="q" id="${q.id}" data-q="${q.id}" data-a="${q.answer}" data-level="${q.level}">
+  return `<article class="q" id="${q.id}" data-q="${q.id}" data-topic-of="${q.topic}" data-a="${q.answer}" data-level="${q.level}">
 <header><b>Question ${n}</b><span class="lv ${q.level}">${LEVEL[q.level]}</span>${q.source ? `<span class="src">${q.source}</span>` : ''}
 <button class="icon save" type="button" aria-pressed="false" aria-label="Save this question">${STAR}</button></header>
 <div class="ask">${q.q}</div>
 <div class="opts">${q.options.map((o, i) => `<button type="button" data-i="${i}"><i>${i + 1}</i><span>${o}</span></button>`).join('')}</div>
-${eye ? `<button class="eye" type="button" aria-expanded="false">${EYE}<span>Show answer</span></button>` : ''}
-<div class="sol" hidden><p class="verdict"></p><p><b>Answer: option ${q.answer + 1}</b></p><div>${q.sol}</div>${q.source ? '<p class="fine">Worked out by us. This is not the official answer key.</p>' : ''}<button class="flag" type="button">Report a mistake</button></div>
+${eye ? `<div class="acts"><button class="hint" type="button" aria-expanded="false">Hint</button><button class="eye" type="button" aria-expanded="false">${EYE}<span>Show solution</span></button></div>` : ''}
+<p class="verdict" role="status"></p>
+<div class="theory" hidden>${q.hint ? `<p class="idea"><b>Idea to use.</b> ${q.hint}</p>` : ''}<div class="recap"></div></div>
+<div class="sol" hidden><b class="how">How to solve it</b>${q.sol.length > 1 ? `<ol>${q.sol.map((s) => `<li>${s}</li>`).join('')}</ol>` : `<p>${q.sol[0]}</p>`}<p class="ans"><b>Answer: option ${q.answer + 1}</b><span>${q.options[q.answer]}</span></p><a class="read" href="#">Read the lesson</a><button class="flag" type="button">Report a mistake</button>${q.source ? '<p class="fine">Worked out by us. This is not the official answer key.</p>' : ''}</div>
 </article>`;
 }
