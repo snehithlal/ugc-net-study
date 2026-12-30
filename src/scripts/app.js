@@ -16,7 +16,7 @@ let bankP; const bank = () => (bankP ||= fetch(base + 'bank.json').then((r) => {
 
 /* Theme and text size */
 const root = document.documentElement;
-const THEMES = { day: ['Day', '#ffffff'], paper: ['Paper', '#faf4e6'], night: ['Night', '#121212'] };
+const THEMES = { day: ['Day', '#ffffff'], paper: ['Paper', '#fff8e8'], night: ['Night', '#0d1630'] };
 const paint = () => { const t = THEMES[root.dataset.theme] || THEMES.day; $('#theme').setAttribute('aria-label', `Reading colours: ${t[0]}. Tap to change`); $('meta[name=theme-color]').content = t[1]; };
 $('#theme').onclick = () => { const o = Object.keys(THEMES); S.theme = root.dataset.theme = o[(o.indexOf(root.dataset.theme) + 1) % 3]; save(); paint(); toast(`${THEMES[S.theme][0]} colours`); };
 $('#size').onclick = () => { const o = ['m', 'l', 'xl', 's']; S.size = root.dataset.size = o[(o.indexOf(root.dataset.size) + 1) % 4]; save(); toast({ s: 'Small text', m: 'Normal text', l: 'Large text', xl: 'Extra large text' }[S.size]); };
@@ -32,7 +32,7 @@ function reveal(card, open) {
 }
 let recapP; const names = () => (recapP ||= fetch(base + 'recap.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }));
 async function theory(card, open) {
-  const box = $('.theory', card), out = $('.recap', card); box.hidden = !open; $('.hint', card).setAttribute('aria-expanded', open); $('.hint', card).textContent = open ? 'Hide hint' : 'Hint';
+  const box = $('.theory', card), out = $('.recap', card); box.hidden = !open; $('.hint', card).setAttribute('aria-expanded', open); $('.hint span', card).textContent = open ? 'Hide hint' : 'Hint';
   if (!open || out.innerHTML) return;
   try { const [t, h] = (await names())[card.dataset.topicOf]; const own = $('.idea', card); out.innerHTML = `<details ${own ? '' : 'open'}><summary>Short theory: ${esc(t)}</summary>${h}</details>`; } catch { recapP = null; out.innerHTML = '<p class="empty">The theory did not load. Check your connection, then tap Hint again.</p>'; }
 }
@@ -57,39 +57,59 @@ $$('.q').forEach(dress);
 function streak() { let n = 0, d = new Date(); if (!S.days[today(d)]) d = new Date(d - DAY); while (S.days[today(d)]) { n++; d = new Date(d - DAY); } return n; }
 $$('meter[data-topics]').forEach((m) => { const n = m.dataset.topics.split(' ').filter((s) => S.done[s]).length; m.value = n; const b = $('.n', m.parentElement); if (b) b.textContent = `${n} of ${m.max}`; m.setAttribute('aria-label', `${n} of ${m.max} finished`); });
 $$('[data-topic]').forEach((a) => { if (S.done[a.dataset.topic]) { a.classList.add('finished'); a.insertAdjacentHTML('beforeend', '<span class="sr"> (finished)</span>'); } });
+if ($('.topics')) { const l = S.last && !S.done[S.last.slug] ? S.last.slug : null; const h = l ? $(`.topics [data-topic="${l}"]`) : $('.topics [data-topic]:not(.finished)'); h?.classList.add('here'); }
 if ($('#stats')) { const a = Object.values(S.q), ok = a.filter((x) => x.ok).length; if (a.length) { $('#stats').hidden = false; $('#stats').innerHTML = `<p><b>${streak()}</b> day streak</p><p><b>${a.length}</b> tried</p><p><b>${Math.round(ok / a.length * 100)}%</b> correct</p><p><b>${Object.keys(S.done).length}</b> topics finished</p>`; } }
 
 /* Home */
+const GOAL = 20;
 if (page === 'home') {
-  const path = JSON.parse($('#path').textContent), left = path.filter((t) => !S.done[t.s]), two = left.filter((t) => t.p === 2), one = left.find((t) => t.p === 1);
-  const cur = S.last && !S.done[S.last.slug] && path.find((t) => t.s === S.last.slug), first = cur || two[0] || one, n = path.indexOf(first) + 1;
-  const up = [...new Set([first, ...two.slice(0, 2), one])].filter(Boolean).slice(0, 3);
-  $('#next').innerHTML = up.map((t) => `<article><a href="${base}learn/${t.s}/"><small>Step ${path.indexOf(t) + 1}. ${esc(t.u)}</small><h2>${esc(t.t)}</h2>${t.x ? `<p>${esc(t.x)}</p>` : ''}<small>${t.m ? `${t.m} min read` : 'Short notes'}<span>${plural(t.n, 'question')}</span></small></a></article>`).join('') || '<p class="empty">You have finished every step. Take a full mock test now.</p>';
-  if ((S.last || Object.keys(S.done).length) && first) { const r = $('#resume'); r.href = base + `learn/${first.s}/${cur && S.last.sec ? '#' + S.last.sec : ''}`; r.textContent = `${cur ? 'Continue' : 'Start'} step ${n}: ${first.t}`; const h = new Date().getHours(); $('#hello').textContent = h < 5 || h >= 21 ? 'Good evening. A little before bed?' : h < 12 ? 'Good morning. Ready to continue?' : h < 17 ? 'Good afternoon. Ready to continue?' : 'Good evening. Ready to continue?'; $('#herotext').textContent = cur && S.last.secName ? `You stopped at "${S.last.secName}".` : `${plural(path.length - left.length, 'step')} finished, ${left.length} to go.`; }
+  const path = JSON.parse($('#path').textContent), left = path.filter((t) => !S.done[t.s]);
+  const cur = S.last && !S.done[S.last.slug] && path.find((t) => t.s === S.last.slug), t = cur || left[0], go = $('#go'), began = S.last || Object.keys(S.done).length;
+  if (t) { go.className = `go ${t.u}`; go.href = `${base}learn/${t.s}/${cur && S.last.sec ? '#' + S.last.sec : ''}`; $('small', go).textContent = `Step ${path.indexOf(t) + 1} of ${path.length}. ${t.l}`; $('h2', go).textContent = t.t; $('p', go).textContent = cur && S.last.secName ? `You stopped at "${S.last.secName}".` : `${t.m ? `${t.m} minutes to read, then ` : ''}${plural(t.n, 'question')}`; $('.cta', go).textContent = cur ? 'Continue' : 'Start'; }
+  else { $('h2', go).textContent = 'You finished every step'; $('p', go).textContent = 'Take a full mock test now.'; go.href = base + 'practice/'; $('.cta', go).textContent = 'Open mock tests'; }
+  if (began) { const h = new Date().getHours(); $('#hello').textContent = h < 5 || h >= 21 ? 'Good evening. A little before bed?' : h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening';
+    const n = S.days[today()] || 0, k = streak(); $('#goal').hidden = false; $('#streak').textContent = k ? `${k} day streak` : 'Start a new streak today'; $('#goaltext').textContent = n >= GOAL ? `${n} questions today. Goal reached.` : `${n} of ${GOAL} questions today`;
+    $('.week').innerHTML = [6, 5, 4, 3, 2, 1, 0].map((i) => { const d = new Date(Date.now() - i * DAY), c = S.days[today(d)] || 0; return `<li class="${c ? 'on' : ''}${i ? '' : ' now'}"><i>${c ? '✓' : ''}</i>${d.toLocaleDateString(undefined, { weekday: 'short' })}<span class="sr">${plural(c, 'question')}</span></li>`; }).join(''); }
 }
 
 /* Topic list */
 if ($('#filter')) $('#filter').oninput = (e) => { const w = e.target.value.toLowerCase().trim().split(/\s+/); let any = 0; $$('.unit').forEach((u) => { let n = 0; $$('li', u).forEach((l) => { l.hidden = !w.every((x) => l.dataset.find.includes(x)); if (!l.hidden) n++; }); u.hidden = !n; any += n; }); $('#nofind').hidden = !!any; };
 
-/* Topic page */
+/* Topic page: tabs, and a lesson shown one part at a time */
 const topic = $('.topic');
 if (topic) {
-  const { slug, title } = topic.dataset;
-  const at = (sec, secName) => { S.last = { slug, title, sec, secName, t: Date.now() }; save(); };
-  const same = S.last?.slug === slug;
-  if (!same) at('', '');
-  else if (S.last.sec && !location.hash) { const bar = document.createElement('p'); bar.className = 'resume'; bar.innerHTML = `<a href="#${esc(S.last.sec)}">Go to where you stopped: ${esc(S.last.secName)}</a>`; $('.steps').after(bar); }
-  let ready = false; setTimeout(() => { ready = true; }, 1200); // do not overwrite the saved place while the page is still settling
-  const io = new IntersectionObserver((es) => es.forEach((x) => { if (x.isIntersecting && ready) at(x.target.id || x.target.parentElement.id, x.target.dataset.name || x.target.textContent.trim()); }), { rootMargin: '-10% 0px -70% 0px' });
-  $$('#lesson h2, #past > h2, #practice > h2').forEach((h) => { const c = h.cloneNode(true); $$('annotation, .katex-html', c).forEach((x) => x.remove()); h.dataset.name = c.textContent.trim(); io.observe(h); });
-  const done = $('#done'), showDone = () => { done.classList.toggle('yes', !!S.done[slug]); done.textContent = S.done[slug] ? 'Finished. Tap to undo.' : 'I have finished this topic'; if ($('#nextstep')) $('#nextstep').hidden = !S.done[slug]; steps(); };
-  // The numbered steps at the top get a tick as she completes them
-  function steps() { const put = (k, ok, txt) => { const l = $(`[data-step=${k}]`); if (!l) return; l.classList.toggle('ok', !!ok); if (txt) $('small', l).textContent = txt; };
-    put('read', S.read[slug] || S.done[slug]); for (const [k, sel] of [['past', '#past .q'], ['practice', '#pset .q']]) { const c = $$(sel), n = c.filter((x) => x.dataset.state !== 'new').length; put(k, c.length && n >= c.length, `${n} of ${c.length}`); } put('finish', S.done[slug]); }
-  new IntersectionObserver((es) => { if (es.some((x) => x.isIntersecting) && ready && !S.read[slug]) { S.read[slug] = Date.now(); save(); steps(); } }).observe($('#readend'));
-  topic.addEventListener('tried', () => steps());
-  done.onclick = () => { if (S.done[slug]) delete S.done[slug]; else { S.done[slug] = { t: Date.now(), r: 0 }; toast('Well done. It will come back for revision in 2 days.'); } save(); showDone(); }; showDone();
+  document.body.classList.add('playing');
+  const { slug, title } = topic.dataset, panels = $$('[data-panel]'), tabs = $$('.tabs a'), parts = $$('.part'), order = panels.map((p) => p.id).filter((i) => i !== 'more-info');
+  const label = { past: 'Go to past questions', practice: 'Go to practice', finish: 'Finish this step' };
+  let tab = 'lesson', at = 0;
+  const seg = document.createElement('div'); seg.className = 'seg'; seg.innerHTML = parts.map((p, i) => `<button type="button" data-i="${i}" aria-label="Part ${i + 1}: ${esc(p.dataset.name)}"></button>`).join('');
+  const bar = document.createElement('div'); bar.className = 'bar'; bar.innerHTML = '<div><button class="btn quiet" type="button" id="prev">Back</button><button class="btn" type="button" id="fwd"></button></div>';
+  if (parts.length) { $('#lesson').prepend(seg); const all = document.createElement('button'); all.type = 'button'; all.className = 'link mode2'; const name = () => { all.textContent = S.whole ? 'Show one part at a time' : 'Show the whole lesson on one page'; }; name(); all.onclick = () => { S.whole = !S.whole; save(); name(); show('lesson', at); }; $('#lesson').append(all); }
+  topic.append(bar);
+  function show(name, i = 0, quiet) {
+    tab = name; at = Math.max(0, Math.min(i, parts.length - 1));
+    panels.forEach((p) => { p.hidden = p.id !== tab; }); tabs.forEach((a) => (a.dataset.tab === tab ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+    parts.forEach((p, j) => { p.hidden = !S.whole && j !== at; p.classList.toggle('in', j === at && !quiet); });
+    seg.hidden = !!S.whole; $$('button', seg).forEach((b, j) => { b.className = j < at ? 'was' : ''; if (j === at) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
+    const k = order.indexOf(tab), inside = tab === 'lesson' && !S.whole && at < parts.length - 1; $('#fwd').textContent = inside ? 'Continue' : label[order[k + 1]] || 'Go to the lesson'; $('#prev').disabled = k <= 0 && (at === 0 || S.whole) && tab !== 'more-info'; bar.hidden = tab === 'finish';
+    if (tab === 'lesson') { const p = parts[at]; S.last = { slug, title, sec: at ? p.dataset.id : '', secName: at ? p.dataset.name : '', t: Date.now() }; if (at === parts.length - 1) S.read[slug] ||= Date.now(); }
+    else S.last = { slug, title, sec: tab, secName: { past: 'Past questions', practice: 'Practice', finish: 'Finish', 'more-info': 'Notes' }[tab], t: Date.now() };
+    save(); steps(); if (!quiet) { const y = $('.tabs').getBoundingClientRect().top + scrollY - 70; scrollTo(0, tab === 'lesson' && !at ? 0 : y); }
+  }
+  $('#fwd').onclick = () => { const k = order.indexOf(tab); if (tab === 'lesson' && !S.whole && at < parts.length - 1) show('lesson', at + 1); else show(order[k + 1] || 'lesson'); };
+  $('#prev').onclick = () => { const k = order.indexOf(tab); if (tab === 'lesson') show('lesson', at - 1); else show(order[k - 1] || 'lesson', parts.length - 1); };
+  seg.onclick = (e) => { const b = e.target.closest('button'); if (b) show('lesson', +b.dataset.i); };
+  tabs.forEach((a) => { a.onclick = (e) => { e.preventDefault(); show(a.dataset.tab, a.dataset.tab === 'lesson' ? at : 0); }; });
+  function goHash() { const id = decodeURIComponent(location.hash.slice(1)); if (!id) return false; if (panels.some((p) => p.id === id)) { show(id); return true; } const i = parts.findIndex((p) => p.dataset.id === id); if (i >= 0) { show('lesson', i); if (S.whole) document.getElementById(id).scrollIntoView(); return true; } const el = document.getElementById(id), p = el?.closest('[data-panel]'); if (p) { show(p.id); el.hidden = false; el.scrollIntoView(); return true; } return false; }
+  addEventListener('hashchange', goHash);
+  const done = $('#done'), showDone = () => { const y = !!S.done[slug]; done.classList.toggle('quiet', y); done.textContent = y ? 'Undo' : 'I have finished this topic'; $('#finishhead').textContent = y ? 'Step finished. Well done!' : 'Ready to finish this step?'; $('#finishtext').textContent = y ? 'It comes back for a short revision in 2 days.' : 'Mark it finished when the recap makes sense and most practice questions feel easy. It comes back for a short revision in 2 days.'; if ($('#nextstep')) $('#nextstep').hidden = !y; steps(); };
+  function steps() { const put = (k, ok, txt) => { const l = $(`[data-tab=${k}]`); if (!l) return; l.classList.toggle('ok', !!ok); if (txt) $('small', l).textContent = txt; };
+    put('lesson', S.read[slug] || S.done[slug], S.read[slug] ? 'Read' : ''); for (const [k, sel] of [['past', '#past .q'], ['practice', '#pset .q']]) { const c = $$(sel), n = c.filter((x) => x.dataset.state !== 'new').length; put(k, c.length && n >= c.length, `${n} of ${c.length}`); } }
+  done.onclick = () => { if (S.done[slug]) delete S.done[slug]; else S.done[slug] = { t: Date.now(), r: 0 }; save(); showDone(); }; showDone();
+  topic.addEventListener('tried', steps);
   const note = $('#note'); note.value = S.notes[slug] || ''; note.oninput = () => { if (note.value) S.notes[slug] = note.value; else delete S.notes[slug]; save(); };
+  const was = S.last?.slug === slug ? S.last : null;
+  if (!goHash()) { const i = was?.sec ? parts.findIndex((p) => p.dataset.id === was.sec) : -1; if (i > 0) show('lesson', i, true); else show(was?.sec && panels.some((p) => p.id === was.sec) && was.sec !== 'finish' ? was.sec : 'lesson', 0, true); }
   const cards = $$('#pset .q');
   if (cards.length) {
     let show = 'all', limit = 10;
@@ -101,7 +121,7 @@ if (topic) {
     $('#more').onclick = () => { const first = cards.filter(fits)[limit]; limit += 10; draw(); first?.scrollIntoView({ block: 'start' }); };
     topic.addEventListener('tried', score);
     const want = decodeURIComponent(location.hash.slice(1)), i = cards.findIndex((c) => c.id === want); if (i >= limit) limit = Math.ceil((i + 1) / 10) * 10;
-    draw(); if (i >= 0) cards[i].scrollIntoView();
+    draw(); if (i >= 0) { cards[i].hidden = false; cards[i].scrollIntoView(); }
   }
 }
 

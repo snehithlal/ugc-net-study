@@ -1,0 +1,119 @@
+# u1
+Introduction to semiconductors, energy bands in solids, effective mass | energy-bands
+Density of states, Fermi levels | fermi-carriers
+PN junction, diode equation, diode equivalent circuit | pn-junction
+Breakdown in diodes, Zener diode, tunnel diode | zener-tunnel
+Metal-semiconductor junction: ohmic and Schottky contacts | metal-semiconductor
+JFET: characteristics and equivalent circuit | jfet
+MOSFET: characteristics and equivalent circuit | mosfet-basics, mos-inverter
+Low-dimensional devices: quantum wells, wires and dots. High electron mobility transistors (HEMT) | low-dimensional
+Solar cells: I-V characteristics, fill factor, efficiency | solar-cell
+LED, LCD and flexible display devices | led-lcd
+Emerging materials: graphene, carbon nanotubes, ZnO, SiC | emerging-materials
+# u2
+Crystal growth, epitaxy | crystal-growth
+Oxidation, lithography | oxidation-lithography
+Doping, etching | doping-etching
+Isolation methods, metallisation, bonding | metallization
+NMOS and CMOS structures and their fabrication | metallization, mos-inverter
+Thin film deposition and thin film devices | thin-films
+Characterisation: XRD, TEM, SEM, EDX | characterization
+MOS transistor characteristics and threshold voltage. NMOS and CMOS inverters | mos-inverter
+MOS technology and VLSI, scaling of MOS devices | mos-scaling
+Charge-coupled devices: structure, charge storage and transfer | ccd
+Basics of VLSI design, stick diagrams, layout design rules | vlsi-layout
+# u3
+Superposition, Thevenin, Norton and maximum power transfer theorems | network-theorems
+Network elements, nodal and mesh analysis | mesh-nodal
+Network graphs | network-graphs
+Laplace transform | laplace
+Fourier transform, signal representation | fourier
+Z-transform | z-transform
+Time and frequency response, AC and transient analysis | transient
+Passive filters | resonance-filters
+Two-port parameters: Z, Y, ABCD and h | two-port
+Transfer functions, poles and zeros, Bode plots | bode
+State variable method of circuit analysis | state-variables
+# u4
+Rectifiers, voltage regulated ICs and regulated power supply | rectifiers-regulators
+Biasing of BJT and FET, operating point and stability | bjt-biasing
+Amplifiers and classes of amplifiers | amplifiers
+Concept of feedback | feedback
+Hartley, Colpitts and phase shift oscillators | oscillators
+Operational amplifiers: characteristics and applications | op-amps
+Comparator, Schmitt trigger | comparators-schmitt
+Instrumentation amplifier | instrumentation-amp
+Wave shaping circuits, multivibrators | multivibrators
+Phase-locked loops | pll
+Active filters | active-filters
+Voltage to frequency and frequency to voltage converters | vf-converters
+# u5
+Logic families and logic gates | logic-families
+Boolean algebra and minimisation techniques | boolean-kmap
+Combinational circuits, multiplexers and demultiplexers | combinational
+Flip-flops, ripple, synchronous and asynchronous counters | flip-flops-counters
+Shift registers, ring counters | shift-registers
+Memories | memories
+A/D and D/A converters | adc-dac
+State machines: state variables, state tables, state diagrams, fundamental mode | state-machines
+PLD, CPLD, FPGA, sequential PLD | pld-fpga
+Digital system design using HDL | hdl
+# u6
+8086: architecture, addressing modes | 8086-architecture
+8086: instruction set and programming | 8086-instructions
+8086: interrupts, memory and I/O interfacing | 8086-interfacing
+8051: architecture, registers, stack | 8051-architecture
+8051: addressing modes, instruction set, assembly programs, subroutines | 8051-instructions
+8051: interrupts, timers and counters, serial communication, RS232 | 8051-timers-serial
+8051: LED, LCD, keyboard and stepper motor interfacing | 8051-interfacing
+# u7
+Electrostatics, vector calculus, Gauss's law, Laplace's and Poisson's equations | electrostatics
+Magnetostatics, Biot-Savart law, Ampere's law, electromagnetic induction | magnetostatics
+Maxwell's equations and wave equations, Poynting theorem | maxwell
+Plane waves in free space, dielectrics and conductors | plane-waves
+Reflection, refraction, polarisation, interference, coherence, diffraction | wave-optics
+Transmission lines: line equations, impedance, reflections, VSWR | transmission-lines
+Rectangular waveguides | waveguides
+Antennas: retarded potential, Hertzian dipole, half-wave antenna, patterns, gain, effective area, Friis equation | antennas
+Microwave sources and devices: reflex klystron, magnetron, TWT, Gunn, IMPATT, crystal detector, PIN diode | microwave-devices
+Radar: block diagram, frequencies and power, range equation | radar
+# u8
+Analog modulation and demodulation: AM, FM, PM | am-fm
+Superheterodyne receiver | receivers
+Random signals, noise, noise temperature, noise figure | noise
+Basic concepts of information theory | information-theory
+Error detection and correction | error-coding
+Digital modulation: PCM, ASK, FSK, PSK, BPSK, QPSK, QAM | digital-modulation
+TDM, FDM and multiple access techniques | multiplexing
+Data communications: modems, codes | data-communication
+Mobile and satellite communication | mobile-satellite
+Optical communication: LED and laser sources, PIN and APD detectors, fibre attenuation and dispersion, WDM | optical
+IoT for communication | iot
+# u9
+Power devices: SCR, DIAC, TRIAC, power transistors | power-devices
+Protection of thyristors, SCR triggering, dv/dt and di/dt, pulse triggering | scr-triggering
+AC and DC motors: construction and speed control | motors
+Switched mode power supply (SMPS), uninterrupted power supply (UPS) | smps-ups
+Open loop and closed loop systems, block diagram reduction, transfer function, signal flow graph | block-diagrams
+Stability criteria: Routh-Hurwitz and Nyquist | control-stability
+On-off, P, PI, PD and PID controllers | pid
+# u10
+Transducers: resistive, inductive, capacitive, piezoelectric, thermoelectric, Hall effect, photoelectric. Strain | transducers-bridges
+Measurement of displacement, velocity, acceleration, force, torque | motion-force
+Measurement of temperature, pressure, flow, humidity, thickness, pH | process-measurement
+Measurement of R, L and C, bridges and potentiometers | ac-bridges
+Measurement of voltage, current, power, energy, frequency, time and phase | electrical-measurement
+Digital multimeter, CRO, digital storage oscilloscope, spectrum analyser | instruments-cro
+Biomedical instruments: ECG, EEG, blood pressure | biomedical
+MEMS and its applications, sensors for IoT | mems-iot
+# p1
+Teaching: levels, learners, methods, support systems, evaluation | teaching-aptitude
+Research: types, steps, methods, ethics, thesis writing | research-aptitude
+Reading comprehension | comprehension
+Communication: types, barriers, classroom communication, mass media | communication-skills
+Mathematical reasoning: series, fractions, ratio, percentage, interest, averages | maths-reasoning
+Logical reasoning: arguments, Venn diagrams, Indian logic | logical-reasoning
+Data interpretation: charts, tables, data and governance | data-interpretation
+ICT: terms, internet, e-governance, digital learning | ict
+People, development and environment: goals, pollution, energy, disasters | environment
+Higher education system: history, structure, policies, governance | higher-education

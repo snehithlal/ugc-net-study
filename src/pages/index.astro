@@ -1,20 +1,20 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { units, topics, ready, pastQuestions, bySlug, unitLabel } from '../lib/content.mjs';
+import { units, topics, ready, pastQuestions, unitLabel } from '../lib/content.mjs';
+import { icon, unitIcon } from '../lib/icons.mjs';
 import { url } from '../lib/url.mjs';
 const practice = ready.reduce((n, t) => n + t.practice.length, 0);
-const path = topics.map((t) => ({ s: t.slug, t: t.title, u: `${t.unitLabel}, ${t.unitTitle}`, m: t.lesson ? t.minutes : 0, x: t.excerpt, n: t.practice.length + t.past.length, p: t.paper }));
+const path = topics.map((t) => ({ s: t.slug, t: t.title, u: t.unit, l: `${t.unitLabel}: ${t.unitTitle}`, m: t.lesson ? t.minutes : 0, n: t.practice.length + t.past.length, p: t.paper }));
+const f = path[0];
+const tiles = [['practice/#daily', 'target', "Today's five", 'A quick mixed quiz'], ['papers/', 'file-text', 'Past papers', `${pastQuestions.length} solved questions`], ['revise/', 'rotate-ccw', 'Revise', 'Topics and mistakes'], ['syllabus/', 'list-checks', 'Syllabus', 'Learn by syllabus line']];
 ---
 <Layout title="Home" page="home">
-  <section class="hero">
-    <h1 id="hello">Learn it again, simply.</h1>
-    <p id="herotext">Electronic Science for UGC NET, from the very basics. Follow the steps in order. Each one starts with a story and ends with practice.</p>
-    <p class="row"><a class="btn" id="resume" href={url(`learn/${topics[0].slug}/`)}>Start with step 1</a><a class="btn quiet" href={url('practice/#daily')}>Today's five questions</a></p>
-  </section>
-  <section class="stats" id="stats" hidden></section>
-  <section class="feed"><h2 class="sec">Up next</h2><div id="next"></div></section>
+  <h1 id="hello">UGC NET Electronic Science, from the very basics</h1>
+  <a class={`go ${f.u}`} id="go" href={url(`learn/${f.s}/`)}><small>Step 1 of {path.length}</small><h2>{f.t}</h2><p>{f.m} minutes to read, then {f.n} questions</p><span class="cta">Start</span></a>
+  <section class="goal" id="goal" hidden><Fragment set:html={icon('flame')} /><p><b id="streak"></b></p><p id="goaltext"></p><ul class="week"></ul></section>
+  <nav class="tiles" aria-label="Quick links" style="margin-top:1.3rem">{tiles.map(([h, i, t, s]) => <a href={url(h)}><Fragment set:html={icon(i)} /><b>{t}</b><small>{s}</small></a>)}</nav>
   <section><h2>Your path</h2>
-    <ol class="trail">{units.map((u) => <li><a href={url('learn/#' + u.id)}><span><small>{unitLabel(u)}</small>{u.title}</span><small class="n"></small></a><meter min="0" max={u.topics.length} value="0" data-topics={u.topics.map((t) => t.slug).join(' ')}></meter></li>)}</ol></section>
+    <ol class="trail">{units.map((u) => <li class={u.id}><a href={url('learn/#' + u.id)}><i class="badge" set:html={icon(unitIcon[u.id])} /><span><small>{unitLabel(u)}</small><br />{u.title}</span><small class="n"></small><meter min="0" max={u.topics.length} value="0" data-topics={u.topics.map((t) => t.slug).join(' ')}></meter></a></li>)}</ol></section>
   <section class="facts">
     <h2>The exam in short</h2>
     <p>Three hours, both papers together, on a computer. Paper 1 has 50 questions for 100 marks. Paper 2 has 100 questions for 200 marks. There are no negative marks, so answer everything.</p>

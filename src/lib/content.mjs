@@ -21,6 +21,8 @@ export const units = read('syllabus.txt').split(/^# /m).slice(1).map((block) => 
 });
 export const unitLabel = (u) => (u.paper === 1 ? 'Paper 1' : u.no ? `Unit ${u.no}` : 'Start here');
 export const papers = JSON.parse(read('papers.json'));
+// syllabus-official.txt: "# unit", then "official line | lesson, lesson"
+export const official = read('syllabus-official.txt').split(/^# /m).slice(1).map((b) => { const [id, ...l] = b.trim().split('\n'); return { id, lines: l.map((x) => { const [text, s] = x.split(' | '); return { text, slugs: s.split(', ') }; }) }; });
 const links = JSON.parse(read('links.json'));
 
 function hash(s) { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.codePointAt(0), 16777619); return (h >>> 0).toString(36); }
@@ -93,11 +95,18 @@ const html = (x) => ({ ...x, q: inline(x.q), options: x.options.map(inline), hin
 export const pastQuestions = papers.flatMap(parsePaper).map(html);
 export const stepIds = Object.keys(steps);
 
+// One screen for each heading, and one last screen for exam notes, mistakes and the recap
+function split(lesson) {
+  const html = lesson.html.replace(/<section class="note (?:exam|mistake|summary)">/, '<h2 id="recap">Recap</h2>$&');
+  return html.split(/(?=<h2 id=")/).filter((x) => x.trim()).map((h) => ({ id: (h.match(/<h2 id="([^"]*)"/) || [])[1], name: (h.match(/<h2[^>]*>([\s\S]*?)<\/h2>/) || ['', ''])[1].replace(/<annotation[\s\S]*?<\/annotation>|<span class="katex-html"[\s\S]*$/g, '').replace(/<[^>]+>/g, '').trim(), html: h }));
+}
+
 export const topics = units.flatMap((u) => u.topics.map((t) => {
   const lesson = has('lessons', t.slug + '.md') ? markdown(read('lessons', t.slug + '.md')) : null;
   const own = has('questions', t.slug + '.txt') ? parseQuestions(read('questions', t.slug + '.txt'), t.slug) : [];
   const order = { E: 0, M: 1, H: 2 };
   const practice = [...own, ...generated(t.slug)].map(html).sort((a, b) => order[a.level] - order[b.level]);
+  if (lesson) lesson.parts = split(lesson);
   const recap = lesson ? (lesson.html.match(/<section class="note summary"><h3>[\s\S]*?<\/h3>([\s\S]*?)<\/section>/) || [])[1] : `<ul>${t.notes.map((n) => `<li>${inline(n)}</li>`).join('')}</ul>`;
   const words = lesson ? lesson.html.replace(/<annotation[\s\S]*?<\/annotation>|<svg[\s\S]*?<\/svg>|<[^>]+>/g, ' ').split(/\s+/).length : 0;
   const first = lesson && lesson.html.match(/<section class="note (?:story|idea)">[\s\S]*?<p>([\s\S]*?)<\/p>/);

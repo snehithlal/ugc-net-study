@@ -1,7 +1,6 @@
 ---
-import '@fontsource-variable/source-sans-3/index.css';
-import '@fontsource-variable/source-serif-4/index.css';
-import '@fontsource-variable/source-serif-4/wght-italic.css';
+import '@fontsource-variable/atkinson-hyperlegible-next/index.css';
+import '@fontsource-variable/atkinson-hyperlegible-next/wght-italic.css';
 import 'katex/dist/katex.min.css';
 import '../styles/site.css';
 import { base, url } from '../lib/url.mjs';
@@ -9,7 +8,7 @@ import { icon } from '../lib/icons.mjs';
 const { title, page = '', desc = 'Simple lessons, solved past papers and practice for UGC NET Electronic Science.' } = Astro.props;
 const nav = [
   ['home', '', 'Home', 'house'],
-  ['learn', 'learn/', 'Learn', 'book-open'],
+  ['learn', 'learn/', 'Path', 'route'],
   ['practice', 'practice/', 'Practice', 'pencil-line'],
   ['papers', 'papers/', 'Papers', 'file-text'],
   ['revise', 'revise/', 'Revise', 'rotate-ccw'],
@@ -45,7 +44,7 @@ const nav = [
     </div>
   </header>
   <main id="main"><slot /></main>
-  <footer class="foot"><a href={url('plan/')}>Study plan</a><a href={url('progress/')}>My progress and backup</a><span>Not linked with UGC or NTA. Check dates and rules on <a href="https://ugcnet.nta.nic.in">ugcnet.nta.nic.in</a>.</span></footer>
+  <footer class="foot"><a href={url('syllabus/')}>Syllabus</a><a href={url('plan/')}>Study plan</a><a href={url('progress/')}>My progress and backup</a><span>Not linked with UGC or NTA. Check dates and rules on <a href="https://ugcnet.nta.nic.in">ugcnet.nta.nic.in</a>.</span></footer>
   <div id="toast" role="status" aria-live="polite"></div>
   <script>import '../scripts/app.js';</script>
 </body>

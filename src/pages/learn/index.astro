@@ -1,17 +1,18 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { units, bySlug, topics, unitLabel } from '../../lib/content.mjs';
+import { icon, unitIcon } from '../../lib/icons.mjs';
 import { url } from '../../lib/url.mjs';
 const step = Object.fromEntries(topics.map((t, i) => [t.slug, i + 1]));
 ---
 <Layout title="Learn" page="learn">
   <h1>Your path</h1>
-  <p class="lede">Go from top to bottom, one step at a time. The last ten steps are Paper 1. Do one of those each weekend.</p>
+  <p class="lede">Go from top to bottom, one step at a time. The last ten steps are Paper 1. Do one of those each weekend. <a href={url('syllabus/')}>See the official syllabus</a></p>
   <label class="find">Find a topic<input id="filter" type="search" placeholder="Try: flip-flop, antenna, Zener" autocomplete="off" /></label>
   <p id="nofind" class="empty" hidden>No topic has that word. Try a shorter one, or use the full search at the top.</p>
   {units.map((u) => (
-    <section class="unit" id={u.id}>
-      <h2><small>{unitLabel(u)}</small>{u.title}</h2>
+    <section class={`unit ${u.id}`} id={u.id}>
+      <h2><Fragment set:html={icon(unitIcon[u.id])} /><span><small>{unitLabel(u)}</small>{u.title}</span></h2>
       <ol class="topics">{u.topics.map((x) => { const t = bySlug[x.slug]; return (
         <li data-find={`${t.title} ${x.notes.join(' ')}`.toLowerCase()}><a href={url(`learn/${t.slug}/`)} data-topic={t.slug}><i class="no">{step[t.slug]}</i><span>{t.title}</span><small>{t.lesson ? <b>{t.minutes} min read</b> : 'Short notes'}{t.past.length > 0 && <span>{t.past.length} past question{t.past.length > 1 ? 's' : ''}</span>}</small></a></li>); })}</ol>
     </section>))}
