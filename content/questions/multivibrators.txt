@@ -1,0 +1,104 @@
+? E A multivibrator with no stable state is
++ astable
+- monostable
+- bistable
+- a Schmitt trigger
+~ The swing door that never rests.
+= "A-stable" means not stable.
+It changes by itself all the time and gives a square wave.
+? E A flip-flop is a
++ bistable multivibrator
+- monostable multivibrator
+- astable multivibrator
+- clipper
+~ It can stay at 0 or at 1.
+= It has two stable states and changes only when told.
+So it is bistable.
+? E A circuit that gives one pulse of fixed length for each trigger is
++ monostable
+- astable
+- bistable
+- an integrator
+~ The spring door of a bank.
+= It has one resting state.
+A trigger moves it away for a fixed time, then it returns.
+? E The pulse width of a monostable 555 is
++ $1.1RC$
+- $0.69RC$
+- $1.44RC$
+- $2.2RC$
+~ Charging from 0 to two thirds of the supply.
+= $\frac23=1-e^{-T/RC}$.
+$e^{-T/RC}=\frac13$, so $T=RC\ln3=1.1RC$.
+? E Inside a 555 timer, the comparator levels are
++ $V_{CC}/3$ and $2V_{CC}/3$
+- $V_{CC}/2$ and $V_{CC}$
+- $V_{CC}/4$ and $3V_{CC}/4$
+- 0 and $V_{CC}$
+~ Three equal resistors in series.
+= Three 5 kΩ resistors divide the supply into three equal parts.
+? M The duty cycle of a basic astable 555 is always
++ more than 50%
+- less than 50%
+- exactly 50%
+- 100%
+~ Charging uses both resistors; discharging uses only one.
+= On time $\propto R_A+R_B$. Off time $\propto R_B$.
+The on time is always longer.
+? E A square wave given to a differentiator with a small RC gives
++ sharp spikes
+- a triangular wave
+- a sine wave
+- a wider square wave
+~ The derivative is large only where there is a jump.
+= Flat parts have zero slope.
+At each edge the slope is very large, so a spike appears.
+? E A circuit that removes a part of a wave above a certain level is a
++ clipper
+- clamper
+- doubler
+- filter
+~ Scissors.
+= A clipper cuts. A clamper moves the whole wave without cutting.
+? E A clamper changes
++ the DC level of a signal
+- its shape
+- its frequency
+- its peak-to-peak value
+~ It lifts the whole picture.
+= The capacitor holds a DC voltage that is added to the signal.
+Shape, frequency and peak-to-peak value stay the same.
+? M A square wave oscillator made from one Schmitt trigger inverter needs, in addition,
++ one resistor and one capacitor
+- two transistors
+- a crystal only
+- a transformer
+~ The capacitor must charge and discharge between the two levels.
+= The resistor joins output to input and the capacitor joins input to ground.
+The capacitor voltage moves between $V_{LT}$ and $V_{UT}$ for ever.
+? M A voltage applied to pin 5 of an astable 555 changes
++ its frequency
+- only its supply current
+- nothing
+- its output to a sine wave
+~ Pin 5 is joined to the divider.
+= Pin 5 sets the upper level directly and the lower level as its half.
+The capacitor then needs a different time.
+So the frequency follows the voltage: a VCO.
+? E To make a triangular wave from a square wave, we use
++ an integrator
+- a differentiator
+- a clipper
+- a comparator
+~ The integral of a constant is a ramp.
+= A constant level gives a straight rise.
+When the level changes sign, the ramp goes down.
+Together they make a triangle.
+? E A precision rectifier can rectify signals much smaller than 0.7 V because
++ the diode is inside the feedback loop of an op-amp
+- it uses a germanium diode
+- it has a transformer
+- it uses no diode
+~ The diode drop is divided by the gain.
+= The op-amp output rises by itself to cover the diode drop.
+Seen from the input, the drop is $0.7/A$, only a few microvolts.

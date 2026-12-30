@@ -1,0 +1,106 @@
+## The story
+
+::: story The three sieves in the kitchen
+In a kitchen there are sieves. One keeps the big stones and lets the flour pass. Another keeps the flour and lets only water pass. A filter is a sieve for **frequencies**.
+
+A passive filter (R, L, C) works like a tired sieve: some of the good flour is also lost, and low-frequency coils are as big as a brick. Put an **op-amp** inside, and the sieve becomes active. It can add strength, needs no coil, and does not care what is connected after it.
+:::
+
+## Active or passive?
+
+| | Active (R, C, op-amp) | Passive (R, L, C) |
+|---|---|---|
+| Gain | can be above 1 | never above 1 (RC) |
+| Coils | not needed | often needed |
+| Loading | no problem (buffer) | changes with load |
+| Power supply | needed | not needed |
+| High frequency | limited by the op-amp (below about 1 MHz) | good |
+| Large power | no | yes |
+
+## First order
+
+**Low-pass:** an RC network and a non-inverting amplifier.
+
+$$f_c=\frac1{2\pi RC}\qquad A=1+\frac{R_f}{R_1}\qquad|H|=\frac{A}{\sqrt{1+(f/f_c)^2}}$$
+
+Exchange R and C to get a **high-pass**. Beyond $f_c$ the slope is **20 dB/decade**.
+
+## Second order: Sallen-Key
+
+Two RC sections and one op-amp. Slope **40 dB/decade**.
+
+$$f_c=\frac{1}{2\pi\sqrt{R_1R_2C_1C_2}}$$
+
+With equal R and equal C, the gain decides the shape: $A=3-\dfrac1Q$. For **Butterworth**, $Q=0.707$, so $A=\mathbf{1.586}$. If A reaches 3 it becomes an oscillator (the Wien bridge!).
+
+**Order $n$** gives $20n$ dB/decade. Higher orders are made by cascading first and second order sections. An order of 5 = 2 + 2 + 1.
+
+::: example how many dB?
+**Question.** A third-order low-pass filter has $f_c=1$ kHz. How much does it weaken a 10 kHz signal?
+
+10 kHz is one decade above. $3\times20=\mathbf{60\ dB}$, a voltage ratio of 1/1000.
+:::
+
+## Band filters
+
+- **Band-pass:** high-pass followed by low-pass (wide), or one op-amp with multiple feedback (narrow). Wide: $Q<10$. Narrow: $Q>10$. $Q=\dfrac{f_0}{f_H-f_L}$, $f_0=\sqrt{f_Hf_L}$.
+- **Band-stop (notch):** the **twin-T** network, $f_N=\dfrac1{2\pi RC}$. Used to remove 50 Hz hum.
+- **All-pass:** same gain for all frequencies; changes only **phase**. Used to correct delay.
+
+$$H=\frac{1-j\omega RC}{1+j\omega RC}\qquad\phi=-2\tan^{-1}(2\pi fRC)$$
+
+- **State variable filter:** gives low-pass, high-pass and band-pass at the same time, with separate control of Q.
+
+## The four famous shapes
+
+{{fig:filter-shapes}}
+
+| Type | Special quality | Weakness |
+|---|---|---|
+| **Butterworth** | **flattest** pass band | medium sharpness |
+| **Chebyshev** | sharper cut | ripple in the pass band |
+| Inverse Chebyshev | flat pass band | ripple in the stop band |
+| **Elliptic (Cauer)** | **sharpest** for its order | ripple in both bands |
+| **Bessel** | **most linear phase**, keeps pulse shape | slowest cut |
+
+Butterworth of order $n$: $|H|=\dfrac1{\sqrt{1+(f/f_c)^{2n}}}$. At $f_c$ it is always −3 dB, whatever the order.
+
+::: example order needed
+**Question.** A Butterworth low-pass must reduce a signal at $4f_c$ by at least 40 dB. Find the order.
+
+$20n\log_{10}4\ge40$, so $12.04n\ge40$ and $n\ge3.3$. Choose $n=\mathbf4$.
+:::
+
+## Switched capacitor filters
+
+On a chip, large and exact resistors are hard to make. A small capacitor switched to and fro by a clock moves a little charge each time. It behaves like a resistor:
+
+$$R_{eq}=\frac{1}{f_{clk}C}$$
+
+The cut-off depends on a **ratio of capacitors** and the clock, both very exact. Change the clock and you tune the filter.
+
+::: example switched capacitor
+$C=1$ pF, $f_{clk}=100$ kHz: $R=\dfrac1{10^5\times10^{-12}}=\mathbf{10\ M\Omega}$, on a tiny area.
+:::
+
+::: check An ECG pulse must keep its exact shape. Which filter type would you choose?
+**Bessel**, because its phase is nearly linear, so all frequencies are delayed equally.
+:::
+
+::: exam
+Slope per order, matching each type with its quality, advantages over passive filters, and $f_c$.
+:::
+
+::: mistake
+- **"Active filters use inductors."** Avoiding them is the main reason to use active filters.
+- **Butterworth has ripple.** No; Chebyshev has.
+- **Counting sections as orders.** Count the poles.
+:::
+
+::: summary
+- $f_c=1/2\pi RC$; $20n$ dB/decade for order $n$.
+- Butterworth flat, Chebyshev ripple but sharp, elliptic sharpest, Bessel linear phase.
+- Sallen-Key equal parts: $A=3-1/Q=1.586$ for Butterworth.
+- All-pass changes phase only; twin-T makes a notch.
+- Switched capacitor: $R=1/(fC)$.
+:::

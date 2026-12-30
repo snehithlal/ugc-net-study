@@ -1,0 +1,105 @@
+? E The Barkhausen criterion for steady oscillation is
++ loop gain 1 and loop phase 0° or 360°
+- loop gain 0 and phase 180°
+- loop gain 10 and phase 90°
+- loop gain 1 and phase 180°
+~ The returned signal must be a perfect copy.
+= The returned signal must have the same size: $|A\beta|=1$.
+It must also be in step: phase 0° or 360°.
+? E An oscillator changes
++ DC power into AC power
+- AC power into DC power
+- light into sound
+- low voltage AC into high voltage AC
+~ It has no signal input, only a supply.
+= Its only source of energy is the DC supply.
+Its output is an alternating wave.
+? E The gain needed by the amplifier of an op-amp RC phase shift oscillator is at least
++ 29
+- 3
+- 1
+- 10
+~ The network returns 1/29.
+= At the oscillation frequency three equal RC sections give $\beta=1/29$.
+$|A\beta|\ge1$ needs $|A|\ge29$. The Wien bridge needs 3.
+? E The gain needed in a Wien bridge oscillator is
++ 3
+- 29
+- 1
+- 6
+~ The network returns one third.
+= At $f=1/2\pi RC$, $\beta=1/3$ with zero phase shift.
+So A = 3, with $R_f=2R_1$.
+? E Which oscillator uses a tapped coil (two inductors) for feedback?
++ Hartley
+- Colpitts
+- Wien bridge
+- crystal
+~ H for henry.
+= Hartley: two inductors and one capacitor.
+Colpitts: two capacitors and one inductor.
+? E Which oscillator has the most stable frequency?
++ crystal oscillator
+- RC phase shift oscillator
+- Hartley oscillator
+- Colpitts oscillator
+~ It is inside every quartz watch.
+= A quartz crystal has a Q of $10^4$ to $10^6$.
+A very sharp resonance hardly allows the frequency to move.
+? E For audio frequencies the most commonly used sine wave oscillator is the
++ Wien bridge
+- Colpitts
+- Hartley
+- crystal
+~ LC coils are too large at audio frequency.
+= RC circuits suit low frequencies.
+The Wien bridge gives low distortion and easy tuning.
+? E The initial signal that starts an oscillator is
++ noise
+- a sine wave from outside
+- the AC mains
+- a light pulse
+~ It is always present in every circuit.
+= Noise or the switching transient contains all frequencies.
+The loop builds up only the one with correct phase.
+? E In an RC phase shift oscillator, each of three equal sections gives about
++ 60°
+- 90°
+- 45°
+- 180°
+~ The amplifier gives 180°. How much is left?
+= Total needed: 360°.
+The inverting amplifier gives 180°, so the network must give 180°.
+$180/3=60°$.
+? M A thinner quartz crystal has
++ a higher resonant frequency
+- a lower resonant frequency
+- the same resonant frequency
+- no piezoelectric effect
+~ A thin string gives a high note.
+= Frequency is inversely proportional to thickness.
+So thinner means higher.
+? M Between its series and parallel resonant frequencies, a crystal behaves as
++ an inductor
+- a capacitor
+- a resistor
+- an open circuit
+~ It can take the place of the coil in a Colpitts circuit.
+= Below $f_s$ it is capacitive; above $f_p$ it is capacitive again.
+Only between them is it inductive.
+? M If the loop gain of an oscillator is slightly less than 1, the oscillation
++ dies out
+- grows without limit
+- stays constant
+- doubles its frequency
+~ Each trip round the loop returns a little less.
+= Each time the signal returns smaller.
+After many trips it vanishes.
+? E The frequency 32,768 Hz is used in watches because it equals
++ $2^{15}$, so it can be divided down to 1 Hz
+- the mains frequency
+- the speed of sound
+- $10^5/3$
+~ Flip-flops divide by 2.
+= $2^{15}=32768$.
+Fifteen flip-flops, each dividing by 2, give exactly 1 Hz.

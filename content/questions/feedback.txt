@@ -1,0 +1,90 @@
+? E Negative feedback in an amplifier
++ reduces gain and increases bandwidth
+- increases gain and reduces bandwidth
+- increases both
+- reduces both
+~ Gain × bandwidth stays the same.
+= Gain is divided by $(1+A\beta)$.
+Bandwidth is multiplied by the same factor.
+? E If $A\beta\gg1$, the closed-loop gain of a negative feedback amplifier is nearly
++ $1/\beta$
+- $A$
+- $\beta$
+- $A\beta$
+~ Neglect 1 in the bottom.
+= $A_f=\dfrac{A}{1+A\beta}\approx\dfrac{A}{A\beta}=\dfrac1\beta$.
+So it depends only on the feedback resistors.
+? E Voltage-series feedback makes the input and output resistances
++ higher and lower, respectively
+- lower and higher, respectively
+- both higher
+- both lower
+~ Series mixing raises $R_{in}$. Voltage sampling lowers $R_{out}$.
+= Series mixing: input resistance × (1 + Aβ).
+Voltage sampling: output resistance ÷ (1 + Aβ).
+? E Which feedback raises the output resistance?
++ current sampling
+- voltage sampling
+- shunt mixing only
+- series mixing only
+~ Holding the current steady makes a current source.
+= Current sampling keeps the output current constant.
+A good current source has a high output resistance.
+? E An inverting op-amp amplifier uses
++ voltage-shunt feedback
+- voltage-series feedback
+- current-series feedback
+- current-shunt feedback
+~ $R_f$ joins the output directly to the input node.
+= The output voltage is sampled.
+A current is fed back to the same input node: shunt mixing.
+So voltage-shunt.
+? E A CE amplifier with an unbypassed emitter resistor has
++ current-series feedback
+- voltage-shunt feedback
+- voltage-series feedback
+- no feedback
+~ The voltage across $R_E$ depends on the output current.
+= $R_E$ carries the output current: current sampling.
+Its voltage is in series with the input: series mixing.
+? E Negative feedback cannot reduce
++ noise that comes with the input signal
+- harmonic distortion of the output stage
+- change of gain with temperature
+- the voltage gain
+~ The amplifier cannot tell it from the signal.
+= Input noise is amplified and fed back exactly like the signal.
+So the ratio of signal to noise at the input is not improved.
+? M A feedback amplifier may oscillate if its loop gain has
++ three or more poles
+- one pole
+- no pole
+- only zeros
+~ The extra phase lag must reach 180°.
+= One pole gives at most 90° and two only approach 180°.
+With three poles the lag can cross 180° while the gain is still above 1.
+? M Dominant pole compensation makes an amplifier stable by
++ reducing the loop gain below 1 before the phase lag reaches 180°
+- increasing the gain at high frequency
+- adding a pole in the right half plane
+- removing the feedback
+~ Let one pole act very early.
+= A pole at a very low frequency makes the gain fall at −20 dB/decade early.
+By the time other poles add lag, the loop gain is already below 1.
+? E The quantity $1+A\beta$ is called the
++ amount of feedback or desensitivity
+- open-loop gain
+- noise figure
+- slew rate
+~ By this factor the amplifier becomes less sensitive.
+= Changes of gain are divided by $1+A\beta$.
+So it is called desensitivity.
+? E Positive feedback is used mainly in
++ oscillators
+- voltage followers
+- audio power amplifiers
+- voltage regulators
+~ The output must support itself.
+= Positive feedback adds to the input.
+With loop gain 1 the output continues without input: an oscillator.
+It is also used in Schmitt triggers.

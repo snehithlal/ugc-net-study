@@ -249,3 +249,68 @@ export const figures = {};
   b += t(44, 28, '0 dB', 'text-anchor="end" class="sm"') + t(44, 100, '−40', 'text-anchor="end" class="sm"') + t(44, 128, '0°', 'text-anchor="end" class="sm"') + t(44, 192, '−90°', 'text-anchor="end" class="sm"') + t(X(2) + 6, 24, '3 dB below') + t(X(2) + 8, 154, '−45°') + t(286, 46, '−20 dB/decade', mid) + ['0.01', '0.1', '1', '10'].map((s, i) => t(X(i), 210, s, mid + ' class="sm"')).join('') + t(196, 224, 'frequency ÷ corner frequency', mid);
   figures['bode-one'] = fig(360, 230, b, 'One pole. The dashed ruler lines are close to the real curve everywhere except near the corner.');
 }
+
+{ // Power supply chain
+  const w = (x, f0, n) => ln(curve(f0, 0, 1, (u, y) => [x + u * 58, 50 - y * 24], 160), 'c1') + ln(`M${x} 50h58`, 'dash') + t(x + 29, 96, n, mid);
+  const s = (u) => Math.sin(u * 4 * Math.PI);
+  let b = w(8, s, 'mains') + w(98, (u) => Math.abs(s(u)), 'rectified') + w(188, (u) => { const p = (u * 4 + 0.5) % 1; return p > 0.8 ? 0.72 + (p - 0.8) * 1.4 : 1 - p * 0.35; }, 'filtered') + w(278, () => 0.8, 'regulated');
+  for (const x of [74, 164, 254]) b += ln(`M${x} 50h14m-6 -5l6 5-6 5`, 'arrow');
+  figures['psu-chain'] = fig(345, 104, b, 'From mains to clean DC. Each block makes the line a little calmer.');
+}
+{ // Load line
+  const map = (x, y) => [40 + x * 23, 160 - y * 21]; let b = ln('M40 12V160H345');
+  [1.2, 2.4, 3.6, 4.8].forEach((i, k) => { b += ln(curve((v) => i * (1 - Math.exp(-v / 0.25)) * (1 + v * 0.006), 0, 12.6, map), 'w') + t(334, map(0, i)[1] - 7, `I<tspan dy="3" font-size="9">B${k + 1}</tspan>`, 'text-anchor="end"'); });
+  const q = map(6, 3); b += ln(`M${map(0, 6).join(' ')}L${map(12, 0).join(' ')}`, 'c2') + dot(...q) + t(q[0] + 8, q[1] - 6, 'Q') + t(48, 34, 'V<tspan dy="3" font-size="9">CC</tspan><tspan dy="-3">/R</tspan><tspan dy="3" font-size="9">C</tspan>') + t(316, 176, 'V<tspan dy="3" font-size="9">CC</tspan>', mid) + t(170, 176, 'V<tspan dy="3" font-size="9">CE</tspan>', mid);
+  figures['load-line'] = fig(360, 184, b, 'The load line joins cut-off and saturation. Rest at Q near its middle, so the signal can swing both ways.');
+}
+{ // Amplifier frequency response
+  const F = (d) => -10 * Math.log10(1 + 10 ** (2 * (1.6 - d))) - 10 * Math.log10(1 + 10 ** (2 * (d - 5))), map = (d, y) => [40 + d * 46, 34 - y * 4];
+  const b = ln('M40 14V160H345') + ln(curve(F, 0.2, 6.4, map), 'c1') + ln(`M${map(1.6, 0)[0]} 46V160M${map(5, 0)[0]} 46V160`, 'dash') + t(map(1.6, 0)[0], 176, 'f<tspan dy="3" font-size="9">L</tspan>', mid) + t(map(5, 0)[0], 176, 'f<tspan dy="3" font-size="9">H</tspan>', mid) + t(192, 24, 'mid band: steady gain', mid) + t(192, 104, 'bandwidth', mid) + ln('M124 110H262M130 105l-6 5 6 5M256 105l6 5-6 5') + t(44, 50, 'coupling') + t(44, 64, 'capacitors', 'class="sm"') + t(300, 50, 'internal') + t(300, 64, 'capacitance', 'class="sm"');
+  figures['amp-response'] = fig(360, 184, b, 'Gain against frequency (log scale). At the two cut-off points the gain is 3 dB lower.');
+}
+{ // Feedback loop
+  const b = '<circle class="part" cx="90" cy="50" r="13"/><rect class="part" x="150" y="30" width="70" height="40"/><rect class="part" x="150" y="105" width="70" height="36"/>' + t(185, 55, 'A', mid + ' class="big"') + t(185, 128, 'β', mid + ' class="big"') + ln('M20 50H77M103 50H150M220 50H330M280 50V123H220M150 123H90V63') + ln('M66 45l10 5-10 5M139 45l10 5-10 5M85 74l5-10 5 10') + t(72, 40, '+') + t(98, 78, '−') + t(20, 42, 'input') + t(330, 42, 'output', 'text-anchor="end"') + dot(280, 50);
+  figures['feedback-loop'] = fig(350, 150, b, 'A part β of the output returns and is subtracted from the input.');
+}
+
+{ // Oscillator loop with growing wave
+  let b = '<rect class="part" x="40" y="26" width="86" height="40"/><rect class="part" x="40" y="104" width="86" height="40"/>' + t(83, 50, 'amplifier A', mid) + t(83, 122, 'frequency', mid) + t(83, 135, 'network β', mid) + ln('M126 46H150V124H126M40 124H16V46H40M34 41l6 5-6 5M132 119l-6 5 6 5') + ln('M150 84H178M172 79l6 5-6 5');
+  b += ln(curve((x) => Math.sin(x * 34) * Math.min(1, 0.03 * Math.exp(x * 7)), 0, 1, (x, y) => [190 + x * 160, 84 - y * 34], 420), 'c1') + t(222, 136, 'noise grows') + t(302, 136, 'steady');
+  figures['osc-loop'] = fig(360, 152, b, 'No input is needed. Noise goes round the loop, grows, and settles when the loop gain is 1.');
+}
+{ // Schmitt trigger circuit and loop
+  let b = amp(70, 62) + ln('M20 47H70M136 62H170M170 62V130H140M90 130H46V77H70') + res(90, 130, 'R_2') + ln('M46 130V136') + `<rect class="part" x="37" y="136" width="18" height="34"/>` + t(30, 156, 'R<tspan dy="3" font-size="9">1</tspan>', 'text-anchor="end"') + gnd(46, 170) + t(14, 42, 'input') + t(160, 54, 'output') + dot(46, 130) + dot(170, 62);
+  b += ln('M210 100H345M278 30V170') + ln('M222 50H318V150H338', 'c1') + ln('M334 150H238V50', 'c1') + ln('M313 96l5 8 5-8M233 108l5-8 5 8', 'c1') + t(326, 114, 'V<tspan dy="3" font-size="9">UT</tspan>') + t(230, 114, 'V<tspan dy="3" font-size="9">LT</tspan>', 'text-anchor="end"') + t(286, 28, 'output') + t(345, 92, 'in', 'text-anchor="end"');
+  figures.schmitt = fig(360, 194, b, 'Two switching levels make a loop. Between them, the output keeps its old value.');
+}
+{ // Instrumentation amplifier
+  const A = (x, y, up) => `<path class="part" d="M${x} ${y - 24}V${y + 24}L${x + 42} ${y}Z"/>` + t(x + 5, y - 9, up ? '+' : '−') + t(x + 5, y + 16, up ? '−' : '+');
+  const R = (x, y, n, v) => (v ? `<rect class="part" x="${x - 7}" y="${y}" width="14" height="30"/>${t(x + 12, y + 19, n)}` : `<rect class="part" x="${x}" y="${y - 7}" width="36" height="14"/>${t(x + 18, y - 11, n, mid)}`);
+  let b = A(50, 34, 1) + A(50, 180) + ln('M14 25H50M14 189H50M50 43H40V68H104V34H92M104 34H150M50 171H40V146H104V180H92M104 180H150') + ln('M40 92V68M40 122V146') + R(40, 92, 'R_G', 1).replace(/[_]/g, '');
+  b = A(50, 34, 1) + A(50, 180) + ln('M14 25H50M14 189H50M92 34H150M92 180H150M112 34V40M112 70V92M112 122V144M112 174V180M50 43H40V81H112M50 171H40V133H112') + `<rect class="part" x="105" y="40" width="14" height="30"/><rect class="part" x="105" y="92" width="14" height="30"/><rect class="part" x="105" y="144" width="14" height="30"/>` + t(124, 59, 'R') + t(124, 111, 'R<tspan dy="3" font-size="9">G</tspan>') + t(124, 163, 'R') + [[112, 34], [112, 81], [112, 133], [112, 180]].map(([x, y]) => dot(x, y)).join('');
+  b += R(150, 34, 'R_2') + R(150, 180, 'R_2') + ln('M186 34H200V98H230M186 180H200V116H230') + A(230, 107) + ln('M200 34H218M254 34H300V107H272M300 107H340M200 180H218M254 180H270') + R(218, 34, 'R_3') + R(218, 180, 'R_3') + gnd(270, 180) + dot(200, 34) + dot(200, 180) + dot(300, 107) + t(14, 18, 'V<tspan dy="3" font-size="9">1</tspan>') + t(14, 204, 'V<tspan dy="3" font-size="9">2</tspan>') + t(340, 100, 'V<tspan dy="3" font-size="9">o</tspan>', 'text-anchor="end"');
+  figures['in-amp'] = fig(350, 212, b, 'Two buffers take the weak signals. The third op-amp keeps only their difference.');
+}
+{ // 555 capacitor and output waveforms
+  const X = (u) => 60 + u * 280; let d1 = `M${X(0)} 90`, d2 = `M${X(0)} 160`; const N = 3, on = 0.6;
+  for (let k = 0; k < N; k++) for (let i = 0; i <= 40; i++) { const u = i / 40, x = X((k + u) / N), v = u < on ? 1 - (2 / 3) * Math.exp(-u / on * Math.LN2) : (2 / 3) * Math.exp(-(u - on) / (1 - on) * Math.LN2); d1 += `L${x.toFixed(1)} ${(110 - v * 90).toFixed(1)}`; d2 += `L${x.toFixed(1)} ${u < on ? 134 : 160}`; }
+  const b = ln('M60 14V110H345M60 124V166H345') + ln(`M60 80H345M60 50H345`, 'dash') + ln(d1.replace('M60 90', `M${X(0)} 80`), 'c1') + ln(d2, 'c2') + t(54, 54, '⅔ Vcc', 'text-anchor="end"') + t(54, 84, '⅓ Vcc', 'text-anchor="end"') + t(54, 150, 'output', 'text-anchor="end"') + t(54, 24, 'capacitor', 'text-anchor="end"');
+  figures['timer-555'] = fig(360, 174, b, 'Astable 555. The capacitor moves between one third and two thirds of the supply. Rising: output high. Falling: output low.');
+}
+
+{ // PLL loop
+  const B = (x, y, a, c) => `<rect class="part" x="${x}" y="${y}" width="76" height="42"/>` + t(x + 38, y + (c ? 18 : 25), a, mid) + (c ? t(x + 38, y + 32, c, mid) : '');
+  const b = B(60, 24, 'phase', 'detector') + B(170, 24, 'low-pass', 'filter') + B(170, 104, 'VCO') + B(60, 104, '÷ N', '(optional)') + ln('M10 45H60M136 45H170M246 45H300V125H246M170 125H136M98 104V66M300 125H345') + ln('M54 40l6 5-6 5M164 40l6 5-6 5M252 120l-6 5 6 5M142 120l-6 5 6 5M93 72l5-6 5 6') + dot(300, 125) + t(10, 38, 'input') + t(306, 40, 'error') + t(306, 53, 'voltage') + t(345, 118, 'output', 'text-anchor="end"');
+  figures['pll-loop'] = fig(360, 156, b, 'The loop moves the VCO until its phase follows the input. With a divider N, the output is N times the input.');
+}
+{ // Filter shapes
+  const map = (x, y) => [40 + x * 122, 150 - y * 118], T = (n, x) => (Math.abs(x) <= 1 ? Math.cos(n * Math.acos(x)) : Math.cosh(n * Math.acosh(x)));
+  const b = ln('M40 14V150H345') + ln(curve((x) => 1 / Math.sqrt(1 + x ** 8), 0, 2.4, map), 'c1') + ln(curve((x) => 1 / Math.sqrt(1 + 0.35 * T(4, x) ** 2), 0, 2.4, map, 500), 'c2') + ln(curve((x) => Math.exp(-0.347 * x * x), 0, 2.4, map), 'dash') + ln('M162 40V150', 'dash') + t(162, 166, 'f<tspan dy="3" font-size="9">c</tspan>', mid) + t(200, 34, 'blue: Butterworth') + t(200, 50, 'orange: Chebyshev') + t(200, 66, 'dashed: Bessel');
+  figures['filter-shapes'] = fig(360, 174, b, 'Fourth-order low-pass shapes. Chebyshev cuts sharper but has ripple. Bessel is gentle but keeps pulse shapes.');
+}
+{ // V/F and back
+  const B = (x, a, c) => `<rect class="part" x="${x}" y="30" width="66" height="42"/>` + t(x + 33, 48, a, mid) + t(x + 33, 62, c, mid);
+  const p = (x, n, w, gap) => { let d = `M${x} 116`; for (let i = 0; i < n; i++) d += `h${gap}v-20h${w}v20`; return d + 'h6'; };
+  const b = B(40, 'V/F', 'converter') + B(148, 'long', 'cable') + B(256, 'F/V', 'converter') + ln('M8 51H40M106 51H148M214 51H256M322 51H352M34 46l6 5-6 5M142 46l6 5-6 5M250 46l6 5-6 5') + ln(p(30, 5, 4, 14), 'c1') + ln(p(200, 11, 4, 7), 'c2') + t(76, 136, 'low voltage: few pulses', mid) + t(266, 136, 'high voltage: many pulses', mid) + t(8, 42, 'volts') + t(352, 42, 'volts', 'text-anchor="end"');
+  figures['vf-chain'] = fig(360, 146, b, 'The information is in the number of pulses, not in their height.');
+}

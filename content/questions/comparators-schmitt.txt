@@ -1,0 +1,104 @@
+? E A Schmitt trigger uses
++ positive feedback
+- negative feedback
+- no feedback
+- current feedback only
+~ The change must push itself forward.
+= A part of the output returns to the + input.
+It supports the present state and makes switching sharp.
+That is positive feedback.
+? E The difference between the two switching levels of a Schmitt trigger is called
++ hysteresis voltage
+- offset voltage
+- saturation voltage
+- slew rate
+~ The width of its stubbornness.
+= $V_H=V_{UT}-V_{LT}$.
+Changes smaller than this are ignored.
+? E The main advantage of a Schmitt trigger over a simple comparator is
++ immunity to noise near the switching level
+- a higher input resistance
+- a sine wave output
+- lower cost
+~ Think of the street light at dusk.
+= Noise makes a comparator switch many times.
+The Schmitt trigger needs a change larger than $V_H$ to switch back.
+? E If a large sine wave is given to a Schmitt trigger, its output is a
++ square wave
+- sine wave
+- triangular wave
+- DC voltage
+~ Only two output levels exist.
+= The output is either high or low.
+It switches at the two levels, giving a rectangular wave of the same frequency.
+? E An op-amp comparator normally works
++ in open loop
+- with negative feedback
+- as an integrator
+- in the linear region
+~ It must go fully to one side.
+= Without feedback the huge gain drives the output to saturation.
+So the output shows only which input is larger.
+? E In a comparator with $V_+=2$ V, $V_-=2.5$ V and ±12 V supplies, the output is near
++ −12 V
+- +12 V
+- 0 V
+- −0.5 V
+~ Which input is larger?
+= $V_+-V_-=-0.5$ V: negative.
+The huge gain drives the output to negative saturation.
+? E A comparator with zero reference is called a
++ zero crossing detector
+- peak detector
+- clamper
+- sample and hold
+~ When does it switch?
+= It changes state each time the input passes through 0 V.
+? M A sine wave with a peak smaller than both threshold levels is given to a Schmitt trigger. The output
++ does not change
+- is a square wave
+- is a sine wave
+- oscillates at a high frequency
+~ Does the input ever reach a level?
+= The input never crosses $V_{UT}$ or $V_{LT}$.
+So the state never changes.
+? M In an inverting Schmitt trigger, raising $R_2$ (output to + input) makes the hysteresis
++ smaller
+- larger
+- unchanged
+- infinite
+~ $V_H=2R_1V_{sat}/(R_1+R_2)$.
+= $R_2$ is only at the bottom.
+A larger $R_2$ gives less feedback and a smaller $V_H$.
+? E A Schmitt trigger is a type of
++ bistable multivibrator
+- monostable multivibrator
+- linear amplifier
+- low-pass filter
+~ How many stable states has it?
+= The output can rest high or low for ever.
+Two stable states: bistable.
+? E A comparator can be seen as
++ a one-bit A/D converter
+- a D/A converter
+- a memory
+- a voltage regulator
+~ Analog in, 0 or 1 out.
+= It answers one question: is the input above the reference?
+The answer is one bit.
+? M A comparator IC with an open collector output needs
++ a pull-up resistor
+- negative feedback
+- a transformer
+- an inductor in series with the input
+~ An open collector can only pull down.
+= The output transistor can connect the output to ground but cannot give a high level.
+A resistor to the supply gives the high level.
+? E The chip 7414 contains
++ Schmitt trigger inverters
+- NAND gates
+- decade counters
+- op-amps
+~ Its symbol has a small hysteresis loop.
+= 7404 is a plain inverter.
+7414 has six inverters with hysteresis.

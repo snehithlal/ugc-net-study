@@ -1,0 +1,126 @@
+## The story
+
+::: story From a wild river to a calm tap
+The mains is a wild river that changes direction 50 times a second. Your phone needs a calm tap that always flows one way at the same pressure.
+
+Four workers do the job, one after another. The **transformer** brings the height down. The **rectifier** is a one-way gate that stops the backward flow. The **filter** is a pond that smooths the waves. The **regulator** is a careful person who keeps the level fixed whatever happens. Open any charger and you will find these four.
+:::
+
+{{fig:psu-chain}}
+
+## Half wave rectifier
+
+One diode. Only one half of each cycle passes.
+
+$$V_{dc}=\frac{V_m}{\pi}=0.318V_m\qquad V_{rms}=\frac{V_m}2$$
+
+- Efficiency 40.6%. **Ripple factor 1.21** (more ripple than DC!).
+- Ripple frequency = $f$ (50 Hz).
+- PIV = $V_m$.
+- The transformer core may saturate, because DC flows in it.
+
+## Full wave rectifiers
+
+**Centre-tap:** two diodes and a centre-tapped transformer.
+**Bridge:** four diodes and an ordinary transformer.
+
+$$V_{dc}=\frac{2V_m}\pi=0.637V_m\qquad V_{rms}=\frac{V_m}{\sqrt2}$$
+
+| | Half wave | Centre-tap | Bridge |
+|---|---|---|---|
+| Diodes | 1 | 2 | 4 |
+| $V_{dc}$ | $V_m/\pi$ | $2V_m/\pi$ | $2V_m/\pi$ |
+| Ripple factor | 1.21 | 0.48 | 0.48 |
+| Efficiency | 40.6% | 81.2% | 81.2% |
+| Ripple frequency | $f$ | $2f$ | $2f$ |
+| **PIV** | $V_m$ | **$2V_m$** | $V_m$ |
+| Diode drops | 1 | 1 | **2** |
+| TUF | 0.287 | 0.693 | 0.812 |
+
+**PIV** (peak inverse voltage) is the largest reverse voltage a diode must stand. $V_m$ of the centre-tap is the peak of **one half** of the winding.
+
+- **Ripple factor** $=\dfrac{\text{RMS of AC part}}{\text{DC}}=\sqrt{\left(\dfrac{V_{rms}}{V_{dc}}\right)^2-1}$. Smaller is better.
+- **Efficiency** = DC power out ÷ AC power in.
+- **Form factor** = RMS/average: 1.57 half wave, 1.11 full wave.
+
+If the resistances of source and diode are included: $I_m=\dfrac{V_m}{R_S+R_f+R_L}$ (in a bridge, $2R_f$).
+
+::: example a bridge
+**Question.** A bridge rectifier gets 12 V RMS. Find the average output (ideal diodes) and the PIV.
+
+**Step 1.** Peak: $12\times1.414=17$ V.
+
+**Step 2.** $V_{dc}=0.637\times17=\mathbf{10.8\ V}$.
+
+**Step 3.** PIV $=V_m=\mathbf{17\ V}$.
+:::
+
+## Filters
+
+**Capacitor filter:** the capacitor charges to the peak and feeds the load between peaks.
+
+$$V_{r(pp)}=\frac{I_{dc}}{f_rC}\qquad\text{ripple factor}=\frac1{2\sqrt3f_rR_LC}\qquad V_{dc}=V_m-\frac{V_{r(pp)}}2$$
+
+$f_r$ is the ripple frequency (100 Hz for full wave). Larger C, larger $R_L$ or a higher frequency gives less ripple. But a very large C causes large, short current pulses in the diodes.
+
+With a capacitor filter, the PIV of a **half wave** rectifier becomes $2V_m$.
+
+**Inductor filter:** in series; good for **heavy** loads (large current). **Capacitor:** good for light loads. **LC** and **CLC (π)** filters are better than either. A **bleeder resistor** discharges the capacitor when power is off.
+
+## Regulators
+
+Two measures:
+
+$$\text{Line regulation}=\frac{\Delta V_o}{\Delta V_{in}}\qquad\text{Load regulation}=\frac{V_{NL}-V_{FL}}{V_{FL}}\times100\%$$
+
+Ideal: both zero.
+
+- **Zener (shunt) regulator:** simple, small currents.
+- **Series regulator:** a transistor in series acts as a variable resistor. An error amplifier compares a part of the output with a reference and corrects the transistor.
+
+**Three-terminal ICs:**
+
+| IC | Output |
+|---|---|
+| **78xx** | fixed **positive**: 7805 = +5 V, 7812 = +12 V |
+| **79xx** | fixed **negative**: 7905 = −5 V |
+| **LM317** | adjustable positive, 1.25 to 37 V |
+| **LM337** | adjustable negative |
+| **723** | general purpose, 2 to 37 V |
+
+LM317: $V_o=1.25\left(1+\dfrac{R_2}{R_1}\right)+I_{adj}R_2$.
+
+They need the input about **2 to 3 V above** the output (**dropout voltage**). An **LDO** needs much less. The lost power $(V_{in}-V_o)I$ becomes heat, so a heat sink is needed. Protections: current limit, **foldback**, thermal shutdown.
+
+::: example LM317
+**Question.** $R_1=240$ Ω, $R_2=720$ Ω. Find the output (ignore $I_{adj}$).
+
+$V_o=1.25(1+3)=\mathbf{5\ V}$.
+:::
+
+::: check A 7805 gets 12 V and gives 1 A. How much heat must it lose?
+$(12-5)\times1=$ **7 W**. That is more than it gives to the load (5 W). A switching supply would waste far less.
+:::
+
+## Wave shapers from diodes
+
+- **Voltage doubler:** output about $2V_m$. An $n$-stage multiplier gives $nV_m$.
+- **Clipper** cuts a part of the wave. **Clamper** moves its DC level.
+
+::: exam
+The big table: ripple factor, efficiency, PIV and ripple frequency. Also 78/79 numbers, and which diode conducts for how long (each conducts for half a cycle).
+:::
+
+::: mistake
+- **Using RMS where the formula has $V_m$.** Multiply by 1.414 first.
+- **PIV of a bridge as $2V_m$.** That is the centre-tap.
+- **"78xx is negative."** 78 positive, 79 negative.
+:::
+
+::: summary
+- Half wave: $V_m/\pi$, 1.21, 40.6%. Full wave: $2V_m/\pi$, 0.48, 81.2%.
+- PIV: $V_m$, $2V_m$ (centre-tap), $V_m$ (bridge).
+- Ripple frequency $f$ or $2f$. $V_r=I/(f_rC)$.
+- C filter: light load. L filter: heavy load.
+- 78xx positive, 79xx negative, LM317: $1.25(1+R_2/R_1)$.
+:::

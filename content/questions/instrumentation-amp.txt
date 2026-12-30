@@ -1,0 +1,98 @@
+? E A standard instrumentation amplifier is made with
++ three op-amps
+- one op-amp
+- two op-amps and a transformer
+- five op-amps
+~ Two buffers and one more.
+= Two op-amps buffer the inputs.
+The third takes the difference.
+? E The gain of an instrumentation amplifier is normally set by
++ one external resistor
+- four matched resistors changed together
+- a capacitor
+- the supply voltage
+~ $1+2R/R_G$.
+= $R_G$ joins the two input op-amps.
+Changing only this resistor changes the gain and does not disturb the matching of the others.
+? E The input resistance of an instrumentation amplifier is very high because the inputs
++ go directly to the non-inverting inputs of op-amps
+- pass through large capacitors
+- are grounded
+- have $R_G$ in series
+~ How much current enters an op-amp?
+= A non-inverting input takes almost no current.
+So the sensor is hardly loaded.
+? E CMRR is the ratio of
++ differential gain to common-mode gain
+- common-mode gain to differential gain
+- input resistance to output resistance
+- supply voltage to output voltage
+~ Large is good.
+= We want a large $A_d$ and a small $A_{cm}$.
+So CMRR $=A_d/A_{cm}$, and it should be large.
+? E An ideal differential amplifier has a CMRR of
++ infinity
+- 0
+- 1
+- 100
+~ What is $A_{cm}$ in the ideal case?
+= Ideal: $A_{cm}=0$.
+$A_d/0$ is infinite.
+? E An instrumentation amplifier is used in an ECG machine mainly because the heart signal
++ is very small and comes with a large common hum
+- has a very high frequency
+- is a large DC voltage
+- is digital
+~ The whisper in the storm.
+= The ECG is about 1 mV.
+The mains hum on both electrodes is much larger but equal.
+A high CMRR removes the hum.
+? E If $R_G$ is increased, the gain of the amplifier
++ decreases
+- increases
+- stays the same
+- becomes negative
+~ $R_G$ is at the bottom.
+= $G=1+2R/R_G$.
+A larger $R_G$ gives a smaller second term.
+? M If $R_G$ is removed (open circuit), the gain of the first stage is
++ 1
+- 0
+- infinite
+- 2
+~ Put $R_G=\infty$.
+= $1+2R/\infty=1$.
+The two input op-amps become simple voltage followers.
+? M For a pure common-mode input, the current in $R_G$ is
++ zero
+- maximum
+- $V_{cm}/R_G$
+- $2V_{cm}/R_G$
+~ What is the voltage across $R_G$?
+= Both ends of $R_G$ are at $V_{cm}$.
+No difference means no current.
+So the common signal is not amplified by the first stage.
+? E An amplifier that separates a patient electrically from the mains is
++ an isolation amplifier
+- a power amplifier
+- a buffer
+- a comparator
+~ No metal path between the two sides.
+= Signals pass by light or by a small transformer.
+No dangerous current can reach the patient.
+? M In a one op-amp difference amplifier, the CMRR is limited mainly by
++ mismatch of its resistors
+- the colour of the wires
+- the output load
+- the supply frequency
+~ The two paths must cancel exactly.
+= Cancelling needs $R_2/R_1=R_4/R_3$ exactly.
+A 1% mismatch leaves part of the common signal.
+? E The signal from a strain gauge bridge is best amplified by
++ an instrumentation amplifier
+- a class C amplifier
+- a Schmitt trigger
+- a rectifier
+~ Small difference on a large common voltage.
+= A bridge gives a few millivolts of difference on top of half of the supply voltage.
+A high CMRR and a high input resistance are needed.

@@ -1,0 +1,105 @@
+? E The main advantage of active filters at low frequency is that they
++ need no inductors
+- need no power supply
+- can handle kilowatts
+- work above 10 GHz
+~ Low-frequency coils are huge.
+= At low frequency an LC filter needs large, heavy and costly coils.
+Op-amps with R and C can do the same job.
+? E The slope of a second-order low-pass filter beyond cut-off is
++ −40 dB/decade
+- −20 dB/decade
+- −60 dB/decade
+- −6 dB/octave
+~ 20 dB for each order.
+= $2\times20=40$ dB per decade, and it falls.
+This is the same as −12 dB/octave.
+? E Which filter has the flattest pass band?
++ Butterworth
+- Chebyshev
+- elliptic
+- Bessel
+~ "Maximally flat".
+= Butterworth is designed so that the response is as flat as possible near zero frequency.
+Chebyshev and elliptic have ripple.
+? E Which filter has ripple in the pass band but a sharper cut than Butterworth?
++ Chebyshev
+- Bessel
+- first-order RC
+- all-pass
+~ It accepts ripple to gain sharpness.
+= Chebyshev allows a small ripple in the pass band.
+In return its transition is steeper.
+? E Which filter keeps the shape of a pulse best?
++ Bessel
+- Chebyshev
+- elliptic
+- Butterworth
+~ All frequencies must be delayed equally.
+= A linear phase means an equal delay for all frequencies.
+Bessel has the most linear phase.
+? E An all-pass filter changes
++ only the phase of a signal
+- only its amplitude
+- both amplitude and frequency
+- nothing
+~ All frequencies pass with the same gain.
+= Its gain is constant.
+Its phase changes with frequency, so it is used to correct delays.
+? E For a given order, the filter with the steepest transition is the
++ elliptic
+- Butterworth
+- Bessel
+- Chebyshev
+~ It allows ripple in both bands.
+= Allowing ripple in both the pass band and the stop band gives the narrowest transition.
+? E A twin-T network is used to make a
++ notch filter
+- low-pass filter
+- high-pass filter
+- power amplifier
+~ It removes one frequency.
+= The two T branches have equal and opposite outputs at one frequency.
+They cancel there: a notch.
+? E A band-pass filter can be made by
++ a high-pass followed by a low-pass filter
+- two low-pass filters
+- two high-pass filters
+- an all-pass filter alone
+~ Remove the lows, then remove the highs.
+= The high-pass removes everything below $f_L$.
+The low-pass removes everything above $f_H$.
+Only the band between them is left.
+? M In a unity-R, unity-C Sallen-Key low-pass filter, the gain for a Butterworth response is
++ 1.586
+- 1
+- 3
+- 2.414
+~ $A=3-1/Q$ with $Q=0.707$.
+= $1/0.707=1.414$.
+$3-1.414=1.586$.
+? M At its cut-off frequency, a fourth-order Butterworth filter has a gain (relative to the pass band) of
++ −3 dB
+- −12 dB
+- −80 dB
+- 0 dB
+~ Put $f=f_c$ in the formula.
+= $|H|=1/\sqrt{1+1^{2n}}=1/\sqrt2$.
+It is −3 dB for every order.
+? M In a switched capacitor filter, a capacitor C switched at $f$ behaves as a resistor of
++ $1/(fC)$
+- $fC$
+- $f/C$
+- $C/f$
+~ Charge per second is a current.
+= Each cycle moves $Q=CV$.
+Current $=fCV$.
+$R=V/I=1/(fC)$.
+? E Active filters are not used at very high frequency because
++ the gain of the op-amp becomes too small
+- capacitors do not exist there
+- resistors melt
+- coils become larger
+~ Gain-bandwidth product.
+= An op-amp has a limited gain-bandwidth product.
+At high frequency its gain is too low for the circuit to work as designed.

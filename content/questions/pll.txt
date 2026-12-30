@@ -1,0 +1,101 @@
+? E The three main blocks of a PLL are
++ phase detector, low-pass filter and VCO
+- mixer, high-pass filter and rectifier
+- comparator, counter and DAC
+- amplifier, transformer and speaker
+~ Compare, smooth, correct.
+= The detector compares the phases.
+The filter gives a slow error voltage.
+The VCO uses it to correct its frequency.
+? E When a PLL is locked, the VCO frequency is
++ exactly equal to the input frequency
+- twice the input frequency
+- slightly lower than the input
+- independent of the input
+~ If they differed, the phase error would keep growing.
+= A frequency difference would make the phase change all the time.
+The loop would then keep correcting.
+So in lock the frequencies are equal.
+? E The capture range of a PLL is
++ not larger than its lock range
+- always larger than its lock range
+- always zero
+- independent of the filter
+~ Catching is harder than holding.
+= During capture, the filter weakens the beat signal.
+So the input must be nearer.
+Once locked, the loop can follow over a wider range.
+? E The output of the phase detector is passed through
++ a low-pass filter
+- a high-pass filter
+- a rectifier
+- a transformer
+~ Which part is needed: the sum or the difference frequency?
+= The detector gives sum and difference frequencies.
+Only the slow difference (error) is useful.
+A low-pass filter removes the sum.
+? E In a PLL used as an FM demodulator, the message is taken from
++ the control voltage of the VCO
+- the output of the VCO
+- the input signal
+- the supply
+~ What must change so that the VCO follows the input frequency?
+= The input frequency moves with the message.
+To follow it, the VCO control voltage must move in the same way.
+So this voltage is the message.
+? E To multiply a frequency by N with a PLL, a divide-by-N counter is placed
++ between the VCO output and the phase detector
+- before the phase detector input
+- after the low-pass filter
+- in the power supply
+~ The loop makes both detector inputs equal.
+= The detector sees $f_{VCO}/N$ and $f_{in}$.
+The loop makes them equal, so $f_{VCO}=Nf_{in}$.
+? E With no input signal, the VCO of a PLL works at its
++ free running frequency
+- maximum frequency
+- zero frequency
+- lock frequency of the last input
+~ No error voltage.
+= Without an input there is no correction.
+The VCO works at the frequency set by its own R and C.
+? M A PLL loses lock when the input frequency goes outside the
++ lock range
+- capture range only
+- audio range
+- pass band of the VCO supply
+~ Holding, not catching.
+= Once locked, the loop follows until the control voltage reaches its limit.
+That limit defines the lock (tracking) range.
+? M Which part of the loop has the greatest effect on the capture range?
++ the low-pass filter
+- the free running resistor only
+- the supply switch
+- the output load
+~ It decides how much of the beat signal reaches the VCO.
+= During capture the difference frequency must pass the filter.
+A narrow filter weakens it, so the capture range becomes small.
+? E A simple digital phase detector can be made from
++ an XOR gate
+- an inverter
+- a NAND latch only
+- a resistor
+~ Its output is 1 when the inputs differ.
+= If two square waves are partly out of step, an XOR gives 1 for that part.
+Its average value shows the phase difference.
+? E Which is **not** a use of a PLL?
++ rectifying the mains
+- FM demodulation
+- frequency synthesis
+- clock recovery
+~ One of them needs only diodes.
+= The PLL works with frequency and phase.
+Rectifying is done by diodes.
+? M In lock, the small phase difference that remains is needed because it
++ makes the voltage that holds the VCO at the input frequency
+- wastes power
+- stops the filter
+- makes the output a square wave
+~ No phase error, no control voltage.
+= The VCO must be moved away from its free running frequency.
+This needs a control voltage, and that comes from the phase error.

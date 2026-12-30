@@ -1,0 +1,106 @@
+## The story
+
+::: story The cook who tastes
+Two cooks make sambar. The first adds a fixed spoon of salt every time and never tastes. If the salt is stronger today, the dish is spoiled. The second tastes, compares it with what he wants, and corrects. His dish is nearly the same every day, even with different salt.
+
+The second cook uses **negative feedback**: he looks at the output and corrects the input. He works a little slower and needs more salt in his box than he uses. In the same way, a feedback amplifier gives away some **gain**, and gets back **steadiness, low distortion and wide bandwidth**. In 1927 Harold Black drew this idea on a newspaper while crossing a river by ferry.
+:::
+
+## The basic formula
+
+{{fig:feedback-loop}}
+
+$$A_f=\frac{A}{1+A\beta}$$
+
+- $A$: gain without feedback (**open loop**). $\beta$: part of the output returned.
+- $A\beta$: **loop gain**. $1+A\beta$: **amount of feedback** (desensitivity).
+
+If $A\beta\gg1$:
+
+$$A_f\approx\frac1\beta$$
+
+The gain now depends only on $\beta$, which is made of resistors. The transistor can change; the gain does not.
+
+For **positive** feedback: $A_f=\dfrac A{1-A\beta}$. If $A\beta=1$, the gain is infinite: an **oscillator**.
+
+::: example gain with feedback
+**Question.** $A=1000$, $\beta=0.099$. Find $A_f$.
+
+$1+A\beta=1+99=100$. $A_f=1000/100=\mathbf{10}$. And $1/\beta=10.1$: almost the same.
+:::
+
+## What negative feedback does
+
+Let $D=1+A\beta$.
+
+| Property | With negative feedback |
+|---|---|
+| Gain | divided by $D$ |
+| Bandwidth | multiplied by $D$ |
+| Upper cut-off $f_H$ | $f_HD$ |
+| Lower cut-off $f_L$ | $f_L/D$ |
+| Gain × bandwidth | same |
+| Change of gain $dA/A$ | divided by $D$ |
+| Distortion, internal noise | divided by $D$ |
+| Input, output resistance | depends on the type |
+
+$$\frac{dA_f}{A_f}=\frac1{1+A\beta}\cdot\frac{dA}A$$
+
+::: example steadiness
+**Question.** The gain of an amplifier changes by 20%. With $1+A\beta=50$, how much does the closed-loop gain change?
+
+$20/50=\mathbf{0.4\%}$.
+:::
+
+## Four types
+
+Ask two questions.
+
+**1. What is sampled at the output?** Voltage (join in **parallel/shunt**) or current (join in **series**).
+**2. How is it mixed at the input?** As a voltage in **series** or as a current in **shunt**.
+
+| Type (mixing-sampling) | Other name | $R_{in}$ | $R_{out}$ | Steadies | Example |
+|---|---|---|---|---|---|
+| **Voltage-series** (series-shunt) | voltage amplifier | ↑ × D | ↓ ÷ D | voltage gain | non-inverting op-amp, emitter follower |
+| **Current-series** (series-series) | transconductance | ↑ | ↑ | $I_o/V_i$ | CE with unbypassed $R_E$ |
+| **Current-shunt** (shunt-series) | current amplifier | ↓ | ↑ | current gain | two-stage current amplifier |
+| **Voltage-shunt** (shunt-shunt) | transresistance | ↓ | ↓ | $V_o/I_i$ | inverting op-amp, collector-base bias |
+
+**Only two rules to remember:**
+
+- **Series mixing raises** the input resistance; **shunt mixing lowers** it.
+- **Voltage sampling lowers** the output resistance; **current sampling raises** it.
+
+The reason is simple. Voltage sampling keeps the output voltage steady, so the output acts like a good voltage source: low resistance.
+
+::: check You want an amplifier that hardly loads its source and drives any load with a steady voltage. Which type?
+**Voltage-series**: high input resistance and low output resistance.
+:::
+
+## The danger: instability
+
+At high frequency an amplifier adds phase lag. If the extra lag reaches **180°** while $|A\beta|$ is still 1 or more, negative feedback turns into positive feedback and the amplifier **oscillates**.
+
+- One pole: maximum lag 90°, always stable. Two poles: approaches 180° but never reaches it. **Three poles: can oscillate.**
+- **Compensation:** add a **dominant pole** that brings the loop gain below 1 before the lag reaches 180°. The 741 op-amp has a 30 pF capacitor inside for this.
+- **Phase margin** of 45° or more is wanted.
+
+Negative feedback **cannot** reduce noise that enters together with the input signal. It improves only noise and distortion made inside the amplifier.
+
+::: exam
+$A_f$ numbers, "which quantity increases or decreases", matching types with input and output resistance, and gain-bandwidth being constant.
+:::
+
+::: mistake
+- **Using $1-A\beta$ for negative feedback.** It is $1+A\beta$.
+- **"Feedback improves the signal to noise ratio of the input."** It does not.
+- **Mixing up sampling and mixing.** Output is sampled; input is mixed.
+:::
+
+::: summary
+- $A_f=A/(1+A\beta)\approx1/\beta$.
+- Gain ÷ D; bandwidth × D; distortion ÷ D; gain change ÷ D.
+- Series mixing: $R_{in}$ up. Shunt mixing: down.
+- Voltage sampling: $R_{out}$ down. Current sampling: up.
+- Three or more poles may oscillate; use a dominant pole.
+:::

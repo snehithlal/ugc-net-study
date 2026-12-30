@@ -1,0 +1,119 @@
+? E Which BJT configuration gives a phase shift of 180° between input and output voltage?
++ common emitter
+- common base
+- common collector
+- all three
+~ When the base voltage rises, what happens to $V_C$?
+= A higher base voltage raises $I_C$.
+A larger drop in $R_C$ lowers $V_C$.
+So output falls when input rises: 180°.
+? E An emitter follower is mostly used for
++ impedance matching
+- high voltage gain
+- phase inversion
+- frequency multiplication
+~ High input resistance, low output resistance.
+= Its voltage gain is about 1.
+It takes little current from the source and can drive a heavy load.
+So it is used as a buffer.
+? E Which configuration has the lowest input resistance?
++ common base
+- common emitter
+- common collector
+- emitter follower with Darlington pair
+~ The full emitter current flows at the input.
+= Input is at the emitter: $r_e=26\text{ mV}/I_E$, about 25 Ω.
+CE has β times this, and CC much more.
+? E Crossover distortion is found in
++ class B amplifiers
+- class A amplifiers
+- class C tuned amplifiers only
+- rectifiers
+~ Both transistors are off near zero.
+= Each transistor needs about 0.7 V to turn on.
+Near zero, neither conducts, so a small flat part appears.
+Class AB removes it with a small bias.
+? E The highest theoretical efficiency of a class B push-pull amplifier is
++ 78.5%
+- 50%
+- 25%
+- 100%
+~ $\pi/4$.
+= $P_o/P_{in}=\dfrac{V^2/2R}{2V^2/\pi R}=\dfrac\pi4=0.785$.
+? E The transistor of a class C amplifier conducts for
++ less than half a cycle
+- the full cycle
+- exactly half a cycle
+- three quarters of a cycle
+~ Short pulses feed a tuned circuit.
+= A: 360°. B: 180°. C: less than 180°.
+A tuned LC circuit fills the missing part.
+? E At low frequency, the gain of an RC coupled amplifier falls because of
++ coupling and bypass capacitors
+- the internal capacitances of the transistor
+- the Miller effect
+- the Early effect
+~ $X_C$ is large at low frequency.
+= Coupling capacitors are in series with the signal.
+At low frequency their reactance is large and they block the signal.
+Internal capacitances act at high frequency.
+? M The Miller effect makes the input capacitance of an inverting amplifier of gain −A
++ $C_f(1+A)$
+- $C_f/(1+A)$
+- $C_f$
+- $C_f-A$
+~ The voltage across $C_f$ is much larger than the input.
+= The output moves A times in the opposite direction.
+So the voltage across $C_f$ is $(1+A)v_{in}$.
+It draws $(1+A)$ times the current, so it looks that much larger.
+? E Two amplifiers with gains 20 dB and 30 dB are joined in cascade. The total gain is
++ 50 dB
+- 600 dB
+- 10 dB
+- 25 dB
+~ Decibels add.
+= Gains multiply, so their logarithms add.
+$20+30=50$ dB.
+? E The current gain of a Darlington pair with $\beta_1$ and $\beta_2$ is about
++ $\beta_1\beta_2$
+- $\beta_1+\beta_2$
+- $\beta_1/\beta_2$
+- $\sqrt{\beta_1\beta_2}$
+~ The first emitter feeds the second base.
+= The first transistor multiplies by $\beta_1$.
+Its emitter current is the base current of the second, which multiplies by $\beta_2$.
+? M In a class A amplifier the transistor is hottest when
++ there is no input signal
+- the signal is maximum
+- the load is removed and the supply is off
+- the signal is a square wave
+~ The supply power is constant. Where does it go?
+= Input power from the supply is fixed.
+With a signal, a part goes to the load.
+With no signal, all of it heats the transistor.
+? E A cascode amplifier is a combination of
++ common emitter followed by common base
+- common collector followed by common emitter
+- two common collectors
+- common base followed by common collector
+~ It has a wide bandwidth because the first stage has small gain.
+= The CB stage gives a very small load to the CE stage.
+So the CE voltage gain is about 1 and the Miller effect is small.
+The bandwidth is wide.
+? E When identical stages are cascaded, the overall bandwidth
++ becomes smaller
+- becomes larger
+- stays the same
+- becomes zero
+~ At the −3 dB point of one stage, two stages give −6 dB.
+= Each stage is already 3 dB down at its $f_H$.
+Together they reach −3 dB earlier.
+So $f_H$ falls and $f_L$ rises.
+? E An unbypassed emitter resistor in a CE amplifier
++ lowers the gain and raises the input resistance
+- raises the gain and lowers the input resistance
+- has no effect on AC
+- causes oscillation
+~ It gives negative feedback.
+= Part of the input is lost across $R_E$, so the gain falls to about $R_C/R_E$.
+The input resistance becomes $\beta(r_e+R_E)$, which is larger.

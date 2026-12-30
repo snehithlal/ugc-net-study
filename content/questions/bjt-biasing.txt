@@ -1,0 +1,108 @@
+? E For a BJT to amplify, its junctions must be
++ base-emitter forward, base-collector reverse
+- both forward
+- both reverse
+- base-emitter reverse, base-collector forward
+~ This is the active region.
+= Forward base-emitter lets the emitter send carriers.
+Reverse base-collector collects them.
+This is the active region.
+? E When both junctions of a BJT are forward biased, it is in
++ saturation
+- cut-off
+- the active region
+- breakdown
+~ The switch is fully closed.
+= Both forward: saturation, $V_{CE}\approx0.2$ V.
+Both reverse: cut-off.
+? E Which bias circuit is the least stable?
++ fixed bias
+- voltage divider bias
+- collector feedback bias
+- emitter bias
+~ Where is there no feedback at all?
+= In fixed bias $I_B$ is constant, so $I_C=\beta I_B$ follows every change of β.
+Its stability factor is the largest, $1+\beta$.
+? E The ideal value of the stability factor S is
++ 1
+- 0
+- $1+\beta$
+- infinity
+~ $S=\partial I_C/\partial I_{CBO}$.
+= $I_C$ always contains $I_{CBO}$ itself, so S cannot be below 1.
+The best case is 1.
+? E When the temperature rises, $V_{BE}$ of a silicon transistor at fixed current
++ falls by about 2 mV per °C
+- rises by about 2 mV per °C
+- stays constant
+- doubles every 10 °C
+~ $I_{CBO}$ is the one that doubles.
+= The junction conducts more easily when hot.
+So a smaller voltage gives the same current: −2 to −2.5 mV/°C.
+? E Thermal runaway in a BJT means that
++ heat increases $I_C$, which makes more heat
+- the transistor cools itself
+- the base current becomes zero
+- the supply voltage rises
+~ A vicious circle.
+= $I_C$ heats the junction, heat raises $I_{CBO}$ and β.
+$I_C$ rises again, and the device may be destroyed.
+? E The emitter of a BJT is
++ heavily doped
+- lightly doped
+- undoped
+- doped less than the base
+~ Its job is to send many carriers.
+= Emitter: heavy, to inject many carriers.
+Base: thin and light, so that few recombine.
+Collector: medium doping and large area.
+? E The Q-point for the largest undistorted output should be near
++ the middle of the load line
+- the cut-off end
+- the saturation end
+- outside the load line
+~ Leave equal room on both sides.
+= A signal swings both ways.
+At the middle it has equal room before cut-off and saturation.
+? M In voltage divider bias, the collector current is almost independent of β if
++ $(1+\beta)R_E\gg R_1\parallel R_2$
+- $R_E=0$
+- $R_1=R_2$
+- $R_C\gg R_E$
+~ The base current must not disturb the divider.
+= $I_E=\dfrac{V_{TH}-V_{BE}}{R_E+R_{TH}/(1+\beta)}$.
+If $R_{TH}/(1+\beta)$ is very small compared with $R_E$, β disappears.
+? E In JFET self-bias, the gate-source voltage is
++ $-I_DR_S$
+- $+I_DR_S$
+- $V_{DD}$
+- $I_DR_D$
+~ The gate is at 0 V and the source is lifted.
+= No gate current, so the gate is at 0 V.
+The source is at $+I_DR_S$.
+$V_{GS}=0-I_DR_S$.
+? E ICs usually set their bias currents with
++ current mirrors
+- large resistors
+- inductors
+- potentiometers
+~ Matched transistors are cheap on a chip; big resistors are not.
+= Two matched transistors with the same $V_{BE}$ have equal currents.
+One reference current can be copied many times.
+? M The Early effect makes the collector current
++ rise slightly with $V_{CE}$
+- fall with $V_{CE}$
+- independent of the base current
+- equal to zero
+~ The base becomes thinner.
+= A larger $V_{CE}$ widens the collector depletion region into the base.
+A thinner base loses fewer carriers.
+So $I_C$ rises a little.
+? M A bias resistor is replaced by a thermistor to stabilise the Q-point. This method is called
++ bias compensation
+- bias stabilisation
+- thermal runaway
+- neutralisation
+~ Is it feedback, or a part that changes with heat?
+= Stabilisation uses resistors that give feedback.
+Compensation uses temperature-sensitive parts such as diodes and thermistors.

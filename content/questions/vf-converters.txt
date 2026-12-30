@@ -1,0 +1,98 @@
+? E The output of a V/F converter is a
++ pulse train whose frequency is proportional to the input voltage
+- DC voltage proportional to the frequency
+- sine wave of fixed frequency
+- current proportional to the voltage
+~ V in, F out.
+= Voltage goes in and frequency comes out.
+The output is a train of pulses: more volts, more pulses per second.
+? E An electronic speedometer mostly uses
++ an F/V converter
+- a V/F converter
+- a D/A converter
+- a modulator
+~ The wheel sensor gives pulses.
+= The wheel gives pulses, so speed is a frequency.
+The meter needs a voltage.
+So frequency to voltage conversion is needed.
+? E A sensor signal is changed to a frequency before a long cable because
++ noise changes the height of pulses but not their number
+- frequency needs no wire
+- pulses travel faster than DC
+- the cable amplifies pulses
+~ A click is still a click.
+= Voltage drops and noise change an analog voltage directly.
+Pulses can be cleaned by a comparator and counted without error.
+? E A V/F converter followed by a counter with a fixed gate time works as
++ an A/D converter
+- a D/A converter
+- a rectifier
+- a multiplexer
+~ Analog voltage in, a number out.
+= The number of pulses in the gate time is proportional to the voltage.
+So an analog voltage has become a number.
+? E In a charge balance V/F converter, the circuit that removes a fixed packet of charge is the
++ one-shot with a reference current
+- input resistor
+- output filter
+- power supply
+~ Fixed current × fixed time.
+= Charge = current × time.
+A one-shot gives a fixed time and the reference gives a fixed current.
+So each packet is the same.
+? E The IC LM331 is a
++ V/F and F/V converter
+- voltage regulator
+- quad NAND gate
+- phase detector only
+~ LM317 is the regulator.
+= LM331 is a precision voltage to frequency converter and can also be wired as F/V.
+? E In an F/V converter, the last stage is a
++ low-pass filter
+- high-pass filter
+- counter
+- crystal
+~ We need the average of the pulses.
+= Pulses of fixed size arrive at rate f.
+Their average is proportional to f.
+A low-pass filter gives the average.
+? M A V/F converter is counted for exactly 20 ms because this
++ cancels 50 Hz interference
+- makes the counter faster
+- increases the voltage
+- reduces the clock frequency
+~ One full mains cycle.
+= Over one full cycle, the positive and negative halves of the hum add to zero.
+20 ms is one cycle of 50 Hz.
+? M Compared with a flash ADC, a V/F based ADC is
++ slower but better at rejecting noise
+- faster and less accurate
+- the same in speed
+- unable to give more than 1 bit
+~ It averages over time.
+= Counting needs time, so it is slow.
+The average removes noise, so it is accurate.
+? E A 555 timer can work as a simple V/F converter when the voltage is given to
++ pin 5 (control)
+- pin 1 (ground)
+- pin 8 (supply) only
+- pin 3 (output)
+~ Which pin moves the comparator levels?
+= Pin 5 changes the upper and lower switching levels.
+The charging time, and so the frequency, follows the voltage.
+? M In an F/V converter, making the filter capacitor larger gives
++ less ripple but a slower response
+- more ripple and a faster response
+- less ripple and a faster response
+- no change
+~ A heavy flywheel is smooth but slow.
+= A larger time constant smooths the pulses better.
+But it also needs more time to follow a change of frequency.
+? E Total flow (volume) can be found from a V/F converter simply by
++ counting all its pulses
+- measuring its peak voltage
+- measuring its pulse width
+- filtering the output
+~ Each pulse means a fixed amount.
+= Frequency is proportional to the flow rate.
+Adding up pulses is the same as integrating the rate over time.

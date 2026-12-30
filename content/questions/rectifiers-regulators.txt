@@ -1,0 +1,110 @@
+? E The ripple factor of a full wave rectifier without a filter is
++ 0.48
+- 1.21
+- 0.406
+- 0.812
+~ $\sqrt{(V_{rms}/V_{dc})^2-1}$.
+= $V_{rms}/V_{dc}=0.707/0.637=1.11$.
+$1.11^2-1=0.234$.
+Its root is 0.48. (1.21 is for half wave.)
+? E The largest possible efficiency of a half wave rectifier is
++ 40.6%
+- 81.2%
+- 50%
+- 78.5%
+~ Full wave gives twice this value.
+= DC power: $(I_m/\pi)^2R$. AC input: $(I_m/2)^2R$.
+Ratio $=4/\pi^2=0.406$.
+So 40.6%.
+? E Which rectifier has a PIV of $2V_m$ on each diode?
++ centre-tapped full wave
+- bridge
+- half wave without filter
+- none
+~ $V_m$ is the peak of half of the winding.
+= When one diode conducts, the other sees both halves of the winding.
+That is $V_m+V_m=2V_m$.
+In a bridge two diodes share, so only $V_m$.
+? E The ripple frequency of a full wave rectifier on 50 Hz mains is
++ 100 Hz
+- 50 Hz
+- 25 Hz
+- 200 Hz
+~ Count the humps in one cycle.
+= Both halves appear as humps on the same side.
+Two humps in each cycle: $2\times50=100$ Hz.
+? E An IC marked 7912 gives
++ −12 V
+- +12 V
+- +9.12 V
+- −9 V
+~ 78 or 79 gives the sign, and the last two digits the size.
+= 79 means negative.
+12 means 12 V.
+? E A capacitor filter works best with
++ a light load (small current)
+- a heavy load (large current)
+- a short circuit
+- no diode
+~ How fast is the capacitor emptied?
+= A small load current empties the capacitor slowly.
+So the voltage hardly falls between peaks.
+For heavy loads an inductor filter is better.
+? E An ideal voltage regulator has a load regulation of
++ 0%
+- 100%
+- 50%
+- infinity
+~ The output must not change with load.
+= Load regulation $=(V_{NL}-V_{FL})/V_{FL}$.
+In an ideal regulator both are equal, so 0.
+? M In a bridge rectifier, the number of diodes conducting at the same time is
++ 2
+- 1
+- 4
+- 3
+~ Follow the current from one end of the winding to the other.
+= Current passes one diode, the load, and another diode.
+So two conduct, and the output loses two diode drops.
+? M In a full wave rectifier with a capacitor filter, doubling C makes the ripple voltage
++ half
+- double
+- four times
+- unchanged
+~ $V_r=I/(f_rC)$.
+= C is at the bottom.
+Double C gives half the ripple.
+? E The purpose of a bleeder resistor is to
++ discharge the filter capacitor when the supply is off
+- increase the ripple
+- protect the transformer from light
+- raise the output voltage
+~ A charged capacitor can give a shock.
+= After switching off, the capacitor stays charged.
+The bleeder gives it a path to discharge, which is safer.
+It also improves regulation.
+? M The form factor of a full wave rectified sine is
++ 1.11
+- 1.57
+- 1.21
+- 0.48
+~ RMS ÷ average.
+= $0.707V_m/0.637V_m=1.11$.
+For half wave: $0.5/0.318=1.57$.
+? E A clamper circuit
++ shifts the DC level of a wave without changing its shape
+- cuts off the peaks
+- doubles the frequency
+- removes the AC part
+~ Clip = cut. Clamp = hold at a level.
+= A clamper has a capacitor and a diode.
+The capacitor adds a fixed DC voltage, so the whole wave moves up or down.
+? E The series transistor in a linear regulator works as a
++ variable resistor
+- switch
+- oscillator
+- rectifier
+~ It is always partly on.
+= It drops the extra voltage continuously.
+So it is in the active region and becomes hot.
+In a switching regulator it works as a switch.
