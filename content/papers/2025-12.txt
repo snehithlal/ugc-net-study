@@ -1,0 +1,737 @@
+Q51 | solar-cell | E
+A silicon solar cell has a short-circuit current of 100 mA, an open-circuit voltage of 0.8 V and a fill factor of 0.7. The maximum power is
+1) 100 mW
+2) 150 mW
+3) 88 mW
+4) 56 mW
+= 4 $P_{max}=FF\times V_{oc}\times I_{sc}=0.7\times0.8\times100=56$ mW.
+
+Q52 | fermi-carriers | E
+P-type silicon has $N_A=10^{17}$ cm⁻³ and hole mobility 500 cm²/V·s. The diffusion constant is about
+1) 18.25 cm²/s
+2) 12.95 cm²/s
+3) 14.75 cm²/s
+4) 1.47 cm²/s
+= 2 Einstein relation: $D=\mu\,kT/q=500\times0.0259=12.95$ cm²/s. The doping value is not needed.
+
+Q53 | fermi-carriers | E
+How long does an electron take to drift 1 µm in silicon in a field of 100 V/cm? ($\mu_n=1350$ cm²/V·s)
+1) 0.74 ns
+2) 0.74 µs
+3) 7.4 ns
+4) 7.4 µs
+= 1 Speed $=\mu E=1.35\times10^5$ cm/s. Time $=10^{-4}\text{ cm}/1.35\times10^5=0.74$ ns.
+
+Q54 | pn-junction | E
+A PN junction has dopings $N_D$, $N_A$ and depletion widths $x_n$, $x_p$. Which relation is right?
+1) $N_D\propto x_p$
+2) $N_A\propto1/\sqrt{x_n}$
+3) $N_D\propto1/x_n$
+4) $N_A\propto x_n$
+= 3 $N_Ax_p=N_Dx_n$, so the more heavily doped side is thinner. This is the direct meaning of option 3.
+
+Q55 | mos-inverter | H
+An n-channel MOS device has a 10 nm oxide, depletion charge $-3.32\times10^{-8}$ C/cm², flat-band voltage −0.561 V and surface potential 0.658 V at strong inversion. Its threshold voltage is about
+1) 1.2 V
+2) 0.18 V
+3) 0.56 V
+4) 0.78 V
+= 2 $C_{ox}=3.45\times10^{-13}/10^{-6}=3.45\times10^{-7}$ F/cm².
+$V_T=V_{FB}+2\phi_F+|Q_d|/C_{ox}=-0.561+0.658+0.096=0.19$ V. The nearest option is 0.18 V.
+
+Q56 | mos-inverter | M
+A P-type substrate with $N_A=5\times10^{15}$ cm⁻³ has a depletion width of 0.415 µm. The size of the depletion charge is
+1) 1.6 × 10⁻¹⁰ C/cm²
+2) 3.32 × 10⁻⁸ C/cm²
+3) 6.42 × 10⁻⁹ C/cm²
+4) 1.82 × 10⁻⁸ C/cm²
+= 2 $Q=qN_AW=1.6\times10^{-19}\times5\times10^{15}\times0.415\times10^{-4}=3.32\times10^{-8}$ C/cm².
+
+Q58 | mos-inverter | H
+Two nMOS transistors are used as pass switches. M1 has its gate and drain at $V_{DD}$ = 1.8 V, and its source drives the gate of M2. The drain of M2 is at $V_{DD}$. With $V_T$ = 0.4 V and no body effect, the output at the source of M2 is
+1) 1.8 V
+2) 1.4 V
+3) 1.0 V
+4) 0.8 V
+= 3 An nMOS can pass at most $V_G-V_T$. M1 passes $1.8-0.4=1.4$ V to the gate of M2. M2 then passes $1.4-0.4=1.0$ V.
+
+Q59 | bode | E
+A Bode plot is **not** used to find
+1) gain margin
+2) phase margin
+3) stability
+4) transient behaviour
+= 4 It shows the steady response to sine waves. Rise time or overshoot are seen in the time response.
+
+Q60 | z-transform | M
+Which method is **not** used to design an IIR filter?
+1) Approximation of derivatives
+2) Impulse invariance
+3) Bilinear transformation
+4) Window technique
+= 4 Windows cut an endless response to a finite length, so they make **FIR** filters.
+
+Q61 | z-transform | M
+$x[n]=\{1,2,3,4\}$ starting at $n=0$. The circular shift $x((n-2))_4$ is
+1) {4, 1, 2, 3}
+2) {3, 4, 1, 2}
+3) {2, 3, 4, 1}
+4) {1, 2, 3, 4}
+= 2 Move everything two places to the right. What falls off the end comes back at the start.
+
+Q62 | network-theorems | E
+Which is **not** a network theorem for solving circuits?
+1) Superposition
+2) Norton's
+3) Reciprocity
+4) Parseval's
+= 4 Parseval's theorem says that signal energy is the same in time and in frequency.
+
+Q63 | resonance-filters | E
+One resistor and one capacitor make a filter with a roll-off of
+1) −40 dB/decade
+2) −6 dB/octave
+3) −20 dB/decade
+4) both options 2 and 3
+= 4 One reactive part means first order. −20 dB per ten times in frequency is the same slope as −6 dB per two times.
+
+Q64 | bjt-biasing | E
+In an emitter bias circuit, the base returns to ground through $R_B$ and the emitter goes to −15 V through 2.7 kΩ. If $R_E\gg R_B/\beta$, the emitter current is
+1) 5.3 mA
+2) 2.7 mA
+3) 10.6 mA
+4) 8.0 mA
+= 1 The base is near 0 V, so $I_E=(15-0.7)/2.7\text{ k}=5.3$ mA. It does not depend on $\beta$, which is why this bias is stable.
+
+Q65 | amplifiers | E
+Three stages have voltage gains 10, 20 and 40. The total gain is
+1) 60 dB
+2) 68 dB
+3) 70 dB
+4) 78 dB
+= 4 $10\times20\times40=8000$, and $20\log_{10}8000=78$ dB.
+
+Q66 | amplifiers | E
+The maximum efficiency of a class A power amplifier is
+1) 25%
+2) 50%
+3) 79%
+4) 98%
+= 1 25% is for the usual class A stage with a resistor load. A **transformer-coupled** one can reach 50%.
+The question does not say which. 25% is our reading, so check the official key.
+
+Q67 | combinational | E
+Three gates feed an OR gate. Their inputs are $(\bar x,\bar y,z)$, $(\bar x,y,z)$ and $(\bar y,z)$, all AND gates. The output is
+1) $F=\bar x\bar yz+\bar xyz+\bar yz$
+2) $F=\bar x\bar yz+\bar xyz+xz$
+3) $F=xy\bar z+\bar xyz+\bar yz$
+4) $F=x\bar y\bar z+\bar xyz+\bar yz$
+= 1 Write each AND output and add them. It simplifies to $\bar xz+\bar yz=z(\bar x+\bar y)$.
+
+Q68 | boolean-kmap | E
+In a correct 4-variable K-map, the order of rows and columns must be
+1) rows 00, 01, 11, 10 and columns 00, 01, 10, 11
+2) rows 00, 01, 10, 11 and columns 00, 01, 10, 11
+3) rows 00, 01, 11, 10 and columns 00, 01, 11, 10
+4) rows 00, 01, 10, 11 and columns 00, 01, 11, 10
+= 3 Neighbouring cells must differ in only one bit (Gray code). 01 to 10 changes two bits, so 11 must come between them.
+
+Q69 | shift-registers | E
+How many JK flip-flops does a 4-bit serial-in serial-out shift register need?
+1) 1
+2) 2
+3) 16
+4) 4
+= 4 One flip-flop stores one bit.
+
+Q70 | boolean-kmap | E
+How many XOR gates does a 4-bit binary to Gray converter need?
+1) 1
+2) 2
+3) 3
+4) 4
+= 3 The top bit is copied. Each other bit is the XOR of two neighbours: $n-1=3$ gates.
+
+Q71 | 8051-architecture | E
+The 8051 has how much on-chip RAM and ROM?
+1) 128 KB and 4 KB
+2) 128 bytes and 4 KB
+3) 128 bytes and 4 MB
+4) 128 KB and 4 MB
+= 2 Small and simple: 128 **bytes** of RAM and 4 **kilobytes** of ROM.
+
+Q72 | 8051-architecture | E
+The program counter of the 8051 is how many bits wide?
+1) 8
+2) 16
+3) 4
+4) 32
+= 2 16 bits can address 64 KB of program memory.
+
+Q73 | 8051-instructions | E
+How many bytes does `DATA_1 DB "INDIA"` use in the 8051?
+1) 4
+2) 5
+3) 6
+4) 7
+= 2 One byte for each letter (ASCII). An 8051 assembler does not add an ending zero by itself.
+
+Q74 | 8051-interfacing | E
+Which 8051 port needs outside pull-up resistors to work as an I/O port?
+1) Port 0
+2) Port 1
+3) Port 2
+4) Port 3
+= 1 Port 0 is open drain because it is also the address/data bus. The other ports have pull-ups inside.
+
+Q75 | maxwell | M
+Which is **not** a term in Poynting's theorem?
+1) Inductive power dissipated
+2) Ohmic power dissipated
+3) Total power leaving the volume
+4) Rate of decrease of stored energy
+= 1 Power leaving = rate of decrease of stored energy − ohmic loss. An inductance stores energy; it does not dissipate it.
+
+Q76 | electrostatics | E
+The gradient of $U=x^2y+xyz$ is
+1) $y(2x+z)\hat a_x+x(x+z)\hat a_y+xy\,\hat a_z$
+2) $y(2z+x)\hat a_x+x(x+z)\hat a_y+xy\,\hat a_z$
+3) $y(2x+z)\hat a_x+z(x+z)\hat a_y+xy\,\hat a_z$
+4) $y(2z+x)\hat a_x+z(x+z)\hat a_y+xy\,\hat a_z$
+= 1 Differentiate by each letter: by $x$: $2xy+yz$. By $y$: $x^2+xz$. By $z$: $xy$.
+
+Q77 | wave-optics | M
+A wave has $E_x=3\cos(\omega t-0.6z)$ and $E_y=4\sin(\omega t-0.6z)$, both with the same decay. Its polarisation is
+1) left circular
+2) right circular
+3) linear
+4) elliptical
+= 4 The parts are 90° apart but have **different** sizes, 3 and 4. Circular needs equal sizes.
+
+Q78 | electrostatics | E
+Electric flux density $D$ is measured in
+1) C/m²
+2) V/m²
+3) A/m²
+4) W/m²
+= 1 By Gauss's law, flux equals charge, so flux per area is charge per area.
+
+Q79 | am-fm | E
+A 2 kW carrier is modulated to 90%. The total power is
+1) 2.81 kW
+2) 3.62 kW
+3) 1.82 kW
+4) 1.4 kW
+= 1 $P=2(1+0.9^2/2)=2\times1.405=2.81$ kW.
+
+Q80 | receivers | E
+A superheterodyne receiver has an IF of 455 kHz and is tuned to 2400 kHz with high-side tuning. The image frequency is
+1) 2655 kHz
+2) 1855 kHz
+3) 3310 kHz
+4) 1410 kHz
+= 3 $f_s+2f_{IF}=2400+910=3310$ kHz.
+
+Q81 | am-fm | M
+$m(t)=\sin(2000\pi t)$ modulates an FM transmitter with $k_f=100$ kHz/V. The bandwidth is
+1) 208 kHz
+2) 202 kHz
+3) 404 kHz
+4) 402 kHz
+= 2 $f_m=1$ kHz and $\Delta f=100\times1=100$ kHz. Carson: $2(100+1)=202$ kHz. The phase constant in the question is not needed.
+
+Q82 | optical | E
+Population inversion between a lower level $n_1$ and an upper level $n_2$ means
+1) $n_2=n_1$
+2) $n_2<n_1$
+3) $n_2>n_1$
+4) none of these
+= 3 Normally the lower level is fuller. A laser needs the opposite, so that stimulated emission beats absorption.
+
+Q83 | power-devices | M
+The surge current rating of an SCR gives the largest
+1) repetitive current with a sine wave
+2) non-repetitive current with a rectangular wave
+3) non-repetitive current with a sine wave
+4) repetitive current with a triangular wave
+= 3 It is an emergency limit, such as a short circuit, that may happen only a few times in the life of the device.
+
+Q84 | motors | M
+Which statement about field control of DC motors is **not** correct?
+1) It gives only speeds above the rated speed
+2) The flux cannot be increased because of saturation
+3) It suits constant power drives where torque falls as speed rises
+4) It suits uses where the motor must reverse its speed
+= 4 The field winding has a large inductance, so reversing it is slow. Reversal is normally done through the armature.
+
+Q85 | power-devices | E
+Which statement does **not** describe a TRIAC?
+1) It conducts in both directions
+2) It is widely used to control AC power
+3) It is a low power device
+4) It behaves like two SCRs in anti-parallel
+= 3 It handles mains power in fans, dimmers and heaters.
+
+Q86 | bode | M
+Which statement about the transfer function of an LTI system is **not** correct?
+1) It is the Laplace transform of output over input, with zero initial conditions
+2) It is the ratio of the Fourier transforms of output and input
+3) The highest power of $s$ in the denominator gives the order
+4) It depends on the system and not on the input
+= 2 The definition uses the Laplace transform. The ratio of Fourier transforms is the **frequency response**, which exists only for some systems.
+
+Q87 | biomedical | E
+The frequency range of an ECG is
+1) 0.05 Hz to 120 Hz
+2) 0.05 kHz to 120 kHz
+3) 0.1 Hz to 100 Hz
+4) 10 Hz to 2000 Hz
+= 1 The very low 0.05 Hz end is needed to show the slow ST part correctly.
+
+Q88 | electrical-measurement | M
+In the two-wattmeter method, both meters read the same. The power factor is
+1) unity
+2) zero
+3) between 0 and 0.5
+4) 0.5
+= 1 $\tan\phi=\sqrt3\dfrac{W_1-W_2}{W_1+W_2}=0$, so $\phi=0$. At 0.5 one meter reads zero.
+
+Q89 | ac-bridges | E
+Maxwell's inductance-capacitance bridge suits coils with
+1) low Q
+2) very low Q
+3) medium Q
+4) high Q
+= 3 About 1 to 10. For high Q use Hay's bridge.
+
+Q90 | instruments-cro | M
+A signal with a 12 µs rise time appears as 15 µs on a CRO. With K = 0.35, the bandwidth of the CRO is about
+1) 36 kHz
+2) 39 kHz
+3) 42 kHz
+4) 45 kHz
+= 2 Rise times add as squares: $t_{CRO}=\sqrt{15^2-12^2}=9$ µs. $B=0.35/9\,\mu s=38.9$ kHz.
+
+Q91 | pn-junction | E
+Assertion (A): In a p⁺n junction the depletion region is wider on the n side. Reason (R): Higher doping makes the depletion width smaller.
+1) Both are true and R explains A
+2) Both are true but R does not explain A
+3) A is true but R is false
+4) A is false but R is true
+= 1 p⁺ means heavily doped. So the p side is thin and the lightly doped n side is wide.
+
+Q92 | doping-etching | E
+Assertion (A): Impurity diffusion in a semiconductor needs a very high temperature. Reason (R): At room temperature the diffusivity of impurity atoms is negligible.
+1) Both are true and R explains A
+2) Both are true but R does not explain A
+3) A is true but R is false
+4) A is false but R is true
+= 1 Diffusivity grows as $e^{-E_a/kT}$. Furnaces near 1000 °C make atoms move; at room temperature a chip stays as it is for decades.
+
+Q93 | z-transform | M
+Assertion (A): $x[n]=(1/2)^nu[n]$, with ROC $|z|>1/2$, belongs to a stable system. Reason (R): For a stable system the ROC must include the unit circle.
+1) Both are true and R explains A
+2) Both are true but R does not explain A
+3) A is true but R is false
+4) A is false but R is true
+= 1 $|z|=1$ lies inside the region $|z|>1/2$, so the system is stable.
+
+Q94 | vf-converters | M
+Assertion (A): A 555 timer can be used for voltage to frequency conversion. Reason (R): A 555 can work as a voltage controlled oscillator.
+1) Both are true and R explains A
+2) Both are true but R does not explain A
+3) A is true but R is false
+4) A is false but R is true
+= 1 A voltage on pin 5 moves the switching levels and changes the frequency. That is a VCO, which is a V/F converter.
+
+Q95 | state-machines | M
+Assertion (A): For any sequential circuit, the state diagram can be drawn from the state table, and the reverse. Reason (R): A flip-flop's excitation table can be found from its characteristic table.
+1) Both are true and R explains A
+2) Both are true but R does not explain A
+3) A is true but R is false
+4) A is false but R is true
+= 2 Both are facts about different things: circuits as a whole, and a single flip-flop.
+
+Q96 | 8051-timers-serial | M
+Assertion (A): The 8051 supports full duplex serial data. Reason (R): Its I/O port pins are bit addressable.
+1) Both are true and R explains A
+2) Both are true but R does not explain A
+3) A is true but R is false
+4) A is false but R is true
+= 2 Full duplex comes from having separate transmit and receive buffers (both named SBUF). Bit addressing is another feature.
+
+Q97 | wave-optics | M
+Assertion (A): Polarisation is the path traced by the tip of the electric field at a point as time passes. Reason (R): Polarisation is elliptical when the two components are unequal and differ in phase by an odd multiple of π/2.
+1) Both are true and R explains A
+2) Both are true but R does not explain A
+3) A is true but R is false
+4) A is false but R is true
+= 2 A is the definition. R describes one special case and does not explain the definition.
+
+Q98 | optical | M
+Assertion (A): In a photodetector, the depletion width should be large enough to absorb most photons inside it. Reason (R): A wider depletion region gives a smaller junction capacitance.
+1) Both are true and R explains A
+2) Both are true but R does not explain A
+3) A is true but R is false
+4) A is false but R is true
+= 2 Both are true and both are good things. But the reason for A is that carriers made inside the field are collected quickly.
+
+Q101 | energy-bands | E
+Arrange by increasing band gap: (A) Si, (B) GaN, (C) InSb, (D) GaAs, (E) AlAs.
+1) C, A, D, E, B
+2) D, B, A, C, E
+3) B, D, E, C, A
+4) C, A, E, B, D
+= 1 InSb 0.17, Si 1.12, GaAs 1.42, AlAs 2.16, GaN 3.4 eV.
+
+Q102 | doping-etching | M
+Put the self-aligned gate steps in order: (A) grow gate oxide, (B) deposit polysilicon, (C) lithography with the gate mask, (D) etch polysilicon and oxide, (E) source and drain diffusion.
+1) E, A, B, C, D
+2) A, B, C, D, E
+3) E, B, A, C, D
+4) A, B, D, C, E
+= 2 The finished gate itself protects the channel during the last step, so source and drain line up with it. That is "self-aligned".
+
+Q103 | mos-inverter | M
+As $V_{in}$ of a CMOS inverter goes from 0 to $V_{DD}$, put the regions in order: (A) nMOS off, pMOS linear, (B) nMOS saturated, pMOS linear, (C) both saturated, (D) nMOS linear, pMOS saturated, (E) nMOS linear, pMOS off.
+1) A, D, E, B, C
+2) A, D, C, E, B
+3) A, B, C, D, E
+4) C, D, E, B, A
+= 3 The nMOS goes off, saturated, linear. The pMOS does the opposite. They meet, both saturated, at the switching point.
+
+Q104 | laplace | E
+Put the steps of graphical convolution in order: (A) fold one signal, (B) multiply, (C) plot the signals, (D) add up.
+1) A, B, C, D
+2) C, A, B, D
+3) B, C, A, D
+4) D, A, C, B
+= 2 Plot, fold, (shift), multiply, add. Repeat for each shift.
+
+Q107 | state-machines | M
+Put the design steps of a synchronous circuit in order: (A) state diagram, (B) flip-flop input and output equations, (C) reduce states, (D) choose the flip-flop type, (E) assign binary codes.
+1) A, C, E, D, B
+2) A, B, C, D, E
+3) A, C, E, B, D
+4) A, D, C, B, E
+= 1 Draw it, shrink it, number it, pick the flip-flop, then work out the logic.
+
+Q108 | 8051-timers-serial | M
+Arrange the 8051 interrupts by increasing priority: (A) TF0, (B) TF1, (C) INT0, (D) INT1.
+1) B, A, D, C
+2) C, D, A, B
+3) B, D, A, C
+4) C, A, D, B
+= 3 The default order from the highest is INT0, TF0, INT1, TF1, serial. The question wants the lowest first.
+
+Q109 | 8086-architecture | M
+From left to right in the upper byte of the 8086 flag register, the flags are: (A) O, (B) D, (C) I, (D) T.
+1) A, B, C, D
+2) D, C, B, A
+3) A, C, D, B
+4) D, B, A, C
+= 1 Overflow is bit 11, direction 10, interrupt 9, trap 8. Remember **ODIT**.
+
+Q110 | plane-waves | M
+Give the phase constant for a lossy dielectric, free space, a good conductor and a lossless dielectric, in this order. (A) $\omega\sqrt{\frac{\mu\varepsilon}{2}\left[\sqrt{1+(\sigma/\omega\varepsilon)^2}+1\right]}$ (B) $\omega/c$ (C) $\omega\sqrt{\mu\varepsilon}$ (D) $\sqrt{\omega\mu\sigma/2}$
+1) A, C, B, D
+2) B, A, D, C
+3) A, B, D, C
+4) C, A, B, D
+= 3 (A) is the general formula. Put $\sigma=0$ and it becomes (C). In vacuum that is $\omega/c$ (B). With large $\sigma$ it becomes (D).
+
+Q111 | led-lcd | E
+Arrange by increasing emitted wavelength: band gaps (A) 1.4, (B) 1.62, (C) 1.92, (D) 2.2, (E) 2.5 eV.
+1) A, B, C, D, E
+2) D, E, C, B, A
+3) B, C, D, E, A
+4) E, D, C, B, A
+= 4 $\lambda=1.24/E_g$, so the largest gap gives the shortest wavelength.
+
+Q112 | digital-modulation | E
+Put a PCM system in order from sending to receiving: (A) sampling and quantising, (B) quantising and decoding, (C) holding circuit, (D) encoding, (E) low-pass filter.
+1) A, B, C, D, E
+2) A, D, B, C, E
+3) B, C, D, A, E
+4) D, C, A, B, E
+= 2 Sender: sample, encode. Receiver: decode, hold, smooth with a low-pass filter.
+
+Q113 | motors | M
+A DC motor runs at 220 V. Arrange by increasing number: (A) terminal voltage, (B) back EMF, (C) speed in rpm, (D) armature resistance in Ω, (E) efficiency in %.
+1) A, B, C, D, E
+2) E, B, A, D, C
+3) C, A, B, D, E
+4) D, E, B, A, C
+= 4 Typical values: resistance below 1 Ω, efficiency 80 to 90, back EMF a little below 220, voltage 220, speed about 1000 or more.
+
+Q114 | power-devices | E
+Arrange by decreasing switching speed: (A) IGBT, (B) MOSFET, (C) power BJT, (D) SCR.
+1) A, B, C, D
+2) D, C, B, A
+3) A, B, D, C
+4) B, A, C, D
+= 4 The MOSFET has no stored minority carriers, so it is the fastest. The SCR is the slowest.
+
+Q116 | fermi-carriers | M
+Which are correct? (A) Impurity scattering lowers mobility as temperature falls. (B) Slow carriers are scattered more strongly. (C) Drift velocity rises when mobility falls. (D) Drift velocity falls when mobility falls. (E) Near 10⁵ V/cm drift velocity saturates.
+1) A and C
+2) A, C, D and E
+3) A, B, D and E
+4) C and E
+= 3 At low temperature carriers are slow, so charged impurities pull them aside easily. Only (C) is wrong, because $v=\mu E$.
+
+Q117 | doping-etching | M
+Which are correct? (A) Diffusion needs only a concentration gradient. (B) Annealing is a must after ion implantation. (C) Wet etching is normally anisotropic. (D) High temperature is needed to grow SiO₂ because the oxidation reaction itself takes place only at high temperature. (E) A bird's beak is typical of LOCOS.
+1) A, B, D and E
+2) A, D and E
+3) B and E
+4) A, C and D
+= 3 (A) is wrong: diffusion also needs heat. (C) is wrong: wet etching is isotropic. Silicon also forms a thin oxide at room temperature, so (D) is not strictly right; heat is needed to push oxygen through the growing layer.
+
+Q120 | flip-flops-counters | E
+Which are correct? (A) A synchronous counter is harder to design than an asynchronous one. (B) Counters count pulses or events. (C) Counters are combinational circuits. (D) An asynchronous counter applies the same clock to every flip-flop.
+1) A only
+2) A and B
+3) B and C
+4) C and D
+= 2 Counters have memory, so they are sequential. One common clock is the mark of a **synchronous** counter.
+
+Q121 | 8051-timers-serial | M
+Which are correct? (A) Microcontrollers usually cost less than microprocessors. (B) The 8051 has three on-chip timers. (C) Timer mode 2 is used to set the baud rate. (D) An LCD reads its pins as data when RS is low. (E) A stepper motor needs a driver.
+1) A and B
+2) A, C and E
+3) A, B and C
+4) A, C and D
+= 2 The 8051 has two timers (the 8052 has three). RS = 1 means data and RS = 0 means a command.
+
+Q122 | transmission-lines | E
+Which are correct? (A) VSWR can be read from the Smith chart. (B) VSWR is Vmax/Vmin. (C) VSWR is Imin/Imax. (D) VSWR lies between 0 and 1.
+1) A and B
+2) B and C
+3) D only
+4) A and D
+= 1 It is also $I_{max}/I_{min}$, not the reverse. It runs from 1 to infinity.
+
+Q123 | digital-modulation | M
+Compared with PCM, delta modulation needs (A) a lower sampling rate, (B) a higher sampling rate, (C) a large bandwidth, (D) simpler hardware, (E) complex hardware.
+1) B and E
+2) B, C and D
+3) A and C
+4) A, C and E
+= 2 It sends only one bit per sample, so it must sample much faster to follow the signal. The circuit is just a comparator and an integrator.
+
+Q124 | block-diagrams | E
+Which are correct? (A) An open-loop system does not compare output with input. (B) Traffic lights on a fixed timer are closed loop. (C) Closed loop always uses feedback to cut error. (D) A washing machine is open loop. (E) Stability is a big problem in open-loop systems.
+1) A and E
+2) A and B
+3) A, C and D
+4) A, B and D
+= 3 A timer-based light does not look at the traffic, so it is open loop. Stability becomes a worry when feedback is added.
+
+Q125 | ac-bridges | M
+Which are correct? (A) Hay's bridge is a changed form of Maxwell's. (B) Hay's suits high Q coils. (C) Wien's bridge cannot measure capacitance. (D) The balance equations of Owen's bridge must contain frequency. (E) Owen's bridge covers a wide range of inductance.
+1) A only
+2) A, B and E
+3) B, C and D
+4) A and C
+= 2 Wien's bridge can measure both frequency and capacitance. Owen's balance has no frequency term, which is its advantage.
+
+Q126 | fermi-carriers | E
+Match (A) Einstein relation, (B) electron diffusion length, (C) electron diffusion current density, (D) electron drift velocity with (I) $qD_n\,dn/dx$, (II) $\sqrt{D_n\tau_n}$, (III) $D_n/\mu_n=kT/q$, (IV) $\mu_nE$.
+1) A-III, B-IV, C-I, D-II
+2) A-III, B-II, C-I, D-IV
+3) A-II, B-III, C-IV, D-I
+4) A-I, B-II, C-IV, D-III
+= 2 These four formulas are worth learning by heart.
+
+Q127 | fermi-carriers | E
+Match (A) n-type, (B) p-type, (C) intrinsic, (D) degenerate (heavily doped n) with the Fermi level: (I) middle of the gap, (II) above the conduction band edge, (III) near, below the conduction band, (IV) near, above the valence band.
+1) A-I, B-II, C-III, D-IV
+2) A-II, B-III, C-IV, D-I
+3) A-III, B-II, C-I, D-IV
+4) A-III, B-IV, C-I, D-II
+= 4 The Fermi level moves towards the band that has more carriers. With very heavy doping it goes right inside.
+
+Q128 | metallization | M
+Match (A) shallow trench isolation, (B) junction isolation, (C) CMOS, (D) bipolar IC with (I) low static power, (II) high static power, (III) high component density, (IV) low component density.
+1) A-I, B-IV, C-II, D-III
+2) A-III, B-IV, C-I, D-II
+3) A-III, B-II, C-IV, D-I
+4) A-I, B-III, C-IV, D-II
+= 2 Narrow trenches save space. Junction isolation wastes area on extra diffused regions.
+
+Q129 | fourier | M
+Match the signal (A) continuous periodic, (B) continuous aperiodic, (C) discrete periodic, (D) discrete aperiodic with (I) continuous-time Fourier series, (II) discrete-time Fourier series, (III) continuous-time Fourier transform, (IV) discrete-time Fourier transform.
+1) A-I, B-II, C-III, D-IV
+2) A-I, B-III, C-II, D-IV
+3) A-I, B-IV, C-II, D-III
+4) A-I, B-III, C-IV, D-II
+= 2 Periodic goes with **series**, aperiodic goes with **transform**.
+
+Q130 | laplace | M
+Match (A) $e^{-at}u(t)$, (B) $-e^{-at}u(-t)$, (C) $\cos\omega_0t\,u(t)$, (D) $\sin\omega_0t\,u(t)$ with (I) $\frac{\omega_0}{s^2+\omega_0^2}$, (II) $\frac1{s+a}$, Re s > −a, (III) $\frac1{s+a}$, Re s < −a, (IV) $\frac{s}{s^2+\omega_0^2}$.
+1) A-I, B-II, C-III, D-IV
+2) A-II, B-III, C-IV, D-I
+3) A-III, B-IV, C-I, D-II
+4) A-IV, B-I, C-II, D-III
+= 2 (A) and (B) have the same formula. Only the region of convergence tells them apart.
+
+Q131 | oscillators | E
+Match (A) crystal oscillator, (B) phase-locked loop, (C) frequency to voltage converter, (D) phase shift oscillator with (I) speed measurement, (II) RC feedback, (III) most stable oscillator, (IV) frequency synthesis.
+1) A-II, B-IV, C-I, D-III
+2) A-IV, B-I, C-II, D-III
+3) A-III, B-IV, C-I, D-II
+4) A-III, B-II, C-I, D-IV
+= 3 Speed gives pulses, and pulses per second become a voltage. That is how an electronic speedometer works.
+
+Q132 | combinational | H
+Match each function with the smallest circuit: (A) Σ(1,3,4,11,12,13,14,15) of A,B,C,D (B) Σ(1,2,6,7) of A,B,C (C) Σ(1,3,5,7) of A,B,C (D) Σ(1,3,5,7,9,11,13,15) of A,B,C,D with (I) 8×1 MUX, (II) 4×1 MUX, (III) 4×1 MUX and a NOT gate, (IV) 8×1 MUX and a NOT gate.
+1) A-I, B-II, C-III, D-IV
+2) A-IV, B-III, C-II, D-I
+3) A-I, B-III, C-II, D-IV
+4) A-IV, B-II, C-III, D-I
+= 2 (C) is just C and (D) is just D, so no inverter is needed. (A) needs $\bar D$ for the pair 4, 5, and (B) needs $\bar C$ for the pair 2, 3.
+
+Q133 | logic-families | E
+Match (A) emitter coupled pair, (B) multiple emitter BJT, (C) rail-to-rail output, (D) most efficient XOR with (I) TTL, (II) CMOS, (III) pass transistor logic, (IV) ECL.
+1) A-I, B-IV, C-III, D-II
+2) A-IV, B-I, C-III, D-II
+3) A-IV, B-I, C-II, D-III
+4) A-I, B-IV, C-II, D-III
+= 3 Rail to rail means the output reaches both 0 V and the full supply, which CMOS does.
+
+Q134 | 8051-instructions | E
+Match the 8051 mode (A) immediate, (B) indexed, (C) register, (D) register indirect with (I) `MOV A,@R0`, (II) `MOV DPTR,#4521H`, (III) `MOVC A,@A+DPTR`, (IV) `MOV A,R0`.
+1) A-II, B-III, C-I, D-IV
+2) A-II, B-III, C-IV, D-I
+3) A-III, B-II, C-IV, D-I
+4) A-III, B-IV, C-I, D-II
+= 2 `#` means a number. `@` means "at the address in". Two things added means indexed.
+
+Q135 | transmission-lines | E
+Match the input impedance (A) in general, (B) $Z_L=0$, (C) $Z_L=\infty$, (D) $Z_L=Z_0$ with (I) $-jZ_0\cot\beta l$, (II) $Z_0$, (III) $jZ_0\tan\beta l$, (IV) $Z_0\dfrac{Z_L+jZ_0\tan\beta l}{Z_0+jZ_L\tan\beta l}$.
+1) A-IV, B-III, C-I, D-II
+2) A-I, B-II, C-III, D-IV
+3) A-IV, B-II, C-III, D-I
+4) A-IV, B-I, C-II, D-III
+= 1 Put each $Z_L$ in the general formula and the others follow.
+
+Q136 | maxwell | E
+Match (A) $\nabla\cdot D=\rho_v$, (B) $\nabla\cdot B=0$, (C) $\nabla\times E=-\partial B/\partial t$, (D) $\nabla\times H=J+\partial D/\partial t$ with the integral forms (I) $\oint D\cdot ds=\int\rho_v\,dv$, (II) $\oint B\cdot ds=0$, (III) $\oint E\cdot dl=-\frac{\partial}{\partial t}\int B\cdot ds$, (IV) $\oint H\cdot dl=\int(J+\frac{\partial D}{\partial t})\cdot ds$.
+1) A-I, B-II, C-III, D-IV
+2) A-IV, B-I, C-II, D-III
+3) A-III, B-IV, C-I, D-II
+4) A-II, B-III, C-IV, D-I
+= 1 A divergence becomes a closed **surface** integral. A curl becomes a closed **line** integral.
+
+Q137 | am-fm | M
+Match (A) $[1+km(t)]A\sin\omega_ct$, (B) $km(t)A\sin\omega_ct$, (C) $A\sin[\omega_ct+km(t)]$, (D) $A\sin[\omega_ct+k\int m\,dt]$ with (I) PM, (II) FM, (III) AM, (IV) DSB-SC.
+1) A-IV, B-II, C-III, D-I
+2) A-II, B-I, C-III, D-IV
+3) A-III, B-I, C-II, D-IV
+4) A-III, B-IV, C-I, D-II
+= 4 The 1 in (A) is the carrier, and it is missing in (B). Phase follows the message in PM and its integral in FM.
+
+Q138 | power-devices | M
+Match (A) BJT, (B) MOSFET, (C) IGBT, (D) DIAC with (I) five layers and four junctions, (II) fast, high power and voltage controlled switch, (III) voltage controlled, (IV) current controlled.
+1) A-IV, B-III, C-II, D-I
+2) A-I, B-II, C-III, D-IV
+3) A-II, B-III, C-I, D-IV
+4) A-III, B-IV, C-I, D-II
+= 1 An IGBT joins the easy gate of a MOSFET to the strong current of a BJT.
+
+Q139 | control-stability | M
+Match (A) Nyquist criterion, (B) Bode plot, (C) phase margin, (D) gain margin with (I) polar plots, (II) rectangular plots, (III) extra phase lag at gain crossover that brings the edge of instability, (IV) $1/|G(j\omega)|$ where the phase is −180°.
+1) A-IV, B-III, C-II, D-I
+2) A-II, B-I, C-IV, D-III
+3) A-I, B-II, C-III, D-IV
+4) A-II, B-I, C-III, D-IV
+= 3 Both margins say how far you are from the point −1.
+
+Q140 | biomedical | E
+Match (A) ECG, (B) EEG, (C) sphygmomanometer, (D) malfunction of the heart with (I) blood pressure moving away from 120/80, (II) potentials from heart muscle, (III) measures blood pressure, (IV) potentials from brain activity.
+1) A-I, B-IV, C-III, D-II
+2) A-II, B-IV, C-III, D-I
+3) A-I, B-II, C-III, D-IV
+4) A-III, B-II, C-IV, D-I
+= 2 Cardio is heart, encephalo is brain.
+
+Q141 | metallization | E
+An IC with 100 to 10,000 gates is classed as
+1) SSI
+2) MSI
+3) LSI
+4) VLSI
+= 3 SSI up to about 10 gates, MSI up to 100, LSI up to 10,000, VLSI above that. (Some books use slightly different limits.)
+
+Q142 | mos-scaling | E
+Moore's law says that the number of transistors on a chip
+1) triples every two years
+2) doubles about every four years
+3) doubles about every two years
+4) triples every year
+= 3 It is an observation by Gordon Moore, not a law of physics.
+
+Q143 | mos-scaling | M
+SCL Mohali, the Government of India foundry, makes ICs at which node?
+1) 180 nm
+2) 90 nm
+3) 45 nm
+4) 32 nm
+= 1 Its main line is 180 nm CMOS, used for space and strategic chips.
+
+Q144 | mos-scaling | E
+Which is the most advanced node in commercial production, among these?
+1) 32 nm
+2) 14 nm
+3) 7 nm
+4) 3 nm
+= 4 The smallest number is the newest here.
+
+Q145 | mos-scaling | E
+Today's advanced microprocessors are made in
+1) BJT technology
+2) NMOS technology
+3) CMOS technology
+4) BiCMOS technology
+= 3 Low static power lets billions of transistors sit on one chip.
+
+Q146 | pn-junction | H
+A PN junction has $N_A=10^{18}$, $N_D=5\times10^{15}$ cm⁻³, $V_0=0.796$ V and W = 0.457 µm. The peak electric field at equilibrium is
+1) −1.5 × 10⁵ V/cm
+2) −5.0 × 10⁴ V/cm
+3) −3.4 × 10⁴ V/cm
+4) −1.2 × 10⁴ V/cm
+= 3 The field is a triangle, so $E_{max}=2V_0/W=2\times0.796/(0.457\times10^{-4})=3.48\times10^4$ V/cm. The minus sign shows its direction.
+
+Q147 | pn-junction | H
+For the junction with W = 0.457 µm at zero bias and area 10⁻⁴ cm², the capacitance is
+1) 228.6 × 10⁻¹⁴ F
+2) 1.28 × 10⁻¹⁰ F
+3) 3.25 × 10⁻¹⁴ F
+4) 582.6 × 10⁻¹⁰ F
+= 1 $C=\varepsilon A/W=\dfrac{11.8\times8.85\times10^{-14}\times10^{-4}}{0.457\times10^{-4}}=2.29\times10^{-12}$ F.
+
+Q148 | pn-junction | E
+The diode current equation is
+1) $I_D=I_S(1-e^{-V_D/\eta V_T})$
+2) $I_D=I_S(e^{-V_D/\eta V_T}-1)$
+3) $I_D=I_S(e^{V_D/\eta V_T}-1)$
+4) $I_D=I_S(1-e^{V_D/\eta V_T})$
+= 3 Check: at $V=0$ it gives 0, for large positive $V$ it grows, and for negative $V$ it settles at $-I_S$.
+
+Q149 | pn-junction | H
+A 0.273 mH inductor is joined in parallel with the junction of capacitance 2.286 pF. The resonant frequency is about
+1) 20/π MHz
+2) 20/π kHz
+3) 2/π MHz
+4) 2/π kHz
+= 1 $LC=0.273\times10^{-3}\times2.286\times10^{-12}=6.24\times10^{-16}$, whose root is $2.5\times10^{-8}$. $f=\dfrac{1}{2\pi\times2.5\times10^{-8}}=\dfrac{20}{\pi}$ MHz.
+
+Q150 | pn-junction | M
+For $N_A=10^{18}$, $N_D=5\times10^{15}$ cm⁻³ and W = 0.457 µm, the widths $x_n$ and $x_p$ are
+1) 0.455 µm and 0.002 µm
+2) 0.455 µm and 0.0892 µm
+3) 0.334 µm and 0.123 µm
+4) 0.521 µm and 0.022 µm
+= 1 $x_n=W\dfrac{N_A}{N_A+N_D}=0.457\times0.995=0.455$ µm. The rest is 0.002 µm. Quick check: the two must add to 0.457.
