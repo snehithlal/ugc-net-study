@@ -1,9 +1,9 @@
 // npm run update
 // 1. Tests every study link and paper link.  2. Looks for new Electronic Science papers, keys and syllabus files.
-// It changes no lessons. It writes update-report.md and remembers what it has seen in content/watch.json.
+// It changes no lessons. It writes update-report.md and remembers what it has seen in content/electronic-science/watch.json.
 import fs from 'node:fs';
 const read = (f, d) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : d);
-const papers = read('content/papers.json', []), links = read('content/links.json', {}), seen = read('content/watch.json', null);
+const papers = read('content/electronic-science/papers.json', []), links = read('content/electronic-science/links.json', {}), seen = read('content/electronic-science/watch.json', null);
 const UA = { 'user-agent': 'Mozilla/5.0 (study-site link checker)' };
 const get = (u, o = {}) => fetch(u, { headers: UA, redirect: 'follow', signal: AbortSignal.timeout(20000), ...o });
 const all = [...Object.entries(links).flatMap(([t, l]) => l.map((x) => ({ where: t, ...x }))), ...papers.map((p) => ({ where: 'paper ' + p.id, title: p.title, url: p.url }))];
@@ -27,7 +27,7 @@ for (const w of WATCH) try {
   now[w] = [...new Set(now[w])].sort();
 } catch (e) { failed.push(`${w}: ${e.cause?.code || e.message}`); if (seen?.[w]) now[w] = seen[w]; }
 const fresh = seen ? Object.entries(now).flatMap(([w, l]) => l.filter((u) => !(seen[w] || []).includes(u)).map((u) => `${u}\n  found on ${w}`)) : [];
-fs.writeFileSync('content/watch.json', JSON.stringify(now, null, 1) + '\n');
+fs.writeFileSync('content/electronic-science/watch.json', JSON.stringify(now, null, 1) + '\n');
 const list = (a) => (a.length ? a.map((x) => '- ' + x).join('\n') : 'None.');
 const out = `# Update report, ${new Date().toISOString().slice(0, 10)}
 

@@ -1,24 +1,31 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { units, topics, ready, pastQuestions, unitLabel } from '../lib/content.mjs';
-import { icon, unitIcon } from '../lib/icons.mjs';
+import Subjects from '../layouts/Subjects.astro';
+import { units, topics, pastQuestions, unitLabel } from '../lib/content.mjs';
 import { url } from '../lib/url.mjs';
-const practice = ready.reduce((n, t) => n + t.practice.length, 0);
 const path = topics.map((t) => ({ s: t.slug, t: t.title, u: t.unit, l: `${t.unitLabel}: ${t.unitTitle}`, m: t.lesson ? t.minutes : 0, n: t.practice.length + t.past.length, p: t.paper }));
 const f = path[0];
-const tiles = [['practice/#daily', 'target', "Today's five", 'A quick mixed quiz'], ['papers/', 'file-text', 'Past papers', `${pastQuestions.length} solved questions`], ['revise/', 'rotate-ccw', 'Revise', 'Topics and mistakes'], ['syllabus/', 'list-checks', 'Syllabus', 'Learn by syllabus line']];
 ---
-<Layout title="Home" page="home">
-  <h1 id="hello">UGC NET Electronic Science, from the very basics</h1>
-  <a class={`go ${f.u}`} id="go" href={url(`learn/${f.s}/`)}><small>Step 1 of {path.length}</small><h2>{f.t}</h2><p>{f.m} minutes to read, then {f.n} questions</p><span class="cta">Start</span></a>
-  <section class="goal" id="goal" hidden><Fragment set:html={icon('flame')} /><p><b id="streak"></b></p><p id="goaltext"></p><ul class="week"></ul></section>
-  <nav class="tiles" aria-label="Quick links" style="margin-top:1.3rem">{tiles.map(([h, i, t, s]) => <a href={url(h)}><Fragment set:html={icon(i)} /><b>{t}</b><small>{s}</small></a>)}</nav>
-  <section><h2>Your path</h2>
-    <ol class="trail">{units.map((u) => <li class={u.id}><a href={url('learn/#' + u.id)}><i class="badge" set:html={icon(unitIcon[u.id])} /><span><small>{unitLabel(u)}</small><br />{u.title}</span><small class="n"></small><meter min="0" max={u.topics.length} value="0" data-topics={u.topics.map((t) => t.slug).join(' ')}></meter></a></li>)}</ol></section>
-  <section class="facts">
-    <h2>The exam in short</h2>
-    <p>Three hours, both papers together, on a computer. Paper 1 has 50 questions for 100 marks. Paper 2 has 100 questions for 200 marks. There are no negative marks, so answer everything.</p>
-    <p class="fine">So far: {ready.length} of {topics.length} full lessons, {practice} practice questions and {pastQuestions.length} solved past questions.</p>
+<Layout title="Today" page="home">
+  <section id="choose" hidden>
+    <h1>What are you preparing for?</h1>
+    <p class="lede">Choose your subject. You can change it later.</p>
+    <Subjects />
   </section>
+  <div id="today">
+    <h1 id="hello">Today</h1>
+    <p class="lede" id="lead">Do these three things, from top to bottom. That is all you need to follow.</p>
+    <ol class="plan3">
+      <li><a class="go" id="go" href={url(`learn/${f.s}/`)}><small>Lesson 1 of {path.length}</small><h2>{f.t}</h2><p>{f.m} minutes to read, then {f.n} questions</p><span class="cta">Start the lesson</span></a></li>
+      <li><a class="task" id="torevise" href={url('revise/')}><span><b>Revise</b><small>Nothing is waiting. Finished lessons and wrong answers will come here by themselves.</small></span></a></li>
+      <li><a class="task" id="tofive" href={url('practice/#daily')}><span><b>Five mixed questions</b><small>About five minutes. They come from everything in the syllabus.</small></span></a></li>
+    </ol>
+    <section><h2>Your progress</h2>
+      <p id="sofar">You have finished 0 of {topics.length} lessons.</p>
+      <ol class="trail">{units.map((u) => <li><a href={url('learn/#' + u.id)}><span><small>{unitLabel(u)}</small> {u.title}</span><small class="n"></small><meter min="0" max={u.topics.length} value="0" data-topics={u.topics.map((t) => t.slug).join(' ')}></meter></a></li>)}</ol></section>
+    <section><h2>The exam in short</h2>
+      <p>Three hours, both papers together, on a computer. Paper 1 has 50 questions for 100 marks. Paper 2 has 100 questions for 200 marks. There are no negative marks, so answer everything.</p>
+      <p><a href={url('learn/how-to-solve/')}>How to solve exam questions</a> &nbsp; <a href={url('papers/')}>{pastQuestions.length} solved past questions</a> &nbsp; <a href={url('syllabus/')}>Official syllabus</a></p></section>
+  </div>
   <script type="application/json" id="path" set:html={JSON.stringify(path).replace(/</g, '\\u003c')} />
 </Layout>

@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { topics } from '../lib/content.mjs';
+import { url } from '../lib/url.mjs';
+---
+<Layout title="My notes" page="notes">
+  <h1>My notes</h1>
+  <p class="lede">Everything you wrote beside the lessons, in the order of the syllabus. Notes are kept in this browser.</p>
+  <p id="nonotes" class="empty">No notes yet. Open a lesson and write in the "My notes" box. On a computer it stands beside the lesson.</p>
+  <p class="row" id="notetools" hidden><button class="btn quiet" type="button" onclick="print()">Print or save as PDF</button></p>
+  <div id="notelist"></div>
+  <script type="application/json" id="titles" set:html={JSON.stringify(topics.map((t) => [t.slug, t.title, t.unitLabel]))} data-learn={url('learn/')} />
+</Layout>

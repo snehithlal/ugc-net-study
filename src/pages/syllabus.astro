@@ -1,7 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { units, bySlug, official, unitLabel } from '../lib/content.mjs';
-import { icon, unitIcon } from '../lib/icons.mjs';
 import { url } from '../lib/url.mjs';
 ---
 <Layout title="Syllabus" page="learn">
@@ -9,6 +8,6 @@ import { url } from '../lib/url.mjs';
   <p class="lede">Every line of the UGC NET syllabus for Electronic Science (code 88) and Paper 1, with the lesson that covers it.</p>
   <p class="fine">Lines are shortened a little. A tick means you finished that lesson. The official file is on <a href="https://www.ugcnetonline.in/syllabus-new.php">ugcnetonline.in</a>.</p>
   {official.map((o) => { const u = units.find((x) => x.id === o.id); return (
-    <section class={`unit ${u.id}`} id={u.id}><h2><Fragment set:html={icon(unitIcon[u.id])} /><span><small>{unitLabel(u)}</small>{u.title}</span></h2>
+    <section class="unit" id={u.id}><h2><small>{unitLabel(u)}</small>{u.title}</h2>
       <ul class="syl">{o.lines.map((l) => <li><p>{l.text}</p>{l.slugs.map((s) => <a href={url(`learn/${s}/`)} data-topic={s}>{bySlug[s].title}</a>)}</li>)}</ul></section>); })}
 </Layout>

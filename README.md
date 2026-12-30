@@ -25,17 +25,19 @@ Progress belongs to one web address. If you ever change the address, use **My pr
 
 | Path | What |
 |---|---|
-| `content/syllabus.txt` | All units, topics and quick notes |
-| `content/lessons/<topic>.md` | Full lessons |
-| `content/questions/<topic>.txt` | Practice questions |
-| `content/generators/index.mjs` | Number problems with computed answers |
-| `content/papers/<id>.txt` | Solved past questions |
-| `content/papers.json`, `links.json` | Paper PDFs, videos and articles |
+| `content/electronic-science/syllabus.txt` | All units, topics and quick notes |
+| `content/electronic-science/lessons/<topic>.md` | Full lessons |
+| `content/electronic-science/questions/<topic>.txt` | Practice questions |
+| `content/electronic-science/generators/index.mjs` | Number problems with computed answers |
+| `content/electronic-science/papers/<id>.txt` | Solved past questions |
+| `content/electronic-science/papers.json`, `links.json` | Paper PDFs, videos and articles |
+| `content/electronic-science/solutions.txt` | Step-by-step working for past questions |
+| `content/subjects.json` | The subjects on the first screen |
 | `src/lib/figures.mjs` | Diagrams |
 
 ## Add content
 
-**A lesson:** create `content/lessons/<topic>.md`, using a topic name from `syllabus.txt`. Maths goes in `$...$` or `$$...$$`. Blocks start with `::: idea`, `recall`, `example`, `mistake` or `summary` and end with `:::`. A diagram is `{{fig:name}}`. The build stops if a full lesson has fewer than 30 practice questions.
+**A lesson:** create `content/electronic-science/lessons/<topic>.md`, using a topic name from `syllabus.txt`. Maths goes in `$...$` or `$$...$$`. Blocks start with `::: story`, `idea`, `recall`, `example`, `check`, `exam`, `mistake` or `summary` and end with `:::`. A diagram is `{{fig:name}}`. The build stops if a full lesson has fewer than 30 practice questions.
 
 **Practice questions:** the right answer comes first. The site shuffles them.
 
@@ -45,12 +47,14 @@ Progress belongs to one web address. If you ever change the address, use **My pr
 - wrong
 - wrong
 - wrong
-= Why it is right
+~ Hint: the idea to use
+= First step
+Second step
 ```
 
 `E`, `M` and `H` mean easy, medium and hard.
 
-**A past paper:** add it to `papers.json`, then create `content/papers/<id>.txt`. Keep the original option order. The number after `=` is the right option.
+**A past paper:** add it to `papers.json`, then create `content/electronic-science/papers/<id>.txt`. Keep the original option order. The number after `=` is the right option.
 
 ```
 Q12 | am-fm | M
@@ -61,6 +65,15 @@ Question in your own words
 4) ...
 = 3 The working
 ```
+
+## Add another subject
+
+Each subject is one folder in `content/` with the same files as `electronic-science`.
+
+1. Copy the folder structure to `content/<subject>/` and write its `syllabus.txt`, lessons and questions. Paper 1 is unit `p1`; copy it, because it is the same for every subject.
+2. Try it alone: `SUBJECT=<subject> npm run dev`.
+3. Add a card to `content/subjects.json`. `href` is the path where that subject is served.
+4. Still to do when a second subject arrives: publish both builds together, for example with `BASE_PATH=/<subject>`, and give each its own storage key in `src/scripts/app.js` (`KEY`) and cache name in `scripts/offline.mjs`, so that progress stays separate.
 
 ## Update
 

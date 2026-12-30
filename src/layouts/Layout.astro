@@ -7,8 +7,8 @@ import { base, url } from '../lib/url.mjs';
 import { icon } from '../lib/icons.mjs';
 const { title, page = '', desc = 'Simple lessons, solved past papers and practice for UGC NET Electronic Science.' } = Astro.props;
 const nav = [
-  ['home', '', 'Home', 'house'],
-  ['learn', 'learn/', 'Path', 'route'],
+  ['home', '', 'Today', 'house'],
+  ['learn', 'learn/', 'Lessons', 'route'],
   ['practice', 'practice/', 'Practice', 'pencil-line'],
   ['papers', 'papers/', 'Papers', 'file-text'],
   ['revise', 'revise/', 'Revise', 'rotate-ccw'],
@@ -44,7 +44,7 @@ const nav = [
     </div>
   </header>
   <main id="main"><slot /></main>
-  <footer class="foot"><a href={url('syllabus/')}>Syllabus</a><a href={url('plan/')}>Study plan</a><a href={url('progress/')}>My progress and backup</a><span>Not linked with UGC or NTA. Check dates and rules on <a href="https://ugcnet.nta.nic.in">ugcnet.nta.nic.in</a>.</span></footer>
+  <footer class="foot"><a href={url('syllabus/')}>Syllabus</a><a href={url('plan/')}>Study plan</a><a href={url('notes/')}>My notes</a><a href={url('progress/')}>My progress and backup</a><a href={url('subjects/')}>Change subject</a><span>Not linked with UGC or NTA. Check dates and rules on <a href="https://ugcnet.nta.nic.in">ugcnet.nta.nic.in</a>.</span></footer>
   <div id="toast" role="status" aria-live="polite"></div>
   <script>import '../scripts/app.js';</script>
 </body>

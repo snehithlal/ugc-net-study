@@ -73,5 +73,6 @@ const first = {
   ],
 };
 
-const more = await Promise.all(readdirSync('content/generators').filter((n) => /^u\d+|^p1/.test(n)).map((n) => import(/* @vite-ignore */ `${process.cwd()}/content/generators/${n}`)));
+const here = new URL('.', import.meta.url);
+const more = await Promise.all(readdirSync(here).filter((n) => /^u\d+|^p1/.test(n)).map((n) => import(new URL(n, here).href)));
 export const generators = Object.assign({}, first, ...more.map((m) => m.default));

@@ -1,10 +1,14 @@
 // Loads everything in /content. Used by the pages and by scripts/check.mjs.
 import fs from 'node:fs';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { inline, markdown } from './render.mjs';
-import { generators } from '../../content/generators/index.mjs';
 
-const root = path.join(process.cwd(), 'content');
+// One folder per subject. Build another subject with SUBJECT=<folder> npm run build.
+export const subject = process.env.SUBJECT || 'electronic-science';
+const root = path.join(process.cwd(), 'content', subject);
+export const subjects = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content', 'subjects.json'), 'utf8'));
+const { generators } = await import(/* @vite-ignore */ pathToFileURL(path.join(root, 'generators', 'index.mjs')).href);
 const read = (...p) => fs.readFileSync(path.join(root, ...p), 'utf8');
 const has = (...p) => fs.existsSync(path.join(root, ...p));
 

@@ -54,43 +54,51 @@ document.addEventListener('click', (e) => {
 $$('.q').forEach(dress);
 
 /* Shared numbers */
-function streak() { let n = 0, d = new Date(); if (!S.days[today(d)]) d = new Date(d - DAY); while (S.days[today(d)]) { n++; d = new Date(d - DAY); } return n; }
+const left = Object.values(S.q).filter((x) => !x.ok).length;
 $$('meter[data-topics]').forEach((m) => { const n = m.dataset.topics.split(' ').filter((s) => S.done[s]).length; m.value = n; const b = $('.n', m.parentElement); if (b) b.textContent = `${n} of ${m.max}`; m.setAttribute('aria-label', `${n} of ${m.max} finished`); });
 $$('[data-topic]').forEach((a) => { if (S.done[a.dataset.topic]) { a.classList.add('finished'); a.insertAdjacentHTML('beforeend', '<span class="sr"> (finished)</span>'); } });
 if ($('.topics')) { const l = S.last && !S.done[S.last.slug] ? S.last.slug : null; const h = l ? $(`.topics [data-topic="${l}"]`) : $('.topics [data-topic]:not(.finished)'); h?.classList.add('here'); }
-if ($('#stats')) { const a = Object.values(S.q), ok = a.filter((x) => x.ok).length; if (a.length) { $('#stats').hidden = false; $('#stats').innerHTML = `<p><b>${streak()}</b> day streak</p><p><b>${a.length}</b> tried</p><p><b>${Math.round(ok / a.length * 100)}%</b> correct</p><p><b>${Object.keys(S.done).length}</b> topics finished</p>`; } }
+if ($('#stats')) { const a = Object.values(S.q), ok = a.filter((x) => x.ok).length; if (a.length) { $('#stats').hidden = false; $('#stats').innerHTML = `<p><b>${a.length}</b> questions tried</p><p><b>${Math.round(ok / a.length * 100)}%</b> correct</p><p><b>${Object.keys(S.done).length}</b> lessons finished</p>`; } }
 
-/* Home */
-const GOAL = 20;
+/* Home: three things to do today */
+const GAP = [2, 7, 21, 45], dueList = () => Object.entries(S.done).filter(([, d]) => d.t + GAP[Math.min(d.r, 3)] * DAY <= Date.now()).map(([s]) => s);
+$$('[data-subject]').forEach((a) => { a.addEventListener('click', () => { S.subject = a.dataset.subject; save(); }); });
 if (page === 'home') {
-  const path = JSON.parse($('#path').textContent), left = path.filter((t) => !S.done[t.s]);
-  const cur = S.last && !S.done[S.last.slug] && path.find((t) => t.s === S.last.slug), t = cur || left[0], go = $('#go'), began = S.last || Object.keys(S.done).length;
-  if (t) { go.className = `go ${t.u}`; go.href = `${base}learn/${t.s}/${cur && S.last.sec ? '#' + S.last.sec : ''}`; $('small', go).textContent = `Step ${path.indexOf(t) + 1} of ${path.length}. ${t.l}`; $('h2', go).textContent = t.t; $('p', go).textContent = cur && S.last.secName ? `You stopped at "${S.last.secName}".` : `${t.m ? `${t.m} minutes to read, then ` : ''}${plural(t.n, 'question')}`; $('.cta', go).textContent = cur ? 'Continue' : 'Start'; }
-  else { $('h2', go).textContent = 'You finished every step'; $('p', go).textContent = 'Take a full mock test now.'; go.href = base + 'practice/'; $('.cta', go).textContent = 'Open mock tests'; }
-  if (began) { const h = new Date().getHours(); $('#hello').textContent = h < 5 || h >= 21 ? 'Good evening. A little before bed?' : h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening';
-    const n = S.days[today()] || 0, k = streak(); $('#goal').hidden = false; $('#streak').textContent = k ? `${k} day streak` : 'Start a new streak today'; $('#goaltext').textContent = n >= GOAL ? `${n} questions today. Goal reached.` : `${n} of ${GOAL} questions today`;
-    $('.week').innerHTML = [6, 5, 4, 3, 2, 1, 0].map((i) => { const d = new Date(Date.now() - i * DAY), c = S.days[today(d)] || 0; return `<li class="${c ? 'on' : ''}${i ? '' : ' now'}"><i>${c ? '✓' : ''}</i>${d.toLocaleDateString(undefined, { weekday: 'short' })}<span class="sr">${plural(c, 'question')}</span></li>`; }).join(''); }
+  const path = JSON.parse($('#path').textContent), todo = path.filter((t) => !S.done[t.s]), began = S.last || Object.keys(S.done).length || Object.keys(S.q).length;
+  if (!S.subject && !began) { $('#choose').hidden = false; $('#today').hidden = true; document.body.classList.add('choosing'); }
+  const cur = S.last && !S.done[S.last.slug] && path.find((t) => t.s === S.last.slug), t = cur || todo[0], go = $('#go'), n = S.days[today()] || 0;
+  if (t) { go.href = `${base}learn/${t.s}/${cur && S.last.sec ? '#' + S.last.sec : ''}`; $('small', go).textContent = `Lesson ${path.indexOf(t) + 1} of ${path.length}. ${t.l}`; $('h2', go).textContent = t.t; $('p', go).textContent = cur && S.last.secName ? `You stopped at "${S.last.secName}".` : `${t.m} minutes to read, then ${plural(t.n, 'question')}`; $('.cta', go).textContent = cur ? 'Continue the lesson' : 'Start the lesson'; }
+  else { $('small', go).textContent = 'All lessons'; $('h2', go).textContent = 'You finished every lesson'; $('p', go).textContent = 'Take a full mock test now.'; go.href = base + 'practice/'; $('.cta', go).textContent = 'Open mock tests'; }
+  $('#hello').textContent = new Date().toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' });
+  const d = dueList().length, r = $('#torevise'), f = $('#tofive');
+  if (d || left) { $('small', r).textContent = [d && `${plural(d, 'lesson')} to look at again`, left && `${plural(left, 'question')} to try again`].filter(Boolean).join(', '); r.classList.add('wait'); } else r.classList.add('none');
+  const five = S.tests.some((x) => x.name === 'Five mixed questions' && today(new Date(x.t)) === today()); if (five) { f.classList.add('finished'); $('small', f).textContent = 'Done for today. You can take another five.'; }
+  $('#sofar').textContent = `You have finished ${Object.keys(S.done).length} of ${path.length} lessons.${n ? ` Today you answered ${plural(n, 'question')}.` : ''}`;
 }
 
 /* Topic list */
-if ($('#filter')) $('#filter').oninput = (e) => { const w = e.target.value.toLowerCase().trim().split(/\s+/); let any = 0; $$('.unit').forEach((u) => { let n = 0; $$('li', u).forEach((l) => { l.hidden = !w.every((x) => l.dataset.find.includes(x)); if (!l.hidden) n++; }); u.hidden = !n; any += n; }); $('#nofind').hidden = !!any; };
+if ($('#filter')) $('#filter').oninput = (e) => { const w = e.target.value.toLowerCase().trim().split(/\s+/); let any = 0; const on = e.target.value.trim(); $$('.unit').forEach((u) => { u.open = !!on || u.classList.contains('cur'); let n = 0; $$('li', u).forEach((l) => { l.hidden = !w.every((x) => l.dataset.find.includes(x)); if (!l.hidden) n++; }); u.hidden = !n; any += n; }); $('#nofind').hidden = !!any; };
+
+if (page === 'learn' && $('.topics')) { const cur = (location.hash && document.getElementById(location.hash.slice(1))) || $('.here')?.closest('.unit') || $('.unit'); cur.open = true; cur.classList.add('cur'); if (cur.id !== 'u0') cur.scrollIntoView(); addEventListener('hashchange', () => { const u = document.getElementById(location.hash.slice(1)); if (u) { u.open = true; u.scrollIntoView(); } }); }
 
 /* Topic page: tabs, and a lesson shown one part at a time */
 const topic = $('.topic');
 if (topic) {
   document.body.classList.add('playing');
-  const { slug, title } = topic.dataset, panels = $$('[data-panel]'), tabs = $$('.tabs a'), parts = $$('.part'), order = panels.map((p) => p.id).filter((i) => i !== 'more-info');
-  const label = { past: 'Go to past questions', practice: 'Go to practice', finish: 'Finish this step' };
+  const { slug, title } = topic.dataset, panels = $$('[data-panel]'), tabs = $$('.tabs a'), parts = $$('div.part'), order = panels.map((p) => p.id).filter((i) => i !== 'more-info');
+  const label = { past: 'Go to past questions', practice: 'Go to practice', finish: 'Finish this lesson' };
   let tab = 'lesson', at = 0;
-  const seg = document.createElement('div'); seg.className = 'seg'; seg.innerHTML = parts.map((p, i) => `<button type="button" data-i="${i}" aria-label="Part ${i + 1}: ${esc(p.dataset.name)}"></button>`).join('');
+  const seg = document.createElement('div'); seg.className = 'seg'; seg.innerHTML = parts.map((p, i) => `<button type="button" data-i="${i}" aria-label="Part ${i + 1}: ${esc(p.dataset.name)}"><span>${esc(p.dataset.name)}</span></button>`).join('');
   const bar = document.createElement('div'); bar.className = 'bar'; bar.innerHTML = '<div><button class="btn quiet" type="button" id="prev">Back</button><button class="btn" type="button" id="fwd"></button></div>';
-  if (parts.length) { $('#lesson').prepend(seg); const all = document.createElement('button'); all.type = 'button'; all.className = 'link mode2'; const name = () => { all.textContent = S.whole ? 'Show one part at a time' : 'Show the whole lesson on one page'; }; name(); all.onclick = () => { S.whole = !S.whole; save(); name(); show('lesson', at); }; $('#lesson').append(all); }
+  const wide = matchMedia('(min-width: 70rem)'), side = document.createElement('aside'), notes = document.createElement('aside'); side.className = 'outline'; notes.className = 'beside';
+  const place = () => { const w = wide.matches; if (w) { side.append(seg); notes.append($('#mynotes')); topic.append(side, notes); } else { side.remove(); notes.remove(); $('#lesson').prepend(seg); $('#more-info').prepend(note.closest('#mynotes')); } };
+  const note = $('#note'); if (parts.length) { place(); wide.onchange = () => { place(); show(tab, at, true); }; const all = document.createElement('button'); all.type = 'button'; all.className = 'link mode2'; const name = () => { all.textContent = S.whole ? 'Show one part at a time' : 'Show the whole lesson on one page'; }; name(); all.onclick = () => { S.whole = !S.whole; save(); name(); show('lesson', at); }; $('#lesson').append(all); }
   topic.append(bar);
   function show(name, i = 0, quiet) {
     tab = name; at = Math.max(0, Math.min(i, parts.length - 1));
     panels.forEach((p) => { p.hidden = p.id !== tab; }); tabs.forEach((a) => (a.dataset.tab === tab ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
     parts.forEach((p, j) => { p.hidden = !S.whole && j !== at; p.classList.toggle('in', j === at && !quiet); });
-    seg.hidden = !!S.whole; $$('button', seg).forEach((b, j) => { b.className = j < at ? 'was' : ''; if (j === at) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
+    seg.hidden = !!S.whole && !wide.matches; seg.classList.toggle('off', tab !== 'lesson'); $$('button', seg).forEach((b, j) => { b.className = j < at ? 'was' : ''; if (j === at) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
     const k = order.indexOf(tab), inside = tab === 'lesson' && !S.whole && at < parts.length - 1; $('#fwd').textContent = inside ? 'Continue' : label[order[k + 1]] || 'Go to the lesson'; $('#prev').disabled = k <= 0 && (at === 0 || S.whole) && tab !== 'more-info'; bar.hidden = tab === 'finish';
     if (tab === 'lesson') { const p = parts[at]; S.last = { slug, title, sec: at ? p.dataset.id : '', secName: at ? p.dataset.name : '', t: Date.now() }; if (at === parts.length - 1) S.read[slug] ||= Date.now(); }
     else S.last = { slug, title, sec: tab, secName: { past: 'Past questions', practice: 'Practice', finish: 'Finish', 'more-info': 'Notes' }[tab], t: Date.now() };
@@ -100,14 +108,21 @@ if (topic) {
   $('#prev').onclick = () => { const k = order.indexOf(tab); if (tab === 'lesson') show('lesson', at - 1); else show(order[k - 1] || 'lesson', parts.length - 1); };
   seg.onclick = (e) => { const b = e.target.closest('button'); if (b) show('lesson', +b.dataset.i); };
   tabs.forEach((a) => { a.onclick = (e) => { e.preventDefault(); show(a.dataset.tab, a.dataset.tab === 'lesson' ? at : 0); }; });
+  // On a computer: arrow keys turn the parts, and selected text can go to the notes
+  addEventListener('keydown', (e) => { if (e.target.closest('input,textarea,select') || e.metaKey || e.ctrlKey || e.altKey) return; if (e.key === 'ArrowRight') $('#fwd').click(); else if (e.key === 'ArrowLeft' && !$('#prev').disabled) $('#prev').click(); });
+  const pick = document.createElement('button'); pick.type = 'button'; pick.className = 'pick'; pick.textContent = 'Add to my notes'; pick.hidden = true; document.body.append(pick);
+  const chosen = () => { const x = getSelection(), n = x.rangeCount && x.getRangeAt(0).commonAncestorContainer; const el = n && (n.nodeType === 1 ? n : n.parentElement); if (!el?.closest('.prose, .sol, .theory')) return ''; const f = x.getRangeAt(0).cloneContents(); f.querySelectorAll('.katex-html').forEach((k) => k.remove()); f.querySelectorAll('.katex-mathml').forEach((k) => { k.textContent = k.querySelector('annotation')?.textContent || k.textContent; }); return f.textContent.replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n').trim(); };
+  document.addEventListener('mouseup', (e) => { if (!wide.matches || e.target === pick) return; setTimeout(() => { const t = chosen(); pick.hidden = t.length < 3; if (!pick.hidden) { const r = getSelection().getRangeAt(0).getBoundingClientRect(); pick.style.left = `${r.left + r.width / 2 + scrollX}px`; pick.style.top = `${r.top + scrollY - 46}px`; } }, 0); });
+  pick.onmousedown = (e) => e.preventDefault();
+  pick.onclick = () => { const t = chosen(); if (t) { note.value = (note.value ? note.value.trimEnd() + '\n' : '') + '- ' + t + '\n'; note.oninput(); note.scrollTop = note.scrollHeight; } pick.hidden = true; getSelection().removeAllRanges(); };
   function goHash() { const id = decodeURIComponent(location.hash.slice(1)); if (!id) return false; if (panels.some((p) => p.id === id)) { show(id); return true; } const i = parts.findIndex((p) => p.dataset.id === id); if (i >= 0) { show('lesson', i); if (S.whole) document.getElementById(id).scrollIntoView(); return true; } const el = document.getElementById(id), p = el?.closest('[data-panel]'); if (p) { show(p.id); el.hidden = false; el.scrollIntoView(); return true; } return false; }
   addEventListener('hashchange', goHash);
-  const done = $('#done'), showDone = () => { const y = !!S.done[slug]; done.classList.toggle('quiet', y); done.textContent = y ? 'Undo' : 'I have finished this topic'; $('#finishhead').textContent = y ? 'Step finished. Well done!' : 'Ready to finish this step?'; $('#finishtext').textContent = y ? 'It comes back for a short revision in 2 days.' : 'Mark it finished when the recap makes sense and most practice questions feel easy. It comes back for a short revision in 2 days.'; if ($('#nextstep')) $('#nextstep').hidden = !y; steps(); };
+  const done = $('#done'), showDone = () => { const y = !!S.done[slug]; done.classList.toggle('quiet', y); done.textContent = y ? 'Undo' : 'I have finished this lesson'; $('#finishhead').textContent = y ? 'Lesson finished' : 'Ready to finish this lesson?'; $('#finishtext').textContent = y ? 'It comes back for a short revision in 2 days.' : 'Mark it finished when the recap makes sense and most practice questions feel easy. It comes back for a short revision in 2 days.'; if ($('#nextstep')) $('#nextstep').hidden = !y; steps(); };
   function steps() { const put = (k, ok, txt) => { const l = $(`[data-tab=${k}]`); if (!l) return; l.classList.toggle('ok', !!ok); if (txt) $('small', l).textContent = txt; };
     put('lesson', S.read[slug] || S.done[slug], S.read[slug] ? 'Read' : ''); for (const [k, sel] of [['past', '#past .q'], ['practice', '#pset .q']]) { const c = $$(sel), n = c.filter((x) => x.dataset.state !== 'new').length; put(k, c.length && n >= c.length, `${n} of ${c.length}`); } }
   done.onclick = () => { if (S.done[slug]) delete S.done[slug]; else S.done[slug] = { t: Date.now(), r: 0 }; save(); showDone(); }; showDone();
   topic.addEventListener('tried', steps);
-  const note = $('#note'); note.value = S.notes[slug] || ''; note.oninput = () => { if (note.value) S.notes[slug] = note.value; else delete S.notes[slug]; save(); };
+  note.value = S.notes[slug] || ''; note.oninput = () => { if (note.value) S.notes[slug] = note.value; else delete S.notes[slug]; save(); };
   const was = S.last?.slug === slug ? S.last : null;
   if (!goHash()) { const i = was?.sec ? parts.findIndex((p) => p.dataset.id === was.sec) : -1; if (i > 0) show('lesson', i, true); else show(was?.sec && panels.some((p) => p.id === was.sec) && was.sec !== 'finish' ? was.sec : 'lesson', 0, true); }
   const cards = $$('#pset .q');
@@ -159,7 +174,7 @@ if (page === 'practice') {
     const tick = () => { if (!T.exam) return; const s = Math.max(0, Math.round((T.end - Date.now()) / 1000)); const c = $('#clock'); if (c) c.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')} left`; if (!s) { toast('Time is up.'); finish(); } };
     if (T.exam) clock = setInterval(tick, 1000); draw();
   }
-  const modes = { daily: () => start("Today's five", (q) => q.full, 5, false), mock2: () => start('Paper 2 mock', (q) => q.paper === 2, 100, true, 120), mock1: () => start('Paper 1 mock', (q) => q.paper === 1, 50, true, 60) };
+  const modes = { daily: () => start('Five mixed questions', (q) => q.full, 5, false), mock2: () => start('Paper 2 mock', (q) => q.paper === 2, 100, true, 120), mock1: () => start('Paper 1 mock', (q) => q.paper === 1, 50, true, 60) };
   $$('.mode').forEach((m) => { m.onclick = () => modes[m.dataset.mode](); });
   $('#custom').onsubmit = (e) => { e.preventDefault(); const f = new FormData(e.target), t = f.get('topic'), n = +f.get('count'), exam = f.get('show') === 'end'; start(e.target.topic.selectedOptions[0].textContent, (q) => (t.length === 1 ? q.paper === +t : q.topic === t), n, exam, n * 1.2); };
   if (S.tests.length) { $('#history').hidden = false; $('.past-tests').innerHTML = S.tests.slice(0, 8).map((t) => `<li><span>${esc(t.name)}</span><b>${t.ok} of ${t.of}</b><small>${new Date(t.t).toLocaleDateString(undefined, { day: 'numeric', month: 'short' })}</small></li>`).join(''); }
@@ -169,16 +184,24 @@ if (page === 'practice') {
 
 /* Revision */
 if (page === 'revise') {
-  const gap = [2, 7, 21, 45], names = JSON.parse($('#titles').textContent);
-  const due = () => { const l = Object.entries(S.done).map(([s, d]) => ({ s, r: d.r, left: Math.ceil((d.t + gap[Math.min(d.r, 3)] * DAY - Date.now()) / DAY) })).sort((a, b) => a.left - b.left);
-    $('#due').innerHTML = l.length ? l.map((x) => `<li class="${x.left <= 0 ? 'now' : ''}"><a href="${base}learn/${x.s}/">${esc(names[x.s] || x.s)}</a><small>${x.left <= 0 ? 'Due now' : `In ${plural(x.left, 'day')}`}</small><button class="btn quiet" type="button" data-s="${x.s}">Revised</button></li>`).join('') : '<li class="empty">Nothing yet. Finish a topic and it will appear here.</li>';
-    $$('#due button').forEach((b) => { b.onclick = () => { const d = S.done[b.dataset.s]; d.r++; d.t = Date.now(); save(); toast(`Good. See it again in ${gap[Math.min(d.r, 3)]} days.`); due(); }; }); };
+  const names = JSON.parse($('#titles').textContent);
+  const due = () => { const l = Object.entries(S.done).map(([s, d]) => ({ s, left: Math.ceil((d.t + GAP[Math.min(d.r, 3)] * DAY - Date.now()) / DAY) })).sort((a, b) => a.left - b.left), now = l.filter((x) => x.left <= 0), later = l.filter((x) => x.left > 0);
+    $('#due').innerHTML = now.length ? now.map((x) => `<li><a href="#sheet-${x.s}">${esc(names[x.s] || x.s)}</a><button class="btn quiet" type="button" data-s="${x.s}">Revised</button></li>`).join('') : `<li class="empty">${l.length ? 'Nothing for today.' : 'Nothing yet. Finish a lesson and it will appear here.'}</li>`;
+    $('#laterbox').hidden = !later.length; $('#later').innerHTML = later.map((x) => `<li><a href="${base}learn/${x.s}/">${esc(names[x.s] || x.s)}</a><small>In ${plural(x.left, 'day')}</small></li>`).join('');
+    $$('#due button').forEach((b) => { b.onclick = () => { const d = S.done[b.dataset.s]; d.r++; d.t = Date.now(); save(); toast(`Good. See it again in ${GAP[Math.min(d.r, 3)]} days.`); due(); }; }); };
   due();
-  let set = 'wrong';
+  const openSheet = () => { const d = location.hash.startsWith('#sheet-') && document.getElementById(location.hash.slice(1)); if (d) { d.closest('.group').open = true; d.open = true; d.scrollIntoView(); } }; addEventListener('hashchange', openSheet); openSheet();
+  let set = 'wrong', cap = 5;
   const again = async () => { const ids = set === 'wrong' ? Object.keys(S.q).filter((i) => !S.q[i].ok) : Object.keys(S.saved); const out = $('#again');
     if (!ids.length) { out.innerHTML = `<p class="empty">${set === 'wrong' ? 'No wrong answers waiting. They will collect here as you practise.' : 'No saved questions. Tap the ribbon on any question to save it.'}</p>`; return; }
-    try { const want = new Set(ids), qs = (await bank()).filter((q) => want.has(q.id)); out.innerHTML = `<p class="fine">${plural(qs.length, 'question')}. ${set === 'wrong' ? 'Answer one correctly and it leaves this list next time.' : ''}</p>` + qs.map((q, i) => questionCard(q, i + 1)).join(''); $$('.q', out).forEach(dress); } catch { out.innerHTML = '<p class="empty">The questions did not load. Check your connection, then reload this page.</p>'; } };
-  $$('[data-set]').forEach((b) => { b.onclick = () => { set = b.dataset.set; $$('[data-set]').forEach((x) => x.setAttribute('aria-pressed', x === b)); again(); }; }); again();
+    try { const want = new Set(ids), qs = (await bank()).filter((q) => want.has(q.id)); out.innerHTML = `<p class="fine">${plural(qs.length, 'question')}. ${set === 'wrong' ? 'Answer one correctly and it leaves this list next time.' : ''}</p>` + qs.slice(0, cap).map((q, i) => questionCard(q, i + 1)).join('') + (qs.length > cap ? '<button class="btn quiet" type="button" id="moreagain">Show 5 more</button>' : ''); $$('.q', out).forEach(dress); if ($('#moreagain')) $('#moreagain').onclick = () => { cap += 5; again(); }; } catch { out.innerHTML = '<p class="empty">The questions did not load. Check your connection, then reload this page.</p>'; } };
+  $$('[data-set]').forEach((b) => { b.onclick = () => { set = b.dataset.set; cap = 5; $$('[data-set]').forEach((x) => x.setAttribute('aria-pressed', x === b)); again(); }; }); again();
+}
+
+/* All notes */
+if (page === 'notes') {
+  const el = $('#titles'), l = JSON.parse(el.textContent).filter(([s]) => S.notes[s]?.trim());
+  if (l.length) { $('#nonotes').hidden = true; $('#notetools').hidden = false; $('#notelist').innerHTML = l.map(([s, t, u]) => `<section class="mynote"><h2><small>${esc(u)}</small>${esc(t)}</h2><p>${esc(S.notes[s].trim())}</p><a href="${el.dataset.learn}${s}/">Open the lesson</a></section>`).join(''); }
 }
 
 /* Search */
