@@ -14,7 +14,7 @@ export function slugify(s) {
 function withMath(src, fn) {
   const held = [];
   const hold = (h) => `\u0001${held.push(h) - 1}\u0002`;
-  src = src.replace(/\$\$([\s\S]+?)\$\$/g, (_, m) => hold(tex(m, true)))
+  src = src.replace(/\$\$([\s\S]+?)\$\$/g, (_, m) => { const parts = /\\begin/.test(m) ? [m] : m.split('\\qquad'); return hold(parts.length > 1 ? `<span class="eqs">${parts.map((x) => tex(x, true)).join('')}</span>` : tex(m, true)); })
            .replace(/\$([^$\n]+?)\$/g, (_, m) => hold(tex(m, false)));
   return fn(src).replace(/\u0001(\d+)\u0002/g, (_, i) => held[+i]);
 }

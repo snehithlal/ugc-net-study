@@ -1,0 +1,106 @@
+? E The input resistance of a MOSFET is very high because the gate is
++ insulated by an oxide layer
+- reverse biased as a PN junction
+- made of a thick metal
+- joined to the body
+~ What lies between the gate and the silicon?
+= A thin SiO₂ layer separates the gate from the channel.
+Oxide is an insulator, so almost no current enters.
+A reverse-biased junction is the reason in a JFET.
+? E An n-channel enhancement MOSFET with $V_{GS}=0$ is
++ off
+- fully on
+- in saturation
+- damaged
+~ Enhancement means the channel must be created.
+= There is no channel at zero gate voltage.
+It appears only above $V_T$.
+So the device is off.
+? E The MOSFET that already conducts at $V_{GS}=0$ is the
++ depletion type
+- enhancement type
+- CMOS type
+- power type
+~ Its gate is used to deplete an existing channel.
+= A depletion type has a channel built in during manufacture.
+It conducts at zero gate voltage.
+A gate voltage of the right sign removes the channel.
+? E For an nMOS in saturation, the condition is
++ $V_{DS}\ge V_{GS}-V_T$
+- $V_{DS}<V_{GS}-V_T$
+- $V_{GS}<V_T$
+- $V_{DS}=0$
+~ The channel must be pinched at the drain end.
+= At the drain the oxide voltage is $V_{GS}-V_{DS}$.
+The channel vanishes there when $V_{GS}-V_{DS}\le V_T$.
+Rearranged: $V_{DS}\ge V_{GS}-V_T$.
+? E To amplify, a MOSFET is normally biased in
++ saturation
+- cut-off
+- the triode region
+- breakdown
+~ An amplifier needs a current that follows $V_{GS}$ and not $V_{DS}$.
+= In saturation $I_D$ depends on $V_{GS}$ and hardly on $V_{DS}$.
+That is a controlled current source, which amplifies.
+The triode region is used for a closed switch.
+? M If the source of an nMOS is raised above its body voltage, its threshold voltage
++ increases
+- decreases
+- stays the same
+- becomes negative
+~ This is the body effect.
+= A source-body reverse voltage widens the depletion layer.
+The gate must first balance this extra charge.
+So a higher gate voltage is needed: $V_T$ increases.
+? M Channel length modulation makes the drain current in saturation
++ rise slightly with $V_{DS}$
+- fall with $V_{DS}$
+- become zero
+- independent of $V_{GS}$
+~ A shorter channel carries more current.
+= Higher $V_{DS}$ moves the pinch-off point towards the source.
+The effective length gets shorter.
+Current goes as $1/L$, so it rises slightly: $(1+\lambda V_{DS})$.
+? M In saturation the overdrive of a MOSFET is doubled. The drain current becomes
++ 4 times
+- 2 times
+- 8 times
+- half
+~ $I_D\propto V_{ov}^2$.
+= $I_D=\frac k2V_{ov}^2$.
+Doubling $V_{ov}$ multiplies the square by 4.
+? M In saturation the drain current is made 4 times larger by raising $V_{GS}$. The transconductance becomes
++ 2 times
+- 4 times
+- 16 times
+- unchanged
+~ $g_m=\sqrt{2kI_D}$.
+= $g_m$ goes as the square root of the current.
+$\sqrt4=2$.
+? E When electrons gather under the gate of p-type silicon, the surface is said to be in
++ inversion
+- accumulation
+- depletion
+- breakdown
+~ The type of the surface has turned over.
+= The body is p-type, with holes as majority.
+Now the surface has more electrons than holes, so it behaves as n-type.
+The type is inverted.
+? E The thin insulator under the gate of a common MOSFET is
++ SiO₂
+- Al
+- polysilicon
+- GaAs
+~ Silicon grows its own insulator.
+= Silicon forms an excellent natural oxide, SiO₂.
+Polysilicon is the gate itself and Al is wiring.
+Modern chips use hafnium oxide, but SiO₂ is the classic answer.
+? E A MOSFET can be destroyed while being handled because of
++ static electricity breaking the thin oxide
+- light falling on it
+- the weight of the finger
+- moisture making it n-type
+~ How thick is the oxide?
+= The oxide is a few nanometres to tens of nanometres thick.
+Static charge can put a very large field across it.
+The oxide breaks down and the gate shorts.

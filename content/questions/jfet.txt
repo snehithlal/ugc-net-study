@@ -1,0 +1,98 @@
+? E The gate of a JFET is normally
++ reverse biased
+- forward biased
+- left open
+- joined to the drain
+~ The gate must squeeze the channel but take no current.
+= Reverse bias widens the depletion layer, which narrows the channel.
+It also keeps the gate current almost zero.
+Forward bias would let gate current flow and lose the high input resistance.
+? E A JFET is called unipolar because
++ only one type of carrier carries the current
+- it has only one terminal
+- it works with one battery
+- its gate has one junction
+~ "Uni" = one, "polar" = kind of charge.
+= In an n-channel device only electrons flow.
+In a p-channel device only holes flow.
+A BJT uses both, so it is bipolar.
+? E $I_{DSS}$ is the drain current when
++ $V_{GS}=0$ and the device is in saturation
+- $V_{GS}=V_P$
+- $V_{DS}=0$
+- the gate is forward biased
+~ The last S means the gate is Shorted to the source.
+= DSS: Drain to Source with gate Shorted.
+Shorted means $V_{GS}=0$.
+It is the largest normal current of the device.
+? M At $V_{GS}=V_P/2$, the drain current in saturation is
++ $I_{DSS}/4$
+- $I_{DSS}/2$
+- $I_{DSS}/\sqrt2$
+- $2I_{DSS}$
+~ Put 1/2 in the bracket, then square.
+= $1-\frac12=\frac12$.
+$(\frac12)^2=\frac14$.
+So $I_D=I_{DSS}/4$.
+? E The three constants of a JFET are related by
++ $\mu=g_mr_d$
+- $\mu=g_m/r_d$
+- $\mu=r_d/g_m$
+- $\mu=g_m+r_d$
+~ Multiply $\Delta I/\Delta V_{GS}$ by $\Delta V_{DS}/\Delta I$.
+= $g_m=\Delta I_D/\Delta V_{GS}$ and $r_d=\Delta V_{DS}/\Delta I_D$.
+Multiply: $\Delta I_D$ cancels.
+$\Delta V_{DS}/\Delta V_{GS}=\mu$.
+? E In the ohmic region a JFET can be used as
++ a voltage controlled resistor
+- a constant current source
+- a voltage reference
+- a rectifier
+~ There the curve is a straight line through zero.
+= For small $V_{DS}$ the channel is a simple resistor.
+The gate voltage changes its width, so it changes the resistance.
+? E A JFET can work in
++ depletion mode only
+- enhancement mode only
+- both modes
+- neither mode
+~ It is fully on at zero gate voltage. You can only reduce it.
+= The channel already exists.
+The reverse-biased gate can only make it narrower.
+Trying to widen it would forward bias the gate.
+? M The current of a JFET does not run away with heat because
++ mobility falls as temperature rises
+- the gap increases with temperature
+- the gate current increases
+- the channel melts
+~ Compare with a BJT, whose current grows with heat.
+= Hotter silicon has lower mobility.
+Lower mobility means less drain current.
+Less current means less heat, so it is stable.
+? M In saturation, the drain current of a JFET is nearly constant because
++ extra voltage drops across the pinched part of the channel
+- the gate becomes forward biased
+- all carriers are used up
+- the source becomes open
+~ Where does the extra $V_{DS}$ go?
+= At pinch-off the voltage along the open channel is fixed at $V_{GS}-V_P$.
+More $V_{DS}$ only appears across the short pinched part.
+So the current stays almost the same.
+? E The input resistance of a JFET is high because its gate junction is
++ reverse biased
+- made of oxide
+- forward biased
+- very large in area
+~ Oxide belongs to a different transistor.
+= The input is a reverse-biased PN junction.
+Only leakage current flows, so $R=V/I$ is very large.
+In a MOSFET it is the oxide, and the resistance is even larger.
+? M The transconductance of a JFET is largest at
++ $V_{GS}=0$
+- $V_{GS}=V_P$
+- $V_{GS}=V_P/2$
+- it is the same everywhere
+~ $g_m=g_{m0}(1-V_{GS}/V_P)$.
+= At $V_{GS}=0$ the bracket is 1, its largest value.
+At $V_P$ it is 0.
+So the maximum is $g_{m0}=2I_{DSS}/|V_P|$ at zero.

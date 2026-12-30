@@ -1,0 +1,104 @@
+? E A solar cell works on the
++ photovoltaic effect
+- photoelectric emission from a metal
+- Hall effect
+- piezoelectric effect
+~ Photo = light, voltaic = voltage.
+= Light makes electron-hole pairs in the semiconductor.
+The junction field separates them and a voltage appears.
+This is the photovoltaic effect.
+? E When the light intensity is doubled, the short-circuit current
++ doubles
+- stays the same
+- rises by about 18 mA
+- becomes four times
+~ Each photon gives at most one pair.
+= Twice the photons give twice the pairs.
+$I_{sc}=I_L$ is proportional to the light.
+So it doubles.
+? M When the light intensity is doubled, the open-circuit voltage of an ideal cell at 300 K
++ rises by about 18 mV
+- doubles
+- halves
+- does not change at all
+~ $V_{oc}\approx V_T\ln(I_L/I_0)$.
+= Doubling $I_L$ adds $V_T\ln2$.
+$26\times0.693=18$ mV.
+? E When a solar cell becomes hotter, its open-circuit voltage
++ falls
+- rises
+- stays constant
+- doubles
+~ $I_0$ grows quickly with temperature.
+= Heat makes $I_0$ much larger.
+$V_{oc}=V_T\ln(I_L/I_0)$ becomes smaller.
+The fall is about 2 mV per °C.
+? E An ideal solar cell has
++ zero series resistance and infinite shunt resistance
+- infinite series resistance and zero shunt resistance
+- both zero
+- both infinite
+~ Series resistance wastes voltage. A shunt path leaks current.
+= Current must pass the series resistance, so it should be zero.
+A shunt lets current leak inside, so its resistance should be infinite.
+? E The fill factor of a solar cell is
++ $V_mI_m/(V_{oc}I_{sc})$
+- $V_{oc}I_{sc}/(V_mI_m)$
+- $V_{oc}/I_{sc}$
+- $V_mI_m/P_{in}$
+~ It must be less than 1.
+= It compares the real maximum power with the ideal box.
+The real power is smaller, so it goes on top.
+The last option is the efficiency.
+? E The operating curve of a solar cell giving power lies in the
++ fourth quadrant
+- first quadrant
+- second quadrant
+- third quadrant
+~ Voltage positive, but current flows out.
+= With the usual diode signs, V is positive and I is negative.
+That is the fourth quadrant.
+Negative V × I means that power is given out.
+? E Photons with energy less than the band gap
++ pass through and make no pairs
+- make two pairs each
+- always heat the junction to breakdown
+- reverse the current
+~ Can they lift an electron across the gap?
+= They do not have enough energy to lift an electron.
+So they are not absorbed and are lost.
+? M The best single-junction band gap for sunlight is about
++ 1.1 to 1.5 eV
+- 0.2 to 0.5 eV
+- 3 to 3.5 eV
+- 5 to 6 eV
+~ Think of silicon and GaAs.
+= A small gap gives large current but small voltage.
+A large gap gives large voltage but catches few photons.
+The best balance is 1.1 to 1.5 eV.
+? E An anti-reflection coating on a solar cell
++ lets more light enter
+- makes the cell harder
+- raises the band gap
+- lowers the temperature to zero
+~ Bare silicon reflects about a third of the light.
+= Reflected light is lost.
+A thin layer of the right thickness makes reflections cancel.
+More light enters and $I_{sc}$ rises.
+? E Ten identical cells of 0.6 V are joined in series. Their open-circuit voltage is
++ 6 V
+- 0.6 V
+- 0.06 V
+- 60 V
+~ Series adds voltage.
+= $10\times0.6=6$ V.
+The current stays that of one cell.
+? M A bypass diode in a solar panel is used to
++ protect shaded cells from overheating
+- increase the band gap
+- store charge at night
+- convert DC to AC
+~ What happens to a shaded cell in a series string?
+= A shaded cell makes less current, but the others force their current through it.
+It then heats up (hot spot).
+The bypass diode gives the current another path.

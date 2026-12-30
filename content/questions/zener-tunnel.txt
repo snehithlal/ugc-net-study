@@ -1,0 +1,116 @@
+? E Zener breakdown is seen in diodes that are
++ heavily doped
+- lightly doped
+- undoped
+- made only of germanium
+~ A huge field needs a thin layer.
+= Heavy doping makes the depletion layer thin.
+A small voltage across a thin layer gives a very large field.
+That field pulls electrons out by tunnelling: Zener breakdown.
+? E Avalanche breakdown is caused by
++ impact ionisation
+- tunnelling
+- photon emission
+- recombination
+~ Think of a snow slide growing.
+= A fast carrier hits an atom and frees a new pair.
+The new carriers do the same.
+This chain is called impact ionisation.
+? E A 3.3 V Zener diode has a temperature coefficient that is
++ negative
+- positive
+- zero
+- infinite
+~ Below 5 V, which mechanism is it?
+= 3.3 V is below 5 V, so it is true Zener (tunnelling).
+Heat shrinks the gap and makes tunnelling easier.
+So the breakdown voltage falls: negative.
+? E The breakdown voltage of a 12 V reference diode, when heated,
++ increases
+- decreases
+- stays the same
+- becomes zero
+~ Above 6 V it is avalanche.
+= 12 V means avalanche breakdown.
+When hot, carriers lose more energy in collisions with vibrating atoms.
+They need more voltage to ionise, so it increases.
+? M For the best temperature stability, a reference diode is chosen near
++ 5 to 6 V
+- 1 to 2 V
+- 12 to 15 V
+- 50 V
+~ Look for the voltage where two opposite effects cancel.
+= Below 5 V the coefficient is negative and above 6 V it is positive.
+In between, both effects act and nearly cancel.
+? E The region of negative resistance in a tunnel diode lies
++ between the peak and valley voltages
+- below the peak voltage
+- above the valley voltage
+- in reverse bias
+~ Where does current fall while voltage rises?
+= Before the peak, current rises.
+From peak to valley, current falls as voltage rises.
+Falling current with rising voltage is a negative slope.
+? E In a tunnel diode the Fermi level lies
++ inside the bands on both sides
+- in the middle of the gap
+- just below the conduction band on both sides
+- outside the crystal
+~ Extremely heavy doping has a special name.
+= The doping is so heavy that both sides are degenerate.
+On the N side $E_F$ is inside the conduction band.
+On the P side it is inside the valence band.
+? E The tunnel diode is very fast because
++ tunnelling takes almost no time and uses majority carriers
+- it has a wide depletion layer
+- it stores many minority carriers
+- it works only at low temperature
+~ What makes ordinary diodes slow?
+= Ordinary diodes are slowed by stored minority carriers.
+Tunnelling uses majority carriers and is almost instant.
+So it switches very fast and is used at microwave frequencies.
+? M A Zener diode in a regulator is joined
++ in parallel with the load, reverse biased
+- in series with the load, reverse biased
+- in parallel with the load, forward biased
+- in series with the load, forward biased
+~ The load must have the same voltage as the Zener.
+= Same voltage means parallel.
+The steady voltage appears in reverse breakdown.
+So it is in parallel and reverse biased.
+? M In a Zener regulator with a fixed input, the load current falls. The Zener current
++ rises by the same amount
+- falls by the same amount
+- stays the same
+- becomes zero
+~ The current through the series resistor is fixed.
+= $I_S=(V_{in}-V_Z)/R_S$ does not change.
+$I_Z=I_S-I_L$.
+So when $I_L$ falls, $I_Z$ rises equally.
+? M The curve of a tunnel diode just above the valley point is made mainly by
++ ordinary diffusion (thermal) current
+- tunnelling current
+- avalanche current
+- photocurrent
+~ After the valley it looks like a normal diode.
+= Tunnelling ends when no matching states are left.
+Beyond the valley, carriers climb the barrier as in any diode.
+So the rise is thermal current.
+? E A Zener diode in forward bias behaves like
++ an ordinary diode
+- an open circuit
+- a voltage reference of $V_Z$
+- a negative resistance
+~ Its special property is only in reverse.
+= Its breakdown property works only in reverse.
+In forward bias it is just a silicon diode with about 0.7 V.
+? H Two 6 V Zener diodes are joined in series, face to face (back to back). In either direction the voltage is limited to about
++ 6.7 V
+- 12 V
+- 6 V
+- 1.4 V
+~ In each direction one is in breakdown and the other is forward biased.
+= Current flows in one direction through both.
+One Zener is in reverse breakdown: 6 V.
+The other is forward biased: 0.7 V.
+Total 6.7 V. This circuit clips both peaks of a sine wave.

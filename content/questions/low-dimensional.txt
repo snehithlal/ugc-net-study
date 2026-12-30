@@ -1,0 +1,162 @@
+? E In a quantum well, electrons are free to move in
++ two directions
+- one direction
+- three directions
+- no direction
+~ Count what is left after one direction is taken away.
+= A well is thin in one direction only.
+$3-1=2$ free directions remain.
+? E In a quantum wire, electrons are free to move in
++ one direction
+- two directions
+- three directions
+- no direction
+~ Think of a pipe.
+= A wire is thin in two directions.
+$3-2=1$ direction remains: along the wire.
+? E A quantum dot is confined in
++ all three directions
+- one direction
+- two directions
+- no direction
+~ Think of a tiny box.
+= A dot is small in every direction.
+No free direction remains, so it is called zero dimensional.
+? E The density of states of a quantum well looks like
++ a staircase
+- a parabola
+- separate sharp lines
+- an exponential curve
+~ 2D gives a constant for each level.
+= For two free directions, the density of states is constant.
+Each new level adds one more constant step.
+So it looks like a staircase.
+? E The density of states of an ideal quantum dot is
++ a set of sharp lines
+- a staircase
+- proportional to $\sqrt E$
+- constant
+~ It behaves like an atom.
+= No free direction means no continuous energy.
+Only separate levels exist, like the levels of an atom.
+So we see separate lines.
+? E A quantum dot is often called
++ an artificial atom
+- an artificial crystal
+- a hole trap
+- a superlattice
+~ What else has only separate energy levels?
+= Atoms have separate levels.
+A dot also has separate levels because of confinement.
+Hence "artificial atom".
+? M When the size of a quantum dot is reduced, the light it gives becomes
++ bluer
+- redder
+- unchanged
+- white
+~ Smaller box, larger energy.
+= Confinement energy goes as $1/L^2$.
+A smaller dot has a larger effective gap.
+Larger energy means shorter wavelength: blue.
+? M The width of an infinite quantum well is halved. Its first energy level becomes
++ 4 times
+- 2 times
+- half
+- one quarter
+~ $E\propto1/L^2$.
+= Put $L/2$ in place of $L$.
+$1/(L/2)^2=4/L^2$, so 4 times.
+? E In a GaAs/AlGaAs HEMT, the donors are placed in
++ the AlGaAs layer
+- the GaAs layer
+- both layers equally
+- the metal gate
+~ Keep the ions away from the electrons.
+= Electrons collect in the pure GaAs.
+If donors were there too, they would scatter the electrons.
+So donors are put in the AlGaAs.
+? E The channel of a HEMT is
++ a two-dimensional electron gas
+- a doped GaAs block
+- an oxide layer
+- a hole gas in a metal
+~ Electrons collect in a thin sheet at the junction.
+= Electrons fall into the lower conduction band of GaAs.
+They stay in a very thin layer at the junction.
+They can move only in that plane: 2DEG.
+? E Placing dopants in a different layer from the carriers is called
++ modulation doping
+- compensation
+- autodoping
+- counter doping
+~ It is the main idea of the HEMT.
+= The doping is changed (modulated) from layer to layer.
+The wide-gap layer is doped and the narrow-gap layer is pure.
+? E Compared with an ordinary MESFET, a HEMT has
++ lower noise and higher speed
+- higher noise and lower speed
+- lower noise but no gain
+- the same mobility
+~ Think of the receiver in a satellite dish.
+= Electrons in pure GaAs are hardly scattered.
+High mobility gives high speed and little noise.
+That is why satellite receivers use HEMTs.
+? M A good heterojunction needs two semiconductors with nearly equal
++ lattice constants
+- band gaps
+- colours
+- melting points
+~ The atoms must line up at the joint.
+= If atom spacing is different, bonds are left broken at the joint.
+These defects trap carriers.
+GaAs and AlGaAs have almost the same spacing, so they are ideal.
+? M The first level in a quantum well of a fixed width is higher in a material with
++ a smaller effective mass
+- a larger effective mass
+- a larger lattice constant
+- a thicker barrier
+~ $E_1=h^2/(8m^*L^2)$.
+= The mass is at the bottom of the formula.
+A smaller mass gives a larger energy.
+? E A stack of many thin alternating layers of two semiconductors is called a
++ superlattice
+- solar cell
+- Schottky barrier
+- thyristor
+~ It is a new, artificial repeating pattern.
+= A crystal lattice repeats atom by atom.
+Repeating layers make a second, larger repeating pattern: a superlattice.
+? E The method best suited to growing layers a few atoms thick is
++ molecular beam epitaxy
+- Czochralski pulling
+- wet oxidation
+- screen printing
+~ Slow, in very high vacuum, with atomic control.
+= MBE sends beams of atoms to a hot substrate in ultra-high vacuum.
+Growth is about one atomic layer per second.
+So the thickness can be controlled atom by atom.
+? M The density of states of a quantum wire varies near each level as
++ $1/\sqrt{E-E_n}$
+- $\sqrt{E-E_n}$
+- a constant
+- $(E-E_n)^2$
+~ 3D: $+\frac12$, 2D: 0, 1D: $-\frac12$.
+= The power of energy falls by ½ each time a direction is lost.
+3D: $E^{1/2}$. 2D: $E^0$. 1D: $E^{-1/2}$.
+? M A spacer layer in a HEMT is
++ a thin undoped AlGaAs layer between donors and channel
+- a thick oxide over the gate
+- the substrate
+- a heavily doped GaAs layer
+~ It adds distance.
+= Even across the junction, donor ions attract electrons a little.
+A thin undoped layer moves them further away.
+Scattering becomes weaker and mobility higher.
+? E Quantum effects become strong when the size of the crystal is close to
++ the de Broglie wavelength of the electron
+- the wavelength of radio waves
+- 1 mm
+- the thickness of the wafer
+~ When does a wave notice its box?
+= A wave notices its box when both have about the same size.
+In semiconductors the electron wavelength is about 10 to 50 nm.

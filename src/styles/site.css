@@ -98,3 +98,4 @@ code { font: .93em ui-monospace, Consolas, monospace; background: var(--wash); p
 @media (min-width: 56rem) { body:not(.playing) { padding-bottom: 0; } .top { padding: .5rem 2rem; } .top nav { position: static; border: 0; padding: 0; gap: .4rem; margin-left: 1.5rem; } .top nav a { display: block; font-size: 1.05rem; padding: .5rem .9rem; } .top nav .ic { display: none; } .playing .top nav { display: flex; } main { padding-top: 2.2rem; } .tiles { grid-template-columns: repeat(4, 1fr); } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 @media print { .top, .foot, .bar, .tabs, .seg, #practice, #past, #more-info { display: none !important; } .part { display: block !important; } }
+.eqs { display: flex; flex-wrap: wrap; gap: 0 2.2rem; margin: 1rem 0; } .eqs .katex-display { margin: .2rem 0; } .recap .katex-display { text-align: left; }

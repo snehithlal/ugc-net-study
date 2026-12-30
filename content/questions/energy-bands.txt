@@ -1,0 +1,135 @@
+? E Energy bands form in a solid because
++ the levels of many close atoms split into slightly different levels
+- atoms lose all their electrons
+- the crystal becomes hot
+- electrons stop following Pauli's rule
+~ Think of what happens when identical levels are brought close together.
+= No two electrons can be in the same state (Pauli's rule).
+So when atoms come close, each level splits into many nearby levels.
+With about $10^{22}$ atoms per cm³, they form a continuous band.
+? E At 0 K, a pure semiconductor behaves as
++ an insulator
+- a conductor
+- a superconductor
+- an n-type material
+~ Is there any heat energy to lift an electron at 0 K?
+= At 0 K there is no heat energy.
+So the valence band is completely full and the conduction band is empty.
+No free carriers means no conduction: an insulator.
+? E The band gap of silicon at 300 K is about
++ 1.12 eV
+- 0.66 eV
+- 1.42 eV
+- 3.4 eV
+~ Learn four in order: Ge, Si, GaAs, GaN.
+= 0.66 eV belongs to germanium.
+1.42 eV belongs to GaAs and 3.4 eV to GaN.
+Silicon is 1.12 eV.
+? E When temperature rises, the band gap of a semiconductor
++ decreases slightly
+- increases slightly
+- stays exactly the same
+- becomes zero at 300 K
+~ The crystal expands when it is hot.
+= A hot crystal expands and its atoms vibrate more.
+The gap becomes a little smaller: $E_g(T)=E_g(0)-\alpha T^2/(T+\beta)$.
+For silicon it falls from about 1.17 eV at 0 K to 1.12 eV at 300 K.
+? E When temperature rises, the resistance of pure silicon
++ falls
+- rises
+- stays the same
+- first rises, then becomes zero
+~ Count the free carriers.
+= More heat lifts more electrons across the gap.
+More carriers means more conductivity.
+So resistance falls. A metal does the opposite.
+? E Which material is best for making an efficient LED?
++ GaAs
+- Si
+- Ge
+- diamond
+~ Look for a direct band gap.
+= An LED needs electrons to drop straight down and give light.
+That needs a direct gap.
+Si, Ge and diamond have indirect gaps. GaAs has a direct gap.
+? E In an indirect gap semiconductor, a falling electron must also change its
++ momentum
+- charge
+- spin only
+- rest mass
+~ The two band edges are at different values of $k$.
+= Energy against $k$ shows the lowest point of one band is not above the highest point of the other.
+$k$ is related to momentum ($p=\hbar k$).
+So momentum must change, with the help of a phonon.
+? M The effective mass of an electron in a band is
++ inversely proportional to the curvature of the E-k curve
+- proportional to the slope of the E-k curve
+- proportional to the band gap only
+- always equal to the free electron mass
+~ $m^*=\hbar^2/(d^2E/dk^2)$.
+= The second derivative $d^2E/dk^2$ is the curvature.
+It is at the bottom of the formula.
+So a sharper curve gives a smaller mass.
+? M Near the top of a filled band, the effective mass of an electron is
++ negative
+- zero
+- positive and very small
+- infinite
+~ What is the sign of the curvature at the top of a hill?
+= At the top of a curve, the slope falls from positive to negative.
+So $d^2E/dk^2$ is negative and $m^*$ is negative.
+We describe it more simply as a hole with positive charge and positive mass.
+? M An electron at the very bottom of a conduction band has a group velocity of
++ zero
+- $c$
+- infinity
+- $\hbar k$ divided by the band gap
+~ Velocity is the slope of E against k.
+= $v=\frac1\hbar\frac{dE}{dk}$.
+At the lowest point the curve is flat, so its slope is zero.
+Hence the velocity is zero.
+? E Which element makes silicon n-type?
++ phosphorus
+- boron
+- aluminium
+- indium
+~ n-type needs one extra electron.
+= Silicon has 4 outer electrons.
+Phosphorus has 5, so one is left over and free: n-type.
+Boron, aluminium and indium have 3 and make p-type.
+? E A donor level lies
++ just below the conduction band
+- just above the valence band
+- exactly in the middle of the gap
+- inside the valence band
+~ A donor must give its electron away easily.
+= Giving an electron easily means only a tiny step up to the conduction band.
+So the level is just below it, about 0.045 eV in silicon.
+The acceptor level is just above the valence band.
+? M Which order shows increasing band gap?
++ InSb, Ge, Si, GaAs, GaN
+- Ge, InSb, Si, GaN, GaAs
+- Si, Ge, GaAs, InSb, GaN
+- InSb, Si, Ge, GaAs, GaN
+~ Write the number under each name.
+= InSb 0.17, Ge 0.66, Si 1.12, GaAs 1.42, GaN 3.4 eV.
+Sort from small to large.
+The trap in the last option is putting Si before Ge.
+? M Compared with silicon, electrons in GaAs move faster mainly because they have
++ a smaller effective mass
+- a larger charge
+- a larger effective mass
+- an indirect gap
+~ Lighter things are easier to push.
+= The conduction band of GaAs is sharply curved.
+So $m^*$ is small, about 0.067 $m_0$.
+A lighter electron gains speed quickly, so its mobility is high.
+? E In an intrinsic semiconductor
++ the numbers of electrons and holes are equal
+- there are only electrons
+- there are only holes
+- electrons are far more than holes
+~ Each jump makes two carriers.
+= When one electron jumps up, it leaves one hole behind.
+Carriers are always made in pairs.
+So $n=p=n_i$.

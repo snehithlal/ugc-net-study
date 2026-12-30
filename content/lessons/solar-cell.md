@@ -1,0 +1,93 @@
+## The story
+
+::: story The playground slide
+Children wander on a playground. At one place there is a slide. Whoever wanders to its top slips down, and cannot easily climb back up. At the bottom a crowd collects.
+
+In a **solar cell**, sunlight wakes up electrons and holes. The **junction field** is the slide. It sends electrons to the N side and holes to the P side. The two crowds make a voltage. Join a wire and they rush round the circuit to meet each other. That rush is your electricity.
+:::
+
+## How it works
+
+1. A photon with energy **more than $E_g$** enters and makes an electron-hole pair.
+2. Pairs made in the depletion region, or within a diffusion length of it, reach the junction.
+3. The built-in field separates them: electrons to N, holes to P.
+4. The P side becomes positive and the N side negative. This is the **photovoltaic effect**.
+
+A solar cell has **no battery** attached. A photodiode is similar but works with a reverse bias, to detect light quickly.
+
+## The I-V curve
+
+A solar cell is a diode with a light current $I_L$ flowing the other way:
+
+$$I=I_L-I_0\left(e^{V/\eta V_T}-1\right)$$
+
+{{fig:solar-iv}}
+
+- **Short circuit** ($V=0$): $I_{sc}=I_L$. It grows in proportion to the light.
+- **Open circuit** ($I=0$):
+
+$$V_{oc}=\eta V_T\ln\left(\frac{I_L}{I_0}+1\right)$$
+
+It grows only slowly (as a logarithm) with light. For silicon it is about 0.6 V.
+
+The curve lies in the **fourth quadrant** when drawn as a diode: voltage positive and current negative. That means it **gives** power.
+
+## Fill factor and efficiency
+
+The best working point gives the most power: $P_m=V_mI_m$. It is always less than the box $V_{oc}\times I_{sc}$.
+
+$$FF=\frac{V_mI_m}{V_{oc}I_{sc}}\qquad\eta=\frac{P_m}{P_{in}}=\frac{FF\,V_{oc}I_{sc}}{P_{in}}$$
+
+A good silicon cell has FF of 0.7 to 0.85. Fill factor tells how **square** the curve is.
+
+::: example efficiency
+**Question.** A cell of 100 cm² has $V_{oc}=0.6$ V, $I_{sc}=3.5$ A and FF = 0.8. Sunlight is 1000 W/m². Find the efficiency.
+
+**Step 1.** $P_m=0.8\times0.6\times3.5=1.68$ W.
+
+**Step 2.** Area: 100 cm² = 0.01 m². $P_{in}=1000\times0.01=10$ W.
+
+**Step 3.** $\eta=1.68/10=\mathbf{16.8\%}$.
+:::
+
+## What reduces the efficiency
+
+- Photons **below** the gap pass through and are lost.
+- Photons far **above** the gap waste the extra energy as heat.
+- Some light is **reflected**. An anti-reflection coat (Si₃N₄) and a rough surface help.
+- Pairs **recombine** before they are collected.
+- **Series resistance** (contacts, thin top layer) and **shunt resistance** (leaks): both lower the fill factor. Ideal: $R_s=0$ and $R_{sh}=\infty$.
+- **Heat:** $V_{oc}$ falls by about 2 mV per °C, so cells work worse when hot.
+
+The best gap for sunlight with a single junction is about **1.1 to 1.5 eV**. Silicon (1.12) and GaAs (1.42) are both good. The theoretical limit is about 33% (**Shockley-Queisser limit**).
+
+::: check On a hot sunny afternoon, does a panel give more or less than the same light on a cold day?
+**Less.** The current is about the same, but the voltage falls with temperature, so the power is lower.
+:::
+
+## Kinds of solar cell
+
+- **Crystalline silicon:** the most common, about 20% or more.
+- **Thin film:** amorphous silicon, CdTe, CIGS. Cheap and flexible.
+- **Multi-junction (tandem):** several gaps stacked, each catching a part of the spectrum. The most efficient; used in satellites.
+- **Dye-sensitised, organic, perovskite:** newer types.
+
+Cells in **series** add voltage. Cells in **parallel** add current. If one cell of a series is shaded it can overheat (a hot spot), so **bypass diodes** are added.
+
+::: exam
+Direct number problems on $P_m$, FF and efficiency come often. So does "what happens to $V_{oc}$ and $I_{sc}$ when light or temperature changes".
+:::
+
+::: mistake
+- **Forgetting the area** when finding the input power.
+- **"Double light doubles $V_{oc}$."** It doubles $I_{sc}$. $V_{oc}$ rises by only about 18 mV.
+- **Adding a battery to the picture.** A solar cell *is* the source.
+:::
+
+::: summary
+- $I=I_L-I_0(e^{V/\eta V_T}-1)$.
+- $I_{sc}\propto$ light. $V_{oc}\propto\ln$(light).
+- $FF=V_mI_m/V_{oc}I_{sc}$, $\eta=FF\,V_{oc}I_{sc}/P_{in}$.
+- Hot: $V_{oc}$ falls. Ideal: $R_s=0$, $R_{sh}=\infty$.
+- Best gap 1.1 to 1.5 eV. Fourth quadrant = gives power.
+:::

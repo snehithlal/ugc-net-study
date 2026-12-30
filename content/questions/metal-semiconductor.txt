@@ -1,0 +1,105 @@
+? E A metal with $\phi_m>\phi_s$ on an n-type semiconductor makes
++ a rectifying (Schottky) contact
+- an ohmic contact
+- a PN junction
+- an insulator
+~ Which way do the electrons go, and what do they leave behind?
+= Electrons move from the semiconductor to the metal.
+Positive donor ions are left, so a depletion layer and a barrier form.
+A barrier makes it rectifying.
+? E A metal with $\phi_m<\phi_s$ on an n-type semiconductor makes
++ an ohmic contact
+- a Schottky contact
+- a tunnel diode
+- a capacitor
+~ Electrons now pile up in the semiconductor.
+= Electrons move from the metal into the semiconductor.
+They pile up, so there is no depletion layer and no barrier.
+Current passes both ways: ohmic.
+? M For p-type material, a Schottky contact forms when
++ $\phi_m<\phi_s$
+- $\phi_m>\phi_s$
+- $\phi_m=\phi_s$
+- the metal is thick
+~ p-type is the opposite of n-type.
+= For n-type the condition is $\phi_m>\phi_s$.
+Holes have the opposite charge, so the condition turns round.
+Hence $\phi_m<\phi_s$.
+? E The current in a Schottky diode is carried mainly by
++ majority carriers
+- minority carriers
+- ions
+- both carriers equally
+~ That is why it stores no charge.
+= Electrons of the n-type side jump over the barrier into the metal.
+They are majority carriers.
+? E Compared with a silicon PN diode, a Schottky diode has
++ a lower forward drop and higher leakage
+- a higher forward drop and lower leakage
+- the same drop and lower leakage
+- a lower forward drop and lower leakage
+~ A lower barrier helps in one direction and hurts in the other.
+= Its barrier is lower, so it turns on at 0.2 to 0.3 V.
+The same low barrier lets more reverse current leak.
+? E The usual way to make an ohmic contact to n-type silicon is to
++ dope the surface very heavily
+- leave the surface undoped
+- cool the wafer
+- use a thick oxide under the metal
+~ Make the barrier so thin that electrons tunnel.
+= Heavy doping makes the depletion layer extremely thin.
+Electrons then tunnel through easily in both directions.
+This n⁺ layer is found under nearly every contact on a chip.
+? E Current over a Schottky barrier flows by
++ thermionic emission
+- avalanche multiplication
+- photoemission
+- electrolysis
+~ "Therm" = heat.
+= Electrons with enough heat energy jump over the barrier.
+The equation has $T^2e^{-\phi_B/kT}$, as in a hot cathode.
+? M In a plot of $1/C^2$ against reverse voltage, the slope gives the
++ doping concentration
+- band gap
+- lifetime
+- forward resistance
+~ $1/C^2=2(V_{bi}+V_R)/(q\varepsilon N_DA^2)$.
+= The number multiplying $V_R$ is the slope: $2/(q\varepsilon N_DA^2)$.
+Everything in it except $N_D$ is known.
+So the slope gives the doping, and the intercept gives $V_{bi}$.
+? M The barrier heights of one metal on n-type and p-type samples of the same semiconductor add up to
++ the band gap
+- twice the band gap
+- the electron affinity
+- the work function of the metal
+~ Write both formulas and add.
+= $\phi_{Bn}=\phi_m-\chi$.
+$\phi_{Bp}=E_g-(\phi_m-\chi)$.
+Add them: $E_g$.
+? M "Fermi level pinning" means that the barrier height
++ hardly depends on the metal, because of surface states
+- is always zero
+- grows with the thickness of the metal
+- changes only with light
+~ "Pinned" means fixed in one place.
+= States at the interface can hold a lot of charge.
+They fix the Fermi level near one energy.
+So changing the metal changes the barrier only a little.
+? E In Schottky TTL, the Schottky diode is joined between
++ base and collector
+- base and emitter
+- collector and emitter
+- supply and ground
+~ It must stop the base-collector junction from turning on hard.
+= In saturation the base-collector junction becomes forward biased.
+A Schottky diode there takes the extra current at about 0.3 V.
+So the transistor never saturates deeply.
+? E Aluminium on lightly doped n-type silicon forms
++ a Schottky contact
+- an ohmic contact
+- no contact
+- a tunnel junction
+~ Aluminium is a p-type dopant and chips add n⁺ under it for a reason.
+= On lightly doped n-type silicon there is a barrier with a wide depletion layer.
+So it rectifies.
+Adding an n⁺ layer turns it into an ohmic contact.

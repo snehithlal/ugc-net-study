@@ -1,0 +1,125 @@
+? E The chance that a state exactly at the Fermi level is filled, above 0 K, is
++ 1/2
+- 0
+- 1
+- it depends on the temperature
+~ Put $E=E_F$ in the Fermi function.
+= $f=1/(1+e^{0})$.
+$e^0=1$, so $f=1/2$.
+There is no T left, so it is true at every temperature above 0 K.
+? E When donor doping is increased, the Fermi level moves
++ towards the conduction band
+- towards the valence band
+- to the middle of the gap
+- nowhere
+~ It goes near the band with more carriers.
+= Donors add electrons to the conduction band.
+$n=N_ce^{-(E_c-E_F)/kT}$: a larger $n$ needs a smaller $E_c-E_F$.
+So $E_F$ moves up.
+? E In thermal equilibrium, the Fermi level through a PN junction is
++ constant
+- higher on the P side
+- higher on the N side
+- zero at the junction
+~ A tilted Fermi level means current is flowing.
+= In equilibrium the net current is zero.
+Any slope in $E_F$ would drive a current.
+So it is flat. The bands bend instead.
+? M At very high temperature, the Fermi level of a doped semiconductor
++ moves back towards the middle of the gap
+- moves into the conduction band
+- moves into the valence band
+- stays where it was
+~ Heat makes electron-hole pairs.
+= Heat makes equal numbers of electrons and holes.
+At high temperature these far outnumber the carriers from doping.
+The material behaves as intrinsic, so $E_F$ returns to the middle.
+? E The relation $np=n_i^2$ is called the
++ mass action law
+- Einstein relation
+- Hall law
+- continuity equation
+~ It is a rule about multiplying the two concentrations.
+= Multiply $n$ and $p$: the Fermi level cancels.
+The product depends only on the material and the temperature.
+This is the mass action law.
+? E Which semiconductor has the smallest $n_i$ at 300 K?
++ GaAs
+- Ge
+- Si
+- InSb
+~ $n_i\propto e^{-E_g/2kT}$.
+= A larger gap gives a smaller $n_i$.
+Gaps: InSb 0.17, Ge 0.66, Si 1.12, GaAs 1.42 eV.
+GaAs has the largest gap, so the smallest $n_i$.
+? M At low temperature, the mobility in a doped semiconductor is limited mainly by
++ impurity scattering
+- lattice scattering
+- electron-electron scattering
+- the size of the crystal
+~ Slow carriers are easy to pull aside.
+= When cold, atoms hardly vibrate, so lattice scattering is weak.
+Carriers move slowly, so charged dopants bend their path easily.
+Hence impurity scattering dominates.
+? M Mobility limited by lattice scattering changes with temperature as
++ $T^{-3/2}$
+- $T^{3/2}$
+- $T$
+- $T^{-1/2}$
+~ Hotter atoms shake more.
+= More shaking means more collisions and lower mobility.
+So the power must be negative.
+The standard result is $T^{-3/2}$. Impurity scattering gives $T^{+3/2}$.
+? E The Hall effect tells us
++ the type and concentration of carriers
+- the band gap
+- the melting point
+- the crystal structure
+~ Look at $R_H=1/nq$.
+= The sign of the Hall voltage shows electrons or holes.
+Its size gives $n$ through $R_H=1/nq$.
+Together with conductivity it also gives mobility.
+? M At a very high electric field the drift velocity of electrons in silicon
++ saturates near $10^7$ cm/s
+- keeps rising in proportion to the field
+- falls to zero
+- reaches the speed of light
+~ Energetic electrons lose energy as fast as they gain it.
+= $v=\mu E$ holds only at low field.
+At high field, electrons lose energy to the lattice as fast as they gain it.
+The speed settles near $10^7$ cm/s.
+? M Silicon has $10^{16}$ donors and $4\times10^{15}$ acceptors per cm³. The electron concentration is about
++ $6\times10^{15}$ cm⁻³
+- $1.4\times10^{16}$ cm⁻³
+- $10^{16}$ cm⁻³
+- $4\times10^{15}$ cm⁻³
+~ Acceptors eat some of the electrons.
+= Each acceptor catches one electron from the donors.
+$n\approx N_D-N_A$.
+$10\times10^{15}-4\times10^{15}=6\times10^{15}$ cm⁻³.
+? E Electron mobility is larger than hole mobility because electrons have
++ a smaller effective mass
+- a larger charge
+- a longer wavelength
+- a smaller lifetime
+~ Both carry the same amount of charge.
+= $\mu=q\tau/m^*$.
+The charge is the same size for both.
+Electrons are lighter, so they are faster.
+? M The density of states in the conduction band of a bulk crystal varies as
++ $\sqrt{E-E_c}$
+- $E-E_c$
+- $1/\sqrt{E-E_c}$
+- a constant
+~ 3D: half power. 2D: constant. 1D: minus half power.
+= For three free directions, $g(E)\propto(E-E_c)^{1/2}$.
+A constant (staircase) belongs to a quantum well, 2D.
+$1/\sqrt{E-E_c}$ belongs to a quantum wire, 1D.
+? M A bar of length L is cut into two halves. For each half
++ the resistance halves and the resistivity is unchanged
+- both halve
+- both are unchanged
+- the resistivity halves and the resistance is unchanged
+~ Which one belongs to the material?
+= Resistivity depends only on the material, so it does not change.
+$R=\rho L/A$: half the length gives half the resistance.

@@ -1,0 +1,116 @@
+## The story
+
+::: story The firefly and the window blind
+At night in a village you see two kinds of light. A **firefly** makes its own light. A **window blind** makes nothing; it only opens and closes in front of a lamp in the room.
+
+An **LED** is the firefly. An **LCD** is the blind. Your phone screen is one of these two. If it is an OLED screen, each dot is a tiny firefly, and black is truly black because the firefly is asleep. If it is an LCD, a lamp glows behind and millions of tiny blinds let the light through.
+:::
+
+## LED: light from a junction
+
+Forward bias a PN junction. Electrons and holes meet near the junction and **recombine**. In a **direct gap** material the energy comes out as a photon. This is **electroluminescence**, and the emission is **spontaneous** (random in time and direction).
+
+$$\lambda(\mu m)=\frac{1.24}{E_g(eV)}\qquad E=h\nu$$
+
+| Material | Colour |
+|---|---|
+| GaAs | infrared (870 nm) |
+| GaAsP, AlGaInP | red, orange, yellow |
+| GaP (with nitrogen) | green |
+| InGaN | green, blue |
+| GaN, AlGaN | violet, ultraviolet |
+
+Silicon and germanium are not used, because their gap is indirect and the energy becomes heat.
+
+**White light** is usually a **blue** InGaN LED covered with **yellow phosphor**. The invention of the efficient blue LED won the Nobel Prize in Physics in 2014.
+
+::: example the colour of an LED
+**Question.** An LED has $E_g=1.9$ eV. What colour is it?
+
+$\lambda=1.24/1.9=0.653$ µm = 653 nm. That is **red** (red is about 620 to 750 nm).
+:::
+
+## How much light gets out?
+
+- **Internal quantum efficiency:** photons made ÷ electrons sent. $\eta_{int}=\dfrac{\tau_{nr}}{\tau_r+\tau_{nr}}$, where $\tau_r$ is the radiative and $\tau_{nr}$ the non-radiative lifetime.
+- **External quantum efficiency:** photons that come **out** ÷ electrons sent. This is much smaller.
+
+A semiconductor has a high refractive index ($n\approx3.6$). Light that hits the surface at more than the **critical angle** is totally reflected and trapped:
+
+$$\theta_c=\sin^{-1}\frac1n\qquad\eta_{ext}\approx\frac{1}{n(n+1)^2}$$
+
+For $n=3.6$ the critical angle is only 16° and only about 1.3% gets out of a flat chip. That is why an LED has a **dome-shaped** plastic lens, rough surfaces and reflecting cups.
+
+## Working with an LED
+
+An LED drops 1.5 to 3.5 V, more for blue than for red, and needs a **series resistor**:
+
+$$R=\frac{V_S-V_F}{I_F}$$
+
+::: example resistor for an LED
+5 V supply, red LED of 2 V at 15 mA: $R=(5-2)/0.015=\mathbf{200\ \Omega}$.
+:::
+
+LEDs are quick (nanoseconds), last long, and need little power. Brightness is proportional to current.
+
+**LED or laser?** An LED gives a wide spectrum (30 to 40 nm), in all directions, with random phase. A laser gives a narrow spectrum (below 1 to 2 nm), one direction, and in step (coherent).
+
+## LCD: a light valve
+
+A **liquid crystal** flows like a liquid but its long molecules line up like a crystal. An electric field can turn them. It does **not** make light.
+
+{{fig:lcd}}
+
+The **twisted nematic (TN)** cell works like this:
+
+1. Two polarisers are crossed at 90°, so normally no light passes.
+2. Between them, the molecules are twisted by 90° and **turn the light** by 90°. So light passes: **bright**.
+3. With a voltage, the molecules stand up and the twist is lost. Light is not turned and the second polariser stops it: **dark**.
+
+- It needs a **backlight** (or reflected light, as in a calculator).
+- It is driven by **AC**, because DC slowly damages the liquid by electrolysis.
+- It uses very little power itself, only microwatts, but it is slow (milliseconds) and has a limited viewing angle.
+- The transparent electrodes are **ITO** (indium tin oxide).
+- **Passive matrix:** simple crossing lines. **Active matrix (TFT):** one thin film transistor for every pixel, so it is sharp and fast.
+
+Liquid crystal phases: **nematic** (threads, all pointing one way), **smectic** (in layers), **cholesteric** (twisted layers; its colour changes with heat, used in thermometers).
+
+| | LED | LCD |
+|---|---|---|
+| Makes light | yes | no |
+| Power | more | very little (without the backlight) |
+| Speed | ns | ms |
+| Drive | DC | AC |
+| Seen in the dark | yes | needs a backlight |
+| Seen in sunlight | weak | good if reflective |
+
+## Flexible displays
+
+To bend a screen, nothing in it may be brittle.
+
+- **OLED:** thin layers of organic material that glow. Layers: cathode, electron transport layer, **emissive layer**, hole transport layer, anode (ITO). No backlight, true black, very thin, wide angle. Weak points: short life of the blue, and damage by water and oxygen.
+- **Substrate:** plastic such as **polyimide** or PET, instead of glass.
+- **Transistors:** organic, amorphous or oxide (IGZO) thin film transistors, or low temperature polysilicon.
+- **E-paper** (e-book readers): tiny capsules with black and white charged particles. It uses power only when the page changes (**bistable**).
+
+::: check Why does an e-book reader run for weeks on one charge?
+The picture stays without any power. Energy is needed only to turn the page, and there is no backlight.
+:::
+
+::: exam
+Wavelength from the band gap, ordering by wavelength, external efficiency, "LCD needs AC", and which one emits light.
+:::
+
+::: mistake
+- **"LCD emits light."** It only blocks or passes it.
+- **Ordering by gap when asked for wavelength.** They are opposite.
+- **Using nm in the 1.24 formula.** 1.24 gives µm; 1240 gives nm.
+:::
+
+::: summary
+- LED: forward bias, direct gap, spontaneous emission, $\lambda=1.24/E_g$.
+- $\eta_{ext}\approx1/[n(n+1)^2]$, about 1.3% for a flat chip.
+- White = blue InGaN + yellow phosphor.
+- LCD: light valve, twisted 90°, crossed polarisers, AC drive, ITO electrodes.
+- OLED: organic, no backlight, can bend on polyimide.
+:::

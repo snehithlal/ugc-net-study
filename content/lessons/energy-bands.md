@@ -1,0 +1,120 @@
+## The story
+
+::: story The apartment with two floors
+Imagine a building with only two floors. The ground floor is packed with people, shoulder to shoulder. Nobody can move, because there is no empty space. The upper floor is completely empty. Nobody moves there either, because nobody is there.
+
+Now one person takes the stairs. Upstairs he can run freely. Downstairs he left a gap, so his neighbours can shuffle into it. Suddenly both floors have movement.
+
+That is a semiconductor. The ground floor is the **valence band**, the upper floor is the **conduction band**, and the height of the stairs is the **band gap**.
+:::
+
+## From single atoms to bands
+
+An electron in a single atom can have only certain energies, like the steps of a ladder. These are **energy levels**.
+
+Bring two atoms close together. Each level splits into two slightly different levels, because no two electrons may be in exactly the same state (**Pauli's rule**). Bring $10^{22}$ atoms together and each level becomes so many levels that they form a continuous **band**.
+
+- **Valence band:** the highest band that is full at 0 K. These electrons hold the atoms together.
+- **Conduction band:** the next band above. Electrons here are free to move.
+- **Band gap $E_g$:** the forbidden zone between them. No electron can stay there in a pure crystal.
+
+{{fig:bands}}
+
+## Conductor, semiconductor, insulator
+
+| Material | Gap | What happens |
+|---|---|---|
+| Conductor (copper) | none, bands overlap | always many free electrons |
+| Semiconductor (Si) | small, about 1 eV | a few electrons can jump |
+| Insulator (diamond, SiO₂) | large, above about 4 to 5 eV | almost none can jump |
+
+At 300 K the heat energy is only $kT=0.026$ eV. That is far less than 1.12 eV. But a very small fraction of electrons still get enough energy, and that fraction rises quickly with temperature.
+
+So when temperature rises, a **semiconductor conducts better** and a **metal conducts worse**. In the metal the number of electrons is fixed, and the shaking atoms get in their way.
+
+::: check At 0 K, what is a pure semiconductor like?
+A perfect **insulator**. The valence band is completely full and the conduction band is completely empty.
+:::
+
+## Band gaps to remember
+
+| Material | $E_g$ at 300 K (eV) | Type |
+|---|---|---|
+| InSb | 0.17 | direct |
+| Ge | 0.66 | indirect |
+| Si | 1.12 | indirect |
+| GaAs | 1.42 | direct |
+| SiC (4H) | about 3.2 | indirect |
+| ZnO | about 3.3 | direct |
+| GaN | 3.4 | direct |
+| Diamond | 5.5 | indirect |
+
+When a crystal warms up, its atoms move a little further apart and the **gap becomes slightly smaller**:
+
+$$E_g(T)=E_g(0)-\frac{\alpha T^2}{T+\beta}$$
+
+## Direct and indirect gap
+
+An electron has energy **and momentum**. We draw energy against the wave number $k$ (momentum is $\hbar k$).
+
+- **Direct gap** (GaAs, GaN): the lowest point of the conduction band is exactly above the highest point of the valence band. An electron can drop straight down and give out **light**.
+- **Indirect gap** (Si, Ge): the two points are at different $k$. The electron must also change momentum with the help of a lattice vibration (**phonon**). The energy mostly becomes **heat**.
+
+This one fact decides that LEDs and lasers are made from GaAs and GaN, and not from silicon.
+
+## Effective mass
+
+An electron inside a crystal is not alone. The atoms pull and push it all the time. Doing the maths for every atom is impossible. So we use a trick: keep Newton's law $F=ma$, but change the mass. This corrected mass is the **effective mass** $m^*$. It hides all the pushes of the crystal inside one number.
+
+$$m^*=\frac{\hbar^2}{d^2E/dk^2}$$
+
+The bottom part is the **curvature** of the band.
+
+- **Sharply curved** band: small $m^*$, a light and fast electron. GaAs: $0.067m_0$.
+- **Flat** band: large $m^*$, a heavy and slow electron.
+- Near the **top** of a band the curvature is negative, so $m^*$ is **negative**. We describe this missing electron as a **hole** with positive charge and positive mass.
+
+::: example effective mass from a formula
+**Question.** Near the bottom of a band $E=\dfrac{\hbar^2k^2}{0.4\,m_0}$. Find $m^*$.
+
+**Step 1.** Differentiate twice: $\dfrac{d^2E}{dk^2}=\dfrac{2\hbar^2}{0.4m_0}$.
+
+**Step 2.** Put it in the formula: $m^*=\hbar^2\times\dfrac{0.4m_0}{2\hbar^2}=\mathbf{0.2\,m_0}$.
+:::
+
+**Group velocity** is the slope: $v=\frac1\hbar\frac{dE}{dk}$. At the very bottom and the very top of a band the slope is zero, so the velocity is zero.
+
+## Intrinsic and doped semiconductors
+
+- **Intrinsic** = pure. Electrons and holes are made in pairs, so $n=p=n_i$.
+- **n-type** = doped with **donors** (P, As, Sb; 5 outer electrons). The donor level is just **below the conduction band**, about 0.045 eV in Si.
+- **p-type** = doped with **acceptors** (B, Al, Ga, In; 3 outer electrons). The acceptor level is just **above the valence band**.
+
+The step is so small that at room temperature nearly all dopants give up their carrier.
+
+::: example light from a gap
+**Question.** What wavelength of light has just enough energy to cross the gap of silicon?
+
+$\lambda=\dfrac{1.24}{E_g}=\dfrac{1.24}{1.12}=\mathbf{1.11\ \mu m}$, which is infrared. Shorter waves (visible light) are absorbed, which is why silicon looks dark and works as a solar cell.
+:::
+
+::: exam
+- "Arrange by increasing band gap" comes again and again. Learn the table.
+- Direct or indirect, and which materials suit LEDs.
+- Effective mass from curvature, or its sign near the top of a band.
+:::
+
+::: mistake
+- **"The band gap grows with temperature."** It shrinks.
+- **"Holes are real particles."** A hole is a missing electron that behaves like a positive particle.
+- **"GaAs is better for everything."** It is fast and gives light, but silicon has a perfect natural oxide and is cheap.
+:::
+
+::: summary
+- Levels become bands when atoms come together.
+- Ge 0.66, Si 1.12, GaAs 1.42, GaN 3.4, diamond 5.5 eV.
+- Gap falls when temperature rises.
+- Direct gap: light. Indirect gap: heat.
+- $m^*=\hbar^2/(d^2E/dk^2)$: sharp curve = light electron.
+- $\lambda(\mu m)=1.24/E_g(eV)$.
+:::

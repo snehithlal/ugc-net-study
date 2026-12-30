@@ -1,0 +1,258 @@
+? E Graphene is
++ a single layer of carbon atoms in a honeycomb pattern
+- a tube of silicon
+- a form of diamond
+- a compound of zinc and oxygen
+~ It was peeled from graphite with sticky tape.
+= Graphite is many layers of carbon.
+One layer alone is graphene, with a honeycomb pattern.
+? E The band gap of a perfect single layer of graphene is
++ zero
+- 1.12 eV
+- 3.4 eV
+- 5.5 eV
+~ Its two bands touch at the Dirac points.
+= The conduction and valence bands meet at single points.
+So there is no gap. It is a semimetal.
+? E The main problem of graphene as a digital switch is that it
++ cannot be turned off well
+- cannot conduct
+- melts at room temperature
+- is too thick
+~ What does a zero gap mean for the off state?
+= An off state needs a gap that carriers cannot cross.
+Graphene has none, so some current always flows.
+The on-off ratio is poor.
+? M Near the Dirac point, the energy of electrons in graphene varies with $k$
++ linearly
+- as $k^2$
+- as $\sqrt k$
+- not at all
+~ Electrons behave as if they had no mass.
+= In normal semiconductors $E\propto k^2$.
+In graphene the bands are straight lines that cross.
+So $E\propto|k|$, like light.
+? E An armchair carbon nanotube $(n,n)$ is
++ always metallic
+- always semiconducting
+- always an insulator
+- a superconductor at room temperature
+~ Find $n-m$.
+= $n-m=n-n=0$.
+Zero is divisible by 3.
+So it is always metallic.
+? E Which nanotube is semiconducting?
++ (8, 0)
+- (9, 0)
+- (6, 6)
+- (7, 4)
+~ Check $(n-m)$ for a multiple of 3.
+= (9,0): 9, divisible. (6,6): 0, divisible. (7,4): 3, divisible.
+(8,0): 8, not divisible by 3.
+So (8,0) is the semiconductor.
+? M In a random mixture of single wall nanotubes, the metallic share is about
++ one third
+- one half
+- two thirds
+- all of them
+~ How often is a number divisible by 3?
+= A tube is metallic when $n-m$ is a multiple of 3.
+On average one number in three is.
+So about 1/3 are metallic.
+? E Whether a nanotube is a metal or a semiconductor is decided by its
++ chirality
+- length
+- colour
+- weight
+~ It depends on how the sheet is rolled.
+= The chiral vector $(n,m)$ describes the rolling direction and the diameter.
+It fixes the electronic nature.
+? E Zinc oxide is a
++ wide, direct gap semiconductor
+- narrow gap semiconductor
+- metal
+- wide, indirect gap semiconductor
+~ Its gap is about 3.37 eV and it gives UV light.
+= 3.37 eV is wide.
+It gives light efficiently, so the gap is direct.
+? M ZnO can give strong UV light at room temperature because its exciton binding energy
++ is larger than $kT$ at room temperature
+- is zero
+- is smaller than $kT$
+- is equal to the band gap
+~ Compare 60 meV with 26 meV.
+= An exciton is an electron and a hole bound together.
+At 300 K heat tries to break it with about 26 meV.
+ZnO holds it with 60 meV, so excitons survive and give light.
+? E The main difficulty with ZnO devices is to obtain stable
++ p-type material
+- n-type material
+- transparent material
+- oxygen
+~ Which type does it have naturally?
+= ZnO is naturally n-type.
+Acceptors are soon cancelled by natural donors.
+So a stable p-type is hard.
+? E Silicon carbide is preferred for
++ high voltage, high temperature power devices
+- red LEDs
+- low-cost calculators
+- magnetic memory
+~ Wide gap and good heat conduction.
+= Its breakdown field is about 10 times that of silicon.
+It conducts heat well and works hot.
+These suit power devices such as those in electric cars.
+? E The different stacking orders of SiC are called
++ polytypes
+- isotopes
+- dopants
+- excitons
+~ "Poly" = many, "types" = forms.
+= The same Si and C layers can be stacked in many orders: 3C, 4H, 6H.
+Each order is a polytype with its own gap.
+? M The breakdown field of 4H-SiC compared with silicon is about
++ 10 times higher
+- 10 times lower
+- the same
+- 1000 times higher
+~ Si is about 0.3 MV/cm.
+= Si: about 0.3 MV/cm.
+4H-SiC: about 3 MV/cm.
+Ratio: about 10.
+? M Which order shows increasing band gap?
++ Si, GaAs, 4H-SiC, diamond
+- GaAs, Si, diamond, 4H-SiC
+- 4H-SiC, Si, GaAs, diamond
+- diamond, 4H-SiC, GaAs, Si
+~ 1.12, 1.42, 3.26, 5.5.
+= Si 1.12, GaAs 1.42, 4H-SiC 3.26, diamond 5.5 eV.
+Sort from small to large.
+? E The bonds in graphene are of the type
++ sp²
+- sp³
+- sp
+- ionic
+~ Each carbon has three neighbours in a plane.
+= Three neighbours in a flat plane means sp².
+Diamond has four neighbours: sp³.
+? E Large sheets of graphene are commonly made by
++ chemical vapour deposition on copper
+- Czochralski pulling
+- wet oxidation
+- ion implantation
+~ A carbon gas breaks up on a hot metal.
+= Methane breaks up on hot copper foil.
+Carbon atoms arrange into one layer.
+The copper is then dissolved and the sheet moved.
+? E Peeling layers from graphite with tape is called
++ mechanical exfoliation
+- epitaxy
+- sputtering
+- annealing
+~ "Exfoliate" means to peel off layers.
+= The layers of graphite are held by weak forces.
+Tape pulls them apart one by one.
+This is mechanical exfoliation.
+? M Current flow in a short nanotube with almost no scattering is called
++ ballistic transport
+- avalanche transport
+- hopping
+- thermionic emission
+~ Like a bullet that hits nothing.
+= The tube is shorter than the average distance between collisions.
+Electrons pass without being scattered.
+This is ballistic transport.
+? E A tube made of several nanotubes inside each other is a
++ multi-wall carbon nanotube
+- quantum dot
+- superlattice
+- graphene nanoribbon
+~ Count the walls.
+= One wall: SWCNT.
+Several walls around the same axis: MWCNT.
+? M Cutting graphene into narrow ribbons
++ opens a small band gap
+- makes it superconducting
+- turns it into diamond
+- removes all its carriers for ever
+~ Confinement changes energy levels.
+= A narrow ribbon confines electrons in one more direction.
+The levels separate and a small gap opens.
+This helps to switch the device off.
+? E A ZnO nanowire can make electricity when it is bent because it is
++ piezoelectric
+- ferromagnetic
+- superconducting
+- radioactive
+~ Pressure gives voltage.
+= Its crystal has no centre of symmetry.
+Bending shifts the charges and makes a voltage.
+This is used in nanogenerators and sensors.
+? H Compared with silicon, a SiC power MOSFET for the same voltage has a lower on-resistance because its drift layer can be
++ thinner and more heavily doped
+- thicker and more lightly doped
+- made of metal
+- removed completely
+~ A high breakdown field needs less thickness.
+= The same voltage needs a thickness of about $2V/E_{crit}$.
+$E_{crit}$ is 10 times higher, so the layer is about 10 times thinner.
+It can also be doped more heavily. Both lower the resistance.
+? M Single layer MoS₂ differs from graphene mainly because it
++ has a band gap
+- is made of carbon
+- is three dimensional
+- cannot be made thin
+~ Which property does graphene lack?
+= Graphene has no gap.
+A single layer of MoS₂ has a direct gap of about 1.8 eV.
+So it can be switched off in a transistor.
+? E Which has the highest room temperature electron mobility?
++ graphene
+- silicon
+- germanium
+- ZnO
+~ Electrons that behave as if they had no mass.
+= Graphene can reach about $2\times10^5$ cm²/V·s.
+Germanium is about 3900, silicon 1350, ZnO about 200.
+? E SiC has a band gap that is
++ wide and indirect
+- wide and direct
+- narrow and direct
+- zero
+~ It is a power material, not an LED material.
+= 4H-SiC has 3.26 eV: wide.
+All its polytypes are indirect.
+So it gives little light but handles power well.
+? M Aluminium-doped ZnO is useful as
++ a transparent conductor
+- a magnetic core
+- a gate insulator
+- a superconductor
+~ Wide gap means visible light passes. Aluminium adds electrons.
+= A gap of 3.37 eV lets all visible light through.
+Aluminium donors make it conduct.
+So it can replace ITO in screens and solar cells.
+? E Graphene absorbs about how much of the visible light falling on it?
++ 2.3%
+- 23%
+- 50%
+- 97%
+~ One layer of atoms is almost invisible.
+= A single layer absorbs only 2.3%.
+About 97.7% passes, so it can be a transparent electrode.
+? M For a semiconducting nanotube, a smaller diameter gives
++ a larger band gap
+- a smaller band gap
+- a zero band gap
+- no change in the gap
+~ More confinement, more energy.
+= The gap is roughly $0.8/d$ eV with $d$ in nm.
+A smaller $d$ gives a larger gap.
+? E The scientists who won the 2010 Nobel Prize for graphene are
++ Geim and Novoselov
+- Bardeen and Brattain
+- Kilby and Kroemer
+- Akasaki and Amano
+~ The work was done in Manchester.
+= Andre Geim and Konstantin Novoselov isolated graphene in 2004.
+Akasaki and Amano (with Nakamura) won in 2014 for the blue LED.

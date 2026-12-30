@@ -112,3 +112,65 @@ export const figures = {};
   b += t(103, 74, '63%') + t(162, 45, '86%') + t(46, 28, 'full voltage') + t(300, 196, 'time', mid);
   figures['rc-charge'] = fig(360, 200, b, 'A capacitor filling through a resistor. It gets 63% of the way in each time constant.');
 }
+
+{ // Energy bands of three materials
+  const col = (x, name, vy, cy, note) => `<rect class="nside" x="${x}" y="20" width="84" height="${cy - 20}"/><rect class="pside" x="${x}" y="${vy}" width="84" height="${170 - vy}"/>` + t(x + 42, 188, name, mid) + t(x + 42, 204, note, mid + ' class="sm"');
+  let b = col(20, 'conductor', 90, 90, 'bands meet') + col(138, 'semiconductor', 112, 78, 'small gap') + col(256, 'insulator', 134, 50, 'large gap');
+  b += t(180, 99, 'gap', mid) + t(298, 96, 'gap', mid) + t(298, 38, 'conduction', mid) + t(298, 156, 'valence', mid);
+  figures.bands = fig(360, 210, b, 'Upper band: conduction. Lower band: valence. The gap decides how easily electrons can jump.');
+}
+
+{ // Position of the Fermi level
+  const col = (x, name, y) => ln(`M${x} 30h84`, 'c1') + ln(`M${x} 150h84`, 'c1') + ln(`M${x} 90h84`, 'dash') + ln(`M${x} ${y}h84`, 'c2') + t(x + 42, 172, name, mid) + t(x + 42, y - 6, 'E<tspan dy="3" font-size="9">F</tspan>', mid);
+  figures['fermi-pos'] = fig(360, 180, col(30, 'p-type', 132) + col(140, 'intrinsic', 90) + col(250, 'n-type', 48) + t(26, 34, 'Ec', 'text-anchor="end" class="sm"') + t(26, 154, 'Ev', 'text-anchor="end" class="sm"'), 'The Fermi level (orange) moves towards the band that has more carriers.');
+}
+
+{ // Zener regulator
+  let b = src(40, 100, 'V_in') + ln('M40 84V40H80M130 40H320M40 116V160H320M200 40V76M200 112V160M290 40V78M290 122V160') + res(80, 40, 'R_S') + res(290, 78, 'R_L', 1) + dot(200, 40) + dot(200, 160);
+  b += '<path class="part" d="M186 110h28l-14-24z"/>' + ln('M182 90l4-4h28l4-4') + t(222, 102, 'V_Z');
+  figures['zener-reg'] = fig(350, 176, b, 'The Zener is reversed and parallel with the load, so the load always gets the Zener voltage.');
+}
+{ // Tunnel diode curve
+  const F = (v) => 9.5 * (v / 0.07) * Math.exp(1 - v / 0.07) + 0.55 + 2e-7 * Math.exp(v / 0.028) - 0.55 * Math.exp(-v / 0.03);
+  const map = (x, y) => [40 + x * 560, 160 - y * 12.5];
+  let b = ln('M40 15V160H345') + ln(curve(F, 0, 0.5, map), 'c2') + dot(...map(0.075, F(0.075))) + dot(...map(0.36, F(0.36)));
+  b += t(88, 26, 'peak') + t(236, 142, 'valley', mid) + t(168, 78, 'current falls') + t(300, 178, 'voltage', mid) + t(46, 14, 'current');
+  figures['tunnel-iv'] = fig(360, 184, b, 'Between the peak and the valley, more voltage gives less current: negative resistance.');
+}
+{ // Schottky band diagram
+  let b = '<rect class="nside" x="20" y="96" width="120" height="70"/>' + ln('M20 96H140') + ln('M140 46C175 72 200 78 330 78', 'c1') + ln('M140 128C175 154 200 160 330 160', 'c1') + ln('M140 96H330', 'dash') + ln('M140 46V166');
+  b += t(80, 88, 'metal', mid) + t(270, 70, 'conduction band', mid) + t(270, 176, 'valence band', mid) + t(300, 92, 'E<tspan dy="3" font-size="9">F</tspan>') + t(132, 70, 'barrier', 'text-anchor="end"') + ln('M136 50V94', 'arrow');
+  figures.schottky = fig(350, 184, b, 'Metal on n-type material with a larger metal work function: the bands bend up and make a barrier.');
+}
+{ // JFET drain curves
+  const map = (x, y) => [40 + x * 27, 160 - y * 15]; let b = ln('M40 15V160H345');
+  for (const [vg, i] of [[0, 8], [-1, 4.5], [-2, 2], [-3, 0.5]]) { const vs = vg + 4, F = (v) => (v < vs ? i * (1 - (1 - v / vs) ** 2) : i * (1 + (v - vs) * 0.004)); b += ln(curve(F, 0, 10.5, map), 'c1') + t(322, map(0, i)[1] - 6, `${vg} V`.replace('-', '−'), 'text-anchor="end"'); }
+  b += t(75, 30, 'ohmic', mid) + t(210, 30, 'saturation', mid) + t(300, 178, 'V<tspan dy="3" font-size="9">DS</tspan>', mid) + t(46, 14, 'I<tspan dy="3" font-size="9">D</tspan>');
+  figures['jfet-curve'] = fig(360, 184, b, 'Each curve is one gate voltage. More negative gate voltage gives less current.');
+}
+
+{ // MOSFET output curves
+  const map = (x, y) => [40 + x * 44, 160 - y * 14]; let b = ln('M40 15V160H345');
+  for (const o of [1, 2, 3, 4]) { const F = (v) => 1.1 * (v < o ? o * v - v * v / 2 : o * o / 2 * (1 + (v - o) * 0.02)); b += ln(curve(F, 0, 6.6, map), 'c1') + t(338, map(0, F(6.6))[1] - 5, `V<tspan dy="3" font-size="9">ov</tspan><tspan dy="-3"> = ${o} V</tspan>`, 'text-anchor="end"'); }
+  b += ln(curve((v) => 1.1 * v * v / 2, 0, 4.15, map), 'dash') + t(66, 34, 'triode') + t(190, 178, 'V<tspan dy="3" font-size="9">DS</tspan>', mid) + t(46, 14, 'I<tspan dy="3" font-size="9">D</tspan>');
+  figures['mos-curve'] = fig(360, 184, b, 'The dashed line joins the points where triode ends and saturation begins.');
+}
+{ // Density of states
+  const box = (x, name, d) => ln(`M${x} 20V130h76`) + ln(d(x), 'c1') + t(x + 38, 148, name, mid);
+  const b = box(10, 'bulk (3D)', (x) => curve((e) => Math.sqrt(e), 0, 1, (e, y) => [x + e * 74, 130 - y * 95]))
+    + box(98, 'well (2D)', (x) => `M${x} 130h12v-30h22v-30h22v-30h18`) + box(186, 'wire (1D)', (x) => [10, 34, 58].map((o) => `M${x + o} 130V34C${x + o + 3} 100 ${x + o + 10} 112 ${x + o + 18} 116`).join('')) + box(274, 'dot (0D)', (x) => [14, 38, 62].map((o) => `M${x + o} 130V34`).join(''));
+  figures.dos = fig(360, 158, b, 'Density of states against energy. Each lost direction makes the picture sharper.');
+}
+{ // Solar cell curve
+  const F = (v) => 3.5 * (1 - (Math.exp(v / 0.04) - 1) / (Math.exp(0.6 / 0.04) - 1)), map = (x, y) => [44 + x * 420, 160 - y * 34], m = map(0.505, F(0.505));
+  const b = ln('M44 15V160H345') + ln(curve(F, 0, 0.6, map), 'c1') + `<rect class="part" style="opacity:.55" x="44" y="${m[1]}" width="${m[0] - 44}" height="${160 - m[1]}"/>` + dot(...m) + t(m[0] + 8, m[1] - 8, 'best point') + t(50, 34, 'I<tspan dy="3" font-size="9">sc</tspan>') + t(296, 176, 'V<tspan dy="3" font-size="9">oc</tspan>', mid) + t(150, 110, 'largest power box', mid);
+  figures['solar-iv'] = fig(360, 184, b, 'The shaded box is the maximum power. Fill factor compares it with the full box.');
+}
+
+{ // Twisted nematic LCD
+  const plate = (x, n, v) => `<rect class="part" x="${x}" y="24" width="12" height="90"/>` + (v ? [36, 52, 68, 84, 100] : [30]).map((y) => (v ? ln(`M${x + 2} ${y}h8`) : ln(`M${x + 6} 30v78`))).join('') + t(x + 6, 130, n, mid + ' class="sm"');
+  const mol = (x, y, w, h) => `<ellipse class="nside" cx="${x}" cy="${y}" rx="${w}" ry="${h}"/>`;
+  let b = t(80, 14, 'no voltage: bright', mid) + plate(14, 'polariser', 0) + plate(134, 'polariser', 1) + [[44, 2.5, 13], [62, 6, 11], [80, 9, 9], [98, 11, 6], [116, 13, 2.5]].map(([x, w, h]) => mol(x, 69, w / 1.5, h)).join('') + ln('M0 69h12M148 69h22', 'arrow');
+  b += t(280, 14, 'voltage on: dark', mid) + plate(204, 'polariser', 0) + plate(324, 'polariser', 1) + [234, 252, 270, 288, 306].map((x) => mol(x, 69, 8, 2.5)).join('') + ln('M190 69h12', 'arrow');
+  figures.lcd = fig(360, 140, b, 'Without voltage the molecules twist the light by 90° and it passes. With voltage they stop twisting it, and it is blocked.');
+}

@@ -1,0 +1,119 @@
+? E An LED gives light when it is
++ forward biased
+- reverse biased
+- not biased
+- in breakdown
+~ Electrons and holes must meet.
+= Forward bias pushes electrons and holes towards the junction.
+They recombine there and give photons.
+? E The light of an LED comes from
++ spontaneous emission
+- stimulated emission
+- reflection
+- diffraction
+~ Is one photon triggering the next?
+= Each electron falls at its own random time.
+That is spontaneous emission.
+Stimulated emission is the principle of a laser.
+? E An LCD
++ controls light but does not make it
+- makes its own light
+- works only in the dark
+- needs a large current
+~ Think of a window blind.
+= Its molecules only turn the polarisation of light.
+The light comes from a backlight or from the room.
+? E An LCD is driven by an AC voltage because DC
++ slowly damages the liquid by electrolysis
+- is too expensive
+- makes it too bright
+- cannot pass through glass
+~ What does a steady current do to a liquid?
+= A steady voltage moves ions to the electrodes.
+This electrolysis spoils the liquid crystal.
+AC has no average value, so it is avoided.
+? E The transparent electrodes of a display are commonly made of
++ indium tin oxide
+- aluminium
+- copper
+- silicon dioxide
+~ It must conduct and also let light through.
+= Metals are not transparent and SiO₂ does not conduct.
+ITO does both jobs.
+? E In a twisted nematic cell with crossed polarisers and no voltage, the cell looks
++ bright
+- dark
+- blue
+- striped
+~ Follow the polarisation.
+= The molecules twist by 90° and turn the light by 90°.
+The second polariser is also turned by 90°.
+So the light passes and the cell is bright.
+? E A white LED is usually made from a
++ blue LED with yellow phosphor
+- red LED with green paint
+- silicon LED
+- white band gap material
+~ Blue + yellow looks white.
+= No single gap gives white light.
+Part of the blue light excites a yellow phosphor.
+Blue and yellow together look white.
+? M Most of the light made in a flat LED chip does not come out because of
++ total internal reflection
+- the photoelectric effect
+- avalanche breakdown
+- its small current
+~ Compare the refractive indices of the chip and air.
+= The chip has $n\approx3.6$, so the critical angle is only about 16°.
+Light beyond this angle is reflected back inside.
+A dome lens helps more of it to escape.
+? E Which semiconductor is **not** suitable for a common LED?
++ silicon
+- GaAs
+- GaN
+- GaAsP
+~ Look for an indirect gap.
+= Silicon has an indirect gap, so its recombination gives mainly heat.
+The others are direct (or nearly direct) in the used range.
+? E In an active matrix display, each pixel has its own
++ thin film transistor
+- battery
+- lens
+- laser
+~ TFT.
+= The transistor holds the pixel voltage until the next refresh.
+So the picture is sharper and faster than in a passive matrix.
+? E Compared with an LCD, an OLED display
++ needs no backlight
+- needs a stronger backlight
+- cannot show black
+- must be made on thick glass
+~ Which one is the firefly?
+= Each OLED pixel makes its own light.
+A black pixel is simply off.
+So no backlight is needed and it can be thin and flexible.
+? M A common substrate for flexible displays is
++ polyimide
+- quartz
+- sapphire
+- silicon wafer
+~ Which one can bend and also survive heat?
+= Quartz, sapphire and silicon wafers are brittle.
+Polyimide is a plastic that bends and survives processing heat.
+? M E-paper uses very little energy because
++ it keeps its picture without power
+- it has a very small backlight
+- it works at 1 V
+- it has only one pixel
+~ When does it use energy?
+= Its black and white particles stay where they are.
+Power is needed only to change the page.
+? M The internal quantum efficiency of an LED is high when
++ the radiative lifetime is much shorter than the non-radiative one
+- the radiative lifetime is much longer
+- both are infinite
+- the junction is reverse biased
+~ Two ways to recombine race against each other. Which should win?
+= $\eta=\tau_{nr}/(\tau_r+\tau_{nr})$.
+A short $\tau_r$ means that light-giving recombination happens first.
+Then the ratio is close to 1.
