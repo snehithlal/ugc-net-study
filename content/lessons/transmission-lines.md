@@ -1,3 +1,11 @@
+## The story
+
+::: story The cable that died in a month
+In 1858 a telegraph cable was laid across the whole Atlantic. Queen Victoria sent 98 words to the American President. It took sixteen hours. The pulses did not arrive as sharp clicks but as a long, slow smear. The chief electrician raised the voltage to 2,000 volts to push harder, and burned the cable. It had lived for less than a month.
+
+Thomson, and later the lonely genius Oliver Heaviside, understood the mistake: a long cable is **not simply a wire**. It has capacitance and inductance at every centimetre, and a signal runs along it as a **wave**. This lesson is what they learned from the death of that cable.
+:::
+
 ## The big idea
 
 ::: idea

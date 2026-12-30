@@ -23,6 +23,8 @@ $D$ = distance to the next cell with the same frequencies, $R$ = cell radius.
 
 Why hexagons? They fill a surface without gaps and are nearest to a circle.
 
+**Traffic** is measured in **erlangs**: one erlang means that one channel is busy all the time. Traffic = calls per hour × average length in hours. **Grade of service** = the part of the calls that is blocked in the busy hour.
+
 ::: example channels in a cell
 **Question.** 420 channels, cluster size 7, cell radius 2 km. Find the channels per cell and D.
 

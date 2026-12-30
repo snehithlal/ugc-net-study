@@ -3,70 +3,89 @@
 - 4 bytes
 - 8 bytes
 - 16 bytes
+~ The 8088 has 4.
 = It is 6 bytes in the 8086 and 4 bytes in the 8088.
 ? E With a 20-bit address bus the 8086 can address
 + 1 MB
 - 64 KB
 - 16 MB
 - 1 GB
+~ $2^{20}$.
 = $2^{20}=1{,}048{,}576$ bytes, which is 1 MB.
 ? E By default, an offset in BP is used with the segment register
 + SS
 - DS
 - ES
 - CS
+~ BP belongs to the stack.
 = BP is meant for reading data on the stack, so its partner is SS.
 ? E Which flag must be 1 for the 8086 to accept a request on INTR?
 + IF
 - TF
 - DF
 - OF
-= IF is the interrupt enable flag. NMI does not need it.
+~ Interrupt … flag.
+= IF is the interrupt enable flag.
+NMI does not need it.
 ? E The instruction `MOV AX, [1234H]` uses
 + direct addressing
 - immediate addressing
 - register addressing
 - based indexed addressing
-= The square brackets mean "the memory at this offset". Without brackets it would be immediate.
+~ What do the square brackets mean?
+= The square brackets mean "the memory at this offset".
+Without brackets it would be immediate.
 ? M A segment in the 8086 can begin only at an address that is
 + divisible by 16
 - divisible by 64 K
 - an odd number
 - divisible by 10
+~ Segment × 10H.
 = Segment × 10H always ends in the hex digit 0, so it is a multiple of 16.
 ? M The queue is emptied when the 8086 executes a
 + jump instruction
 - register move instruction
 - flag instruction such as CLC
 - NOP instruction
-= After a jump, the bytes already fetched are the wrong ones. The BIU must fetch again.
+~ Which instruction makes the bytes already fetched useless?
+= After a jump, the bytes already fetched are the wrong ones.
+The BIU must fetch again.
 ? M ALE in the 8086 is used to
 + latch the address from the shared address/data pins
 - enable the data buffers during a read
 - select minimum or maximum mode
 - acknowledge an interrupt request
-= AD0 to AD15 first carry the address, then data. ALE marks the address time.
+~ A for address, L for latch.
+= AD0 to AD15 first carry the address, then data.
+ALE marks the address time.
 ? M In maximum mode, the bus control signals are produced by the
 + 8288 bus controller
 - 8282 latch
 - 8284 clock generator
 - 8259 interrupt controller
+~ Bus **controller**.
 = The processor sends status bits S0 to S2, and the 8288 turns them into control signals.
 ? M Which of these is a control flag, not a status flag?
 + Direction flag
 - Carry flag
 - Zero flag
 - Parity flag
-= DF, IF and TF are control flags. The programmer sets them.
+~ Which one do you set to steer the processor?
+= DF, IF and TF are control flags.
+The programmer sets them.
 ? H Which instruction is **not** valid in the 8086?
 + `MOV [SI], [DI]`
 - `MOV AX, [BX+SI]`
 - `MOV [BX], AL`
 - `MOV DS, AX`
-= One MOV cannot have two memory operands. Move the data through a register.
+~ Can both operands be in memory?
+= One MOV cannot have two memory operands.
+Move the data through a register.
 ? H How many different segment:offset pairs can point to the physical address 10000H, at most?
 + 4096
 - 1
 - 16
 - 65536
-= Offsets that are multiples of 10H work, from 0000H to FFF0H. That is FFFH + 1 = 4096 pairs.
+~ How many offsets 0, 10H, 20H, … are there?
+= Offsets that are multiples of 10H work, from 0000H to FFF0H.
+That is FFFH + 1 = 4096 pairs.

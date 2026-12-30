@@ -1,3 +1,11 @@
+## The story
+
+::: story The cracked crystal
+In 1940 Russell Ohl was testing a piece of silicon at Bell Labs. It behaved strangely, and it had a **crack** down the middle. When he shone a lamp on it, the needle of his meter jumped. A piece of stone was making electricity from light!
+
+The reason was the crack. By accident, one side had cooled with slightly different impurities from the other: one half was P, the other N. He had found the first **PN junction**. His friend Walter Brattain could hardly believe his eyes. Seven years later Brattain helped to invent the transistor. Every diode, LED, solar cell and chip began with that crack.
+:::
+
 ## The big idea
 
 ::: idea

@@ -1,3 +1,11 @@
+## The story
+
+::: story Christmas Eve, 1906
+On Christmas Eve 1906, ship operators near the American coast sat with their headphones, listening for the usual dots and dashes. Suddenly they heard a **human voice**, then a violin. Some called their captains; they thought it was magic. It is told that Reginald Fessenden had put his voice on a radio wave by changing its strength: **AM**.
+
+But thunderstorms change the strength too, so AM crackled. In 1933 Edwin Armstrong said: leave the strength alone and change the **frequency**. In his demonstration a glass of water was poured and paper was torn, and listeners heard each sound as if they were in the room. That was **FM**.
+:::
+
 ## The big idea
 
 ::: idea

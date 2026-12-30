@@ -10,6 +10,8 @@ basics-signals | AC, frequency and phase
 - RMS is the DC value that gives the same heat: $V_{rms}=V_m/\sqrt2$ for a sine wave.
 basics-maths | The maths you will need
 - Powers of ten, logarithms, decibels, complex numbers, slope and area.
+how-to-solve | How to solve exam questions
+- Read, write what is given, choose the formula, units, estimate, check the options.
 
 # u1 | 1 | 2 | Semiconductor devices
 energy-bands | Energy bands and effective mass

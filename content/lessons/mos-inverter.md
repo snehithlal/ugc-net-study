@@ -1,3 +1,11 @@
+## The story
+
+::: story The slow idea that won
+The idea of controlling a current by an electric field was patented in 1926. It did not work for more than thirty years, because the surface of silicon was dirty and trapped the electrons. In 1959 Mohamed Atalla and Dawon Kahng at Bell Labs covered it with clean glass, and the **MOSFET** worked. Their bosses were not impressed: it was slow.
+
+Then Frank Wanlass joined two opposite kinds, so that one always sleeps while the other works. This **CMOS** pair used almost no power at rest. Today more MOSFETs have been made than any other object in human history. Your phone has billions, and most of them work in the circuit of this lesson.
+:::
+
 ## The big idea
 
 ::: idea

@@ -1,3 +1,11 @@
+## The story
+
+::: story The telegraph engineer's box
+Léon Charles Thévenin was a French telegraph engineer who also taught beginners. In 1883 he wanted to spare them long calculations. A telegraph network could have hundreds of wires and batteries. But the man at the end of the line has only **two terminals**. What can he know about all that is behind them?
+
+Only two things, said Thévenin: how much it **pushes** and how much it **resists**. One battery and one resistor tell the whole story. Some engineers thought it was wrong. The academy found it not new. Today no engineer can work a single day without it.
+:::
+
 ## The big idea
 
 ::: idea

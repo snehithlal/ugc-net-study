@@ -1,3 +1,11 @@
+## The story
+
+::: story Two valves that argued
+In 1918 two English physicists, Eccles and Jordan, joined two valves so that each tried to switch the other off. The result was funny: one always won, and **stayed the winner** until somebody gave a push. Then the other won and stayed.
+
+They had built the first electronic thing that could **remember**. One push: left. Next push: right. One bit. Everything a computer remembers while it works, and every clock, counter and traffic light, grew from this small quarrel that never ends in a draw.
+:::
+
 ## The big idea
 
 ::: idea

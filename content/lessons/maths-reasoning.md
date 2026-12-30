@@ -1,3 +1,11 @@
+## The story
+
+::: story The boy who finished too early
+A teacher in Germany, around 1785, wanted some quiet. He told the class: add all the numbers from 1 to 100. After a moment a small boy put his slate on the table. One number was on it: **5050**. The teacher waited for the others; nearly all of them were wrong.
+
+The boy was Carl Friedrich Gauss. He did not add faster. He **looked** first: 1 + 100 = 101, 2 + 99 = 101, 3 + 98 = 101… fifty pairs. 50 × 101. In the exam you have about one minute for each question. Do as he did: look for the pattern **before** you calculate.
+:::
+
 ## The big idea
 
 ::: idea

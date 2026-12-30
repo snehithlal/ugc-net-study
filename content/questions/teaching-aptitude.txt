@@ -3,178 +3,222 @@
 - Understanding level
 - Reflective level
 - Creative level
+~ Recalling facts only.
 = At the memory level the student only recalls facts.
 ? E The student is most active at the
 + reflective level
 - memory level
 - understanding level
 - pre-active phase
+~ Hunt's level: problem solving.
 = At the reflective level students question, examine and solve problems.
 ? E Planning a lesson before entering the class belongs to the
 + pre-active phase
 - interactive phase
 - post-active phase
 - evaluation phase
+~ Pre = before.
 = Pre-active is everything done before meeting the students.
 ? E Evaluation done **during** teaching to improve learning is called
 + formative evaluation
 - summative evaluation
 - placement evaluation
 - norm-referenced evaluation
+~ While the pot is still soft on the wheel.
 = Formative evaluation gives feedback while there is still time to improve.
 ? E In the teaching process, the dependent variable is the
 + student
 - teacher
 - teaching method
 - syllabus
-= The student changes because of the teaching. The teacher is the independent variable.
+~ What changes because of teaching?
+= The student changes because of the teaching.
+The teacher is the independent variable.
 ? E Which domain of learning deals with physical skills?
 + Psychomotor
 - Cognitive
 - Affective
 - Reflective
+~ Moving the body.
 = Cognitive is thinking, affective is feeling, psychomotor is doing.
 ? E Which is a learner-centred method?
 + Project method
 - Lecture method
 - Demonstration method
 - Reading notes aloud
+~ Who does the work?
 = Students plan and carry out the project themselves.
 ? E The highest level in the revised Bloom's taxonomy is
 + Create
 - Evaluate
 - Analyse
 - Apply
+~ Remember, understand, apply, analyse, evaluate, …
 = Remember, understand, apply, analyse, evaluate, create.
 ? E The main aim of diagnostic evaluation is to
 + find the cause of learning difficulties
 - give final grades
 - rank the students
 - choose students for a course
+~ A doctor diagnoses.
 = Like a doctor, it looks for the reason behind the problem.
 ? E SWAYAM is a platform for
 + online courses
 - printing textbooks
 - ranking universities
 - school buildings
-= It hosts free online courses (MOOCs). SWAYAM PRABHA is the set of TV channels.
+~ Not the TV channels.
+= It hosts free online courses (MOOCs).
+SWAYAM PRABHA is the set of TV channels.
 ? M The memory level of teaching is linked with
 + Herbart
 - Morrison
 - Hunt
 - Bloom
-= Memory: Herbart. Understanding: Morrison. Reflective: Hunt.
+~ Five steps: preparation, presentation, …
+= Memory: Herbart.
+Understanding: Morrison.
+Reflective: Hunt.
 ? M The understanding level of teaching is linked with
 + Morrison
 - Herbart
 - Hunt
 - Kilpatrick
+~ Mastery of a unit.
 = Morrison's teaching model belongs to the understanding level.
 ? M A test compares each student with the rest of the group. This test is
 + norm-referenced
 - criterion-referenced
 - diagnostic
 - formative
-= The "norm" is the performance of the group. A percentile is an example.
+~ Compared with others or with a fixed standard?
+= The "norm" is the performance of the group.
+A percentile is an example.
 ? M A driving licence test is an example of
 + criterion-referenced evaluation
 - norm-referenced evaluation
 - placement evaluation
 - continuous evaluation
-= You must reach a fixed standard. How others drive does not matter.
+~ Does it matter how others drive?
+= You must reach a fixed standard.
+How others drive does not matter.
 ? M A test gives the same result every time, but measures the wrong thing. The test is
 + reliable but not valid
 - valid but not reliable
 - both valid and reliable
 - neither valid nor reliable
-= Steady results mean reliability. Measuring the right thing means validity.
+~ Same again, but is it the right thing?
+= Steady results mean reliability.
+Measuring the right thing means validity.
 ? M A student often comes late. The best first step for the teacher is to
 + talk to the student and find the reason
 - send the student out of the class
 - complain to the principal
 - ignore it completely
-= Understand first. A learner-centred answer looks for the cause.
+~ Before judging, understand.
+= Understand first.
+A learner-centred answer looks for the cause.
 ? M For a new theory with 200 students in one hour, the most practical method is
 + lecture with questions
 - individual projects
 - role play in pairs
 - one-to-one tutoring
-= A lecture covers much content for a large group. Questions keep students involved.
+~ 200 learners and one hour.
+= A lecture covers much content for a large group.
+Questions keep students involved.
 ? M Which principle says that a teacher should start from what the student already has seen?
 + Known to unknown
 - Abstract to concrete
 - Complex to simple
 - General to particular
+~ Begin where they stand.
 = New learning is hooked on to old learning.
 ? M Adult learners are usually different from children because they
 + want to know how the learning will help them
 - depend fully on the teacher
 - have no earlier experience to use
 - learn only for marks
-= Knowles called adult learning andragogy. Adults are self-directed and practical.
+~ Adults ask: what is the use of it?
+= Knowles called adult learning andragogy.
+Adults are self-directed and practical.
 ? M In Vygotsky's theory, the help given to a learner and slowly removed is called
 + scaffolding
 - reinforcement
 - conditioning
 - assimilation
+~ What stands around a house while it is built?
 = Like the frame around a building, it comes down when the building can stand.
 ? M The project method is most closely linked with
 + Kilpatrick
 - Herbart
 - Skinner
 - Pavlov
+~ A pupil of Dewey.
 = Kilpatrick developed it from Dewey's idea of learning by doing.
 ? M Under CBCS, a student can
 + choose courses and earn credits
 - skip all evaluation
 - study only core papers
 - finish without a fixed number of credits
+~ C for choice, C for credit.
 = CBCS means Choice Based Credit System.
 ? M Brainstorming works best when, at the start,
 + all ideas are accepted without criticism
 - each idea is judged at once
 - only the teacher gives ideas
 - the group is silent
-= Judging early stops people from speaking. Sorting comes later.
+~ First quantity, then quality.
+= Judging early stops people from speaking.
+Sorting comes later.
 ? M Which one is an intervening variable in teaching?
 + Teaching method
 - Teacher
 - Student
 - Final result of the student
+~ It stands between teacher and learner.
 = Content, method and motivation come between teacher and student.
 ? H A teacher asks, "Compare two solutions and defend the better one." In the revised Bloom's taxonomy this is mostly
 + evaluate
 - remember
 - understand
 - apply
+~ To judge and defend.
 = Judging with reasons is evaluation.
 ? H Assertion (A): Formative evaluation is more useful for improving learning than summative. Reason (R): Formative evaluation gives feedback while learning is going on.
 + Both are true and R explains A
 - Both are true but R does not explain A
 - A is true but R is false
 - A is false but R is true
+~ When does the feedback come?
 = Feedback during learning can still change the result.
 ? H A course has credits 4, 3 and 3 with grade points 9, 8 and 6. The SGPA is
 + 7.8
 - 7.67
 - 8.0
 - 7.5
-= $(36+24+18)/10=78/10=7.8$. The simple average, 7.67, ignores credits.
+~ Σ(credit × grade)/Σ credit.
+= $(36+24+18)/10=78/10=7.8$.
+The simple average, 7.67, ignores credits.
 ? H Which set has only learner-centred methods?
 + Project, discussion, role play
 - Lecture, demonstration, dictation
 - Lecture, project, discussion
 - Demonstration, team teaching, seminar
+~ In which list is the lecture missing?
 = Lecture and demonstration are led by the teacher.
 ? H Assertion (A): A valid test must be reliable. Reason (R): A reliable test is always valid.
 + A is true but R is false
 - Both are true and R explains A
 - Both are true but R does not explain A
 - A is false but R is true
-= Without steady results a test cannot be measuring the right thing. But steady results alone do not make it valid.
+~ Test both directions.
+= Without steady results a test cannot be measuring the right thing.
+But steady results alone do not make it valid.
 ? H In a flipped classroom, class time is used mainly for
 + practice, questions and discussion
 - first explanation of the content by lecture
 - silent reading of the textbook
 - summative examinations
-= Students meet the content at home through video or reading. Class time is for using it.
+~ What was the homework?
+= Students meet the content at home through video or reading.
+Class time is for using it.

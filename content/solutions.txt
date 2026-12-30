@@ -1212,3 +1212,451 @@ It works as a sharp resonator, so its band is **narrow**.
 This twisting is the **Faraday effect**.
 A linear antenna would lose signal when the wave is turned.
 A helix is circularly polarised, so twisting does not matter.
+@2024-08-q51
+~ Efficiency needs absorption. What helps the speed instead?
+More light is absorbed in a thick depletion layer, so statement 2 helps efficiency.
+A thin layer makes the diode fast, but less light is absorbed.
+So statement 1 is about speed and is against efficiency.
+@2024-08-q52
+~ What decides how fast carriers cross?
+The cut-off frequency rises with the speed of carriers.
+Electrons in Si are slower than in GaAs or InGaAs.
+So lower mobility in Si is the reason.
+@2024-08-q53
+~ Think of Si (1.12) and GaAs (1.42).
+A small gap gives a small voltage; a large gap absorbs little sunlight.
+The best compromise is about 1.1 to 1.5 eV.
+So between 1 and 2 eV.
+@2024-08-q54
+~ $p=n_i^2/n$.
+The paper expects $n\approx N_D$: $p=2.25\times10^{20}/10^{10}=2.25\times10^{10}$.
+Be careful: here $N_D<n_i$, so this short cut is not really allowed.
+Exactly: $n=\frac{N_D}2+\sqrt{\frac{N_D^2}4+n_i^2}=2.08\times10^{10}$ and $p=1.08\times10^{10}$, which is not among the options.
+@2024-08-q55
+~ Which metal needs a glue layer of Ti/TiN?
+Al, Ti and Ta react a little with oxide and stick well.
+Tungsten does not.
+It is placed on a thin TiN or TiW glue layer.
+@2024-08-q57
+~ Rows of MOS capacitors.
+A CCD is a row of MOS gates.
+A voltage on a gate makes a potential well that holds charge.
+Changing the gate voltages in turn moves the charge along.
+@2024-08-q58
+~ Look at the sign of the power.
+$(1-M/M_0)$ becomes smaller as the crystal grows.
+With $k_0<1$ the power is negative, so the value grows.
+Physically, the crystal rejects dopant and the melt becomes richer.
+@2024-08-q59
+~ KCL at the node, then KVL round the outer loop.
+KCL: $i=i_o+1$.
+KVL: $6-2i_o-4i-2i_o=0$.
+Put in $i$: $6-8i_o-4=0$, so $i_o=0.25$ A.
+$i=1.25$ A.
+@2024-08-q60
+~ $I_2$ is already known: −8/5 A.
+KVL in mesh 1: $6I_1+5(I_1-I_2)=65-13=52$.
+$I_2=-1.6$, so $11I_1+8=52$.
+$I_1=44/11=4$ A.
+@2024-08-q61
+~ $R_L=R_{th}$.
+At the best load, the current is $V_{th}/2R_{th}$.
+$P=I^2R_L=\frac{V_{th}^2}{4R_{th}^2}R_{th}=\frac{V_{th}^2}{4R_{th}}$.
+@2024-08-q62
+~ Open circuit: no current in 10 Ω, so the node voltage is $V_{ab}$.
+Open circuit: $V_{ab}=6+8\cdot V_{ab}/4=6+2V_{ab}$, so $V_{ab}=-6$ V.
+Short circuit: $V_{ab}=0$, the dependent source is off, $I_{sc}=6/18=1/3$ A.
+$R=V_{oc}/I_{sc}$ has the size 18 Ω (its sign is even negative because of the dependent source).
+The option with 18 Ω and reversed 6 V is meant.
+@2024-08-q63
+~ $A/(1+A\beta)$.
+$\beta=5/25=0.2$.
+$1+A\beta=1+45\times0.2=10$.
+Gain $=45/10=4.5$ (the ideal value would be 5).
+@2024-08-q64
+~ Base current first.
+$I_B=(10-0.7)/500\text{ k}=18.6$ µA.
+$I_C=100\times18.6$ µA = 1.86 mA.
+$V_{CE}=10-1.86\times2=6.28$ V.
+@2024-08-q65
+~ RMS → peak → minus two diodes.
+Peak input: $30\sqrt2=42.42$ V.
+Two diodes conduct: $42.42-1.4=41.0$ V.
+$41/300=137$ mA.
+@2024-08-q66
+~ $-g_m(R_D\parallel r_d)$.
+$r_d=1/10$ µS = 100 kΩ.
+$R_D\parallel r_d=2.63$ kΩ.
+Gain $=-3\text{ mS}\times2.63\text{ k}=-7.9$.
+@2024-08-q67
+~ First AND the pairs, then go clock by clock.
+$J$ = 10010000 and $K$ = 10010010.
+From the right, (J,K) = 00, 01, 00, 00, 11, 00, 00, 11.
+Q = 0 (start), 0, 0, 0, 0, 1, 1, 1, 0.
+Written with the first bit on the right: 011100000.
+@2024-08-q68
+~ For each ab, look at the two minterms c = 0 and c = 1.
+ab = 00: minterms 0, 1 → only 1 → $c$.
+01: 2, 3 → only 3 → $c$.
+10: 4, 5 → only 5 → $c$.
+11: 6, 7 → only 6 → $\bar c$.
+@2024-08-q69
+~ Each two-letter term covers four minterms.
+$\bar A\bar C$: 0, 1, 4, 5. $\bar AD$: 1, 3, 5, 7.
+$\bar AB$: 4, 5, 6, 7. $BD$: 5, 7, 13, 15.
+Together: 0, 1, 3, 4, 5, 6, 7, 13, 15.
+@2024-08-q70
+~ $2^6-1=63$ steps.
+Full scale $=63\times50$ mV = 3.15 V.
+Resolution $=1/63=1.587\%$.
+@2024-08-q71
+~ 31H and 39H are the ASCII codes of 1 and 9.
+31H + 39H = 6AH.
+The low digit A is above 9, so AAA adds 6 to AL and 1 to AH, and keeps only the low digit: AL = 00, AH = 01.
+AX = 0100H, that is "10" = 1 + 9.
+@2024-08-q72
+~ The first PUSH goes to 08H.
+SP = 07H after reset.
+PUSH first adds one, so the stack begins at 08H (register bank 1).
+@2024-08-q73
+~ Which one points to the next instruction?
+The address of the next instruction is CS:IP.
+SP goes with SS; BX and DI normally with DS.
+@2024-08-q74
+~ What happens to CY in MUL and DIV?
+DIV AB always **clears** the carry flag.
+The other three statements are correct.
+@2024-08-q75
+~ Biot-Savart with constant distance.
+$H=\oint\frac{I\,dl}{4\pi R^2}=\frac{I\cdot2\pi R}{4\pi R^2}=\frac I{2R}$, along the axis z.
+@2024-08-q76
+~ $f_d=2vf/c$; km/h → m/s.
+$v=100/3.6=27.8$ m/s.
+$f_d=\frac{2\times27.8\times5\times10^9}{3\times10^8}=926$ Hz.
+@2024-08-q77
+~ A magnetic dipole: $1/r^3$. On the axis the radial field is largest.
+Dipole moment $m=I\pi a^2$.
+A dipole field falls as $1/r^3$: option 2 is out.
+On the axis ($\theta=0$) $H_r$ is largest, so $\cos\theta$.
+$H_r=\frac{2m\cos\theta}{4\pi r^3}=\frac{m\cos\theta}{2\pi r^3}$.
+@2024-08-q78
+~ $\Gamma=\frac{\eta_2-\eta_1}{\eta_2+\eta_1}$ and $\eta\propto1/\sqrt\epsilon$.
+Put $\eta=\sqrt{\mu_0/\epsilon}$ into Γ.
+Multiply top and bottom by $\sqrt{\epsilon_1\epsilon_2}$.
+The result is $\frac{\sqrt{\epsilon_1}-\sqrt{\epsilon_2}}{\sqrt{\epsilon_1}+\sqrt{\epsilon_2}}$. Option 2 is the transmitted part.
+@2024-08-q79
+~ Two bits in each symbol.
+Baud $=10/2=5$ Mbaud.
+The smallest double-sided bandwidth equals the baud: 5 MHz.
+The carrier frequency does not matter.
+@2024-08-q80
+~ Change 0.1 mW to dBm first.
+0.1 mW = −10 dBm.
+Loss = 0.25 × 100 = 25 dB.
+−10 − 25 = −35 dBm.
+@2024-08-q81
+~ $B\log_2(1+S/N)$.
+$\log_2(1001)=9.97$.
+$2.7\times9.97=26.9$ kbit/s.
+@2024-08-q82
+~ Frequency deviation = derivative of the phase / 2π.
+The extra phase is $2\sin(\dots)$: largest value 2 rad.
+Derivative: $2\times2\pi10^3\cos(\dots)$.
+Divide by 2π: 2000 Hz.
+@2024-08-q83
+~ The powers of e show the poles.
+Poles at −10 and −50: $(s+10)(s+50)=s^2+60s+500$.
+$\omega_n=\sqrt{500}=22.36$.
+$2\zeta\omega_n=60$, so ζ = 1.34 (overdamped: no swinging, as the exponentials show).
+@2024-08-q84
+~ $K_v=\lim sG(s)$.
+$sG=\frac{4(s+2)}{(s+4)(s+1)}$.
+At $s=0$: $8/4=2$.
+Error $=1/K_v=1/2$.
+@2024-08-q85
+~ $i=C\,dv/dt$.
+$20\times10^{-12}\times120\times10^6=2.4\times10^{-3}$ A.
+@2024-08-q86
+~ Write the two equations of the circuit first.
+$I=\frac{E_i-E_o}{R+sL}$: two branches into $I$, one of them negative.
+$E_o=\frac I{sC}$: one branch from $I$ to $E_o$.
+Only the third graph has exactly these.
+@2024-08-q87
+~ $g=\frac V{tP}$ and $d=\epsilon_0\epsilon_rg$.
+Pressure $P=10/(25\times10^{-6})=4\times10^5$ N/m².
+$g=\frac{40}{2\times10^{-3}\times4\times10^5}=0.05$ V·m/N.
+$d=700\times8.85\times10^{-12}\times0.05=3.1\times10^{-10}$ C/N ≈ 309 pC/N.
+@2024-08-q88
+~ $R_3$ is now in series with the meter.
+Shunt: $0.05+0.95=1$ Ω. Meter branch: $1000+9=1009$ Ω.
+Voltage at full scale: $100\text{ µA}\times1009=0.1009$ V.
+Shunt current: $0.1009/1=100.9$ mA. Total ≈ 101 mA: the 100 mA range.
+@2024-08-q89
+~ Find C, then the new distance for C − 10 pF.
+$C=\frac{8.85\times10^{-12}\times2.5\times10^{-3}}{0.5\times10^{-3}}=44.3$ pF.
+After the movement: 34.3 pF, so $d=0.5\times44.3/34.3=0.646$ mm.
+Movement ≈ 0.15 mm. $10/0.15=66.7$ pF/mm.
+@2024-08-q90
+~ At half scale $R_x=R_1$.
+1% of full scale is 2% of a half-scale reading.
+So the total $R_x+R_1$ is uncertain by 2%.
+Because $R_x$ is only half of the total, the error of $R_x$ is 4%.
+@2024-08-q91
+~ InAs is by far the fastest, GaP the slowest.
+GaP about 150, Si 1450, Ge 3900, InAs 33,000 cm²/V·s.
+So C, A, B, D.
+@2024-08-q92
+~ The first must be ZnO, the last InSb.
+ZnO 3.35, GaAs 1.42, Si 1.12, Ge 0.66, InSb 0.17 eV.
+Only option 4 begins with D and ends with E.
+@2024-08-q93
+~ Metals first, plastic last.
+Gold about 3.1, copper alloys about 2.6, Si 1.5, alumina 0.2, epoxy 0.01 W/cm·K.
+So B, E, A, D, C.
+@2024-08-q94
+~ Boron has the largest, 0.8.
+Al 0.002, C 0.07, As 0.3, P 0.35, B 0.8.
+So A, D, B, E, C.
+@2024-08-q95
+~ At resonance the impedance is smallest.
+$\omega_0=1/\sqrt{LC}=4000$: B is the smallest, 10 Ω.
+4400: X = 22 − 18.2 = 3.8 → 10.7 Ω. 4800: X = 24 − 16.7 = 7.3 → 12.4 Ω.
+3200: X = 16 − 25 = −9 → 13.5 Ω.
+C, A, D, B.
+@2024-08-q96
+~ Write $V_1$ and $V_2$ with $I_1$ and $I_2$.
+Node voltage: $2(I_1+I_2)$.
+$V_1=2I_1-2I_2+2(I_1+I_2)=4I_1$: $Z_{11}=4$, $Z_{12}=0$.
+$V_2=3I_2+2(I_1+I_2)=2I_1+5I_2$: $Z_{21}=2$, $Z_{22}=5$.
+5 > 4 > 2 > 0: D, A, B, C.
+@2024-08-q97
+~ Compare → smooth → correct.
+The phase detector compares the two frequencies.
+The low-pass filter makes a smooth control voltage.
+It steers the VCO, whose output goes back to the detector.
+@2024-08-q98
+~ The integral of a square is a triangle.
+Inside: current source (A) charges the capacitor, the Schmitt trigger (E) turns the direction round, buffers (C) give the outputs.
+Square → triangle needs an integrator (B).
+Triangle → square needs a differentiator (D).
+@2024-08-q99
+~ ECL is the fastest and has a very small swing.
+ECL about 0.25 V, IIL 0.35 V, TTL 0.4 V, MOS 1.5 V.
+So B, D, A, C.
+@2024-08-q100
+~ n, 2n, 10, $2^n$.
+Ring 4, Johnson 8, decade 10, ripple 16.
+@2024-08-q101
+~ What must be fixed before a string instruction?
+The direction must be set before the search: CLD comes first. Only option 3 begins with C.
+REPNE SCASB searches. STC marks "found" for the moment.
+If CX became 0 the program jumps. CLC changes the mark.
+Note: JCXZ also jumps when the match is in the very last byte; a real program tests ZF.
+@2024-08-q102
+~ Isotropic = 1 is the smallest.
+Isotropic 1, short dipole 1.5, hemisphere 2, λ/4 monopole 3.28, λ/2 monopole about 4.8.
+So C, A, D, B, E.
+@2024-08-q103
+~ Follow the signal from the air.
+Antenna → RF → mixer → IF → detector.
+@2024-08-q104
+~ The comparator needs the cosine wave, and the flip-flop comes last.
+The cosine wave must exist before it can be compared: C before D.
+The comparator gives an edge, the clock pulse generator a pulse, the flip-flop leads it to the right SCR: D, A, E.
+Only option 2 fits. (Books usually draw the transformer first.)
+@2024-08-q105
+~ Two roads: signal and time.
+Signal: vertical amplifier (E) → delay line (C) → plates.
+Time: trigger (A) → time base (D) → horizontal amplifier (B) → plates.
+@2024-08-q106
+~ $m^*=\hbar^2/(d^2E/dk^2)$.
+At the top of a band the curve bends downwards, so $m^*$ is negative: B is right.
+Small gap, small mass (InSb 0.014, GaAs 0.067): it depends strongly on the gap and grows with it. C right, D wrong.
+A is wrong.
+@2024-08-q107
+~ GaAs has a very small electron mass.
+Si: 2.86 × 10¹⁹ (newer books).
+GaAs: 4.7 × 10¹⁷; 7.0 × 10¹⁸ is its **valence** band value.
+@2024-08-q108
+~ Is any voltage used in epitaxy?
+Dopant evaporates from the buried layer and lands beside it.
+More heat, more dopant and the growth rate change it.
+No voltage is applied, so C is out.
+@2024-08-q109
+~ Charging a capacitor and crossing a channel.
+The gate and load capacitances must be charged (A).
+Carriers must cross the channel (C).
+These two are the usual limits named in books.
+@2024-08-q110
+~ Voltage divider for $V_{th}$; source shorted for $Z_{th}$.
+$V_{th}=1\angle 30^\circ\cdot\frac{j8}{6+j8}=\frac{8\angle 120^\circ}{6+j8}$: D.
+$Z_{th}=-j4+\frac{j48}{6+j8}=\frac{32+j24}{6+j8}$: C.
+$I_{sc}=\frac{8\angle 120^\circ}{32+j24}=\frac{8\angle 120^\circ}{40\angle 36.9^\circ}=0.2\angle 83.1^\circ$: E.
+@2024-08-q111
+~ 240 Ω is |Z|, not R.
+$|Z|=120/0.5=240$ Ω.
+$R=240\times0.7=168$, $X=240\times0.714=171.4$: C right, A wrong.
+$L=171.4/(2\pi60)=0.455$ H: E right.
+B is also true, but it appears only together with the wrong A.
+@2024-08-q112
+~ Feedback goes to the other input: series mixing.
+The signal goes to +, the feedback to −: they are mixed in series. D right, A wrong.
+Series mixing raises the input resistance: C right.
+The factor K belongs to the inverting amplifier; here the bandwidth is UGB/$A_F$.
+@2024-08-q113
+~ The emitter follower: voltage gain 1, current gain β + 1.
+CB: high voltage gain, current gain about 1, low input impedance: A, B right.
+CC: voltage gain about 1, **high** current gain, high input and low output impedance: D right, C and E wrong.
+@2024-08-q114
+~ No clock at all.
+Without a clock they react at once: A and C right, B wrong.
+Races and hazards make them **harder** to design: D wrong.
+@2024-08-q115
+~ On which language is VHDL based?
+HDL is for digital hardware: A right. IEEE 1076 (VHDL) and 1364 (Verilog): C right.
+Verilog looks like C, but VHDL comes from Ada: D wrong.
+@2024-08-q116
+~ Mode 2 has a fixed baud rate.
+1 start + 8 data + 1 programmable + 1 stop = 11: A.
+The rate comes from the oscillator directly: B. (C is for modes 1 and 3.)
+On receiving, start and stop bits are thrown away and the ninth bit goes to RB8: E right, D wrong.
+@2024-08-q117
+~ 0 divide, 1 single step, 2 NMI, 3 breakpoint, 4 overflow.
+Type 1 = single step and type 3 = breakpoint, type 2 = NMI: B and C are wrong.
+A and D are right.
+@2024-08-q118
+~ Dipole: V as $1/r^2$, E as $1/r^3$.
+V falls as $1/r^2$: A right, D wrong.
+$E_r=-\partial V/\partial r=\frac{2ql\cos\theta}{4\pi\epsilon r^3}$: B wrong.
+V does not depend on φ, so $E_\phi=0$: C right.
+@2024-08-q119
+~ Which statement is certainly right?
+A is certainly right, and only option 4 contains it.
+B is wrong: the interaction in a TWT is continuous. C is wrong: negative resistance. D: about 10⁷ cm/s.
+@2024-08-q120
+~ It multiplies.
+A high field causes impact ionisation: C right. The gain makes it sensitive: A right.
+Multiplication is random and adds noise: D wrong. Its structure is p⁺-i-p-n⁺, not a simple PIN.
+@2024-08-q121
+~ Digital goes in, analog comes out.
+A and B are right.
+The transmitter turns digital into analog, more like a DAC: C wrong.
+The output is an **analog** signal carrying **digital** information: D wrong.
+@2024-08-q122
+~ No feedback: simple, but blind.
+Without feedback there is no danger of instability (A) and fewer parts (C).
+They do not correct errors, so they are not more reliable, and closed loops can well be optimised.
+@2024-08-q123
+~ B says the opposite of the truth.
+Negative gate bias pulls out carriers and makes false triggering **less** likely: B wrong.
+The non-trigger voltage is between gate and **cathode**: D wrong.
+Every option with B or D falls, so C and E remain, and both are true.
+@2024-08-q124
+~ Fixed coils: thick wire, load current.
+Fixed (field) coils carry the load current, in series: C and D wrong.
+The moving coil measures the voltage, in parallel: B and E right.
+The needle shows the average of v × i: A right.
+@2024-08-q125
+~ Light makes carriers. What does R do?
+Light lowers the resistance: B wrong.
+Photodiodes also work without bias, as solar cells: D wrong.
+A, C and E are right.
+@2024-08-q126
+~ Large gap, large breakdown field.
+Ge has the smallest gap: 10⁵. The insulator Si₃N₄ has the largest: 10⁷.
+GaAs 4 × 10⁵, SiC 2-3 × 10⁶.
+@2024-08-q127
+~ TAB = tape automated bonding.
+Ions are stopped by nuclei and electrons: A-IV.
+Lithography uses a resist: B-I. Metal makes ohmic contacts: C-II.
+TAB joins chip and package: D-III.
+@2024-08-q128
+~ Begin with scaling: x(at).
+Scaling: C-IV. Only option 2 has it.
+Check: time reversal gives X(−f); an odd signal has an odd spectrum.
+@2024-08-q130
+~ PLA: everything programmable.
+PROM: fixed decoder (AND), programmable OR: III.
+PLA: I. PAL: IV. EEPROM: II.
+@2024-08-q131
+~ Order: INT0, T0, INT1, T1, each 8 bytes further.
+0003 INT0, 000B timer 0, 0013 INT1, 001B timer 1.
+So A-I, C-II, B-III, D-IV.
+@2024-08-q132
+~ Mode 1 = 16 bits.
+Mode 0: 13 bits. Mode 1: 16 bits. Mode 2: 8 bits with auto-reload. Mode 3: split.
+@2024-08-q133
+~ Curl → line integral, divergence → closed surface.
+A contains H and J: IV. B is Faraday's law: I.
+C is Gauss's law: II. D: no magnetic poles: III.
+@2024-08-q134
+~ ε belongs to C, σ to G, µ to L.
+ε alone: capacitance, III. σ: conductance, I. µ alone: inductance, IV.
+$Z_0=\sqrt{L/C}$ contains both µ and ε: II.
+@2024-08-q135
+~ Higher number, more channels.
+T1 = 24. T2 = 4 × T1 = 96. T3 = 7 × T2 = 672. T4 = 6 × T3 = 4032.
+@2024-08-q136
+~ C, X, Ku, Ka: rising frequency.
+Write the bands in rising order: C 6, X 8, Ku 14, Ka 28.
+So III, I, IV, II.
+@2024-08-q137
+~ C is the famous formula.
+C-IV and B-I are sure.
+Point after G moved before it: the branch has lost G, so put G in: A-III.
+Point before G moved after it: the branch has got G too much, so divide: D-II.
+@2024-08-q138
+~ RCT = reverse conducting thyristor.
+RCT conducts backwards through a diode: B-IV.
+ETO = emitter turn-off: it has a turn-off gate: C-II.
+BCT = bidirectional phase controlled thyristor: A-III. TRIAC: D-I.
+@2024-08-q139
+~ Platinum for the highest heat, copper for the lowest range.
+S contains platinum: up to 1500 °C: I. T contains copper: only to 350 °C: III.
+K: II. J: IV.
+@2024-08-q140
+~ Waves have Hz, intervals have seconds.
+Theta is slow: 4-8 Hz. Gamma is the fastest: IV.
+QRS is short: II. PR is longer: I.
+@2024-08-q141
+~ $i^2+ij+j^2$.
+$9+6+4=19$.
+@2024-08-q142
+~ Smaller cells, or slices of cells.
+Splitting makes more cells; sectoring lowers interference so that frequencies can be used again sooner.
+A larger cluster lowers the capacity.
+@2024-08-q143
+~ 2100 is for 3G, 2400 for Wi-Fi.
+GSM began at 900 MHz; the 1800 MHz band (DCS) was added later.
+@2024-08-q144
+~ A Danish mathematician.
+One erlang = one line busy all the time.
+Traffic = calls per hour × average length in hours.
+@2024-08-q145
+~ Multiply all three.
+$10\times7\times10=700$ channels.
+@2024-08-q146
+~ H(s) = output/input.
+$H=\frac{4/(s+3)}{1/s}=\frac{4s}{s+3}$.
+$Y=\frac{4s}{(s+3)(s+1)}=\frac{-2}{s+1}+\frac6{s+3}$.
+Check at t = 0: −2 + 6 = 4, the same as before. Good.
+@2024-08-q147
+~ Put in single values of n.
+n = 1: x[1] = 1. n = 0: x[2] = 2.
+n = −1: x[3] = 3. n = −2: x[4] = 3.
+So 3, 3, 2, 1 at −2, −1, 0, 1.
+@2024-08-q148
+~ N unknown numbers.
+With fewer than N samples, copies in time overlap (time aliasing).
+N samples are exactly the N-point DFT.
+@2024-08-q149
+~ $x_1$ minus $x_1$ turned by 2 plus $x_1$ turned by 4.
+$x_1$ = {1, 1, −1, −1, 0}.
+Turned by 2: {−1, 0, 1, 1, −1}. Turned by 4: {1, −1, −1, 0, 1}.
+First − second + third = {3, 0, −3, −2, 2}.
+Check: sum of $x_1$ (0) × sum of $x_2$ (1) = 0, and 3 + 0 − 3 − 2 + 2 = 0. Good.
+@2024-08-q150
+~ Feedback signs turn round in the denominator; forward signs stay.
+Feedback 0.9 → $1-0.9z^{-1}$.
+Feedback −0.3, −0.7 → $1+0.3z^{-1}+0.7z^{-2}$.
+Forward +0.75 → $1+0.75z^{-1}$ in the numerator.

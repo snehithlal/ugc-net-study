@@ -3,70 +3,87 @@
 - the gate is made of a perfect conductor
 - the channel has equal electrons and holes
 - the substrate is connected to ground
-= Oxide is an insulator. The gate acts only through its electric field.
+~ What is the O in MOS?
+= Oxide is an insulator.
+The gate acts only through its electric field.
 ? E The channel of an enhancement nMOS in strong inversion is made of
 + electrons
 - holes
 - donor ions
 - acceptor ions
+~ The body is P-type; the channel is the opposite.
 = A positive gate pulls electrons to the P-type surface until it behaves like N-type.
 ? E In a CMOS inverter with a high input
 + nMOS is on and pMOS is off
 - nMOS is off and pMOS is on
 - both transistors are on
 - both transistors are off
-= A high gate turns on the nMOS, which pulls the output to ground. The pMOS needs a low gate.
+~ A high gate opens which tap?
+= A high gate turns on the nMOS, which pulls the output to ground.
+The pMOS needs a low gate.
 ? E Static power of an ideal CMOS inverter is nearly zero because
 + one transistor is always off at a steady input
 - the supply voltage is very small
 - the load capacitor blocks the supply
 - both transistors have zero resistance
+~ Is there a path from supply to ground?
 = With one switch open there is no path from supply to ground.
 ? E Which change lowers the threshold voltage of an nMOS?
 + Thinner gate oxide
 - Heavier body doping
 - Larger reverse body bias
 - Thicker gate oxide
+~ $C_{ox}=\varepsilon/t_{ox}$.
 = A thinner oxide raises $C_{ox}$, so less gate voltage is needed to hold the same depletion charge.
 ? M The pMOS in an inverter is usually made wider than the nMOS because
 + holes have lower mobility than electrons
 - holes have a larger charge than electrons
 - pMOS has a thicker gate oxide
 - pMOS needs a larger static current
-= Current is proportional to $\mu W/L$. Extra width makes up for the lower $\mu_p$.
+~ Compare $\mu_n$ and $\mu_p$.
+= Current is proportional to $\mu W/L$.
+Extra width makes up for the lower $\mu_p$.
 ? M If the nMOS in a CMOS inverter is made much stronger than the pMOS, the switching threshold
 + moves towards ground
 - moves towards the supply voltage
 - stays at half the supply
 - becomes equal to the supply
+~ Who wins at a lower input?
 = A strong nMOS wins the fight at a lower input voltage, so the output falls earlier.
 ? M The body effect in an nMOS appears when
 + the source is at a higher voltage than the body
 - the drain is at a higher voltage than the source
 - the gate is at a lower voltage than the source
 - the oxide is thinner than the depletion layer
+~ Look at the word body: $V_{SB}$.
 = A positive $V_{SB}$ widens the depletion region, so $V_T$ increases by $\gamma(\sqrt{2\phi_F+V_{SB}}-\sqrt{2\phi_F})$.
 ? M At the switching point of a CMOS inverter, where $V_{in}=V_{out}$
 + both transistors are in saturation
 - both transistors are in the triode region
 - nMOS is in triode and pMOS is cut off
 - both transistors are cut off
-= For the nMOS, $V_{DS}=V_{GS}>V_{GS}-V_T$, so it is saturated. The same holds for the pMOS.
+~ Compare $V_{DS}$ with $V_{GS}-V_T$ when $V_{DS}=V_{GS}$.
+= For the nMOS, $V_{DS}=V_{GS}>V_{GS}-V_T$, so it is saturated.
+The same holds for the pMOS.
 ? M Which method saves the most dynamic power?
 + Halving the supply voltage
 - Halving the clock frequency
 - Halving the load capacitance
 - Halving the activity factor
-= $P=\alpha CV^2f$. Halving $V$ cuts power to one quarter; the others only halve it.
+~ Which letter is squared in $\alpha CV^2f$?
+= $P=\alpha CV^2f$.
+Halving $V$ cuts power to one quarter; the others only halve it.
 ? H Strong inversion begins when the surface potential equals
 + $2\phi_F$
 - $\phi_F$
 - $\phi_F/2$
 - $4\phi_F$
+~ The surface must be as strongly N as the bulk is P.
 = At $2\phi_F$, the surface has as many electrons as the bulk has holes.
 ? H In saturation, a real MOSFET current still rises slightly with $V_{DS}$ because of
 + channel length modulation
 - gate oxide leakage
 - the body effect
 - velocity overshoot in the contacts
+~ The pinch-off point moves.
 = The pinch-off point moves towards the source, so the effective channel gets shorter: $I_D\propto(1+\lambda V_{DS})$.

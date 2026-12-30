@@ -1,0 +1,783 @@
+Q51 | optical | M
+Which statement does not suit the wish for a high quantum efficiency in a photodiode?
+1) The depletion region must be kept thin to reduce the transit time
+2) The depletion region must be thick enough to absorb most of the light
+3) Ge and III-V photodiodes have a high quantum efficiency
+4) Silicon photodiodes with an anti-reflection coating come near 100% at 0.8 to 0.9 µm
+= 1 So statement 1 is about speed and is against efficiency.
+
+Q52 | bjt-biasing | M
+Compared with GaAs and InP based HBTs, the Si/SiGe HBT has a lower cut-off frequency because of
+1) lower mobilities in Si
+2) higher mobilities in Si
+3) lower mobilities in Ge
+4) higher mobilities in Ge
+= 1 So lower mobility in Si is the reason.
+
+Q53 | solar-cell | E
+A good band gap for a solar cell material lies
+1) below 1 eV
+2) between 2 and 3 eV
+3) between 1 and 2 eV
+4) above 3 eV
+= 3 So between 1 and 2 eV.
+
+Q54 | fermi-carriers | H
+Silicon is doped with 10¹⁰ arsenic atoms/cm³; $n_i=1.5\times10^{10}$ cm⁻³. The equilibrium hole concentration at 300 K, by $n_i^2/N_D$, is
+1) 1.5 × 10¹⁰ cm⁻³
+2) 2.25 × 10¹⁰ cm⁻³
+3) 3.25 × 10¹⁰ cm⁻³
+4) 4.25 × 10¹⁰ cm⁻³
+= 2 Exactly: $n=\frac{N_D}2+\sqrt{\frac{N_D^2}4+n_i^2}=2.08\times10^{10}$ and $p=1.08\times10^{10}$, which is not among the options.
+
+Q55 | metallization | M
+Which metal is not likely to be put directly on SiO₂, because it does not stick well?
+1) Al
+2) Ti
+3) Ta
+4) W
+= 4 It is placed on a thin TiN or TiW glue layer.
+
+Q57 | ccd | E
+In a charge-coupled device, storing and moving the charge is controlled by the
+1) drain electrode
+2) gate electrodes
+3) source electrodes
+4) back of the substrate
+= 2 Changing the gate voltages in turn moves the charge along.
+
+Q58 | crystal-growth | M
+In crystal growth $C_S=k_0C_0(1-M/M_0)^{k_0-1}$. The doping, starting at $k_0C_0$, increases continually during growth for
+1) $k_0<1$
+2) $k_0>1$
+3) $k_0\approx1$
+4) $k_0=0$
+= 1 Physically, the crystal rejects dopant and the melt becomes richer.
+
+Q59 | network-theorems | M
+A 6 V source feeds a node through 2 Ω (current $i_o$ towards the node). A 1 A source pushes current into the node. From the node, current $i$ flows through 4 Ω into a dependent voltage source $2i_o$. Find $i_o$ and $i$.
+1) 0.10 A, 1.10 A
+2) 0.25 A, 1.25 A
+3) 1.25 A, 0.25 A
+4) 0.15 A, 1.15 A
+= 2 $i=1.25$ A.
+
+Q60 | mesh-nodal | M
+Mesh 1 contains a 65 V battery, 6 Ω, an opposing 13 V battery and a 5 Ω resistor shared with mesh 2. In mesh 2 a current source sends 8/5 A against the direction of $I_2$. Find $I_1$.
+1) 3 A
+2) 6 A
+3) 4 A
+4) 7 A
+= 3 $I_1=44/11=4$ A.
+
+Q61 | network-theorems | E
+The largest power that a source $V_{th}$ with resistance $R_{th}$ can give to a load is
+1) $V_{th}^2/R_{th}$
+2) $V_{th}^2/2R_{th}$
+3) $V_{th}^2/4R_{th}$
+4) $V_{th}^2/8R_{th}$
+= 3 $P=I^2R_L=\frac{V_{th}^2}{4R_{th}^2}R_{th}=\frac{V_{th}^2}{4R_{th}}$.
+
+Q62 | network-theorems | H
+A 6 V source and 8 Ω feed a node; a dependent current source $V_{ab}/4$ also pushes current into the node; 10 Ω leads from the node to terminal a. The Thevenin circuit at a-b is (size of R, polarity of the 6 V)
+1) 10 Ω, 6 V with + at a
+2) 10 Ω, 6 V with − at a
+3) 8 Ω, 6 V with + at a
+4) 18 Ω, 6 V with − at a
+= 4 The option with 18 Ω and reversed 6 V is meant.
+
+Q63 | op-amps | M
+A non-inverting amplifier has $R_f=20$ kΩ and $R_1=5$ kΩ. The op-amp has an open-loop gain of only 45. The closed-loop gain is
+1) 5
+2) −4
+3) 4.5
+4) 4
+= 3 Gain $=45/10=4.5$ (the ideal value would be 5).
+
+Q64 | bjt-biasing | E
+$V_{CC}=10$ V, $R_B=500$ kΩ from the supply to the base, $R_C=2$ kΩ, β = 100, $V_{BE}=0.7$ V. The operating point $(V_{CE},I_C)$ is
+1) 6 V, 3 mA
+2) 10 V, 5 mA
+3) 5 V, 2 mA
+4) 6.28 V, 1.86 mA
+= 4 $V_{CE}=10-1.86\times2=6.28$ V.
+
+Q65 | rectifiers-regulators | M
+A bridge rectifier has an input of 30 V rms, $R_L=300$ Ω and $V_F=0.7$ V. The peak output voltage and current are
+1) 30 V, 100 mA
+2) 42.42 V, 141.4 mA
+3) 41 V, 137 mA
+4) 28.6 V, 95.33 mA
+= 3 $41/300=137$ mA.
+
+Q66 | amplifiers | M
+A common source FET stage has $R_D=2.7$ kΩ and a bypassed source resistor. $Y_{fs}=3000$ µS, $Y_{os}=10$ µS. The voltage gain is about
+1) −3
+2) −7.9
+3) 2.54
+4) −5
+= 2 Gain $=-3\text{ mS}\times2.63\text{ k}=-7.9$.
+
+Q67 | flip-flops-counters | H
+$J=J_1J_2$ and $K=K_1K_2$ of a JK flip-flop, with the right-most bits first: $J_1$ = 10110110, $J_2$ = 11011001, $K_1$ = 10010110, $K_2$ = 11011011. Q starts at 0. The data at Q (right-most first, starting state included) are
+1) 011100000
+2) 000011100
+3) 101001000
+4) 110100100
+= 1 Written with the first bit on the right: 011100000.
+
+Q68 | combinational | M
+$F(a,b,c)=\Sigma m(1,3,5,6)$ is made with a 4 × 1 multiplexer; a and b are the select lines. The inputs $I_0,I_1,I_2,I_3$ are
+1) $c,\ c,\ \bar c,\ \bar c$
+2) $c,\ c,\ c,\ \bar c$
+3) $1,\ 1,\ 1,\ c$
+4) $1,\ 0,\ c,\ \bar c$
+= 2 11: 6, 7 → only 6 → $\bar c$.
+
+Q69 | boolean-kmap | M
+The minterms of $f=\bar A\bar C+\bar AD+\bar AB+BD$ are
+1) Σ(0,1,5,6,9,13,15)
+2) Σ(2,8,9,10,12,14)
+3) Σ(0,1,3,4,5,6,7,13,15)
+4) Σ(1,5,7,9,10,12,14,15)
+= 3 Together: 0, 1, 3, 4, 5, 6, 7, 13, 15.
+
+Q70 | adc-dac | E
+A 6-bit DAC has a step of 50 mV. Its full-scale output and percentage resolution are
+1) 5 V, 1.587%
+2) 3.15 V, 98.413%
+3) 5 V, 33.33%
+4) 3.15 V, 1.587%
+= 4 Resolution $=1/63=1.587\%$.
+
+Q71 | 8086-instructions | M
+After MOV AX, 31H; ADD AL, 39H; AAA the register AX contains
+1) 0070H
+2) 006AH
+3) 0100H
+4) 116AH
+= 3 AX = 0100H, that is "10" = 1 + 9.
+
+Q72 | 8051-architecture | E
+After reset, the stack pointer of the 8051 contains
+1) 00H
+2) 07H
+3) 20H
+4) FFH
+= 2 PUSH first adds one, so the stack begins at 08H (register bank 1).
+
+Q73 | 8086-architecture | E
+The register that gives the offset for the code segment in the 8086 is
+1) SP
+2) DI
+3) IP
+4) BX
+= 3 SP goes with SS; BX and DI normally with DS.
+
+Q74 | 8051-instructions | M
+For DIV AB in the 8051, which statement is not correct?
+1) The overflow flag is cleared unless B was 00H
+2) The overflow flag is set to show division by zero
+3) The carry flag is always set
+4) The quotient goes to A and the remainder to B
+= 3 The other three statements are correct.
+
+Q75 | magnetostatics | E
+The magnetic field H at the centre of a circular loop of radius R with current I is
+1) $I/R$
+2) $I/2R$
+3) $I/4R$
+4) $I/6R$
+= 2 $H=\oint\frac{I\,dl}{4\pi R^2}=\frac{I\cdot2\pi R}{4\pi R^2}=\frac I{2R}$, along the axis z.
+
+Q76 | radar | M
+A CW radar at 5 GHz sees a target coming at 100 km/h. The Doppler frequency is
+1) 387 Hz
+2) 256 Hz
+3) 428 Hz
+4) 927 Hz
+= 4 $f_d=\frac{2\times27.8\times5\times10^9}{3\times10^8}=926$ Hz.
+
+Q77 | magnetostatics | H
+A small loop of radius a in the x-y plane carries I. Far away at $(r,\theta)$ the radial field $H_r$ is
+1) $\frac{I(\pi a^2)\cos\theta}{2\pi r^3}$
+2) $\frac{I(\pi a^2)\cos\theta}{2\pi r^2}$
+3) $\frac{I(\pi a^2)\sin\theta}{2\pi r^3}$
+4) $\frac{I(\pi a^2)\sin\theta}{4\pi r^3}$
+= 1 $H_r=\frac{2m\cos\theta}{4\pi r^3}=\frac{m\cos\theta}{2\pi r^3}$.
+
+Q78 | plane-waves | M
+A plane wave in medium 1 falls straight on a perfect dielectric 2 ($\mu_1=\mu_2=\mu_0$). $E_r/E_i$ is
+1) $\frac{\sqrt{\epsilon_2}-\sqrt{\epsilon_1}}{\sqrt{\epsilon_1}+\sqrt{\epsilon_2}}$
+2) $\frac{2\sqrt{\epsilon_1}}{\sqrt{\epsilon_1}+\sqrt{\epsilon_2}}$
+3) $\frac{2\sqrt{\epsilon_2}}{\sqrt{\epsilon_1}+\sqrt{\epsilon_2}}$
+4) $\frac{\sqrt{\epsilon_1}-\sqrt{\epsilon_2}}{\sqrt{\epsilon_1}+\sqrt{\epsilon_2}}$
+= 4 The result is $\frac{\sqrt{\epsilon_1}-\sqrt{\epsilon_2}}{\sqrt{\epsilon_1}+\sqrt{\epsilon_2}}$. Option 2 is the transmitted part.
+
+Q79 | digital-modulation | M
+QPSK at 10 Mbit/s on a 70 MHz carrier: the smallest double-sided Nyquist bandwidth and the baud are
+1) 2.5 MHz, 5 Mbaud
+2) 5 MHz, 5 Mbaud
+3) 5 MHz, 2.5 Mbaud
+4) 5 kHz, 2.5 Mbaud
+= 2 The carrier frequency does not matter.
+
+Q80 | optical | E
+0.1 mW enters a fibre with 0.25 dB/km. After 100 km the power is
+1) −10 dBm
+2) −25 dBm
+3) −30 dBm
+4) −35 dBm
+= 4 −10 − 25 = −35 dBm.
+
+Q81 | information-theory | E
+A telephone line has S/N = 1000 and a bandwidth of 2.7 kHz. Its Shannon limit is about
+1) 26.9 kbit/s
+2) 2.7 kbit/s
+3) 3.32 kbit/s
+4) 29.6 kbit/s
+= 1 $2.7\times9.97=26.9$ kbit/s.
+
+Q82 | am-fm | M
+$x(t)=3\cos[2\pi10^6t+2\sin(2\pi10^3t)]$. The largest phase and frequency deviations are
+1) 3 rad, 10⁶ Hz
+2) 2 rad, 10³ Hz
+3) 2 rad, 2 × 10³ Hz
+4) 3 rad, 2 × 10⁶ Hz
+= 3 Divide by 2π: 2000 Hz.
+
+Q83 | block-diagrams | M
+The unit step response is $c(t)=1+0.25e^{-50t}-1.25e^{-10t}$. The natural frequency and damping ratio are
+1) 50 rad/s, 1.34
+2) 500 rad/s, 0.5
+3) 22.36 rad/s, 0.35
+4) 22.36 rad/s, 1.34
+= 4 $2\zeta\omega_n=60$, so ζ = 1.34 (overdamped: no swinging, as the exponentials show).
+
+Q84 | control-stability | M
+A unity feedback system has $G=\frac{s+2}{s+4}\cdot\frac4{s(s+1)}$. $K_v$ and the steady error for a unit ramp are
+1) ∞, 0
+2) 0, ∞
+3) 2, 1/2
+4) 4, 2
+= 3 Error $=1/K_v=1/2$.
+
+Q85 | scr-triggering | E
+The depletion capacitance of a thyristor is 20 pF; it is fired by a dv/dt of 120 V/µs. The capacitive current is
+1) 1.8 mA
+2) 2.4 mA
+3) 3.6 mA
+4) 5.9 mA
+= 2 $20\times10^{-12}\times120\times10^6=2.4\times10^{-3}$ A.
+
+Q86 | block-diagrams | H
+In a series RLC circuit the output $E_o$ is the voltage of C. The right signal flow graph has these branches:
+1) $E_i\to I$: $\frac1{R+sL}$; $E_o\to I$: $\frac1{sC}$; loop at $E_i$
+2) $E_o\to E_i$: 1; $E_i\to I$: $\frac1{R+sL}$
+3) $E_i\to I$: $\frac1{R+sL}$; $I\to E_o$: $\frac1{sC}$; $E_o\to I$: $-\frac1{R+sL}$
+4) $E_i\to I$: $\frac1{R+sL}$; $E_i\to E_o$: $\frac1{sC}$; $E_o\to E_i$: $-\frac1{R+sL}$
+= 3 Only the third graph has exactly these.
+
+Q87 | transducers-bridges | H
+A piezoelectric crystal ($\epsilon_r=700$, 5 mm × 5 mm, 2 mm thick) gives 40 V for a force of 10 N. Its voltage and charge sensitivities are
+1) 0.04 V·m/N, 247.52 pC/N
+2) 0.05 V·m/N, 309.4 pC/N
+3) 0.04 V·m/N, 261.12 pC/N
+4) 0.05 V·m/N, 319.8 pC/N
+= 2 $d=700\times8.85\times10^{-12}\times0.05=3.1\times10^{-10}$ C/N ≈ 309 pC/N.
+
+Q88 | electrical-measurement | H
+A 100 µA, 1 kΩ meter has an Ayrton shunt $R_1=0.05$ Ω, $R_2=0.95$ Ω, $R_3=9$ Ω in series across it. The ammeter is connected across $R_1+R_2$ (point C). Its range is about
+1) 10 mA
+2) 1 mA
+3) 100 mA
+4) 1 A
+= 3 Shunt current: $0.1009/1=100.9$ mA. Total ≈ 101 mA: the 100 mA range.
+
+Q89 | motion-force | H
+A capacitive transducer (air, 50 mm × 50 mm, 0.5 mm apart) changes by 10 pF when the plates move apart. Its sensitivity is about
+1) 50.23 pF/mm
+2) 66.67 pF/mm
+3) 61.25 pF/mm
+4) 59.12 pF/mm
+= 2 Movement ≈ 0.15 mm. $10/0.15=66.7$ pF/mm.
+
+Q90 | instruments-cro | H
+A series ohmmeter uses a PMMC meter with 1% accuracy ($R_m\ll R_1$). With the pointer at half scale, the accuracy of the measured resistance is
+1) 2%
+2) 6.25%
+3) 4%
+4) 1%
+= 3 Because $R_x$ is only half of the total, the error of $R_x$ is 4%.
+
+Q91 | energy-bands | M
+Put in increasing order of electron mobility at 300 K: (A) Si (B) Ge (C) GaP (D) InAs
+1) A, B, C, D
+2) B, C, D, A
+3) C, B, D, A
+4) C, A, B, D
+= 4 So C, A, B, D.
+
+Q92 | energy-bands | E
+Put in decreasing order of band gap at 300 K: (A) GaAs (B) Si (C) Ge (D) ZnO (E) InSb
+1) A, B, C, D, E
+2) B, A, D, E, C
+3) C, D, B, A, E
+4) D, A, B, C, E
+= 4 Only option 4 begins with D and ends with E.
+
+Q93 | metallization | M
+Put in decreasing order of thermal conductivity: (A) silicon (B) gold (C) epoxy with silica (D) alumina (E) copper alloys
+1) A, C, B, D, E
+2) A, C, D, B, E
+3) B, E, A, C, D
+4) B, E, A, D, C
+= 4 So B, E, A, D, C.
+
+Q94 | crystal-growth | H
+Put in increasing order of segregation coefficient in silicon: (A) Al (B) As (C) B (D) C (E) P
+1) A, D, B, C, E
+2) A, D, B, E, C
+3) B, A, C, D, E
+4) B, C, D, A, E
+= 2 So A, D, B, E, C.
+
+Q95 | resonance-filters | M
+A series circuit has L = 5 mH, C = 12.5 µF, R = 10 Ω. Put the impedance in descending order: ω = (A) 4800 (B) 4000 (C) 3200 (D) 4400 rad/s
+1) C, B, D, A
+2) C, A, D, B
+3) A, D, B, C
+4) A, B, C, D
+= 2 C, A, D, B.
+
+Q96 | two-port | H
+From port 1: 2 Ω, then a dependent source $2I_2$ (it raises the voltage towards the middle node), then the node with 2 Ω to ground, then 3 Ω to port 2. Put in descending order: (A) $Z_{11}$ (B) $Z_{21}$ (C) $Z_{12}$ (D) $Z_{22}$
+1) A, D, C, B
+2) D, A, B, C
+3) D, C, B, A
+4) A, C, D, B
+= 2 5 > 4 > 2 > 0: D, A, B, C.
+
+Q97 | pll | E
+In a phase locked loop the blocks from input to output are: (A) phase detector (B) VCO (C) low-pass filter
+1) A, B, C
+2) A, C, B
+3) B, C, A
+4) B, A, C
+= 2 It steers the VCO, whose output goes back to the detector.
+
+Q98 | vf-converters | H
+In the NE 566 function generator: I (charges the timing capacitor), II, III (output stage), IV (makes a triangle from the square output), V (makes a square from the triangle output). (A) current source (B) integrator (C) buffer amplifier (D) differentiator (E) Schmitt trigger
+1) A, D, E, B, C
+2) A, E, C, D, B
+3) B, D, A, C, E
+4) A, E, C, B, D
+= 4 Triangle → square needs a differentiator (D).
+
+Q99 | logic-families | M
+Put in increasing order of noise margin: (A) TTL (B) ECL (C) MOS (D) IIL
+1) B, D, A, C
+2) A, C, B, D
+3) C, B, D, A
+4) D, C, A, B
+= 1 So B, D, A, C.
+
+Q100 | flip-flops-counters | E
+Put 4-bit counters in increasing order of valid counts: (A) ring (B) Johnson (C) decade (D) ripple
+1) B, A, D, C
+2) A, C, B, D
+3) A, B, C, D
+4) C, D, B, A
+= 3 Ring 4, Johnson 8, decade 10, ripple 16.
+
+Q101 | 8086-instructions | H
+After MOV CX, 100 and MOV AL, 0AH, a table is searched for 0AH; the carry flag shows whether it was found. The order is: (A) STC (B) CLC (C) CLD (D) REPNE SCASB (E) JCXZ NOT_FOUND
+1) A, D, B, E, C
+2) B, D, A, E, C
+3) C, D, A, E, B
+4) B, D, C, E, A
+= 3 Note: JCXZ also jumps when the match is in the very last byte; a real program tests ZF.
+
+Q102 | antennas | M
+Put in increasing order of directivity: (A) short dipole (B) λ/4 monopole (C) isotropic (D) hemispherical radiator (E) λ/2 monopole
+1) B, D, C, A, E
+2) E, B, D, A, C
+3) C, A, D, B, E
+4) D, C, A, E, B
+= 3 So C, A, D, B, E.
+
+Q103 | receivers | E
+The order in a superheterodyne receiver: (A) mixer (B) RF stage (C) antenna (D) detector (E) IF amplifier
+1) C, D, A, B, E
+2) C, B, A, E, D
+3) D, E, B, A, C
+4) D, C, B, A, E
+= 2 Antenna → RF → mixer → IF → detector.
+
+Q104 | scr-triggering | H
+In a cosine (inverse cosine control) firing circuit, the best order among the options is: (A) clock pulse generator (B) isolating transformer (C) 90° phase shift for the cosine wave (D) level comparator (E) pulse output flip-flop
+1) B, D, A, C, E
+2) C, B, D, A, E
+3) B, E, A, C, D
+4) B, A, E, C, D
+= 2 Only option 2 fits. (Books usually draw the transformer first.)
+
+Q105 | instruments-cro | M
+In a CRO: I takes the input, II feeds the vertical plates, III is started by the input, IV follows it, V feeds the horizontal plates. (A) trigger circuit (B) horizontal amplifier (C) delay line (D) time base generator (E) vertical amplifier
+1) E, A, C, D, B
+2) E, C, D, A, B
+3) E, C, A, D, B
+4) E, C, A, B, D
+= 3 Time: trigger (A) → time base (D) → horizontal amplifier (B) → plates.
+
+Q106 | energy-bands | M
+About effective mass: (A) it does not depend on the semiconductor (B) electrons near the top of the valence band have a negative effective mass (C) in the conduction band it depends strongly on the band gap (D) it falls as the gap rises. Correct are
+1) A and C only
+2) A and D only
+3) B and C only
+4) B and D only
+= 3 A is wrong.
+
+Q107 | fermi-carriers | M
+The effective density of states $N_C$ (cm⁻³) at 300 K: (A) Si 2.86 × 10¹⁹ (B) Si 2.66 × 10¹⁹ (C) GaAs 4.7 × 10¹⁷ (D) GaAs 7.0 × 10¹⁸. Correct are
+1) A and C
+2) A and D
+3) B and C
+4) B and D
+= 1 GaAs: 4.7 × 10¹⁷; 7.0 × 10¹⁸ is its **valence** band value.
+
+Q108 | crystal-growth | H
+The peak of lateral autodoping in epitaxy depends on: (A) temperature (B) surface concentration of the buried layer (C) applied voltage (D) growth rate
+1) A and B only
+2) A and C only
+3) A, B and C only
+4) A, B and D only
+= 4 No voltage is applied, so C is out.
+
+Q109 | mos-scaling | M
+The speed of a MOSFET is limited mainly by: (A) capacitance charging times (B) capacitance discharging times (C) transit time of carriers through the channel (D) series resistances
+1) A and B only
+2) A and C only
+3) A and D only
+4) B and D only
+= 2 These two are the usual limits named in books.
+
+Q110 | network-theorems | H
+A source 1∠30° V feeds 6 Ω, then a shunt j8 Ω, then −j4 Ω in series to the output. (A) $Z_{th}=32\angle {-10.48^\circ}$ (B) $V_{th}=0.5\angle 24.67^\circ$ (C) $Z_{th}=\frac{32+j24}{6+j8}$ (D) $V_{th}=\frac{8\angle 120^\circ}{6+j8}$ (E) $I_{sc}=0.2\angle 83.1^\circ$ A. Correct are
+1) A, B and E only
+2) B, C and E only
+3) C, D and E only
+4) A, D and E only
+= 3 $I_{sc}=\frac{8\angle 120^\circ}{32+j24}=\frac{8\angle 120^\circ}{40\angle 36.9^\circ}=0.2\angle 83.1^\circ$: E.
+
+Q111 | basics-signals | M
+A coil takes 0.5 A from 120 V, 60 Hz at a lagging power factor of 0.7. (A) R = 240 Ω (B) the angle is cos⁻¹(0.7) (C) Z = 168 + j171.4 Ω (D) the angle is 32.38° (E) L = 0.455 H. The pair that is completely correct is
+1) A and B
+2) C and E
+3) D and E
+4) A and E
+= 2 B is also true, but it appears only together with the wrong A.
+
+Q112 | feedback | M
+For a closed-loop non-inverting op-amp amplifier: (A) it is a voltage-shunt feedback amplifier (B) its bandwidth is UGB × K/$A_F$ with K the attenuation factor (C) its input resistance is $R_i(1+AB)$ (D) it is a voltage-series feedback amplifier. Correct are
+1) A and C only
+2) A and B only
+3) B and D only
+4) C and D only
+= 4 The factor K belongs to the inverting amplifier; here the bandwidth is UGB/$A_F$.
+
+Q113 | amplifiers | E
+(A) CB has a higher voltage gain than CC (B) CB has a low input impedance and low current gain (C) CC has a high input impedance and a low current gain (D) CC has a low output impedance and a high current gain (E) CC has a low input impedance and a low current gain. Correct are
+1) A, B and D only
+2) A, B and C only
+3) A, B and E only
+4) A and B only
+= 1 CC: voltage gain about 1, **high** current gain, high input and low output impedance: D right, C and E wrong.
+
+Q114 | state-machines | M
+About asynchronous sequential circuits: (A) the memory is unclocked flip-flops or delays (B) inputs act only when the clock comes (C) they can be faster because there is no clock (D) they are easier to design. Correct are
+1) A and C only
+2) A, C and D only
+3) A, B and C only
+4) C and D only
+= 1 Races and hazards make them **harder** to design: D wrong.
+
+Q115 | hdl | E
+About HDL: (A) it describes logic diagrams and complex digital circuits (B) it describes analog circuits by simulation (C) the two languages supported by IEEE are VHDL and Verilog (D) both are based on C. Correct are
+1) A and D only
+2) A and C only
+3) A, C and D only
+4) B, C and D only
+= 2 Verilog looks like C, but VHDL comes from Ada: D wrong.
+
+Q116 | 8051-timers-serial | H
+For serial mode 2 of the 8051: (A) 11 bits are transmitted (B) baud = $\frac{2^{SMOD}}{64}\times f_{osc}$ (C) baud = $\frac{2^{SMOD}}{32}$ × timer 1 overflow (D) the start bit is not discarded (E) the stop bit is discarded. Correct are
+1) A and C only
+2) A and D only
+3) B and E only
+4) A, B and E only
+= 4 On receiving, start and stop bits are thrown away and the ninth bit goes to RB8: E right, D wrong.
+
+Q117 | 8086-interfacing | E
+8086 interrupts: (A) type 0 is divide error (B) type 1 is the one-byte breakpoint (C) type 2 is single step (D) type 4 is overflow (INTO). Correct are
+1) A and C only
+2) B and D only
+3) B and C only
+4) A and D only
+= 4 A and D are right.
+
+Q118 | electrostatics | M
+For a tiny electric dipole ql: (A) $V=\frac{ql\cos\theta}{4\pi\epsilon r^2}$ (B) $E_r=\frac{ql\sin\theta}{4\pi\epsilon r^3}$ (C) $E_\phi=0$ (D) $V=\frac{ql\cos\theta}{4\pi\epsilon r^3}$. Correct are
+1) B and C only
+2) A and C only
+3) C and D only
+4) A and B only
+= 2 V does not depend on φ, so $E_\phi=0$: C right.
+
+Q119 | microwave-devices | H
+(A) In a two-cavity klystron, the cavity near the cathode is the buncher (B) in a TWT, beam and wave interact only at separate points (C) a split-anode magnetron uses a positive resistance between three anode parts (D) the stable amplification mode of a Gunn diode has f × L = 10³ cm/s (E) an IMPATT shows negative resistance because of avalanche and phase delay. The best pair is
+1) B and C only
+2) C and D only
+3) B and D only
+4) A and E only
+= 4 B is wrong: the interaction in a TWT is continuous. C is wrong: negative resistance. D: about 10⁷ cm/s.
+
+Q120 | optical | E
+An APD: (A) is more sensitive than a PIN diode (B) is a PIN structure (C) needs a high electric field (D) makes less noise than a PIN diode. Correct are
+1) A and B only
+2) B and C only
+3) A and D only
+4) A and C only
+= 4 Multiplication is random and adds noise: D wrong. Its structure is p⁺-i-p-n⁺, not a simple PIN.
+
+Q121 | data-communication | E
+About modems: (A) the word comes from modulation and demodulation (B) it joins digital terminals to analog lines (C) its transmitter is an ADC (D) its output is a digital signal carrying analog information. Correct are
+1) A, B and C only
+2) B, C and D only
+3) A and B only
+4) A and D only
+= 3 The output is an **analog** signal carrying **digital** information: D wrong.
+
+Q122 | block-diagrams | E
+Open loop systems compared with closed loop: (A) more stable (B) more reliable (C) easier to build (D) can be optimised while closed loop cannot. Correct are
+1) A and D only
+2) C and D only
+3) A and C only
+4) B and D only
+= 3 They do not correct errors, so they are not more reliable, and closed loops can well be optimised.
+
+Q123 | scr-triggering | H
+For an SCR: (B) negative gate bias lowers the blocking capability and increases false triggering (C) a resistance at the gate raises the dv/dt capability and lowers the turn-off time (D) the gate non-trigger voltage is applied between gate and anode (E) gold atoms shorten the turn-off time but raise the on-state loss. The correct pair is
+1) A and B only
+2) B and C only
+3) A and D only
+4) C and E only
+= 4 Every option with B or D falls, so C and E remain, and both are true.
+
+Q124 | electrical-measurement | M
+For an electrodynamic wattmeter: (A) it measures average power (B) the moving coil is the voltage coil (C) the field coils are parallel with the load (D) the field coils are the voltage coils (E) the moving coil is parallel with the load. Correct are
+1) A, C and D only
+2) A, B and E only
+3) A, D and E only
+4) A, B and C only
+= 2 The needle shows the average of v × i: A right.
+
+Q125 | transducers-bridges | E
+(A) LDRs use the photoconductive effect (B) their resistance rises with light (C) they react slowly (D) photodiodes work only in the photoconductive region (E) photodiodes are faster than phototransistors. Correct are
+1) A, C and D only
+2) A, B and E only
+3) A, B and D only
+4) A, C and E only
+= 4 A, C and E are right.
+
+Q126 | zener-tunnel | H
+Match material and breakdown field (V/cm): (A) GaAs (B) SiC (C) Si₃N₄ (D) Ge with (I) 10⁵ (II) 4 × 10⁵ (III) 2-3 × 10⁶ (IV) 10⁷
+1) A-II, B-III, C-I, D-IV
+2) A-II, B-III, C-IV, D-I
+3) A-IV, B-II, C-III, D-I
+4) A-IV, B-I, C-III, D-II
+= 2 GaAs 4 × 10⁵, SiC 2-3 × 10⁶.
+
+Q127 | oxidation-lithography | M
+Match: (A) ion implantation (B) lithography (C) metallisation (D) packaging with (I) HPR-206 (a resist) (II) ohmic contact (III) TAB (IV) nuclear stopping
+1) A-II, B-IV, C-III, D-I
+2) A-IV, B-I, C-II, D-III
+3) A-IV, B-I, C-III, D-II
+4) A-II, B-III, C-IV, D-I
+= 2 TAB joins chip and package: D-III.
+
+Q128 | fourier | M
+Match time and frequency: (A) x(−t) (B) $te^{-at}u(t)$ (C) x(at) (D) x(t) odd with (I) $\frac1{(a+j2\pi f)^2}$ (II) X(f) = −X(−f) (III) X(−f) (IV) $\frac1{\lvert a\rvert}X(f/a)$
+1) A-I, B-IV, C-II, D-III
+2) A-III, B-I, C-IV, D-II
+3) A-II, B-III, C-I, D-IV
+4) A-IV, B-II, C-III, D-I
+= 2 Check: time reversal gives X(−f); an odd signal has an odd spectrum.
+
+Q130 | pld-fpga | E
+Match: (A) PROM (B) PLA (C) PAL (D) EEPROM with (I) AND and OR programmable (II) can be reprogrammed (III) AND fixed, OR programmable (IV) OR fixed, AND programmable
+1) A-II, B-III, C-I, D-IV
+2) A-III, B-I, C-IV, D-II
+3) A-III, B-II, C-I, D-IV
+4) A-I, B-III, C-IV, D-II
+= 2 PLA: I. PAL: IV. EEPROM: II.
+
+Q131 | 8051-timers-serial | E
+Match 8051 interrupt and vector address: (A) IE0 (B) IE1 (C) TF0 (D) TF1 with (I) 0003H (II) 000BH (III) 0013H (IV) 001BH
+1) A-I, B-II, C-III, D-IV
+2) A-III, B-II, C-I, D-IV
+3) A-I, B-III, C-II, D-IV
+4) A-I, B-IV, C-II, D-III
+= 3 So A-I, C-II, B-III, D-IV.
+
+Q132 | 8051-timers-serial | E
+Match 8051 timer mode: (A) 0 (B) 1 (C) 2 (D) 3 with (I) 16-bit (II) two 8-bit timers using timer 0 (III) 13-bit (IV) auto-reload
+1) A-II, B-I, C-IV, D-III
+2) A-II, B-IV, C-I, D-III
+3) A-III, B-IV, C-I, D-II
+4) A-III, B-I, C-IV, D-II
+= 4 Mode 0: 13 bits. Mode 1: 16 bits. Mode 2: 8 bits with auto-reload. Mode 3: split.
+
+Q133 | maxwell | E
+Match: (A) $\nabla\times H=\dot D+J$ (B) $\nabla\times E=-\dot B$ (C) $\nabla\cdot D=\rho$ (D) $\nabla\cdot B=0$ with (I) the EMF round a closed path comes from the changing magnetic flux (II) $\oint D\cdot da=\int\rho\,dV$ (III) no net magnetic flux leaves a closed surface (IV) $\oint H\cdot ds=\int(\dot D+J)\cdot da$
+1) A-I, B-II, C-IV, D-III
+2) A-I, B-III, C-IV, D-II
+3) A-IV, B-I, C-II, D-III
+4) A-IV, B-II, C-III, D-I
+= 3 C is Gauss's law: II. D: no magnetic poles: III.
+
+Q134 | transmission-lines | M
+Match for a coaxial cable (radii a, b): (A) C (B) G (C) L (D) $Z_0$ with (I) $\frac{2\pi\sigma}{\ln(b/a)}$ (II) $\frac1{2\pi}\sqrt{\frac\mu\epsilon}\ln\frac ba$ (III) $\frac{2\pi\epsilon}{\ln(b/a)}$ (IV) $\frac\mu{2\pi}\ln\frac ba$
+1) A-II, B-I, C-III, D-IV
+2) A-III, B-I, C-IV, D-II
+3) A-IV, B-I, C-II, D-III
+4) A-II, B-I, C-IV, D-III
+= 2 $Z_0=\sqrt{L/C}$ contains both µ and ε: II.
+
+Q135 | multiplexing | M
+Match: (A) T1 (B) T2 (C) T3 (D) T4 with the number of 64 kbit/s channels (I) 96 (II) 672 (III) 24 (IV) 4032
+1) A-III, B-II, C-I, D-IV
+2) A-III, B-I, C-II, D-IV
+3) A-II, B-III, C-I, D-IV
+4) A-I, B-IV, C-II, D-III
+= 2 T1 = 24. T2 = 4 × T1 = 96. T3 = 7 × T2 = 672. T4 = 6 × T3 = 4032.
+
+Q136 | mobile-satellite | M
+Match satellite band and uplink (GHz): (A) C (B) X (C) Ku (D) Ka with (I) 7.9-8.4 (II) 27-30 (III) 5.9-6.4 (IV) 14-14.5
+1) A-III, B-I, C-IV, D-II
+2) A-III, B-II, C-IV, D-I
+3) A-I, B-II, C-III, D-IV
+4) A-II, B-IV, C-III, D-I
+= 1 So III, I, IV, II.
+
+Q137 | block-diagrams | M
+Match: (A) take-off point after block G (B) G₁ and G₂ in parallel, subtracted (C) negative feedback loop with G and H (D) take-off point before block G with (I) one block G₁ − G₂ (II) take-off after G with 1/G in the branch (III) take-off before G with G in the branch (IV) $\frac G{1+GH}$
+1) A-III, B-I, C-II, D-IV
+2) A-III, B-I, C-IV, D-II
+3) A-II, B-I, C-IV, D-III
+4) A-II, B-IV, C-I, D-III
+= 2 Point before G moved after it: the branch has got G too much, so divide: D-II.
+
+Q138 | power-devices | H
+Match: (A) BCT (B) RCT (C) ETO (D) TRIAC with (I) works in quadrant I⁺ or III⁻ (II) symbol with separate turn-on and turn-off gates (III) two thyristors A and B side by side in opposite directions (IV) thyristor with a built-in antiparallel diode
+1) A-II, B-IV, C-I, D-III
+2) A-II, B-I, C-III, D-IV
+3) A-IV, B-II, C-III, D-I
+4) A-III, B-IV, C-II, D-I
+= 4 BCT = bidirectional phase controlled thyristor: A-III. TRIAC: D-I.
+
+Q139 | process-measurement | M
+Match thermocouple and range: (A) K (B) T (C) S (D) J with (I) 0 to 1500 °C (II) −200 to 1200 °C (III) −150 to 350 °C (IV) −150 to 1000 °C
+1) A-IV, B-I, C-II, D-III
+2) A-I, B-IV, C-III, D-II
+3) A-III, B-IV, C-I, D-II
+4) A-II, B-III, C-I, D-IV
+= 4 K: II. J: IV.
+
+Q140 | biomedical | M
+Match: (A) gamma wave (B) theta wave (C) QRS interval (D) PR interval with (I) 0.12-0.2 s (II) 0.05-0.10 s (III) 4-8 Hz (IV) 22-30 Hz
+1) A-IV, B-III, C-II, D-I
+2) A-III, B-IV, C-II, D-I
+3) A-IV, B-III, C-I, D-II
+4) A-III, B-IV, C-I, D-II
+= 1 QRS is short: II. PR is longer: I.
+
+Q141 | mobile-satellite | E
+A hexagonal cellular system has i = 3 and j = 2. The number of cells in a cluster is
+1) 7
+2) 12
+3) 19
+4) 24
+= 3 $9+6+4=19$.
+
+Q142 | mobile-satellite | E
+To increase the capacity of a cellular system one uses
+1) cell splitting and sectoring
+2) the co-channel reuse ratio
+3) the honeycomb pattern
+4) a larger cluster size
+= 1 A larger cluster lowers the capacity.
+
+Q143 | mobile-satellite | E
+GSM phase 1 and phase 2 use the bands
+1) 900 MHz and 1800 MHz
+2) 900 MHz and 2100 MHz
+3) 1800 MHz and 2400 MHz
+4) 1800 MHz and 2100 MHz
+= 1 GSM began at 900 MHz; the 1800 MHz band (DCS) was added later.
+
+Q144 | mobile-satellite | E
+Telephone traffic is measured
+1) with echo cancellers
+2) by the relative congestion
+3) in terms of grade of service
+4) in erlangs
+= 4 Traffic = calls per hour × average length in hours.
+
+Q145 | mobile-satellite | E
+A system has 10 clusters with 7 cells each and 10 channels in each cell. Its total capacity is
+1) 70
+2) 700
+3) 100
+4) 7000
+= 2 $10\times7\times10=700$ channels.
+
+Q146 | laplace | M
+An LTI system gives $4e^{-3t}u(t)$ for the input u(t). For the input $e^{-t}u(t)$ it gives
+1) $(2e^{-t}-6e^{3t})u(t)$
+2) $(-2e^{-t}+6e^{-3t})u(t)$
+3) $(-2e^{t}+6e^{3t})u(t)$
+4) $(2e^{-t}+6e^{-3t})u(t)$
+= 2 Check at t = 0: −2 + 6 = 4, the same as before. Good.
+
+Q147 | fourier | M
+x[1] = 1, x[2] = 2, x[3] = 3, x[4] = 3, all others 0. Which values belong to x[−n + 2]?
+1) values 1, 2, 3, 3 at n = 3, 4, 5, 6
+2) values 2, 3 at n = 1, 2
+3) values 3, 3, 2, 1 at n = −4, −3, −2, −1
+4) values 3, 3, 2, 1 at n = −2, −1, 0, 1
+= 4 So 3, 3, 2, 1 at −2, −1, 0, 1.
+
+Q148 | z-transform | E
+To recover a sequence of length N from equally spaced samples of its Fourier transform, one needs at least
+1) N samples
+2) N/2 samples
+3) 2N samples
+4) N/4 samples
+= 1 N samples are exactly the N-point DFT.
+
+Q149 | z-transform | H
+$x_1=\delta(n)+\delta(n-1)-\delta(n-2)-\delta(n-3)$ and $x_2=\delta(n)-\delta(n-2)+\delta(n-4)$. Their 5-point circular convolution is
+1) {3, 0, 2, 0, 2}
+2) {1, 0, −4, 1, 2}
+3) {2, 0, −3, 0, 1}
+4) {3, 0, −3, −2, 2}
+= 4 Check: sum of $x_1$ (0) × sum of $x_2$ (1) = 0, and 3 + 0 − 3 − 2 + 2 = 0. Good.
+
+Q150 | z-transform | H
+A filter in direct form II is a first-order section with feedback 0.9, followed by a second-order section with feedback −0.3 and −0.7 and a forward branch 0.75 after one delay. H(z) is
+1) $\frac{1-0.75z^{-1}}{(1-0.9z^{-1})(1-0.3z^{-1}-0.7z^{-2})}$
+2) $\frac{1-0.75z^{-1}}{(1-0.9z^{-1})(1+0.3z^{-1}+0.7z^{-2})}$
+3) $\frac{1+0.75z^{-1}}{(1-0.9z^{-1})(1+0.3z^{-1}+0.7z^{-2})}$
+4) $\frac{1+0.75z^{-1}}{(1+0.9z^{-1})(1-0.3z^{-1}-0.7z^{-2})}$
+= 3 Forward +0.75 → $1+0.75z^{-1}$ in the numerator.

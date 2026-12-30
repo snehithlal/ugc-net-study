@@ -52,6 +52,8 @@ When $\alpha_1+\alpha_2\to1$ the current jumps: **on**.
 
 **Shockley diode:** four layers, no gate, one way.
 
+**Three rarer ones:** **RCT** (reverse conducting thyristor): SCR with a built-in antiparallel diode. **BCT** (bidirectionally controlled thyristor): two opposite thyristors in one package, each with its own gate. **ETO, MTO** (emitter / MOS turn-off): a GTO with extra MOSFETs for easy turn-off.
+
 ## Power transistors
 
 | | Power BJT | Power **MOSFET** | **IGBT** |

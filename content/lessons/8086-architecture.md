@@ -1,3 +1,11 @@
+## The story
+
+::: story Ten weeks
+In 1976 Intel was late with its big new processor and needed something quickly to hold the customers. Stephen Morse, a software man and not a chip designer, was given the job. In about ten weeks the plan was on paper. It was meant to live for a few years only.
+
+Then in 1981 IBM chose its cheaper brother, the 8088, for a small machine called the **Personal Computer**. The rest is history. Laptops with Intel and AMD chips still understand the instructions of that "temporary" processor today. Learn it well: you are learning the grandparent of the PC.
+:::
+
 ## The big idea
 
 ::: idea

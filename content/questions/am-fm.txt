@@ -3,70 +3,90 @@
 - increases with the modulation index
 - decreases with the modulation index
 - becomes zero at the carrier
+~ Does the height change?
 = FM does not change the amplitude, so the power is fixed at $A_c^2/2R$.
 ? E The bandwidth of an AM signal with message frequency $f_m$ is
 + $2f_m$
 - $f_m$
 - $4f_m$
 - $f_c+f_m$
+~ Two sidebands.
 = It runs from $f_c-f_m$ to $f_c+f_m$.
 ? E DSB-SC is produced by a
 + balanced modulator
 - envelope detector
 - ratio detector
 - limiter
-= Multiplying message and carrier removes the separate carrier. A balanced modulator does this multiplication.
+~ It multiplies.
+= Multiplying message and carrier removes the separate carrier.
+A balanced modulator does this multiplication.
 ? E The highest power efficiency of ordinary AM with a sine message is
 + 33.3%
 - 50%
 - 66.7%
 - 100%
-= $\eta=m^2/(2+m^2)$. At $m=1$ this is 1/3.
+~ $m^2/(2+m^2)$ at m = 1.
+= $\eta=m^2/(2+m^2)$.
+At $m=1$ this is 1/3.
 ? E Frequency deviation in FM depends on
 + the amplitude of the message
 - the frequency of the message
 - the frequency of the carrier
 - the amplitude of the carrier
-= $\Delta f=k_fA_m$. A louder message swings the frequency further.
+~ How loud is the message?
+= $\Delta f=k_fA_m$.
+A louder message swings the frequency further.
 ? M In FM, if the message frequency doubles and its amplitude stays the same, the modulation index
 + becomes half
 - doubles
 - stays the same
 - becomes four times
-= $\beta=\Delta f/f_m$. In PM it would stay the same.
+~ $\beta=\Delta f/f_m$.
+= $\beta=\Delta f/f_m$.
+In PM it would stay the same.
 ? M Which system uses the smallest bandwidth for a voice signal?
 + SSB
 - DSB-SC
 - AM with full carrier
 - Wide band FM
+~ One side is enough.
 = SSB sends only one sideband, so it needs just $f_m$.
 ? M Pre-emphasis in FM is used to
 + improve the signal-to-noise ratio of high audio frequencies
 - reduce the carrier power at the transmitter
 - increase the deviation of low audio frequencies
 - remove the image frequency in the receiver
-= FM noise grows with audio frequency. Boost the highs first, then cut them with the noise later.
+~ Where is the noise strongest?
+= FM noise grows with audio frequency.
+Boost the highs first, then cut them with the noise later.
 ? M Armstrong's method produces wide band FM starting from
 + narrow band FM followed by frequency multipliers
 - wide band AM followed by a limiter
 - a varactor diode in the oscillator
 - SSB followed by an envelope detector
+~ First narrow, then multiply.
 = It uses a crystal for a stable carrier, makes narrow band FM, then multiplies the deviation.
 ? M An envelope detector works correctly for AM only if
 + the modulation index is not more than 1
 - the modulation index is more than 1
 - the carrier has been suppressed
 - one sideband has been removed
+~ What happens to the envelope if m is above 1?
 = Above 1 the envelope folds and no longer has the shape of the message.
 ? H Vestigial sideband is used for the picture in analog TV because the video signal
 + has very low frequencies that SSB filters cannot separate
 - has a very small bandwidth
 - must be sent with constant amplitude
 - needs no carrier at the receiver
-= A sharp SSB filter is impossible when content reaches near 0 Hz. VSB keeps a small part of the other sideband.
+~ Can a filter cut exactly at 0 Hz?
+= A sharp SSB filter is impossible when content reaches near 0 Hz.
+VSB keeps a small part of the other sideband.
 ? H Compared with full AM at $m=1$, how much power does DSB-SC save?
 + 66.7%
 - 33.3%
 - 50%
 - 83.3%
-= AM uses $1.5P_c$ and the carrier alone is $P_c$. Saving $=1/1.5=66.7\%$. SSB would save 83.3%.
+~ AM: $1.5P_c$; the carrier is $P_c$.
+= AM uses $1.5P_c$ and the carrier alone is $P_c$.
+Saving $=1/1.5=66.7\%$.
+SSB would save 83.3%.

@@ -3,70 +3,90 @@
 - holds its present state
 - is always set
 - is always reset
+~ $Q^+=J\bar Q+\bar KQ$.
 = $Q^+=1\cdot\bar Q+0\cdot Q=\bar Q$.
 ? E The input that is not allowed in an SR flip-flop made of NOR gates is
 + $S=1,\ R=1$
 - $S=0,\ R=0$
 - $S=1,\ R=0$
 - $S=0,\ R=1$
-= It tries to set and reset at once. Both outputs go to 0 and the next state is uncertain.
+~ Set and reset at the same time?
+= It tries to set and reset at once.
+Both outputs go to 0 and the next state is uncertain.
 ? E A flip-flop differs from a latch because it
 + responds only at a clock edge
 - can store more than one bit
 - has no feedback inside
 - needs no clock
-= A latch is open all the time its enable is active. A flip-flop samples at the edge.
+~ Door open all the time, or a camera flash?
+= A latch is open all the time its enable is active.
+A flip-flop samples at the edge.
 ? E Which counter has all its flip-flops driven by the same clock?
 + Synchronous counter
 - Ripple counter
 - Asynchronous counter
 - Every kind of counter
+~ Same time = syn-chronous.
 = In a ripple counter only the first stage gets the clock.
 ? E The next-state equation of a T flip-flop is
 + $Q^+=T\oplus Q$
 - $Q^+=T\cdot Q$
 - $Q^+=T+Q$
 - $Q^+=T$
-= $T=1$ inverts $Q$, and $T=0$ keeps it. That is XOR.
+~ T = 1 turns it over; T = 0 leaves it.
+= $T=1$ inverts $Q$, and $T=0$ keeps it.
+That is XOR.
 ? M Race-around happens in a JK flip-flop when
 + it is level triggered with $J=K=1$
 - it is edge triggered with $J=K=1$
 - it is level triggered with $J=K=0$
 - it is a master-slave type with $J=K=1$
+~ How long is the clock high?
 = The output keeps toggling for as long as the clock level stays high.
 ? M To make a D flip-flop divide the clock by 2, connect
 + $\bar Q$ to $D$
 - $Q$ to $D$
 - $D$ to logic 1
 - $D$ to the clock
+~ You want the next state to be the opposite of Q.
 = Then $Q^+=\bar Q$, so it toggles at each clock edge.
 ? M For the change $Q:1\to0$, the inputs of a JK flip-flop must be
 + $J$ = any, $K=1$
 - $J=1$, $K$ = any
 - $J=0$, $K=0$
 - $J$ = any, $K=0$
-= Reset (01) or toggle (11) both do it. In both, $K=1$.
+~ Two ways: reset or toggle. What do they share?
+= Reset (01) or toggle (11) both do it.
+In both, $K=1$.
 ? M Setup time is the time for which the data must be steady
 + before the active clock edge
 - after the active clock edge
 - during the whole clock period
 - between two output changes
+~ Set-up: before the guests come.
 = After the edge it is called hold time.
 ? M To turn a JK flip-flop into a D flip-flop, use
 + $J=D,\ K=\bar D$
 - $J=K=D$
 - $J=\bar D,\ K=D$
 - $J=1,\ K=D$
-= $D=1$ gives set (10) and $D=0$ gives reset (01). $J=K=D$ would make a T flip-flop.
+~ D = 1 must set, D = 0 must reset.
+= $D=1$ gives set (10) and $D=0$ gives reset (01).
+$J=K=D$ would make a T flip-flop.
 ? H A 3-bit ripple counter goes from 011 to 100. The false states seen in between are
 + 010 and 000
 - 111 and 101
 - 001 and 101
 - 110 and 111
-= The lowest bit changes first: 011 → 010. Then the middle bit: 000. Then the top bit: 100.
+~ The lowest bit changes first, then the next.
+= The lowest bit changes first: 011 → 010.
+Then the middle bit: 000.
+Then the top bit: 100.
 ? H A 4-bit Johnson counter has how many unused states?
 + 8
 - 4
 - 12
 - 0
-= Four flip-flops have $2^4=16$ states. A Johnson counter uses $2n=8$, so 8 are unused.
+~ All states are $2^n$; Johnson uses $2n$.
+= Four flip-flops have $2^4=16$ states.
+A Johnson counter uses $2n=8$, so 8 are unused.

@@ -25,6 +25,8 @@ In saturation $V_{CE}\approx0.2$ V and $I_C<\beta I_B$. In silicon $V_{BE}\appro
 
 Doping: emitter **heavy**, base **light and thin**, collector medium and largest in size (to lose heat).
 
+**HBT (heterojunction bipolar transistor).** Its emitter is made of a material with a **larger band gap** than the base, for example AlGaAs on GaAs, or Si on SiGe. Holes from the base then cannot easily go back into the emitter. So the base can be doped heavily and made very thin, and the transistor becomes very fast. The Si/SiGe HBT is slower than GaAs and InP types, because electrons have a lower mobility in silicon.
+
 ::: example from alpha to beta
 $\alpha=0.98$: $\beta=0.98/0.02=\mathbf{49}$.
 :::

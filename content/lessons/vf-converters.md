@@ -35,6 +35,8 @@ $$f_o=\frac{V_{in}}{2.09}\cdot\frac{R_S}{R_L}\cdot\frac1{R_tC_t}$$
 
 It works from 1 Hz to 100 kHz.
 
+**NE 566 (voltage-controlled oscillator).** A current source charges and discharges a capacitor; a **Schmitt trigger** turns the direction round; two **buffers** give a **triangle** and a **square** wave at the same time. The control voltage changes the frequency. (An integrator would turn a square wave into a triangle, and a differentiator a triangle into a square.)
+
 ::: example V/F output
 **Question.** A V/F converter gives 10 kHz at 10 V. What does it give at 3.5 V?
 

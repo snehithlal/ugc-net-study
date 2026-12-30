@@ -1,3 +1,11 @@
+## The story
+
+::: story The bridge that danced
+On 7 November 1940 a steady wind of only 65 km/h blew on the new Tacoma Narrows bridge in America. The bridge began to twist, a little at first. Each swing made the wind push harder at just the right moment, and the next swing was **larger**. After an hour the road broke and fell into the water. (Everyone escaped except a dog named Tubby.)
+
+A system that makes its own small error grow is **unstable**. The same can happen to an aeroplane, a power grid or an amplifier. In 1877 Edward Routh found a way to know it **in advance, with only simple arithmetic**. That is what you will learn now.
+:::
+
 ## The big idea
 
 ::: idea

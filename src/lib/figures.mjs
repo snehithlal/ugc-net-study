@@ -630,3 +630,9 @@ export const figures = {};
   const d = [['2014-15', 23.7], ['2022-23', 29.5], ['2023-24', 30], ['goal 2035', 50]];
   figures.ger = fig(330, 148, ln('M40 10V118H320') + d.map(([y, v], i) => `<rect class="${i === 3 ? 'pside' : 'nside'}" x="${58 + i * 66}" y="${118 - v * 1.9}" width="40" height="${v * 1.9}"/>` + t(78 + i * 66, 112 - v * 1.9, v, mid) + t(78 + i * 66, 134, y, mid)).join(''), 'Gross enrolment ratio in higher education, per cent (AISHE), and the goal of NEP 2020.');
 }
+
+{ // Assertion and reason tree
+  const bx = (x, y, w, a, c) => `<rect class="${c}" x="${x}" y="${y}" width="${w}" height="26" rx="4"/>` + t(x + w / 2, y + 17, a, mid);
+  const b = bx(120, 8, 100, 'Is A true?', 'nside') + ln('M120 34L70 54M220 34L240 54') + t(76, 42, 'no', mid) + t(246, 44, 'yes', mid) + bx(14, 56, 110, 'A false. Is R true?', 'part') + bx(190, 56, 100, 'Is R true?', 'nside') + ln('M206 82L176 102M270 82L282 102') + t(176, 92, 'no', mid) + t(296, 92, 'yes', mid) + bx(116, 104, 106, 'A true, R false', 'part') + bx(234, 104, 106, '"A because R"?', 'nside') + ln('M256 130L222 150M306 130V150') + t(224, 140, 'no', mid) + t(322, 144, 'yes', mid) + bx(120, 152, 126, 'R does not explain A', 'part') + bx(256, 152, 86, 'R explains A', 'pside');
+  figures.ar = fig(350, 186, b, 'Three small questions, always in the same order.');
+}

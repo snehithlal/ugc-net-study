@@ -3,76 +3,99 @@
 - from the P side to the N side
 - along the junction plane, not across it
 - nowhere, because the field is zero there
-= The N side has fixed positive donor ions and the P side has fixed negative acceptor ions. A field goes from positive to negative, so it points from N to P.
+~ Where are the positive ions?
+= The N side has fixed positive donor ions and the P side has fixed negative acceptor ions.
+A field goes from positive to negative, so it points from N to P.
 ? E What stays behind in the depletion region after the free carriers leave?
 + Fixed ionised donor and acceptor atoms
 - Free electrons and free holes in equal number
 - Only neutral silicon atoms with no charge
 - Only minority carriers from both sides
-= Carriers near the junction recombine. The dopant atoms are locked in the crystal and stay behind as charged ions.
+~ Atoms of the crystal cannot move.
+= Carriers near the junction recombine.
+The dopant atoms are locked in the crystal and stay behind as charged ions.
 ? E In a PN junction with $N_A \gg N_D$, the depletion region extends
 + mostly into the N side
 - mostly into the P side
 - equally into both sides
 - only along the metal contacts
-= Charge must balance: $N_Ax_p = N_Dx_n$. The lightly doped side must give up a wider strip. Here that is the N side.
+~ $N_Ax_p=N_Dx_n$: who must give up more width?
+= Charge must balance: $N_Ax_p = N_Dx_n$.
+The lightly doped side must give up a wider strip.
+Here that is the N side.
 ? E When reverse bias is increased, the junction capacitance
 + decreases, because the depletion region gets wider
 - increases, because the depletion region gets wider
 - increases, because the leakage current rises
 - stays constant for every type of junction
-= The junction acts like a parallel plate capacitor, $C = \varepsilon A/W$. A larger gap $W$ gives a smaller capacitance.
+~ $C=\varepsilon A/W$. What happens to W?
+= The junction acts like a parallel plate capacitor, $C = \varepsilon A/W$.
+A larger gap $W$ gives a smaller capacitance.
 ? E Reverse saturation current of a diode depends mainly on
 + temperature
 - reverse voltage
 - load resistance
 - the length of the leads
-= It comes from minority carriers made by heat. It roughly doubles for each 10 °C rise.
+~ Which carriers does it need, and what makes them?
+= It comes from minority carriers made by heat.
+It roughly doubles for each 10 °C rise.
 ? E Which diode uses the change of junction capacitance with voltage?
 + Varactor diode
 - Tunnel diode
 - Zener diode
 - Light emitting diode
+~ A capacitor that you can change with a voltage.
 = A varactor is a reverse-biased diode used as a voltage-controlled capacitor, for example to tune a radio.
 ? M Why does a voltmeter read zero across an unbiased diode, although $V_{bi}\approx0.7$ V?
 + The contact potentials at the metal ends cancel the built-in potential
 - The built-in potential exists only when a current flows
 - The depletion region acts as a short circuit for DC
 - The voltmeter has too much internal resistance to notice it
-= Going round the whole loop, all contact potentials add up to zero. If they did not, the diode would give free energy.
+~ Add all contact potentials around the loop.
+= Going round the whole loop, all contact potentials add up to zero.
+If they did not, the diode would give free energy.
 ? M In equilibrium the net current through a PN junction is zero because
 + drift and diffusion currents are equal and opposite
 - no carrier ever crosses the junction
 - all the carriers have recombined
 - the built-in field is zero
-= Carriers do cross all the time. Diffusion one way is exactly balanced by drift the other way.
+~ Two crowds of equal size walking in opposite directions.
+= Carriers do cross all the time.
+Diffusion one way is exactly balanced by drift the other way.
 ? M At constant current, when the temperature of a silicon diode rises, its forward voltage
 + falls by about 2 mV per °C
 - rises by about 2 mV per °C
 - doubles for every 10 °C
 - does not change
+~ $I_0$ grows quickly with heat.
 = $I_0$ grows quickly with temperature, so less voltage is needed for the same current.
 ? M A plot of $1/C^2$ against reverse voltage is a straight line. This shows that the junction is
 + abrupt
 - linearly graded
 - heavily doped on both sides
 - in avalanche breakdown
-= For an abrupt junction $C\propto(V_{bi}+V_R)^{-1/2}$, so $1/C^2$ is linear. For a linearly graded one, $1/C^3$ is linear.
+~ The power of C tells the kind of junction.
+= For an abrupt junction $C\propto(V_{bi}+V_R)^{-1/2}$, so $1/C^2$ is linear.
+For a linearly graded one, $1/C^3$ is linear.
 ? H The peak electric field in an abrupt junction is found at
 + the metallurgical junction
 - the edge of the depletion region on the N side
 - the edge of the depletion region on the P side
 - the ohmic contacts
+~ Where has the field collected all the charge of one side?
 = Charge adds up as you move in from either edge, so the field grows until the junction itself, then falls again.
 ? H In forward bias, the capacitance that dominates is
 + diffusion capacitance, due to stored minority carriers
 - junction capacitance, due to the fixed ions
 - oxide capacitance, due to the surface layer
 - stray capacitance, due to the leads
-= Injected carriers are stored for a time $\tau$ while crossing. This charge grows with current, so $C_D=\tau I/(\eta V_T)$ becomes large.
+~ What is stored while carriers cross?
+= Injected carriers are stored for a time $\tau$ while crossing.
+This charge grows with current, so $C_D=\tau I/(\eta V_T)$ becomes large.
 ? H Assertion (A): Increasing the doping of both sides reduces the depletion width. Reason (R): Heavier doping gives more fixed charge per unit volume.
 + Both are true and R explains A
 - Both are true but R does not explain A
 - A is true but R is false
 - A is false but R is true
+~ How thick must the strip be to hold the same charge?
 = With more ions packed in each cm³, a thinner strip holds the charge needed to support $V_{bi}$.

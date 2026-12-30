@@ -1,3 +1,11 @@
+## The story
+
+::: story The amplifier that stole from itself
+In August 1927 Harold Black was on the ferry to his work in New York. For six years he had tried to make telephone amplifiers without distortion. Suddenly he saw the answer and wrote it on his newspaper: **make far too much gain, then give most of it back.** The error corrects itself.
+
+People thought it was mad to waste gain. The patent office took nine years. But the idea, **negative feedback**, made long-distance calls possible. Later such amplifiers did mathematics, adding, subtracting and integrating, in the computers that aimed guns; so they were called **operational amplifiers**. One of them now costs a few rupees.
+:::
+
 ## The big idea
 
 ::: idea

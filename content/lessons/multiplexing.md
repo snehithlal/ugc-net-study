@@ -40,6 +40,8 @@ Voice: 8000 samples/s × 8 bits = 64 kbit/s (**DS0**). A frame lasts $1/8000=125
 | Bits per frame | $24\times8+1=193$ | $32\times8=256$ |
 | Rate | **1.544 Mbit/s** | **2.048 Mbit/s** |
 
+**Higher levels (USA):** T2 = 4 × T1 = **96** channels (6.312 Mbit/s). T3 = 7 × T2 = **672** (44.7 Mbit/s). T4 = 6 × T3 = **4032** (274 Mbit/s).
+
 ::: example TDM of several signals
 **Question.** Ten voice signals (each up to 4 kHz) are sampled at the Nyquist rate, coded with 8 bits and sent by TDM. Find the bit rate and the smallest bandwidth.
 

@@ -1,3 +1,11 @@
+## The story
+
+::: story The girl at the water pump
+Helen Keller was blind and deaf from the age of nineteen months. At seven she had no words at all, only anger. Her teacher Anne Sullivan spelled words into her hand for weeks. Helen copied the movements but did not know that they **meant** anything.
+
+On 5 April 1887, Anne held one of Helen's hands under a pump and spelled **w-a-t-e-r** into the other. Suddenly the child stood still. This cool thing had a name! Before evening she had learned thirty words. Anne had not poured knowledge in. She had made an **experience** in which the learner discovered it. That is teaching.
+:::
+
 ## The big idea
 
 ::: idea

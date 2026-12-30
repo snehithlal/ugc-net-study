@@ -1,3 +1,11 @@
+## The story
+
+::: story The idea that MIT gave away
+In 1938 Arthur Ruge at MIT wanted to know how a model water tank bends in an earthquake. He took a very thin wire, glued it on the tank and measured its resistance. When the tank stretched, the wire stretched, and its resistance rose. It was so simple that MIT's committee said the idea was "interesting" but not likely to be of commercial use, and gave him all the rights.
+
+Today the **strain gauge** sits in each kitchen scale, truck weighbridge and aeroplane wing. The change is tiny, a thousandth or less, so it needs a special friend to be seen: the **bridge**. Both are in this lesson.
+:::
+
 ## The big idea
 
 ::: idea
