@@ -11,7 +11,7 @@ self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((k) => P
 self.addEventListener('fetch', (e) => { const u = new URL(e.request.url); if (e.request.method !== 'GET' || !e.request.url.startsWith(scope)) return;
   const saved = () => caches.open(C).then((c) => c.match(e.request, { ignoreSearch: true }));
   // Pages: newest first, saved copy when offline. Hashed files: saved copy first.
-  if (e.request.mode === 'navigate' || u.pathname.endsWith('.json')) e.respondWith(fetch(e.request).catch(() => saved().then((r) => r || Response.error())));
+  if (e.request.mode === 'navigate' || u.pathname.endsWith('.json')) e.respondWith(fetch(e.request, { cache: 'no-cache' }).catch(() => saved().then((r) => r || Response.error())));
   else e.respondWith(saved().then((r) => r || fetch(e.request))); });
 `);
 const size = want.reduce((n, f) => n + fs.statSync(path.join(dist, f.endsWith('/') || f === '' ? f + 'index.html' : f)).size, 0);
