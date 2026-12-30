@@ -1,0 +1,84 @@
+? E An increase of 3 dB in power means the power is about
++ doubled
+- three times
+- ten times
+- 1.4 times
+= $10\log2=3$.
+? E An increase of 6 dB in voltage means the voltage is about
++ doubled
+- six times
+- four times
+- 1.4 times
+= $20\log2=6$.
+? E 0 dBm is equal to
++ 1 mW
+- 0 W
+- 1 W
+- 10 mW
+= dBm compares with 1 mW, and $\log1=0$.
+? E 30 dBm is equal to
++ 1 W
+- 30 mW
+- 30 W
+- 0.3 W
+= $10^{30/10}=1000$ mW.
+? E $j^2$ equals
++ −1
+- 1
+- $j$
+- 0
+= Two turns of 90° face backwards.
+? E The slope of a curve at its maximum is
++ zero
+- infinite
+- always one
+- always negative
+= The curve is flat at the top for a moment.
+? E $\log_2 32$ equals
++ 5
+- 16
+- 1.5
+- 6
+= $2^5=32$.
+? M The derivative of $\sin\omega t$ is
++ $\omega\cos\omega t$
+- $\cos\omega t$
+- $-\omega\cos\omega t$
+- $\omega\sin\omega t$
+= Do not forget the $\omega$ that comes out in front.
+? E 1 nanometre is equal to
++ $10^{-7}$ cm
+- $10^{-9}$ cm
+- $10^{-10}$ m
+- $10^{-6}$ mm × 10
+= $10^{-9}$ m $=10^{-7}$ cm. Semiconductor problems use cm, so this is worth knowing.
+? M $1/j$ is equal to
++ $-j$
+- $j$
+- $-1$
+- $1$
+= Multiply top and bottom by $j$: $j/j^2=-j$.
+? M $(2\angle30°)\times(3\angle45°)$ equals
++ $6\angle75°$
+- $5\angle75°$
+- $6\angle15°$
+- $6\angle1350°$
+= Multiply the sizes and add the angles.
+? M The determinant $\begin{vmatrix}3&2\\1&4\end{vmatrix}$ is
++ 10
+- 14
+- 12
+- 2
+= $3\times4-2\times1=10$.
+? E After five time constants, a decaying voltage has fallen to
++ less than 1%
+- about 37%
+- about 5%
+- exactly zero
+= $e^{-5}=0.0067$, that is 0.7%.
+? E kΩ × µF gives a time in
++ ms
+- µs
+- s
+- ns
+= $10^3\times10^{-6}=10^{-3}$.

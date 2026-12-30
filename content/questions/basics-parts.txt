@@ -1,0 +1,78 @@
+? E For steady DC, a capacitor finally behaves as
++ an open circuit
+- a short circuit
+- a resistor of 1 Ω
+- a battery
+= The voltage no longer changes, so $i=C\,dv/dt=0$.
+? E For steady DC, an ideal inductor finally behaves as
++ a short circuit
+- an open circuit
+- a large resistor
+- a capacitor
+= The current no longer changes, so $v=L\,di/dt=0$. It is just a wire.
+? E The quantity that cannot change suddenly in a capacitor is its
++ voltage
+- current
+- capacitance
+- resistance
+= A jump in voltage would need infinite current.
+? E The quantity that cannot change suddenly in an inductor is its
++ current
+- voltage
+- inductance
+- resistance
+= A jump in current would need infinite voltage.
+? E A capacitor stores energy in
++ an electric field
+- a magnetic field
+- heat
+- moving electrons in the insulator
+= The field is between its plates.
+? E The distance between the plates of a capacitor is halved. Its capacitance
++ doubles
+- halves
+- becomes four times
+- stays the same
+= $C=\varepsilon A/d$.
+? M The voltage on a capacitor is doubled. Its stored energy
++ becomes four times
+- doubles
+- halves
+- stays the same
+= $E=\frac12CV^2$ depends on the square of V.
+? E After one time constant, a charging capacitor reaches about
++ 63% of the final voltage
+- 37% of the final voltage
+- 50% of the final voltage
+- 99% of the final voltage
+= $1-e^{-1}=0.632$.
+? E A silicon diode starts to conduct well at a forward voltage of about
++ 0.7 V
+- 0.3 V
+- 1.7 V
+- 0.07 V
+= Germanium needs about 0.3 V.
+? E A MOSFET is controlled by its
++ gate voltage
+- gate current
+- drain current
+- body temperature
+= The gate is insulated, so it takes almost no current.
+? E A spark appears when a circuit with a coil is opened because
++ the coil opposes a sudden stop of its current
+- the coil has a very small resistance
+- the coil stores charge on its surface
+- the battery voltage rises
+= $v=L\,di/dt$ is very large when the current falls quickly.
+? M At a very high frequency, a capacitor behaves almost as
++ a short circuit
+- an open circuit
+- a battery
+- an inductor with a large L
+= Its reactance $1/(\omega C)$ becomes very small.
+? H A 2 µF capacitor at 100 V is joined to an identical uncharged capacitor. The energy lost is
++ 5 mJ
+- 10 mJ
+- 0 mJ
+- 2.5 mJ
+= At first E = ½ × 2 µF × 100² = 10 mJ. The charge is shared, so each has 50 V. Final E = 2 × ½ × 2 µF × 50² = 5 mJ. The lost 5 mJ becomes heat.

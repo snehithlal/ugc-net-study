@@ -104,3 +104,11 @@ export const figures = {};
   const st = (x, y, w, a, b2) => `<rect class="part" x="${x}" y="${y}" width="${w}" height="${150 - y}"/>` + t(x + w / 2, y + 22, a, mid) + t(x + w / 2, y + 40, b2, mid + ' class="sm"');
   figures['teaching-levels'] = fig(384, 160, st(10, 100, 116, 'Memory', 'recall facts') + st(130, 60, 116, 'Understanding', 'see the meaning') + st(250, 20, 124, 'Reflective', 'question and solve'), 'Each level stands on the one below it. The learner does more of the thinking at every step up.');
 }
+
+{ // Capacitor charging
+  const map = (x, y) => [40 + x * 58, 160 - y * 1.25], T = [1, 2, 3, 4, 5], v = (x) => 100 * (1 - Math.exp(-x));
+  let b = ln('M40 20V160H345') + ln('M40 35H340', 'dash') + ln(curve(v, 0, 5.1, map), 'c1');
+  for (const x of T) b += dot(...map(x, v(x))) + t(40 + x * 58, 176, `${x}τ`, mid);
+  b += t(103, 74, '63%') + t(162, 45, '86%') + t(46, 28, 'full voltage') + t(300, 196, 'time', mid);
+  figures['rc-charge'] = fig(360, 200, b, 'A capacitor filling through a resistor. It gets 63% of the way in each time constant.');
+}

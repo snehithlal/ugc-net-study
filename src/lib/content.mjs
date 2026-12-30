@@ -19,6 +19,7 @@ export const units = read('syllabus.txt').split(/^# /m).slice(1).map((block) => 
   }
   return { id, no: +no, paper: +paper, title, topics };
 });
+export const unitLabel = (u) => (u.paper === 1 ? 'Paper 1' : u.no ? `Unit ${u.no}` : 'Start here');
 export const papers = JSON.parse(read('papers.json'));
 const links = JSON.parse(read('links.json'));
 
@@ -91,9 +92,9 @@ export const topics = units.flatMap((u) => u.topics.map((t) => {
   const order = { E: 0, M: 1, H: 2 };
   const practice = [...own, ...generated(t.slug)].map(html).sort((a, b) => order[a.level] - order[b.level]);
   const words = lesson ? lesson.html.replace(/<annotation[\s\S]*?<\/annotation>|<svg[\s\S]*?<\/svg>|<[^>]+>/g, ' ').split(/\s+/).length : 0;
-  const first = lesson && lesson.html.match(/<section class="note idea">[\s\S]*?<p>([\s\S]*?)<\/p>/);
+  const first = lesson && lesson.html.match(/<section class="note (?:story|idea)">[\s\S]*?<p>([\s\S]*?)<\/p>/);
   const excerpt = first ? first[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : '';
-  return { ...t, minutes: Math.max(1, Math.round(words / 160)), excerpt, unit: u.id, unitNo: u.no, unitTitle: u.title, paper: u.paper, lesson, practice, links: links[t.slug] || [],
+  return { ...t, minutes: Math.max(1, Math.round(words / 160)), excerpt, unit: u.id, unitNo: u.no, unitTitle: u.title, unitLabel: unitLabel(u), paper: u.paper, lesson, practice, links: links[t.slug] || [],
     notes: t.notes.map(inline), past: pastQuestions.filter((q) => q.topic === t.slug) };
 }));
 export const bySlug = Object.fromEntries(topics.map((t) => [t.slug, t]));

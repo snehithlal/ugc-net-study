@@ -1,0 +1,112 @@
+## The story
+
+::: story Five workers in one small factory
+Open an old radio and you will see a small crowd of parts. Think of them as workers. The **resistor** is the strict one who limits everybody. The **capacitor** is the water pot, filling and emptying. The **inductor** is the heavy flywheel that hates any sudden change. The **diode** is the gatekeeper who lets people pass one way only. The **transistor** is the clever one: a small touch on its handle controls a big flow.
+
+Every circuit in this syllabus, even a computer chip, is made by these five working together.
+:::
+
+## Resistor: the limiter
+
+It turns electrical energy into heat. $V=IR$ holds at every moment. A resistor **stores nothing**, so it has no memory.
+
+## Capacitor: the store of charge
+
+Put two metal plates close together with an insulator between them. That is a capacitor.
+
+$$Q=CV\qquad C=\frac{\varepsilon A}{d}$$
+
+- Bigger plates or a smaller gap mean more capacitance.
+- The unit is the **farad (F)**. Real parts are µF, nF or pF.
+- The energy is in the **electric field**: $E=\frac12CV^2$.
+
+The current depends on how fast the voltage changes:
+
+$$i=C\frac{dv}{dt}$$
+
+This gives two facts that are used everywhere:
+
+1. **Steady DC does not pass.** When the voltage stops changing, the current is zero. The capacitor is an **open circuit** for DC.
+2. **The voltage across it cannot jump.** A sudden jump would need infinite current.
+
+## Inductor: the flywheel
+
+Wind a wire into a coil. Current in it makes a magnetic field, and the field fights any change of the current.
+
+$$v=L\frac{di}{dt}\qquad E=\tfrac12LI^2$$
+
+- The unit is the **henry (H)**.
+- For steady DC it is just a wire: a **short circuit**.
+- **The current through it cannot jump.** That is why you see a spark when you switch off a motor. The coil tries to keep its current going.
+
+| | Capacitor | Inductor |
+|---|---|---|
+| Stores energy in | electric field | magnetic field |
+| Energy | $\frac12CV^2$ | $\frac12LI^2$ |
+| Cannot jump | voltage | current |
+| For DC, finally | open | short |
+| For very high frequency | short | open |
+| Series | $\frac1C=\frac1{C_1}+\frac1{C_2}$ | $L_1+L_2$ |
+| Parallel | $C_1+C_2$ | $\frac1L=\frac1{L_1}+\frac1{L_2}$ |
+
+Notice that inductors add like resistors, and capacitors do the opposite.
+
+::: check A capacitor and a bulb are in series with a battery. What do you see?
+A short flash, then darkness. The current flows only while the capacitor is filling. After that the capacitor is open for DC.
+:::
+
+::: example energy in a camera flash
+**Question.** A 100 µF capacitor is charged to 300 V. Find its energy.
+
+$E=\frac12CV^2=\frac12\times100\times10^{-6}\times90000=\mathbf{4.5\ J}$.
+
+Released in 1 ms, this is a power of 4500 W. That is how a small battery makes a big flash.
+:::
+
+## Time constant: how long filling takes
+
+Fill a capacitor through a resistor. The voltage rises fast at first and then slowly:
+
+$$v=V(1-e^{-t/RC})$$
+
+$\tau=RC$ is the **time constant**. After $1\tau$ it is 63% full. After $5\tau$ it is more than 99% full. For a coil, $\tau=L/R$.
+
+{{fig:rc-charge}}
+
+## Diode: one-way gate
+
+A diode conducts when its P side is more positive than its N side by about **0.7 V** (silicon) or **0.3 V** (germanium). In the other direction it blocks. It is used to change AC into DC. You will study it fully in Unit 1.
+
+## Transistor: a small signal controls a big one
+
+A tap needs only a gentle turn to control a strong flow. A transistor is that tap.
+
+- **BJT:** a small **base current** controls a larger **collector current**: $I_C=\beta I_B$. It is a *current-controlled* device.
+- **MOSFET:** a **gate voltage** controls the current. The gate takes almost no current. It is a *voltage-controlled* device.
+
+A transistor does two jobs. As a **switch** it is fully on or fully off, as in computers. As an **amplifier** it is partly on and copies a small signal into a bigger one.
+
+::: example base current
+**Question.** A transistor has $\beta=100$ and $I_C=5$ mA. Find $I_B$ and $I_E$.
+
+$I_B=5/100=\mathbf{0.05\ mA}$, that is 50 µA. $I_E=I_C+I_B=\mathbf{5.05\ mA}$.
+:::
+
+::: exam
+The facts "capacitor voltage cannot jump" and "inductor current cannot jump" are the key to every transient question. Series and parallel capacitors also appear inside bridge, filter and MOS questions.
+:::
+
+::: mistake
+- **Adding capacitors like resistors.** In series they become smaller, not larger.
+- **"A capacitor passes current through its insulator."** Charge gathers on one plate and leaves the other. Nothing crosses the gap.
+- **Forgetting to square** the voltage in $\frac12CV^2$. Twice the voltage is four times the energy.
+:::
+
+::: summary
+- $Q=CV$, $C=\varepsilon A/d$, $i=C\,dv/dt$, $E=\frac12CV^2$.
+- $v=L\,di/dt$, $E=\frac12LI^2$.
+- DC: capacitor open, inductor short.
+- $\tau=RC$ or $L/R$; 63% after one, over 99% after five.
+- Diode drop: 0.7 V silicon, 0.3 V germanium.
+- BJT is current controlled, MOSFET is voltage controlled.
+:::

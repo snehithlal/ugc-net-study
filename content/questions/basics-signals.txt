@@ -1,0 +1,78 @@
+? E In a pure capacitor
++ current leads voltage by 90°
+- voltage leads current by 90°
+- both are in phase
+- current lags voltage by 45°
+= CIVIL: in a C, I comes before V.
+? E In a pure inductor
++ voltage leads current by 90°
+- current leads voltage by 90°
+- both are in phase
+- voltage lags current by 45°
+= CIVIL: V comes before I in an L.
+? E The average of a pure sine wave over one full cycle is
++ 0
+- 0.637 $V_m$
+- 0.707 $V_m$
+- $V_m$
+= The positive and negative halves cancel.
+? E The RMS value of a square wave between $+V$ and $-V$ is
++ $V$
+- $V/\sqrt2$
+- $V/\sqrt3$
+- $0$
+= Its square is always V², so the root of the mean is V.
+? M The RMS value of a triangular wave of peak $V_m$ is
++ $V_m/\sqrt3$
+- $V_m/\sqrt2$
+- $V_m/2$
+- $V_m$
+= The mean of the square of a straight ramp is one third of the peak squared.
+? E Indian mains is marked 230 V, 50 Hz. The 230 V is the
++ RMS value
+- peak value
+- average value
+- peak-to-peak value
+= The peak is about 325 V.
+? E When the frequency rises, the reactance of a capacitor
++ falls
+- rises
+- stays the same
+- becomes negative resistance
+= $X_C=1/(2\pi fC)$.
+? E When the frequency rises, the reactance of an inductor
++ rises
+- falls
+- stays the same
+- becomes zero
+= $X_L=2\pi fL$.
+? E The power factor of a purely capacitive circuit is
++ 0
+- 1
+- 0.5
+- 0.707
+= $\cos90°=0$. A pure capacitor uses no average power.
+? M A voltage is $3+4\sqrt2\sin\omega t$ volts. Its RMS value is
++ 5 V
+- 7 V
+- 3 V
+- $4\sqrt2$ V
+= DC is 3 V and the AC part has an RMS of 4 V. $\sqrt{9+16}=5$ V.
+? M The peak of a sine wave is 10 V. It is full-wave rectified. The average value is
++ 6.37 V
+- 7.07 V
+- 3.18 V
+- 0 V
+= $2V_m/\pi=0.637\times10$.
+? E Digital signals survive noise better than analog ones because
++ the receiver only has to tell high from low
+- they use no power
+- noise does not touch digital wires
+- they always have a higher voltage
+= Small errors do not change a 0 into a 1.
+? H Two sine voltages of 10 V peak, 60° apart, are added. The peak of the sum is
++ 17.3 V
+- 20 V
+- 14.1 V
+- 10 V
+= $\sqrt{10^2+10^2+2\times10\times10\cos60°}=\sqrt{300}=17.3$ V.

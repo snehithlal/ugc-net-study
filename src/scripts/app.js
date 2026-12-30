@@ -4,7 +4,7 @@ import { questionCard } from '../lib/question.mjs';
 const KEY = 'esg:v1', DAY = 864e5;
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const base = document.body.dataset.base, page = document.body.dataset.page;
-const blank = () => ({ q: {}, saved: {}, done: {}, notes: {}, flags: {}, tests: [], days: {} });
+const blank = () => ({ q: {}, saved: {}, done: {}, read: {}, notes: {}, flags: {}, tests: [], days: {} });
 let S = blank();
 try { S = { ...blank(), ...JSON.parse(localStorage.getItem(KEY)) }; } catch { /* storage blocked: the site still works, only without memory */ }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { toast('This browser is not letting the site save progress.'); } };
@@ -46,13 +46,17 @@ $$('.q').forEach(dress);
 
 /* Shared numbers */
 function streak() { let n = 0, d = new Date(); if (!S.days[today(d)]) d = new Date(d - DAY); while (S.days[today(d)]) { n++; d = new Date(d - DAY); } return n; }
-$$('meter[data-topics]').forEach((m) => { const n = m.dataset.topics.split(' ').filter((s) => S.done[s]).length; m.value = n; const b = $('.n', m.parentElement); if (b) b.textContent = `${n} of ${m.max}`; });
+$$('meter[data-topics]').forEach((m) => { const n = m.dataset.topics.split(' ').filter((s) => S.done[s]).length; m.value = n; const b = $('.n', m.parentElement); if (b) b.textContent = `${n} of ${m.max}`; m.setAttribute('aria-label', `${n} of ${m.max} finished`); });
 $$('[data-topic]').forEach((a) => { if (S.done[a.dataset.topic]) { a.classList.add('finished'); a.insertAdjacentHTML('beforeend', '<span class="sr"> (finished)</span>'); } });
 if ($('#stats')) { const a = Object.values(S.q), ok = a.filter((x) => x.ok).length; if (a.length) { $('#stats').hidden = false; $('#stats').innerHTML = `<p><b>${streak()}</b> day streak</p><p><b>${a.length}</b> tried</p><p><b>${Math.round(ok / a.length * 100)}%</b> correct</p><p><b>${Object.keys(S.done).length}</b> topics finished</p>`; } }
 
 /* Home */
 if (page === 'home') {
-  if (S.last) { const r = $('#resume'); r.href = base + `learn/${S.last.slug}/${S.last.sec ? '#' + S.last.sec : ''}`; r.textContent = `Continue: ${S.last.title}`; const h = new Date().getHours(); $('#hello').textContent = h < 5 || h >= 21 ? 'Good evening. A little before bed?' : h < 12 ? 'Good morning. Ready to continue?' : h < 17 ? 'Good afternoon. Ready to continue?' : 'Good evening. Ready to continue?'; $('#herotext').textContent = S.last.secName ? `You stopped at "${S.last.secName}".` : 'Pick up where you stopped.'; }
+  const path = JSON.parse($('#path').textContent), left = path.filter((t) => !S.done[t.s]), two = left.filter((t) => t.p === 2), one = left.find((t) => t.p === 1);
+  const cur = S.last && !S.done[S.last.slug] && path.find((t) => t.s === S.last.slug), first = cur || two[0] || one, n = path.indexOf(first) + 1;
+  const up = [...new Set([first, ...two.slice(0, 2), one])].filter(Boolean).slice(0, 3);
+  $('#next').innerHTML = up.map((t) => `<article><a href="${base}learn/${t.s}/"><small>Step ${path.indexOf(t) + 1}. ${esc(t.u)}</small><h2>${esc(t.t)}</h2>${t.x ? `<p>${esc(t.x)}</p>` : ''}<small>${t.m ? `${t.m} min read` : 'Short notes'}<span>${plural(t.n, 'question')}</span></small></a></article>`).join('') || '<p class="empty">You have finished every step. Take a full mock test now.</p>';
+  if ((S.last || Object.keys(S.done).length) && first) { const r = $('#resume'); r.href = base + `learn/${first.s}/${cur && S.last.sec ? '#' + S.last.sec : ''}`; r.textContent = `${cur ? 'Continue' : 'Start'} step ${n}: ${first.t}`; const h = new Date().getHours(); $('#hello').textContent = h < 5 || h >= 21 ? 'Good evening. A little before bed?' : h < 12 ? 'Good morning. Ready to continue?' : h < 17 ? 'Good afternoon. Ready to continue?' : 'Good evening. Ready to continue?'; $('#herotext').textContent = cur && S.last.secName ? `You stopped at "${S.last.secName}".` : `${plural(path.length - left.length, 'step')} finished, ${left.length} to go.`; }
 }
 
 /* Topic list */
@@ -65,11 +69,16 @@ if (topic) {
   const at = (sec, secName) => { S.last = { slug, title, sec, secName, t: Date.now() }; save(); };
   const same = S.last?.slug === slug;
   if (!same) at('', '');
-  else if (S.last.sec && !location.hash) { const bar = document.createElement('p'); bar.className = 'resume'; bar.innerHTML = `<a href="#${esc(S.last.sec)}">Go to where you stopped: ${esc(S.last.secName)}</a>`; $('.jump').after(bar); }
+  else if (S.last.sec && !location.hash) { const bar = document.createElement('p'); bar.className = 'resume'; bar.innerHTML = `<a href="#${esc(S.last.sec)}">Go to where you stopped: ${esc(S.last.secName)}</a>`; $('.steps').after(bar); }
   let ready = false; setTimeout(() => { ready = true; }, 1200); // do not overwrite the saved place while the page is still settling
   const io = new IntersectionObserver((es) => es.forEach((x) => { if (x.isIntersecting && ready) at(x.target.id || x.target.parentElement.id, x.target.dataset.name || x.target.textContent.trim()); }), { rootMargin: '-10% 0px -70% 0px' });
   $$('#lesson h2, #past > h2, #practice > h2').forEach((h) => { const c = h.cloneNode(true); $$('annotation, .katex-html', c).forEach((x) => x.remove()); h.dataset.name = c.textContent.trim(); io.observe(h); });
-  const done = $('#done'), showDone = () => { done.classList.toggle('yes', !!S.done[slug]); done.textContent = S.done[slug] ? 'Finished. Tap to undo.' : 'I have finished this topic'; };
+  const done = $('#done'), showDone = () => { done.classList.toggle('yes', !!S.done[slug]); done.textContent = S.done[slug] ? 'Finished. Tap to undo.' : 'I have finished this topic'; if ($('#nextstep')) $('#nextstep').hidden = !S.done[slug]; steps(); };
+  // The numbered steps at the top get a tick as she completes them
+  function steps() { const put = (k, ok, txt) => { const l = $(`[data-step=${k}]`); if (!l) return; l.classList.toggle('ok', !!ok); if (txt) $('small', l).textContent = txt; };
+    put('read', S.read[slug] || S.done[slug]); for (const [k, sel] of [['past', '#past .q'], ['practice', '#pset .q']]) { const c = $$(sel), n = c.filter((x) => x.dataset.state !== 'new').length; put(k, c.length && n >= c.length, `${n} of ${c.length}`); } put('finish', S.done[slug]); }
+  new IntersectionObserver((es) => { if (es.some((x) => x.isIntersecting) && ready && !S.read[slug]) { S.read[slug] = Date.now(); save(); steps(); } }).observe($('#readend'));
+  topic.addEventListener('tried', () => steps());
   done.onclick = () => { if (S.done[slug]) delete S.done[slug]; else { S.done[slug] = { t: Date.now(), r: 0 }; toast('Well done. It will come back for revision in 2 days.'); } save(); showDone(); }; showDone();
   const note = $('#note'); note.value = S.notes[slug] || ''; note.oninput = () => { if (note.value) S.notes[slug] = note.value; else delete S.notes[slug]; save(); };
   const cards = $$('#pset .q');

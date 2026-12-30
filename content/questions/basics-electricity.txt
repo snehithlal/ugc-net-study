@@ -1,0 +1,90 @@
+? E One ampere is the same as
++ one coulomb per second
+- one joule per coulomb
+- one volt per second
+- one coulomb per volt
+= Current is charge per time.
+? E One volt is the same as
++ one joule per coulomb
+- one coulomb per second
+- one watt per ohm
+- one joule per second
+= Voltage is the energy given to each coulomb.
+? E Conventional current flows
++ from + to − outside the battery
+- from − to + outside the battery
+- in the same direction as the electrons
+- only through the insulation
+= The direction was fixed before electrons were discovered. Electrons go the other way.
+? E In a series circuit, the quantity that is the same in every part is
++ current
+- voltage
+- power
+- resistance
+= There is only one path, so the same charge passes everywhere.
+? E In a parallel circuit, the quantity that is the same for every branch is
++ voltage
+- current
+- power
+- charge
+= All branches join the same two points.
+? M A wire of resistance R is stretched to twice its length. Its new resistance is
++ 4R
+- 2R
+- R/2
+- R
+= Length doubles and area halves, because the volume is fixed. $R=\rho L/A$ becomes 4 times.
+? M A wire of resistance R is cut into four equal pieces, and the pieces are joined in parallel. The resistance is
++ R/16
+- R/4
+- 4R
+- R/8
+= Each piece is R/4. Four in parallel give (R/4)/4 = R/16.
+? E Kirchhoff's current law is a result of the conservation of
++ charge
+- energy
+- momentum
+- mass
+= Charge cannot collect at a junction, so what enters must leave.
+? E Kirchhoff's voltage law is a result of the conservation of
++ energy
+- charge
+- momentum
+- power factor
+= A charge that returns to its starting point has gained no net energy.
+? M A 100 W and a 60 W bulb, both rated 230 V, are joined in series across 230 V. The brighter one is
++ the 60 W bulb
+- the 100 W bulb
+- both are equal
+- neither of them glows at all
+= R = V²/P, so the 60 W bulb has more resistance. The current is the same, so its I²R is larger.
+? E Resistivity of a wire depends on
++ its material and temperature
+- its length
+- its area
+- its length and area
+= Length and area change resistance, not resistivity.
+? E The unit of conductivity is
++ siemens per metre
+- ohm metre
+- ohm per metre
+- siemens metre
+= $\sigma=1/\rho$ and $\rho$ is in Ω·m, so $\sigma$ is in 1/(Ω·m) = S/m.
+? E One unit of electrical energy on a bill is
++ $3.6\times10^6$ J
+- 3600 J
+- 1000 J
+- $3.6\times10^3$ kJ per second
+= 1 kWh = 1000 W × 3600 s.
+? M A 12 V battery has an internal resistance of 1 Ω and feeds a 5 Ω load. The voltage across the load is
++ 10 V
+- 12 V
+- 2 V
+- 11 V
+= I = 12/(5+1) = 2 A. Load voltage = 2 × 5 = 10 V. The other 2 V is lost inside the battery.
+? H Twelve wires of 1 Ω each form a cube. The resistance between two opposite corners (across the body) is
++ 5/6 Ω
+- 1 Ω
+- 7/12 Ω
+- 3/4 Ω
+= Current I splits into 3, then 6, then 3 equal parts. V = I/3 + I/6 + I/3 = 5I/6.

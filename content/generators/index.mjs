@@ -1,12 +1,8 @@
-// Number problems. Each make(pick) returns { q, ans, wrong[], sol } with fresh values.
-// Answers are computed here, never typed by hand.
-const f = (x, d = 2) => { const a = Math.abs(x); if (a !== 0 && (a >= 1e5 || a < 1e-3)) { const e = Math.floor(Math.log10(a)); return `${+(x / 10 ** e).toFixed(2)} × 10<sup>${String(e).replace('-', '−')}</sup>`; } return String(+x.toFixed(d)).replace('-', '−'); };
-const u = (unit, d) => (x) => `${f(x, d)}${unit ? ' ' + unit : ''}`;
-const p10 = (e) => `10<sup>${e}</sup>`;
-const hex = (n, w = 4) => n.toString(16).toUpperCase().padStart(w, '0') + 'H';
-const VT = 0.026;
+// Number problems for the first lessons. New units have their own file in this folder.
+import { f, u, p10, hex, VT } from './kit.mjs';
+import { readdirSync } from 'node:fs';
 
-export const generators = {
+const first = {
   'pn-junction': [
     { level: 'M', make(pick) { const a = pick([15, 16, 17, 18]), d = pick([14, 15, 16, 17]), ni = 1.5e10, k = 10 ** (a + d) / ni ** 2, v = VT * Math.log(k), s = u('V', 3);
       return { q: `A silicon junction has N<sub>A</sub> = ${p10(a)} cm⁻³ and N<sub>D</sub> = ${p10(d)} cm⁻³. With n<sub>i</sub> = 1.5 × 10<sup>10</sup> cm⁻³ and V<sub>T</sub> = 26 mV, the built-in potential is about`, ans: s(v), wrong: [s(VT * Math.log10(k)), s(VT * Math.log(10 ** (a + d) / ni) / 1), s(v / 2)], sol: `V<sub>bi</sub> = V<sub>T</sub> ln(N<sub>A</sub>N<sub>D</sub>/n<sub>i</sub>²).\nN<sub>A</sub>N<sub>D</sub>/n<sub>i</sub>² = ${p10(a + d)} ÷ 2.25 × 10<sup>20</sup> = ${f(k)}.\nIts natural log is ${f(Math.log(k))}.\n0.026 × ${f(Math.log(k))} = <b>${s(v)}</b>. Use ln, not log₁₀.` }; } },
@@ -76,3 +72,6 @@ export const generators = {
     { level: 'H', count: 5, make(pick) { const h = pick([1, 2, 3, 4, 5, 7, 8, 9, 10]), m = pick([10, 20, 25, 40, 50]); let x = Math.abs(30 * h - 5.5 * m); if (x > 180) x = 360 - x; const s = (v) => `${f(v, 1)}°`; return { q: `What is the smaller angle between the hands of a clock at ${h}:${m}?`, ans: s(x), wrong: [s(Math.abs(30 * h - 6 * m) % 180), s(x + 10), s(Math.abs(x - 15)), s(180 - x)], sol: `|30 × ${h} − 5.5 × ${m}| = ${f(Math.abs(30 * h - 5.5 * m), 1)}°.${Math.abs(30 * h - 5.5 * m) > 180 ? ' Subtract from 360.' : ''} Answer: <b>${s(x)}</b>.` }; } },
   ],
 };
+
+const more = await Promise.all(readdirSync('content/generators').filter((n) => /^u\d+|^p1/.test(n)).map((n) => import(/* @vite-ignore */ `${process.cwd()}/content/generators/${n}`)));
+export const generators = Object.assign({}, first, ...more.map((m) => m.default));

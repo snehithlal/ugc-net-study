@@ -1,3 +1,16 @@
+# u0 | 0 | 2 | Warm-up: the basics again
+basics-electricity | Charge, voltage, current and power
+- Voltage is the push, current is the flow, resistance is the narrowness of the path: $V=IR$.
+- Power is how fast energy is used: $P=VI=I^2R=V^2/R$.
+basics-parts | Meet the parts: R, C, L, diode and transistor
+- A resistor limits current, a capacitor stores charge, an inductor resists change of current.
+- A diode lets current pass one way. A transistor lets a small signal control a big one.
+basics-signals | AC, frequency and phase
+- Frequency is how many times a wave repeats each second: $f=1/T$, and $\omega=2\pi f$.
+- RMS is the DC value that gives the same heat: $V_{rms}=V_m/\sqrt2$ for a sine wave.
+basics-maths | The maths you will need
+- Powers of ten, logarithms, decibels, complex numbers, slope and area.
+
 # u1 | 1 | 2 | Semiconductor devices
 energy-bands | Energy bands and effective mass
 - Atoms packed in a crystal spread their single energy levels into bands. The gap between the valence band and the conduction band is $E_g$: 1.12 eV for Si, 0.66 eV for Ge, 1.42 eV for GaAs (300 K).

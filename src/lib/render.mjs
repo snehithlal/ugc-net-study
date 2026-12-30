@@ -1,11 +1,11 @@
 // Markdown -> HTML with maths ($...$, $$...$$), figures ({{fig:name}}) and
-// callout blocks (::: idea | recall | example | mistake | summary).
+// callout blocks (::: story | check | exam | idea | recall | example | mistake | summary).
 import { marked } from 'marked';
 import katex from 'katex';
 import { figures } from './figures.mjs';
 
 const tex = (s, displayMode) => katex.renderToString(s.trim(), { displayMode, throwOnError: true, strict: false });
-const NAMES = { idea: 'In plain words', recall: 'Forgot this?', example: 'Worked example', mistake: 'Common mistakes', summary: 'One-minute revision' };
+const NAMES = { story: 'The story', exam: 'What the exam asks', check: 'Quick check', idea: 'In plain words', recall: 'Forgot this?', example: 'Worked example', mistake: 'Common mistakes', summary: 'One-minute revision' };
 
 export function slugify(s) {
   return s.toLowerCase().replace(/<[^>]+>|\$[^$]*\$/g, '').replace(/&\w+;/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -29,6 +29,7 @@ export function markdown(src) {
       const head = title ? (kind === 'example' ? `Example: ${title}` : title) : NAMES[kind];
       const inner = marked.parse(body);
       const label = marked.parseInline(head);
+      if (kind === 'check') return `<details class="note check"><summary><small>Quick check</small> ${label}</summary>${inner}</details>\n`;
       return kind === 'recall'
         ? `<details class="note recall"><summary>Forgot this? ${title ? marked.parseInline(title) : ''}</summary>${inner}</details>\n`
         : `<section class="note ${kind}"><h3>${label}</h3>${inner}</section>\n`;

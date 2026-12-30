@@ -1,24 +1,24 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { units, topics, ready, pastQuestions } from '../lib/content.mjs';
+import { units, topics, ready, pastQuestions, bySlug, unitLabel } from '../lib/content.mjs';
 import { url } from '../lib/url.mjs';
 const practice = ready.reduce((n, t) => n + t.practice.length, 0);
+const path = topics.map((t) => ({ s: t.slug, t: t.title, u: `${t.unitLabel}, ${t.unitTitle}`, m: t.lesson ? t.minutes : 0, x: t.excerpt, n: t.practice.length + t.past.length, p: t.paper }));
 ---
 <Layout title="Home" page="home">
   <section class="hero">
     <h1 id="hello">Learn it again, simply.</h1>
-    <p id="herotext">Electronic Science for UGC NET in plain English, with solved papers and plenty of practice.</p>
-    <p class="row"><a class="btn" id="resume" href={url('learn/pn-junction/')}>Start reading</a><a class="btn quiet" href={url('practice/#daily')}>Today's five questions</a></p>
+    <p id="herotext">Electronic Science for UGC NET, from the very basics. Follow the steps in order. Each one starts with a story and ends with practice.</p>
+    <p class="row"><a class="btn" id="resume" href={url(`learn/${topics[0].slug}/`)}>Start with step 1</a><a class="btn quiet" href={url('practice/#daily')}>Today's five questions</a></p>
   </section>
   <section class="stats" id="stats" hidden></section>
-  <nav class="pills" aria-label="Units">{units.map((u) => <a href={url('learn/#' + u.id)}>{u.title}</a>)}</nav>
-  <section class="feed">
-    {ready.map((t) => <article><a href={url(`learn/${t.slug}/`)} data-topic={t.slug}><small>{t.paper === 1 ? 'Paper 1' : `Unit ${t.unitNo}`}, {t.unitTitle}</small><h2>{t.title}</h2><p>{t.excerpt}</p><small>{t.minutes} min read<span>{t.practice.length + t.past.length} questions</span></small></a></article>)}
-    <p class="row"><a class="btn quiet" href={url('learn/')}>See all {topics.length} topics</a><a class="btn quiet" href={url('papers/')}>Past papers</a></p>
-  </section>
+  <section class="feed"><h2 class="sec">Up next</h2><div id="next"></div></section>
+  <section><h2>Your path</h2>
+    <ol class="trail">{units.map((u) => <li><a href={url('learn/#' + u.id)}><span><small>{unitLabel(u)}</small>{u.title}</span><small class="n"></small></a><meter min="0" max={u.topics.length} value="0" data-topics={u.topics.map((t) => t.slug).join(' ')}></meter></li>)}</ol></section>
   <section class="facts">
     <h2>The exam in short</h2>
     <p>Three hours, both papers together, on a computer. Paper 1 has 50 questions for 100 marks. Paper 2 has 100 questions for 200 marks. There are no negative marks, so answer everything.</p>
-    <p class="fine">So far: {ready.length} full lessons, {practice} practice questions and {pastQuestions.length} solved past questions.</p>
+    <p class="fine">So far: {ready.length} of {topics.length} full lessons, {practice} practice questions and {pastQuestions.length} solved past questions.</p>
   </section>
+  <script type="application/json" id="path" set:html={JSON.stringify(path).replace(/</g, '\\u003c')} />
 </Layout>

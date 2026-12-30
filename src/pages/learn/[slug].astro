@@ -3,27 +3,27 @@ import Layout from '../../layouts/Layout.astro';
 import { topics, units } from '../../lib/content.mjs';
 import { questionCard } from '../../lib/question.mjs';
 import { url } from '../../lib/url.mjs';
-export const getStaticPaths = () => topics.map((t, i) => ({ params: { slug: t.slug }, props: { t, prev: topics[i - 1], next: topics[i + 1] } }));
-const { t, prev, next } = Astro.props;
+export const getStaticPaths = () => topics.map((t, i) => ({ params: { slug: t.slug }, props: { t, step: i + 1, prev: topics[i - 1], next: topics[i + 1] } }));
+const { t, step, prev, next } = Astro.props;
 const unit = units.find((u) => u.id === t.unit);
 const kind = { video: 'Video', article: 'Article', course: 'Lecture course' };
 const search = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(t.title + (t.paper === 1 ? ' UGC NET paper 1' : ' electronics lecture'));
 ---
 <Layout title={t.title} page="learn" desc={`${t.title}: simple theory, examples and solved questions for UGC NET Electronic Science.`}>
   <article class="topic" data-slug={t.slug} data-title={t.title} data-full={t.lesson ? '1' : ''}>
-    <p class="crumb"><a href={url('learn/#' + unit.id)}>{unit.title}</a></p>
+    <p class="crumb"><a href={url('learn/#' + unit.id)}>{t.unitLabel}, {unit.title}</a></p>
     <h1>{t.title}</h1>
-    <p class="meta">{t.lesson ? `${t.minutes} min read` : 'Short notes'}{t.practice.length > 0 && <span>{t.practice.length} practice questions</span>}{t.past.length > 0 && <span>{t.past.length} from past papers</span>}</p>
-    <nav class="jump" aria-label="On this page">
-      <a href="#lesson">{t.lesson ? 'Lesson' : 'Notes'}</a>
-      {t.past.length > 0 && <a href="#past">Past questions</a>}
-      {t.practice.length > 0 && <a href="#practice">Practice</a>}
-      <a href="#watch">Watch and read</a>
-    </nav>
+    <p class="meta">Step {step} of {topics.length}<span>{t.lesson ? `${t.minutes} min read` : 'Short notes'}</span></p>
+    <nav class="steps" aria-label="Steps in this topic"><ol>
+      <li data-step="read"><a href="#lesson">Read</a></li>
+      {t.past.length > 0 && <li data-step="past"><a href="#past">Past questions<small></small></a></li>}
+      {t.practice.length > 0 && <li data-step="practice"><a href="#practice">Practice<small></small></a></li>}
+      <li data-step="finish"><a href="#finish">Finish</a></li>
+    </ol></nav>
     <section id="lesson" class="prose">
       {t.lesson && <details class="toc"><summary>What is in this lesson</summary><ol>{t.lesson.headings.map((h) => <li><a href={'#' + h.id}>{h.text}</a></li>)}</ol></details>}
       {t.lesson ? <Fragment set:html={t.lesson.html} /> : <><p class="soon">The full lesson for this topic is not written yet. These notes cover the points asked most often.</p><ul class="notes">{t.notes.map((n) => <li set:html={n} />)}</ul></>}
-      <button class="btn done" id="done" type="button">I have finished this topic</button>
+      <span id="readend"></span>
     </section>
     {t.past.length > 0 && <section id="past"><h2>Past questions, solved</h2><p>Try each one first. Then tap the eye.</p><Fragment set:html={t.past.map((q, i) => questionCard(q, i + 1)).join('')} /></section>}
     {t.practice.length > 0 && <section id="practice"><h2>Practice questions</h2>
@@ -36,6 +36,9 @@ const search = 'https://www.youtube.com/results?search_query=' + encodeURICompon
       <ul class="links">{t.links.map((l) => <li><a href={l.url} target="_blank" rel="noopener"><b>{l.title}</b><small>{kind[l.type]}</small></a></li>)}
         <li><a href={search} target="_blank" rel="noopener"><b>Find more videos on YouTube</b><small>Opens a search for this topic</small></a></li></ul></section>
     <section id="mynotes"><h2>My notes</h2><label>Saved on this device as you type<textarea id="note" rows="4" placeholder="Write a formula or a point to remember"></textarea></label></section>
+    <section id="finish"><h2>Finish this step</h2><p id="finishtext">Mark it finished when the recap makes sense and most practice questions feel easy. It comes back for a short revision in 2 days.</p>
+      <button class="btn done" id="done" type="button">I have finished this topic</button>
+      {next && <p id="nextstep" hidden><a class="btn" href={url(`learn/${next.slug}/`)}>Next step: {next.title}</a></p>}</section>
     <nav class="pager" aria-label="Next and previous topic">{prev ? <a href={url(`learn/${prev.slug}/`)}><small>Previous</small>{prev.title}</a> : <span />}{next && <a href={url(`learn/${next.slug}/`)}><small>Next</small>{next.title}</a>}</nav>
   </article>
 </Layout>
