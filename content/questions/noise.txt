@@ -1,0 +1,100 @@
+? E Thermal noise power depends on
++ temperature and bandwidth
+- resistance only
+- the DC current only
+- the length of the wire
+~ $P=kTB$.
+= k is a constant, so only T and B matter.
+? E Thermal noise is called white because
++ its power density is the same at all frequencies
+- it can be seen
+- it is made by light
+- it has no power
+~ White light has all colours.
+= White light has all colours equally.
+Thermal noise has all frequencies equally (up to very high ones).
+? E The noise figure of an ideal noiseless amplifier is
++ 0 dB
+- 1 dB
+- 3 dB
+- infinite
+~ F = 1.
+= Input and output S/N are the same, so F = 1.
+$10\log1=0$ dB.
+? E In a chain of amplifiers, the total noise figure depends mostly on
++ the first stage
+- the last stage
+- the largest stage
+- the power supply
+~ Later noise is divided by the gain before it.
+= Friis: later terms are divided by $G_1$, $G_1G_2$, ….
+With large first gain, only $F_1$ matters.
+? E Flicker noise is important at
++ low frequencies
+- high frequencies
+- all frequencies equally
+- optical frequencies only
+~ 1/f.
+= Its power density goes as 1/f.
+So it is large near DC.
+? E Shot noise comes from
++ the random crossing of single charges over a junction
+- heat in a resistor
+- lightning
+- poor soldering
+~ Rain on a tin roof.
+= Current is not smooth; charges arrive one by one at random.
+? M The noise power spectral density and the autocorrelation function are
++ a Fourier transform pair
+- equal
+- inverse of each other
+- not related
+~ Wiener and Khinchine.
+= The Wiener-Khinchine theorem says that the Fourier transform of $R(\tau)$ is the power spectral density.
+? M Two independent noise voltages of 3 µV and 4 µV rms are in series. The total is
++ 5 µV
+- 7 µV
+- 1 µV
+- 12 µV
+~ Add the powers.
+= $\sqrt{3^2+4^2}=\sqrt{25}=5$ µV.
+? E If the bandwidth is made four times larger, the thermal noise voltage becomes
++ two times
+- four times
+- sixteen times
+- unchanged
+~ $V\propto\sqrt B$.
+= $\sqrt4=2$.
+The noise power becomes four times.
+? E The variance of a random signal with zero mean is its
++ average power
+- peak value
+- DC value
+- frequency
+~ $\sigma^2=E[x^2]-m^2$.
+= With m = 0, the variance is the mean square.
+The mean square is the average power (in 1 Ω).
+? M An amplifier has a noise temperature of 290 K. Its noise figure is
++ 3 dB
+- 0 dB
+- 1 dB
+- 6 dB
+~ $F=1+T_e/290$.
+= $F=1+1=2$.
+$10\log2=3$ dB.
+? M The autocorrelation of ideal white noise is
++ an impulse at $\tau=0$
+- a constant
+- a sine wave
+- a triangle
+~ It has no memory.
+= Two values at different times have no relation, so $R(\tau)=0$ for $\tau\ne0$.
+The inverse transform of a flat spectrum is an impulse.
+? E In a satellite receiver, the low noise amplifier is placed
++ at the antenna, before the long cable
+- at the end of the cable
+- after the mixer
+- after the detector
+~ A lossy cable first would spoil the noise figure.
+= By Friis, the first element decides.
+A cable of loss L in front would add its full loss to the noise figure.

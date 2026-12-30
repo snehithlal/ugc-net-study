@@ -1,0 +1,101 @@
+? E Light is kept in the core of an optical fibre by
++ total internal reflection
+- diffraction
+- the photoelectric effect
+- polarisation
+~ The core has a larger index than the cladding.
+= Light hits the boundary at an angle above the critical angle.
+All of it returns to the core.
+? E The loss of silica fibre is lowest near
++ 1550 nm
+- 850 nm
+- 1310 nm
+- 633 nm
+~ About 0.2 dB/km.
+= Scattering falls with wavelength and infrared absorption grows.
+Their sum is lowest near 1550 nm.
+? E A step index fibre carries a single mode if V is less than
++ 2.405
+- 1
+- 3.832
+- 10
+~ The first zero of the Bessel function $J_0$.
+= $V<2.405$ leaves only the basic mode.
+? E Rayleigh scattering in a fibre is proportional to
++ $1/\lambda^4$
+- $\lambda^4$
+- $1/\lambda$
+- $\lambda^2$
+~ The same law makes the sky blue.
+= Short wavelengths (blue) scatter much more.
+So long wavelengths are used in fibres.
+? E A laser diode works by
++ stimulated emission
+- spontaneous emission
+- thermal emission
+- secondary emission
+~ L.A.S.E.R.: the S and E.
+= Light Amplification by Stimulated Emission of Radiation.
+An LED uses spontaneous emission.
+? E Which photodetector has internal gain?
++ avalanche photodiode
+- PIN photodiode
+- solar cell
+- LED
+~ Multiplying by impact.
+= A high reverse voltage makes carriers knock out others.
+One photon then gives many electrons.
+? E Intermodal dispersion does not exist in
++ single mode fibre
+- multimode step index fibre
+- multimode graded index fibre
+- plastic multimode fibre
+~ It needs several paths.
+= With only one mode there is only one path.
+Chromatic dispersion still remains.
+? E Sending many wavelengths through one fibre is called
++ WDM
+- TDM
+- CDMA
+- PCM
+~ W for wavelength.
+= Each colour is an independent channel.
+? E An EDFA amplifies light directly near
++ 1550 nm
+- 850 nm
+- 633 nm
+- 400 nm
+~ Erbium.
+= Erbium ions emit between about 1530 and 1565 nm.
+This is just the window of lowest loss.
+? M In a graded index fibre, the intermodal dispersion is small because
++ rays with longer paths travel faster
+- all rays have the same length
+- the core is very thin
+- there is no cladding
+~ Where is the index smaller?
+= Outer rays go further but through a lower index, so they move faster.
+They arrive nearly together with the centre ray.
+? E Compared with an LED, a laser diode has
++ a narrower spectrum
+- a wider spectrum
+- a lower speed
+- no threshold current
+~ Coherent light.
+= Stimulated emission gives nearly one wavelength.
+So chromatic dispersion is smaller too.
+? E The acceptance angle of a fibre depends on
++ the refractive indices of core and cladding
+- the length of the fibre
+- the power of the source
+- the bit rate
+~ $\sin\theta_a=\sqrt{n_1^2-n_2^2}$.
+= Only $n_1$ and $n_2$ (and the outside medium) appear in the formula.
+? M The peak of extra loss near 1380 nm is caused by
++ OH⁻ ions (water)
+- Rayleigh scattering
+- bending
+- erbium
+~ Moisture during production.
+= OH⁻ ions absorb light at about 1380 nm.
+Modern "low water peak" fibres remove most of it.

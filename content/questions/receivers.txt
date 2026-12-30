@@ -1,0 +1,109 @@
+? E The intermediate frequency of ordinary AM broadcast receivers is
++ 455 kHz
+- 10.7 MHz
+- 1605 kHz
+- 10 kHz
+~ 10.7 MHz belongs to FM.
+= AM: 455 kHz. FM: 10.7 MHz.
+? E The selectivity of a superheterodyne receiver is mostly decided by the
++ IF stage
+- RF stage
+- audio stage
+- antenna
+~ Where is the one excellent filter?
+= The IF amplifier has fixed, sharp tuned circuits.
+They separate the wanted station from its neighbours.
+? E Image rejection must be done
++ before the mixer
+- in the IF amplifier
+- in the detector
+- in the loudspeaker
+~ After the mixer, both have the same frequency.
+= The mixer turns the signal and the image into the same IF.
+So only the RF stage can remove the image.
+? E The job of the AGC is to
++ keep the output level nearly constant
+- select the station
+- make the local oscillation
+- remove the carrier
+~ Strong and weak stations should sound the same.
+= AGC lowers the gain for strong signals and raises it for weak ones.
+? E The mixer stage gives an output at
++ the sum and difference of the signal and LO frequencies
+- the signal frequency only
+- twice the LO only
+- zero frequency always
+~ Multiplying two sine waves.
+= $\cos A\cos B=\frac12[\cos(A-B)+\cos(A+B)]$.
+The IF filter keeps the difference.
+? E The limiter in an FM receiver removes
++ amplitude changes
+- frequency changes
+- the message
+- the image
+~ In FM, the size carries no message.
+= Noise mostly changes the size of the wave.
+Cutting the size to a constant value removes that noise.
+? M A higher intermediate frequency gives
++ better image rejection
+- better selectivity
+- a lower image frequency
+- a lower local oscillator frequency
+~ The image is $2f_{IF}$ away.
+= A larger IF puts the image further away.
+The RF stage can then reject it easily.
+? M Why is the local oscillator set above the signal in AM receivers?
++ the needed tuning ratio of the oscillator is smaller
+- the oscillator is cheaper to run
+- the image vanishes
+- the audio becomes louder
+~ Compare 990 to 2060 with 80 to 1150.
+= Above: 2060/990 = 2.1.
+Below: 1150/80 = 14, impossible for a normal variable capacitor.
+? E The ability of a receiver to pick up weak signals is its
++ sensitivity
+- selectivity
+- fidelity
+- stability
+~ Sensitive ears.
+= Sensitivity is the smallest input giving a standard output.
+Selectivity is about neighbours, fidelity about a true copy.
+? E Which block comes just after the mixer?
++ IF amplifier
+- RF amplifier
+- audio amplifier
+- antenna
+~ The mixer makes the IF.
+= Antenna → RF → mixer → IF → detector → audio.
+? M Two tuned RF stages have image rejection ratios of 10 and 8. The total is
++ 80
+- 18
+- 2
+- 9
+~ One after the other.
+= Stages in a row multiply.
+$10\times8=80$.
+? E De-emphasis is used in
++ FM receivers
+- AM transmitters
+- AM receivers
+- radar receivers only
+~ It undoes something done at the transmitter.
+= The FM transmitter raises the high audio notes (pre-emphasis).
+The receiver lowers them again, and the noise with them.
+? E The drawback of a tuned radio frequency (TRF) receiver is that
++ its bandwidth changes over the band
+- it has an image frequency
+- it needs an IF of 455 kHz
+- it cannot detect AM
+~ $BW=f/Q$.
+= All its filters are tuned to the station.
+With nearly the same Q, the bandwidth grows with frequency.
+? M In a superheterodyne receiver, to select another station we change
++ the RF tuning and the LO frequency
+- the IF
+- the detector
+- the audio gain
+~ The IF is always the same.
+= The LO must stay one IF above the new station.
+The RF circuit is tuned with it on the same shaft (ganged tuning).

@@ -1,0 +1,100 @@
+? E In TDM, all signals
++ use the whole band but at different times
+- use different bands all the time
+- use different codes at the same time
+- use different cables
+~ Time division.
+= Each signal has its own time slot.
+In its slot, it may use the full bandwidth.
+? E Guard bands are needed in
++ FDM
+- TDM
+- PCM
+- CDMA
+~ Neighbours in frequency.
+= Real filters are not perfectly sharp.
+Guard bands keep neighbouring channels apart.
+? E The bit rate of a T1 line is
++ 1.544 Mbit/s
+- 2.048 Mbit/s
+- 64 kbit/s
+- 8 Mbit/s
+~ 193 bits, 8000 times a second.
+= $(24\times8+1)\times8000=1.544$ Mbit/s.
+? E In CDMA, users are separated by
++ different codes
+- different time slots
+- different frequencies
+- different antennas
+~ Different languages in one room.
+= All send at the same time on the same band.
+The receiver multiplies by the right code to get one user.
+? E The near-far problem in CDMA is solved with
++ power control
+- guard bands
+- a longer antenna
+- time slots
+~ A close user is too loud.
+= Each phone is told to raise or lower its power.
+Then all arrive at the base station with equal strength.
+? E GSM uses
++ a combination of FDMA and TDMA
+- only CDMA
+- only FDMA
+- OFDMA
+~ 200 kHz carriers and 8 time slots.
+= The band is cut into 200 kHz carriers (FDMA).
+Each has 8 time slots (TDMA).
+? M The largest throughput of slotted ALOHA is about
++ 36.8%
+- 18.4%
+- 50%
+- 100%
+~ $1/e$.
+= Pure ALOHA: $1/2e=18.4\%$.
+With slots the danger time is half, so the throughput doubles to 36.8%.
+? E Bluetooth uses
++ frequency hopping
+- FM broadcasting
+- pure ALOHA
+- wavelength division
+~ It changes channel 1600 times a second.
+= Hopping lets it live beside Wi-Fi in the 2.4 GHz band.
+? M In OFDM, the carriers may overlap without disturbing each other because they are
++ orthogonal
+- very strong
+- far apart
+- modulated by FM
+~ At the peak of one, all the others are zero.
+= The spacing is 1/T.
+Over one symbol, the product of two different carriers averages to zero.
+? E The method for sharing one optical fibre by using many colours is
++ WDM
+- TDM
+- CDMA
+- ALOHA
+~ Colour = wavelength.
+= Wavelength division multiplexing sends many wavelengths together.
+? E One frame of a PCM telephone system lasts
++ 125 µs
+- 64 µs
+- 1 ms
+- 8 ms
+~ 8000 frames each second.
+= $1/8000=125\times10^{-6}$ s.
+? E Wi-Fi avoids collisions with
++ CSMA/CA
+- CSMA/CD
+- pure ALOHA
+- FDMA only
+~ A radio cannot listen while it shouts.
+= Collision **detection** is not possible in radio, so it uses collision **avoidance**.
+Wired Ethernet used CSMA/CD.
+? M Statistical TDM is better than synchronous TDM because
++ slots are given only to users who have data
+- it needs no address
+- it uses guard bands
+- every user always has a fixed slot
+~ No empty seats on the bus.
+= In synchronous TDM, idle users waste slots.
+Statistical TDM gives slots on demand, but must send an address with the data.

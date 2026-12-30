@@ -1,0 +1,107 @@
+## The story
+
+::: story Listening in a crowded wedding hall
+You can hear a friend whisper in an empty room. In a wedding hall with a brass band you cannot, even if he shouts a little. What matters is not how loud he is, but **how loud compared with the noise.**
+
+In 1964 two engineers, Penzias and Wilson, had a horn antenna with a strange hiss. They cooled the parts. They even cleaned out the pigeons that lived in it. The hiss stayed, the same in every direction, day and night, equal to a warmth of 3 kelvin. It was the leftover heat of the **Big Bang**. They got a Nobel Prize for noise that they could not remove.
+:::
+
+## Where noise comes from
+
+**External:** atmosphere (lightning; below 30 MHz), sun and stars, machines.
+
+**Internal:**
+
+| Noise | Reason | Behaviour |
+|---|---|---|
+| **Thermal (Johnson)** | random motion of electrons in a resistor | **white**: the same at all frequencies |
+| **Shot** | current is made of single charges crossing a junction | white, $I_n=\sqrt{2qI_{dc}B}$ |
+| **Flicker (1/f)** | surface traps | large at **low** frequency |
+| **Transit time** | electrons take time to cross | grows at very high frequency |
+| Burst (popcorn) | defects | random jumps |
+
+## Thermal noise
+
+$$P_n=kTB\qquad V_n=\sqrt{4kTRB}$$
+
+$k=1.38\times10^{-23}$ J/K, $T$ in **kelvin**, $B$ in Hz. At 290 K, $kT=4\times10^{-21}$ W/Hz $=\mathbf{-174\ dBm/Hz}$.
+
+The available power does **not** depend on R. Resistors in series: add R. Voltages of independent noise: $V=\sqrt{V_1^2+V_2^2}$.
+
+::: example noise voltage
+**Question.** Find the noise voltage of 10 kΩ at 300 K in a bandwidth of 10 kHz.
+
+$\sqrt{4\times1.38\times10^{-23}\times300\times10^4\times10^4}=\sqrt{1.656\times10^{-12}}=\mathbf{1.29\ \mu V}$.
+:::
+
+## Noise figure and noise temperature
+
+**Noise factor:**
+
+$$F=\frac{(S/N)_{in}}{(S/N)_{out}}\ge1\qquad NF=10\log_{10}F\text{ (dB)}$$
+
+A perfect amplifier has $F=1$ (0 dB): it amplifies the noise that comes in but adds none.
+
+**Equivalent noise temperature:** how hot a resistor at the input would have to be to make the added noise.
+
+$$T_e=(F-1)T_0,\qquad T_0=290\text{ K}$$
+
+::: example noise temperature
+**Question.** An amplifier has a noise figure of 3 dB. Find $T_e$.
+
+**Step 1.** $F=10^{0.3}=2$.
+
+**Step 2.** $T_e=(2-1)\times290=\mathbf{290\ K}$.
+:::
+
+## Stages in a row: Friis formula
+
+$$F=F_1+\frac{F_2-1}{G_1}+\frac{F_3-1}{G_1G_2}+\dots\qquad T_e=T_1+\frac{T_2}{G_1}+\frac{T_3}{G_1G_2}+\dots$$
+
+**The first stage decides almost everything.** So a satellite dish has its **low noise amplifier (LNA)** directly at the antenna. Use **ratios**, not dB.
+
+{{fig:friis}}
+
+::: example two stages
+**Question.** Stage 1: $F=2$, gain 10. Stage 2: $F=6$. Find the total.
+
+$F=2+\dfrac{5}{10}=\mathbf{2.5}$ (4 dB). In the reverse order (stage 2 also has gain 10): $6+\dfrac1{10}=6.1$. The quiet stage must be first.
+:::
+
+A lossy cable of loss $L$ has $F=L$: a cable before the amplifier is very harmful.
+
+## Random signals
+
+Noise cannot be predicted, only described by averages.
+
+- **Mean** = DC value. **Mean square** = total power. **Variance** $\sigma^2$ = AC power $=E[x^2]-m^2$. **Standard deviation** = AC rms.
+- **Gaussian:** $p(x)=\dfrac1{\sqrt{2\pi}\sigma}e^{-(x-m)^2/2\sigma^2}$. The sum of many small random effects (central limit theorem).
+- **Stationary:** the averages do not change with time. **Ergodic:** time average = average over many copies.
+- **Autocorrelation** $R(\tau)=E[x(t)x(t+\tau)]$: even, largest at 0, $R(0)$ = power.
+- **Wiener-Khinchine theorem:** $R(\tau)$ and the **power spectral density** are a Fourier pair.
+- **White noise:** flat density $N_0/2$; its autocorrelation is an **impulse**.
+- Through a filter: $S_o(f)=|H(f)|^2S_i(f)$.
+
+**Matched filter:** $h(t)=s(T-t)$; gives the largest output S/N, $2E/N_0$.
+
+::: check You double the bandwidth of a receiver. What happens to the noise power?
+It **doubles** (+3 dB). So never use more bandwidth than the signal needs.
+:::
+
+::: exam
+$\sqrt{4kTRB}$, NF ↔ $T_e$, Friis for two stages, and the PSD-autocorrelation pair.
+:::
+
+::: mistake
+- **Celsius in place of kelvin.**
+- **Putting dB into Friis.** Convert first.
+- **Adding noise voltages directly.** Add the squares.
+:::
+
+::: summary
+- $P=kTB$, $V=\sqrt{4kTRB}$; −174 dBm/Hz.
+- Shot: $\sqrt{2qIB}$. Flicker: 1/f.
+- $F=(S/N)_i/(S/N)_o$; $T_e=(F-1)290$.
+- $F=F_1+(F_2-1)/G_1$: first stage matters.
+- PSD ↔ autocorrelation. White noise ↔ impulse.
+:::

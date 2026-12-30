@@ -1,0 +1,105 @@
+? E A walkie-talkie is an example of
++ half duplex
+- simplex
+- full duplex
+- multiplex
+~ You say "over" and then listen.
+= Both can send, but only one at a time.
+? E The ASCII code uses
++ 7 bits
+- 5 bits
+- 8 bits without parity
+- 16 bits
+~ 128 characters.
+= $2^7=128$ characters.
+The eighth bit may carry parity.
+? E Routing is the job of which OSI layer?
++ network
+- data link
+- transport
+- physical
+~ Layer 3, IP addresses.
+= The network layer finds the path of packets through many networks.
+? E Modem stands for
++ modulator-demodulator
+- mode-emitter
+- modern-emulator
+- module-demultiplexer
+~ It works in both directions.
+= It changes bits into an analog signal and back.
+? E Which protocol gives reliable delivery in the right order?
++ TCP
+- UDP
+- IP
+- ARP
+~ It sends acknowledgements.
+= TCP makes a connection, numbers the bytes and sends lost ones again.
+UDP does not.
+? E A switch normally works at the OSI layer called
++ data link
+- network
+- physical
+- application
+~ It reads MAC addresses.
+= MAC addresses belong to layer 2, the data link layer.
+A router reads IP addresses (layer 3).
+? E In asynchronous communication, each character is framed by
++ a start bit and stop bit(s)
+- a common clock wire
+- an IP address
+- a guard band
+~ The receiver must know when a character begins.
+= The start bit wakes the receiver.
+The stop bit gives time before the next character.
+? E SONET OC-3 has a rate of
++ 155.52 Mbit/s
+- 51.84 Mbit/s
+- 103.68 Mbit/s
+- 622.08 Mbit/s
+~ $3\times51.84$.
+= $3\times51.84=155.52$ Mbit/s.
+OC-12 is 622.08.
+? E Data unit of the data link layer is the
++ frame
+- packet
+- segment
+- bit
+~ Transport: segment. Network: packet.
+= Physical: bit. Data link: frame. Network: packet. Transport: segment.
+? E Encryption and compression belong to the OSI layer called
++ presentation
+- session
+- transport
+- network
+~ How the data is shown.
+= The presentation layer deals with the form of the data.
+? E An IPv6 address has
++ 128 bits
+- 32 bits
+- 48 bits
+- 64 bits
+~ IPv4 has 32, MAC has 48.
+= $2^{128}$ addresses: enough for every grain of sand.
+? M In which switching method is a fixed path kept for the whole conversation?
++ circuit switching
+- packet switching
+- message switching
+- statistical switching
+~ Old telephone exchange.
+= The path is reserved from beginning to end, even during silence.
+? M In RS-232, a logic 1 is represented by
++ −3 V to −15 V
+- +3 V to +15 V
+- 0 V
+- +5 V only
+~ It is the opposite of what you expect.
+= Mark (1) is negative, space (0) is positive.
+This is why a MAX232 chip is needed next to a microcontroller.
+? E A hub works at the
++ physical layer
+- data link layer
+- network layer
+- session layer
+~ It only repeats bits.
+= It does not look at any address.
+It repeats the electrical signal to every port.

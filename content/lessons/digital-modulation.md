@@ -1,0 +1,110 @@
+## The story
+
+::: story Copying a painting by numbers
+Suppose you must send a painting to a friend by telephone. You cannot send the paint. But you can put a grid over it and say, square by square: "5, 5, 7, 2…" If the grid is fine and there are enough numbers, your friend paints it again and nobody sees the difference. Even with a bad line, "seven" stays "seven".
+
+Alec Reeves had this idea for voice in 1937: **measure the voice many times each second and send only the numbers.** It was called **PCM**. It needed so many parts that nobody used it for years. Today every call, song and film is numbers. And to send the numbers by radio, we let them change a carrier: its size, its frequency or its phase.
+:::
+
+## Sampling
+
+{{fig:sampling}}
+
+**Nyquist theorem:** $f_s\ge2f_m$. $2f_m$ is the **Nyquist rate**. Below it, high frequencies come back as false low ones: **aliasing**. An **anti-aliasing filter** before sampling removes what is too high.
+
+- Telephone: voice to 3.4 kHz, sampled at 8 kHz. CD: 44.1 kHz.
+- PAM, PWM, PPM: the pulse's height, width or position carries the sample (still analog).
+
+## PCM: sample, quantise, code
+
+$$L=2^n\text{ levels}\qquad\text{step }\Delta=\frac{V_{pp}}{L}\qquad R=nf_s$$
+
+- **Quantisation error** is at most $\pm\Delta/2$; its power is $\Delta^2/12$.
+- For a full sine wave:
+
+$$SNR=6.02n+1.76\text{ dB}$$
+
+**Each extra bit gives 6 dB.** Smallest bandwidth: $R/2$.
+
+**Companding:** small voices get small steps. **µ-law** (µ = 255; USA, Japan), **A-law** (A = 87.6; India, Europe).
+
+::: example telephone voice
+**Question.** 8000 samples/s, 256 levels. Find the bit rate and the SNR of a full sine wave.
+
+**Step 1.** $n=\log_2256=8$. $R=8\times8000=\mathbf{64\ kbit/s}$.
+
+**Step 2.** $6.02\times8+1.76=\mathbf{49.9\ dB}$.
+:::
+
+## DPCM and delta modulation
+
+- **DPCM:** send only the difference from a prediction. Fewer bits.
+- **Delta modulation (DM):** one bit: up or down one step.
+  - **Slope overload:** the signal rises faster than the steps can follow. Avoid: $\dfrac\Delta{T_s}\ge\left|\dfrac{dm}{dt}\right|_{max}$, for a sine $\Delta f_s\ge2\pi f_mA$.
+  - **Granular noise:** the step is too big on a flat signal.
+- **Adaptive DM:** changes the step size.
+
+## Moving a carrier with bits
+
+| Name | What changes | Notes |
+|---|---|---|
+| **ASK** (OOK) | amplitude | simple; suffers from noise |
+| **FSK** | frequency | constant size; wide band |
+| **BPSK** | phase 0° / 180° | best error rate of binary schemes |
+| **QPSK** | 4 phases, 2 bits | half the bandwidth, same bit error rate as BPSK |
+| **QAM** | amplitude and phase | many bits: 16-QAM has 4, 64-QAM has 6 |
+
+{{fig:constellation}}
+
+**Baud (symbol rate)** $=\dfrac{R_b}{\log_2M}$. Null-to-null bandwidth:
+
+- ASK, BPSK: $2R_b$. QPSK: $R_b$. M-PSK, QAM: $\dfrac{2R_b}{\log_2M}$.
+- FSK: $2R_b+(f_1-f_2)$. **MSK**: $1.5R_b$ (smooth phase; GMSK in GSM).
+
+(With ideal filtering the minimum is half of these.)
+
+::: example bandwidth of QPSK
+**Question.** 10 Mbit/s with QPSK. Find the baud and the null-to-null bandwidth.
+
+Baud $=10/2=\mathbf{5\ Mbaud}$. Bandwidth $=2\times5=\mathbf{10\ MHz}$.
+:::
+
+## Error probability
+
+Depends on the **distance** between the points and on $E_b/N_0$:
+
+| Scheme | $P_e$ |
+|---|---|
+| **BPSK, QPSK** (coherent) | $Q\left(\sqrt{2E_b/N_0}\right)$ |
+| **ASK, FSK** (coherent) | $Q\left(\sqrt{E_b/N_0}\right)$ |
+| DPSK | $\frac12e^{-E_b/N_0}$ |
+| FSK, non-coherent | $\frac12e^{-E_b/2N_0}$ |
+
+So BPSK needs **3 dB** less than FSK for the same error rate. **DPSK** needs no carrier recovery: a bit is the *change* of phase.
+
+**Gray coding:** neighbours differ in only one bit, so a small error spoils only one bit.
+
+**Line codes:** NRZ, RZ, **Manchester** (a change in the middle of every bit: clock included, no DC; Ethernet), AMI. **ISI** (pulses run into each other) is reduced with raised cosine pulses: $B=\dfrac{R_b}2(1+\alpha)$. The **eye diagram** shows it.
+
+::: check Why not always use 1024-QAM?
+The points are very close together. A little noise moves one into its neighbour.
+:::
+
+::: exam
+PCM bit rate and SNR, Nyquist rate of a sum of signals (take the highest frequency), slope overload, baud and bits, ranking by error rate.
+:::
+
+::: mistake
+- **Bit rate = baud.** Only when M = 2.
+- **Adding all frequencies for Nyquist.** Take only the highest, then double it.
+- **"QPSK has more errors than BPSK."** Per bit they are equal.
+:::
+
+::: summary
+- $f_s\ge2f_m$; aliasing below.
+- $R=nf_s$; SNR $=6.02n+1.76$ dB.
+- DM: slope overload (step small), granular (step large).
+- Baud $=R_b/\log_2M$. QPSK: 2 bits, 16-QAM: 4.
+- BPSK best; FSK and ASK 3 dB worse.
+- Manchester carries its own clock.
+:::

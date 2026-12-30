@@ -1,0 +1,154 @@
+? E The lowest layer of an IoT system is the
++ perception (sensing) layer
+- application layer
+- network layer
+- business layer
+~ Where the world is touched.
+= Sensors and actuators form the first layer.
+Then come network, processing and application.
+? E MQTT is based on
++ publish and subscribe
+- request and response only
+- polling by the user
+- circuit switching
+~ There is a broker in the middle.
+= Devices publish messages on topics.
+The broker gives them to all subscribers.
+? E Zigbee is built on the standard
++ IEEE 802.15.4
+- IEEE 802.11
+- IEEE 802.3
+- IEEE 802.16
+~ 802.11 is Wi-Fi and 802.3 is Ethernet.
+= 802.15.4 is for low-rate, low-power personal area networks.
+? E Which protocol runs on UDP and suits small devices?
++ CoAP
+- HTTP
+- MQTT
+- FTP
+~ Constrained Application Protocol.
+= CoAP is like a small HTTP over UDP.
+MQTT normally uses TCP.
+? E LoRa is chosen for IoT mainly because of its
++ long range and low power
+- very high data rate
+- video quality
+- wired connection
+~ LoRa = Long Range.
+= It sends little data over kilometres and a battery lasts for years.
+? E Processing data near the sensor instead of in a distant centre is called
++ edge computing
+- cloud computing
+- batch processing
+- circuit switching
+~ At the border of the network.
+= The edge is close to where the data is born.
+It lowers the delay and the traffic.
+? E A device that changes an electrical signal into a movement is
++ an actuator
+- a sensor
+- a gateway
+- a broker
+~ It acts.
+= A sensor turns a physical quantity into a signal.
+An actuator (motor, valve, relay) does the reverse.
+? E IPv6 is important for IoT because it
++ gives a huge number of addresses
+- is faster than light
+- needs no router
+- uses less electricity in sensors
+~ 128 bits.
+= $2^{128}$ addresses are enough for every device.
+IPv4 has only about 4.3 billion.
+? E A passive RFID tag gets its energy from
++ the field of the reader
+- a battery inside
+- a solar cell
+- the network cable
+~ A bus card has no battery.
+= The reader's field induces a voltage in the coil of the tag.
+? E The device that joins a sensor network to the internet is the
++ gateway
+- actuator
+- transducer
+- comparator
+~ A door between two worlds.
+= It translates between, for example, Zigbee and IP.
+? M An emergency brake in a car should use edge computing because
++ the delay to the cloud is too long
+- the cloud is too small
+- the edge has more storage
+- the cloud cannot calculate
+~ At 100 km/h a car moves 28 m in one second.
+= A trip to the cloud can take 100 ms or more and may fail.
+The decision must be made in the car.
+? E In MQTT, the central server that passes messages on is the
++ broker
+- router
+- client
+- topic
+~ Like an agent in a market.
+= Publishers send to the broker.
+The broker sends to the subscribers of that topic.
+? M Which one is not an LPWAN technology?
++ Bluetooth LE
+- LoRaWAN
+- Sigfox
+- NB-IoT
+~ WAN = wide area.
+= Bluetooth LE has low power, but reaches only some tens of metres.
+The others reach kilometres.
+? E The biggest worry when homes and hospitals use IoT is
++ security and privacy
+- the colour of devices
+- too few sensors in the world
+- lack of applications
+~ Who else can see the camera?
+= Many small devices have weak protection.
+Their data can be very personal.
+? M The usual topology of a Zigbee network that lets messages hop from node to node is
++ mesh
+- bus
+- point to point only
+- ring
+~ Like a net.
+= Each node can pass on the messages of others.
+If one node fails, another path is used.
+? E Which is a typical short-range technology for contactless payment?
++ NFC
+- LoRa
+- NB-IoT
+- WiMAX
+~ A few centimetres only.
+= Near Field Communication works at 13.56 MHz within about 4 cm.
+The very short range is a safety feature.
+? M QoS 2 in MQTT means that a message is delivered
++ exactly once
+- at most once
+- at least once
+- never
+~ 0, 1 and 2 give more and more care.
+= QoS 0: at most once. QoS 1: at least once. QoS 2: exactly once.
+? E In which layer of IoT does a "smart home" app belong?
++ application
+- perception
+- network
+- physical
+~ What the user sees.
+= The application layer offers the service to people.
+? M M2M differs from IoT mainly because M2M
++ usually links machines directly in a closed system
+- always needs people
+- uses only light
+- has no sensors
+~ Is the internet needed?
+= M2M is often a direct link between two machines.
+IoT connects many things through the internet with cloud services.
+? M A smart farm uses 200 sensors that send 20 bytes every 10 minutes. The main design target should be
++ low power
+- high bandwidth
+- high-resolution display
+- a very fast processor
+~ Who will change 200 batteries?
+= The data is tiny and slow.
+Long battery life is what matters.

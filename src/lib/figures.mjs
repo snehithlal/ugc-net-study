@@ -446,3 +446,58 @@ export const figures = {};
   const b = ln('M20 100H345M338 95l7 5-7 5') + ln('M40 100V30H50V100M250 100V30H260V100', 'c1') + ln('M134 100V74H144V100', 'c2') + t(45, 22, 'pulse', mid) + t(255, 22, 'next pulse', mid) + t(139, 66, 'echo', mid) + ln('M45 116H139M51 111l-6 5 6 5M133 111l6 5-6 5') + t(92, 132, 't: R = ct/2', mid) + ln('M45 146H255M51 141l-6 5 6 5M249 141l6 5-6 5') + t(180, 162, 'T = 1/PRF: the echo must return within this time', mid);
   figures['radar-pulse'] = fig(360, 170, b, 'A short pulse goes out, then the radar listens.');
 }
+
+{ // Superhet
+  const bx = (x, y, w, a, c = 'part') => `<rect class="${c}" x="${x}" y="${y}" width="${w}" height="34" rx="3"/>` + t(x + w / 2, y + 21, a, mid);
+  const b = ln('M14 34V20M6 12L14 20L22 12M14 34V47H30', 'w') + bx(30, 30, 50, 'RF amp') + ln('M80 47H98') + bx(98, 30, 50, 'mixer', 'nside') + ln('M148 47H166') + bx(166, 30, 56, 'IF amp', 'pside') + ln('M222 47H240') + bx(240, 30, 56, 'detector') + ln('M268 64V90') + bx(240, 90, 56, 'audio') + ln('M296 107H320M320 100V114L334 124V90Z') + bx(88, 90, 70, 'oscillator') + ln('M123 90V64') + t(194, 22, 'fixed 455 kHz', mid) + t(55, 22, 'station', mid);
+  figures.superhet = fig(350, 134, b, 'The oscillator and mixer move every station to the same IF, where the sharp filter is.');
+}
+{ // Friis chain
+  const amp2 = (x, w, a, b2) => `<path class="part" d="M${x} 24L${x + 60} 54L${x} 84Z"/>` + t(x + 20, 58, a, mid) + t(x + 28, 102, b2, mid);
+  const b = ln('M20 54H50') + amp2(50, 60, '1', 'F₁ = 2, G₁ = 10') + ln('M110 54H160') + amp2(160, 60, '2', 'F₂ = 6') + ln('M220 54H250') + t(262, 50, 'F = 2 + 5/10') + t(262, 66, '= 2.5');
+  figures.friis = fig(350, 112, b, 'The noise of stage 2 is divided by the gain of stage 1.');
+}
+{ // Entropy curve
+  const H = (p) => p <= 0 || p >= 1 ? 0 : -(p * Math.log2(p) + (1 - p) * Math.log2(1 - p)); let d = ''; for (let i = 0; i <= 60; i++) d += (i ? 'L' : 'M') + (60 + i * 4) + ' ' + (130 - 96 * H(i / 60)).toFixed(1);
+  const b = ln('M60 20V130H320') + ln(d, 'c1') + ln('M180 34V130M60 34H180', 'dash') + t(52, 38, '1', 'text-anchor="end"') + t(52, 134, '0', 'text-anchor="end"') + t(180, 146, '0.5', mid) + t(300, 146, '1', mid) + t(316, 124, 'p') + t(68, 18, 'H (bits)') + t(188, 28, 'most uncertain');
+  figures.entropy = fig(350, 152, b, 'Entropy of a yes/no source. A fair coin is the hardest to guess.');
+}
+{ // Hamming distance
+  const b = '<circle class="nside" cx="90" cy="64" r="62"/><circle class="pside" cx="250" cy="64" r="62"/>' + ln('M90 64H250') + [90, 143, 197, 250].map((x, i) => `<circle class="dot" cx="${x}" cy="64" r="4"/>` + t(x, 52, ['000', '001', '011', '111'][i], mid)).join('') + t(90, 108, 'read as 000', mid) + t(250, 108, 'read as 111', mid) + t(170, 84, 'd = 3', mid);
+  figures.hamming = fig(340, 136, b, 'Code words 000 and 111. One error stays nearer to the right word, so it can be corrected.');
+}
+
+{ // Sampling
+  let d = ''; const y = (x) => 66 - 34 * Math.sin((x - 30) / 42) - 10 * Math.sin((x - 30) / 17); for (let x = 30; x <= 320; x += 4) d += (x > 30 ? 'L' : 'M') + x + ' ' + y(x).toFixed(1);
+  let s = ''; for (let x = 44; x <= 320; x += 20) s += ln(`M${x} 122V${y(x).toFixed(1)}`, 'c2') + `<circle class="dot" cx="${x}" cy="${y(x).toFixed(1)}" r="3"/>`;
+  figures.sampling = fig(350, 146, ln('M24 122H332') + ln(d, 'c1') + s + t(180, 140, 'time', mid), 'Sampling: only the height at each orange line is kept and sent as a number.');
+}
+{ // Constellations
+  const ax = (x) => ln(`M${x - 44} 60H${x + 44}M${x} 16V104`), p = (x, y) => `<circle class="dot" cx="${x}" cy="${y}" r="4"/>`; const q = []; for (const i of [-30, -10, 10, 30]) for (const j of [-30, -10, 10, 30]) q.push(p(296 + i, 60 + j));
+  const b = ax(60) + p(30, 60) + p(90, 60) + ax(178) + [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([i, j]) => p(178 + 21 * i, 60 + 21 * j)).join('') + ax(296) + q.join('') + t(60, 124, 'BPSK', mid) + t(60, 138, '1 bit', mid) + t(178, 124, 'QPSK', mid) + t(178, 138, '2 bits', mid) + t(296, 124, '16-QAM', mid) + t(296, 138, '4 bits', mid) + t(30, 48, '0', mid) + t(90, 48, '1', mid);
+  figures.constellation = fig(350, 146, b, 'Each point is one symbol. More points carry more bits, but they are closer together.');
+}
+{ // FDM and TDM
+  const c = ['pside', 'nside', 'part', 'dep1']; let b = ln('M30 20V110H165M190 20V110H330'); [0, 1, 2, 3].forEach((i) => { b += `<rect class="${c[i]}" x="34" y="${88 - i * 21}" width="124" height="17"/>` + t(96, 101 - i * 21, 'user ' + (i + 1), mid); }); [0, 1, 2, 3, 4, 5].forEach((i) => { b += `<rect class="${c[i % 4]}" x="${194 + i * 22}" y="26" width="19" height="80"/>` + t(203.5 + i * 22, 70, i % 4 + 1, mid); });
+  b += t(98, 126, 'time', mid) + t(260, 126, 'time', mid) + t(30, 14, 'frequency', mid + ' dx="14"') + t(204, 14, 'frequency', mid) + t(98, 142, 'FDM', mid) + t(260, 142, 'TDM', mid);
+  figures['fdm-tdm'] = fig(350, 148, b, 'FDM: everyone has a part of the band all the time. TDM: everyone has the whole band for a short time.');
+}
+{ // OSI
+  const n = ['Application', 'Presentation', 'Session', 'Transport', 'Network', 'Data link', 'Physical'], e = ['web, mail', 'format, secrecy', 'open and close', 'TCP, UDP', 'router, IP', 'switch, MAC', 'cable, hub'];
+  figures.osi = fig(330, 176, n.map((x, i) => `<rect class="${i < 3 ? 'pside' : i < 4 ? 'dep1' : 'nside'}" x="50" y="${6 + i * 24}" width="120" height="21" rx="3"/>` + t(36, 21 + i * 24, 7 - i, mid) + t(110, 21 + i * 24, x, mid) + t(184, 21 + i * 24, e[i])).join(''), 'Data goes down the floors at the sender and up again at the receiver.');
+}
+
+{ // Cells
+  const hx = (x, y, r = 24) => 'M' + [0, 1, 2, 3, 4, 5].map((k) => (x + r * Math.cos(k * Math.PI / 3)).toFixed(1) + ' ' + (y + r * Math.sin(k * Math.PI / 3)).toFixed(1)).join('L') + 'Z'; let b = ''; const w = 36, h = 41.6, cl = ['pside', 'nside', 'dep1'];
+  for (let c = 0; c < 8; c++) for (let r = 0; r < 3; r++) { const x = 44 + c * w, y = 30 + r * h + (c % 2 ? h / 2 : 0), k = (((r - Math.floor(c / 2) + c * 2) % 3) + 3) % 3; const kk = ((c + 2 * r + (c % 2 ? 1 : 0)) % 3 + 3) % 3; b += `<path class="${cl[(c % 2 ? (2 * r + 1 + 0) : 2 * r) % 3]}" style="stroke:currentColor;stroke-width:1" d="${hx(x, y)}"/>` + t(x, y + 4, 'ABC'[(c % 2 ? (2 * r + 1) : 2 * r) % 3], mid); }
+  figures.cells = fig(345, 158, b, 'Cluster of 3: cells with the same letter use the same frequencies. They never touch each other.');
+}
+{ // Fibre
+  const b = '<rect class="pside" x="40" y="24" width="280" height="96"/><rect class="nside" x="40" y="48" width="280" height="48"/>' + ln('M8 92L40 72L88 49L136 95L184 49L232 95L280 49L320 88', 'c2') + ln('M4 72H336', 'dash') + t(180, 40, 'cladding, n₂ (smaller)', mid) + t(180, 112, 'cladding', mid) + t(184, 88, 'core, n₁', mid);
+  figures.fibre = fig(345, 130, b, 'A ray that enters within the acceptance angle is reflected again and again inside the core.');
+}
+{ // IoT chain
+  const bx = (x, c, a, b2) => `<rect class="${c}" x="${x}" y="24" width="68" height="44" rx="4"/>` + t(x + 34, 43, a, mid) + t(x + 34, 57, b2, mid);
+  const ar = (x) => ln(`M${x} 46H${x + 17}M${x + 11} 41l6 5-6 5`);
+  figures.iot = fig(350, 104, bx(6, 'nside', 'sensor', 'node') + ar(75) + bx(94, 'part', 'gateway', 'radio, IP') + ar(163) + bx(182, 'dep1', 'cloud', 'or edge') + ar(251) + bx(270, 'pside', 'app', 'people') + ln('M304 68V88H40V68M35 75l5-7 5 7') + t(172, 102, 'command to an actuator', mid), 'Data goes up, decisions come back.');
+}

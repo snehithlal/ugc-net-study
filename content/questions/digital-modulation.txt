@@ -1,0 +1,110 @@
+? E To rebuild a signal with a highest frequency of 5 kHz, it must be sampled at least at
++ 10 kHz
+- 5 kHz
+- 2.5 kHz
+- 20 kHz
+~ Nyquist: twice.
+= $f_s\ge2f_m=2\times5=10$ kHz.
+? E Adding one bit to a PCM word improves the SNR by about
++ 6 dB
+- 3 dB
+- 1 dB
+- 10 dB
+~ The step becomes half.
+= Half the step gives a quarter of the noise power.
+$10\log4=6$ dB.
+? E Slope overload happens in
++ delta modulation
+- PCM
+- FDM
+- QPSK
+~ The staircase cannot climb quickly enough.
+= DM moves only one step per sample.
+A steep signal runs away from it.
+? E In QPSK, each symbol carries
++ 2 bits
+- 1 bit
+- 4 bits
+- 8 bits
+~ $\log_24$.
+= Four phases can name 00, 01, 10 and 11.
+? E A sampling rate that is too low causes
++ aliasing
+- quantisation noise
+- slope overload
+- companding
+~ A false low frequency appears.
+= High frequencies fold back into the band.
+In films, wheels seem to turn backwards for the same reason.
+? E Which binary scheme needs the least $E_b/N_0$ for a given error rate (coherent)?
++ BPSK
+- ASK
+- FSK
+- OOK
+~ The two points are farthest apart.
+= The points are at $+\sqrt{E_b}$ and $-\sqrt{E_b}$.
+This is the largest distance, 3 dB better than FSK.
+? E Companding is used in PCM to
++ improve the SNR of weak signals
+- increase the bandwidth
+- remove the carrier
+- change frequency
+~ Small steps for small voices.
+= With equal steps, a weak signal has few levels and much noise.
+Companding gives it finer steps.
+? E Which modulation changes both amplitude and phase?
++ QAM
+- FSK
+- BPSK
+- MSK
+~ Quadrature **amplitude** modulation.
+= Two carriers at 90° have their own amplitudes.
+Their sum changes in size and phase.
+? M A signal is $\cos(2000\pi t)+\cos(6000\pi t)$. Its Nyquist rate is
++ 6 kHz
+- 2 kHz
+- 8 kHz
+- 3 kHz
+~ Highest frequency only.
+= The frequencies are 1 kHz and 3 kHz.
+Twice the highest: 6 kHz.
+? E In Manchester coding there is always
++ a change in the middle of each bit
+- a large DC part
+- no change at all
+- a change only for ones
+~ The clock hides in it.
+= Each bit is half high, half low.
+So the receiver can recover the clock, and the DC value is zero.
+? M Granular noise in delta modulation occurs when
++ the step is too large for a slowly changing signal
+- the step is too small for a fast signal
+- the sampling is too fast
+- the carrier is missing
+~ It jumps up and down on a flat road.
+= The staircase goes up and down around a flat signal.
+A smaller step reduces it, but then slope overload is worse.
+? M Compared with BPSK at the same bit rate, QPSK needs
++ half the bandwidth and has the same bit error rate
+- the same bandwidth and half the errors
+- double the bandwidth
+- half the bandwidth and double the $E_b/N_0$
+~ Two independent BPSK signals on carriers at 90°.
+= Two bits per symbol halve the symbol rate, so half the bandwidth.
+Each of the two carriers behaves like a BPSK signal, so the error rate per bit is the same.
+? E Gray coding is used in a constellation so that
++ neighbouring points differ in one bit
+- all bits are equal
+- the power is zero
+- the bandwidth is infinite
+~ The usual mistake is to choose a neighbour.
+= Noise mostly moves a point into the next one.
+With Gray code this spoils only one bit.
+? E DPSK has the advantage that it
++ needs no coherent carrier at the receiver
+- has the lowest error rate
+- needs no phase change
+- is an analog method
+~ The previous bit is the reference.
+= The receiver compares each phase with the one before.
+So no exact carrier copy is needed. The error rate is a little worse than BPSK.
