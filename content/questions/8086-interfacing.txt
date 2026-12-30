@@ -1,0 +1,113 @@
+? E The interrupt vector table of the 8086 occupies
++ 1 KB at the lowest addresses
+- 1 KB at the highest addresses
+- 64 KB
+- 256 bytes
+~ 256 entries of 4 bytes.
+= $256\times4=1024$ bytes = 1 KB.
+It begins at 00000H.
+? E NMI in the 8086 is interrupt type
++ 2
+- 0
+- 1
+- 4
+~ 0 divide, 1 step, 2 ...
+= Type 0: divide error. Type 1: single step.
+Type 2: NMI. Type 3: breakpoint. Type 4: overflow.
+? E Which chip is an interrupt controller?
++ 8259
+- 8255
+- 8253
+- 8251
+~ 55 ports, 59 interrupts.
+= 8255: parallel ports. 8253: timer. 8251: serial.
+8259: interrupt controller.
+? E Which chip is used for serial communication?
++ 8251
+- 8255
+- 8259
+- 8279
+~ USART.
+= The 8251 changes parallel data to serial and back.
+8279 is for keyboard and display.
+? E During DMA, the buses are controlled by
++ the DMA controller
+- the processor
+- the memory chip
+- the interrupt controller
+~ The processor steps aside.
+= After HLDA, the processor disconnects itself from the buses.
+The DMA controller gives the addresses and control signals.
+? E The last instruction of an interrupt service routine should be
++ IRET
+- RET
+- HLT
+- INT 3
+~ What was pushed at the beginning?
+= Flags, CS and IP were pushed.
+RET would restore only the address.
+IRET also restores the flags.
+? E An interrupt that cannot be blocked by software is
++ NMI
+- INTR
+- a key press through 8259
+- a timer through INTR
+~ Non-maskable.
+= CLI clears IF and blocks INTR.
+NMI does not look at IF.
+? E `CLI` in the 8086
++ blocks INTR interrupts
+- allows INTR interrupts
+- clears the screen
+- clears the carry flag
+~ CLear Interrupt flag.
+= It makes IF = 0, so INTR requests are ignored.
+CLC clears the carry.
+? M The control register of an 8255 is selected when A1 A0 is
++ 11
+- 00
+- 01
+- 10
+~ Count up: A, B, C, control.
+= 00 port A, 01 port B, 10 port C, 11 control.
+? M In the 8253 timer, the square wave generator is mode
++ 3
+- 0
+- 1
+- 5
+~ Mode 2 gives narrow pulses; the next one is square.
+= Mode 0: interrupt on end of count. Mode 1: one-shot.
+Mode 2: rate generator. Mode 3: square wave.
+? E The 8284 chip gives the 8086 its
++ clock
+- interrupt vectors
+- DMA requests
+- serial data
+~ It has a crystal beside it.
+= The 8284 is the clock generator.
+It divides the crystal frequency by 3 and also handles READY and RESET.
+? E The READY pin is used to
++ add wait states for slow memory or devices
+- reset the processor
+- start DMA
+- select minimum mode
+~ "Wait, I am not ready."
+= If READY is low, the processor inserts wait states between T3 and T4.
+So slow memory gets more time.
+? M In memory mapped I/O, a device can be accessed with
++ any instruction that uses memory
+- only IN and OUT
+- only MOV with AL
+- no instruction
+~ The device looks like a memory cell.
+= Its address is a part of the memory map.
+So MOV, ADD, AND and all others can be used.
+IN and OUT belong to I/O mapped devices.
+? M How many bus cycles does the 8086 need to read a word at an odd address?
++ 2
+- 1
+- 4
+- 3
+~ The two bytes lie in different rows.
+= The first byte is in the odd bank of one row and the second in the even bank of the next.
+They cannot be read together, so two cycles are needed.

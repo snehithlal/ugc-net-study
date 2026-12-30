@@ -1,0 +1,111 @@
+? E $\nabla\cdot\vec B=0$ means that
++ single magnetic poles do not exist
+- there is no magnetic field
+- B is uniform
+- the current is zero
+~ No tap and no drain for B.
+= Divergence shows where lines begin or end.
+Lines of B never begin or end, so there is no single pole.
+? E The magnetic field at a distance r from a long straight wire varies as
++ $1/r$
+- $1/r^2$
+- $r$
+- it is constant
+~ Ampere's law on a circle.
+= $H\times2\pi r=I$.
+$H=I/2\pi r$.
+? E Two long parallel wires carry current in the same direction. They
++ attract each other
+- repel each other
+- have no force between them
+- rotate
+~ Opposite to the rule for charges.
+= The field of wire 1 at wire 2, with $F=I\times B$, gives a force towards wire 1.
+So they attract.
+? E Lenz's law is a result of the conservation of
++ energy
+- charge
+- momentum
+- mass
+~ What if the induced current helped the change?
+= If it helped, the current would grow by itself and give free energy.
+So it must oppose.
+? E The field inside a long solenoid depends on
++ the current and the number of turns per metre
+- its radius
+- its total length only
+- the wire thickness only
+~ $H=nI$.
+= The formula has only n and I.
+The radius does not matter for a long solenoid.
+? E The unit of magnetic flux density is
++ tesla
+- weber
+- ampere per metre
+- henry
+~ Weber per square metre.
+= Flux: weber. H: A/m. Inductance: henry.
+B: Wb/m² = tesla.
+? E A magnetic force on a moving charge does no work because it is
++ perpendicular to the velocity
+- always zero
+- opposite to the velocity
+- along the velocity
+~ $\vec v\times\vec B$.
+= Work = force × distance along the force.
+A cross product is perpendicular to v, so there is no part along the motion.
+? E Faraday's law says that an induced voltage is proportional to the
++ rate of change of flux
+- flux itself
+- square of the flux
+- resistance of the coil
+~ Only while the magnet moves.
+= $e=-N\,d\phi/dt$.
+A constant flux has zero rate and gives nothing.
+? M The number of turns of a solenoid is doubled, with the same length and area. Its inductance becomes
++ 4 times
+- 2 times
+- half
+- unchanged
+~ $L=\mu N^2A/l$.
+= N is squared: $2^2=4$.
+? E Materials with $\mu_r$ slightly less than 1 are
++ diamagnetic
+- paramagnetic
+- ferromagnetic
+- superconducting only
+~ They are weakly pushed away by a magnet.
+= Dia: below 1. Para: slightly above 1. Ferro: much larger.
+? E The area of a B-H loop shows the
++ energy lost in each cycle per unit volume
+- permeability
+- resistance of the core
+- number of turns
+~ Work done to turn the domains.
+= $\oint H\,dB$ has the unit J/m³.
+It becomes heat in every cycle.
+? M The coupling coefficient of two coils is 0.5, with $L_1=4$ mH and $L_2=9$ mH. The mutual inductance is
++ 3 mH
+- 6 mH
+- 6.5 mH
+- 18 mH
+~ $M=k\sqrt{L_1L_2}$.
+= $\sqrt{4\times9}=6$.
+$0.5\times6=3$ mH.
+? M Inside a solid round wire with uniform current, the magnetic field
++ grows in proportion to the distance from the centre
+- is zero everywhere
+- falls as $1/r$
+- is constant
+~ How much current is inside a circle of radius r?
+= Enclosed current goes as $r^2$.
+$H\times2\pi r\propto r^2$, so $H\propto r$.
+Outside it falls as 1/r.
+? E The relation between B and the vector potential A is
++ $\vec B=\nabla\times\vec A$
+- $\vec B=\nabla\cdot\vec A$
+- $\vec A=\nabla\times\vec B$
+- $\vec B=-\nabla A$
+~ The divergence of a curl is always zero.
+= $\nabla\cdot B=0$ is always true if B is the curl of something.
+That something is called A.

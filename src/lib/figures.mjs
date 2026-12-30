@@ -373,3 +373,41 @@ export const figures = {};
   b += ln('M106 56V74H35V56M31 62l4-6 4 6') + t(70, 88, 'fix and repeat', mid);
   figures['hdl-flow'] = fig(360, 96, b, 'From words to a working chip. Most time is spent in the first loop.');
 }
+
+{ // DMA handshake
+  const B = (x, y, a) => `<rect class="part" x="${x}" y="${y}" width="84" height="40"/>` + t(x + 42, y + 24, a, mid);
+  const b = B(10, 20, 'processor') + B(262, 20, 'DMA controller').replace('DMA controller', 'DMA') + B(10, 104, 'memory') + B(262, 104, 'device') + ln('M262 32H94M100 27l-6 5 6 5M94 48H262M256 43l6 5-6 5') + t(178, 27, '1. HOLD', mid) + t(178, 62, '2. HLDA: buses are yours', mid) + ln('M94 124H262M100 119l-6 5 6 5M256 119l6 5-6 5', 'c2') + t(178, 116, '3. data go directly', mid);
+  figures['dma-flow'] = fig(360, 152, b, 'DMA. The processor steps aside and data move straight between memory and the device.');
+}
+{ // 8051 RAM map
+  const R = (y, h, c, a, n) => `<rect class="${c}" x="110" y="${y}" width="130" height="${h}"/>` + t(104, y + 12, a, 'text-anchor="end" class="sm"') + t(175, y + h / 2 + 4, n, mid);
+  const b = R(16, 34, 'dep1', '80H to FFH', 'SFR') + R(56, 44, 'part', '30H to 7FH', 'general, 80 bytes') + R(100, 26, 'nside', '20H to 2FH', '128 single bits') + R(126, 18, 'pside', '18H', 'bank 3') + R(144, 18, 'pside', '10H', 'bank 2') + R(162, 18, 'pside', '08H', 'bank 1') + R(180, 18, 'pside', '00H', 'bank 0') + t(248, 176, 'stack starts here', '') + t(248, 190, 'after reset', '');
+  figures['ram-map'] = fig(360, 206, b, 'Internal memory of the 8051, from the lowest address at the bottom.');
+}
+{ // Addressing modes
+  const cell = (x, y, s, w = 52) => `<rect class="part" x="${x}" y="${y}" width="${w}" height="24"/>` + t(x + w / 2, y + 16, s, mid);
+  let b = t(10, 30, 'MOV A,#40H') + cell(120, 14, '40H') + t(182, 30, 'the number itself') + t(10, 74, 'MOV A,40H') + cell(196, 58, '55H') + ln('M88 70H196M190 65l6 5-6 5') + t(222, 98, 'RAM 40H', mid + ' class="sm"') + t(10, 134, 'MOV A,@R0') + cell(100, 118, '40H') + t(126, 156, 'R0', mid + ' class="sm"') + ln('M152 130H196M190 125l6 5-6 5') + cell(196, 118, '55H') + t(222, 156, 'RAM 40H', mid + ' class="sm"') + t(262, 74, 'look once') + t(262, 134, 'look twice');
+  figures['addr-modes'] = fig(360, 164, b, 'Immediate, direct and register indirect. All that changes is where the data is found.');
+}
+
+{ // Timer overflow
+  const b = ln('M40 20V130H345') + ln('M60 92L200 30V130L345 66', 'c1') + ln('M40 30H345', 'dash') + t(34, 34, 'FFFFH', 'text-anchor="end" class="sm"') + t(34, 134, '0000H', 'text-anchor="end" class="sm"') + dot(60, 92) + t(66, 108, 'you load EC78H') + t(206, 24, 'overflow: TF = 1') + ln('M60 146H200M66 141l-6 5 6 5M194 141l6 5-6 5') + t(130, 162, 'the delay you want', mid);
+  figures['timer-count'] = fig(360, 170, b, 'The timer only counts up. Start it nearer to the top for a shorter delay.');
+}
+{ // Matrix keypad
+  let b = ''; [0, 1, 2, 3].forEach((i) => { b += ln(`M60 ${30 + i * 32}H220`, i === 1 ? 'c2' : 'w') + t(52, 34 + i * 32, i === 1 ? 'row 2 = 0' : `row ${i + 1} = 1`, 'text-anchor="end" class="sm"') + ln(`M${88 + i * 36} 14V146`, i === 2 ? 'c1' : 'w') + t(88 + i * 36, 160, i === 2 ? '0' : '1', mid); });
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) b += `<circle class="${r === 1 && c === 2 ? 'nside' : 'part'}" cx="${88 + c * 36}" cy="${30 + r * 32}" r="9"/>`;
+  b += t(240, 62, 'this key is pressed') + t(240, 78, '(row 2, column 3)') + t(158, 176, 'columns are read here', mid);
+  figures.keypad = fig(360, 184, b, 'Make one row 0 at a time and read the columns. A 0 in a column shows the pressed key.');
+}
+{ // Field lines
+  let b = ''; for (let k = 0; k < 12; k++) { const a = k * Math.PI / 6, c = Math.cos(a), s = Math.sin(a), X = (r) => (70 + r * c).toFixed(1) + ' ' + (75 + r * s).toFixed(1); b += ln(`M${X(15)}L${X(56)}`, 'c2'); }
+  b += '<circle class="pside" cx="70" cy="75" r="14"/>' + t(70, 80, '+', mid) + `<circle cx="70" cy="75" r="36" class="dash"/>` + t(70, 148, 'point: 1/r²', mid);
+  b += '<rect class="pside" x="176" y="20" width="8" height="110"/>' + [36, 58, 80, 102, 118].map((y) => ln(`M186 ${y}H222M174 ${y}H138`, 'c2')).join('') + t(180, 148, 'sheet: constant', mid);
+  b += '<rect class="pside" x="268" y="20" width="8" height="110"/><rect class="nside" x="330" y="20" width="8" height="110"/>' + [36, 58, 80, 102, 118].map((y) => ln(`M278 ${y}H328M322 ${y - 4}l6 4-6 4`, 'c2')).join('') + t(303, 148, 'two plates: uniform', mid);
+  figures['field-lines'] = fig(360, 158, b, 'Where lines spread out, the field becomes weaker. The dashed circle has the same potential everywhere.');
+}
+{ // Field of a wire
+  const b = [22, 42, 62].map((r) => `<circle cx="100" cy="78" r="${r}" class="c1"/>`).join('') + ln('M118 65l4 9 5-8M138 60l4 9 5-8M157 55l4 9 6-8', 'c1') + '<circle class="part" cx="100" cy="78" r="9"/>' + '<circle class="dot" cx="100" cy="78" r="3"/>' + t(100, 158, 'current towards you', mid) + ln('M210 20V140H345') + ln(curve((x) => 1 / x, 0.42, 4, (x, y) => [210 + x * 33, 140 - y * 46]), 'c2') + t(216, 18, 'H') + t(345, 156, 'distance', 'text-anchor="end"') + t(262, 80, 'H = I/2πr');
+  figures['wire-field'] = fig(360, 164, b, 'Field lines are circles round the wire. They get further apart, because H falls as 1/r.');
+}

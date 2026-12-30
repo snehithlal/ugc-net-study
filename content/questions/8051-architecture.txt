@@ -1,0 +1,119 @@
+? E The 8051 has how many I/O pins?
++ 32
+- 40
+- 16
+- 8
+~ Four ports.
+= $4\times8=32$.
+The chip has 40 pins in total, but the others are for power, clock and control.
+? E After reset, the stack pointer of the 8051 holds
++ 07H
+- 00H
+- 08H
+- FFH
+~ The first push goes to 08H.
+= SP is 07H after reset.
+A push first adds 1, so the first byte goes to 08H.
+? E The bit addressable part of the 8051 RAM is
++ 20H to 2FH
+- 00H to 1FH
+- 30H to 7FH
+- 80H to FFH
+~ 16 bytes = 128 bits.
+= 00H to 1FH: register banks.
+20H to 2FH: bit addressable.
+30H to 7FH: general.
+? E Each register bank of the 8051 has how many registers?
++ 8
+- 4
+- 16
+- 32
+~ R0 to R7.
+= Four banks of 8 registers use 32 bytes, 00H to 1FH.
+? E Which member of the family has no ROM on the chip?
++ 8031
+- 8051
+- 8751
+- 8052
+~ Its EA pin must be grounded.
+= The 8031 is the ROM-less version.
+So its program is always in an outside memory.
+? E Which port of the 8051 has **no** second function?
++ P1
+- P0
+- P2
+- P3
+~ P0 and P2 carry addresses, P3 has serial and interrupts.
+= Only P1 is free of any second job (in the 8051).
+? E The 8051 uses separate memories for program and data. This arrangement is called
++ Harvard
+- von Neumann
+- RISC only
+- cache
+~ The 8086 has one memory for both.
+= Separate spaces: Harvard.
+One common memory: von Neumann (Princeton).
+? E To use an 8051 port pin as an input, one must first
++ write 1 to it
+- write 0 to it
+- reset the chip
+- connect it to ground
+~ Turn off the pull-down transistor.
+= Writing 1 turns off the lower transistor.
+The outside signal can then set the level freely.
+? M PSW = 18H. The active register bank is
++ bank 3
+- bank 0
+- bank 1
+- bank 2
+~ RS1 is bit 4 and RS0 is bit 3.
+= 18H = 0001 1000.
+Bits 4 and 3 are both 1.
+RS1 RS0 = 11: bank 3.
+? E The signal used to read outside program memory of the 8051 is
++ PSEN
+- RD
+- WR
+- ALE
+~ Program Store ENable.
+= RD and WR are for outside data memory.
+PSEN is for outside program memory.
+? E The low-power bits IDL and PD are in the register
++ PCON
+- TCON
+- SCON
+- PSW
+~ Power CONtrol.
+= TCON: timers. SCON: serial. PSW: flags.
+PCON: power control, with IDL, PD and SMOD.
+? M The stack of the 8051 grows
++ towards higher addresses
+- towards lower addresses
+- in the ROM
+- in both directions
+~ Opposite to the 8086.
+= PUSH adds 1 to SP and then stores.
+So it grows upwards in the internal RAM.
+? E Which flag is **missing** in the PSW of the 8051?
++ zero flag
+- carry flag
+- overflow flag
+- parity flag
+~ JZ tests A itself.
+= PSW has CY, AC, F0, RS1, RS0, OV and P.
+There is no zero flag; JZ and JNZ look at the accumulator.
+? M The bit with address 00H lies in the byte
++ 20H
+- 00H
+- 08H
+- 80H
+~ Where does the bit addressable area begin?
+= Bit addresses 00H to 7FH are in bytes 20H to 2FH.
+Bit 00H is bit 0 of byte 20H.
+? E How many interrupt sources does the 8051 have (without reset)?
++ 5
+- 2
+- 3
+- 8
+~ Two outside, two timers, one serial.
+= INT0, INT1, TF0, TF1 and serial (RI or TI): 5.

@@ -1,0 +1,116 @@
+## The story
+
+::: story Five ways to find a book
+"Bring me the book." There are many ways to say which one. *"This one in my hand"* (immediate). *"The one your brother is holding"* (register). *"The one on shelf 30"* (direct). *"Look at the paper in your brother's hand; it has the shelf number"* (indirect). *"Start at shelf 100 and go further by the number I say"* (indexed).
+
+The 8051 finds its data in these same five ways. They are the **addressing modes**, and the whole instruction set uses them again and again. If you can read the signs `#` and `@`, you already know half of it.
+:::
+
+## Addressing modes
+
+| Mode | Example | Where is the data? |
+|---|---|---|
+| **Immediate** | `MOV A,#25H` | in the instruction (sign **#**) |
+| **Register** | `MOV A,R3` | in a register |
+| **Direct** | `MOV A,30H` | at RAM address 30H |
+| **Register indirect** | `MOV A,@R0` | at the address **in** R0 (sign **@**) |
+| **Indexed** | `MOVC A,@A+DPTR` | code memory, base + A (tables) |
+
+{{fig:addr-modes}}
+
+Remember: only **R0 and R1** can be used with @ for internal RAM. SFRs can be reached only by **direct** addressing.
+
+::: example direct or indirect?
+RAM 40H holds 55H, and R0 = 40H.
+
+`MOV A,#40H` → A = **40H**. `MOV A,40H` → A = **55H**. `MOV A,R0` → A = **40H**. `MOV A,@R0` → A = **55H**.
+:::
+
+## MOV, MOVX, MOVC
+
+- **MOV:** inside RAM and SFR.
+- **MOVX:** e**X**ternal data memory: `MOVX A,@DPTR`, `MOVX @R0,A`.
+- **MOVC:** **C**ode memory (read only): look-up tables.
+
+Others: `PUSH 30H`, `POP`, `XCH A,R1`, `XCHD A,@R0` (only the low 4 bits), `SWAP A` (exchanges the two halves of A).
+
+## Arithmetic
+
+- `ADD A,src`, `ADDC` (with carry), `SUBB A,src` (always **with borrow**, so clear CY first with `CLR C`).
+- `INC`, `DEC` (no flags). `INC DPTR` exists; `DEC DPTR` does not.
+- `MUL AB`: product, **low byte in A, high byte in B**. OV = 1 if it is above FFH.
+- `DIV AB`: **quotient in A, remainder in B**. OV = 1 if B = 0.
+- `DA A`: decimal correction after ADD.
+
+::: example MUL and DIV
+A = 25 (19H), B = 10 (0AH). `MUL AB`: 250 = 00FAH, so A = **FAH**, B = **00H**.
+A = 95, B = 10. `DIV AB`: A = **9**, B = **5**. This is how a number is split into digits.
+:::
+
+## Logic and bits
+
+- `ANL` (clear bits), `ORL` (set bits), `XRL` (turn bits over), `CPL A`, `CLR A`.
+- `RL, RR` rotate; `RLC, RRC` rotate through carry.
+- **Single bits:** `SETB P1.0`, `CLR P1.0`, `CPL P1.0`, `MOV C,P1.2`, `ANL C,bit`. This is the great strength of the 8051.
+
+## Jumps
+
+| Instruction | Reach | Bytes |
+|---|---|---|
+| **SJMP** | −128 to +127 | 2 |
+| **AJMP** | same 2 KB block | 2 |
+| **LJMP** | all 64 KB | 3 |
+
+- `JZ`, `JNZ`: test A. `JC`, `JNC`: carry. `JB bit`, `JNB bit`, `JBC` (jump and clear).
+- **`DJNZ R2,label`:** decrease, jump if not zero: loops.
+- **`CJNE A,#50,label`:** compare, jump if not equal. CY = 1 if A is smaller.
+- `ACALL` (2 KB), `LCALL` (64 KB), `RET`, `RETI`.
+
+::: example a delay loop
+```
+      MOV R2,#200     ; 1 cycle
+HERE: DJNZ R2,HERE    ; 2 cycles × 200
+```
+At 12 MHz, one machine cycle = 1 µs. Time = 1 + 400 = **401 µs**.
+:::
+
+::: example add five numbers
+```
+      MOV R0,#40H     ; first address
+      MOV R2,#5       ; count
+      CLR A
+AGAIN:ADD A,@R0
+      INC R0
+      DJNZ R2,AGAIN
+```
+The indirect mode lets one line reach five places.
+:::
+
+## Directives and data
+
+`ORG` (start address), `DB` (byte), `EQU`, `END`, `BIT`. `DB "INDIA"` uses 5 bytes, one for each letter.
+
+**Machine cycle** = 12 clocks. Most instructions take 1, jumps 2, and **MUL and DIV take 4**.
+
+::: check What is A after `MOV A,#3CH` and `SWAP A`?
+**C3H.** The two halves change places.
+:::
+
+::: exam
+Match each mode with its example, results of MUL and DIV, which memory MOVX and MOVC use, bytes of DB, and small programs.
+:::
+
+::: mistake
+- **Forgetting #.** `MOV A,25` reads address 25, not the number.
+- **"SUBB does not use carry."** It always subtracts CY.
+- **Mixing DIV of the two chips.** 8051: quotient A, remainder B.
+:::
+
+::: summary
+- `#` number, `@` address inside, R register, plain number = direct.
+- MOV inside, MOVX outside data, MOVC code.
+- MUL AB: low in A, high in B. DIV AB: quotient A, remainder B.
+- DJNZ loops, CJNE compares.
+- SJMP ±127, AJMP 2 KB, LJMP 64 KB.
+- Machine cycle = 12 clocks; MUL and DIV take 4 cycles.
+:::

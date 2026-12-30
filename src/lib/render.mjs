@@ -8,7 +8,7 @@ const tex = (s, displayMode) => katex.renderToString(s.trim(), { displayMode, th
 const NAMES = { story: 'The story', exam: 'What the exam asks', check: 'Quick check', idea: 'In plain words', recall: 'Forgot this?', example: 'Worked example', mistake: 'Common mistakes', summary: 'One-minute revision' };
 
 export function slugify(s) {
-  return s.toLowerCase().replace(/<[^>]+>|\$[^$]*\$/g, '').replace(/&\w+;/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return s.toLowerCase().replace(/<[^>]+>|\$[^$]*\$/g, '').replace(/&#?\w+;/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
 function withMath(src, fn) {

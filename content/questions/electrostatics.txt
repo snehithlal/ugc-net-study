@@ -1,0 +1,109 @@
+? E The electric field of an infinite line charge varies with distance r as
++ $1/r$
+- $1/r^2$
+- $1/r^3$
+- it is constant
+~ Use a cylinder as the Gauss surface.
+= Area of the cylinder grows as r.
+The same flux passes, so E falls as 1/r.
+? E The electric field of an infinite charged sheet
++ does not depend on distance
+- falls as $1/r$
+- falls as $1/r^2$
+- is zero
+~ $\rho_s/2\varepsilon$ has no r.
+= Going away, you see more of the sheet, which balances the larger distance.
+So E stays the same.
+? E Inside a hollow charged conducting sphere, the electric field is
++ zero
+- maximum
+- the same as at the surface
+- proportional to r
+~ How much charge is inside a small Gauss surface there?
+= All charge is on the outer surface.
+A surface drawn inside contains no charge, so the field is zero.
+? E The relation between field and potential is
++ $\vec E=-\nabla V$
+- $\vec E=\nabla V$
+- $V=-\nabla\cdot\vec E$
+- $\vec E=\nabla\times V$
+~ The field points downhill.
+= The gradient shows the steepest way up.
+A positive charge is pushed down, so there is a minus sign.
+? E Laplace's equation is valid in a region with
++ no free charge
+- high charge density
+- current only
+- a changing magnetic field
+~ Poisson with $\rho=0$.
+= $\nabla^2V=-\rho/\varepsilon$.
+If $\rho=0$, the right side is zero: Laplace.
+? E The curl of the gradient of any scalar is
++ zero
+- one
+- the Laplacian
+- infinite
+~ Can you walk round a hill and be always going up?
+= A gradient field is conservative.
+Going round a closed path gives zero, so its curl is zero.
+? E The divergence theorem changes
++ a closed surface integral into a volume integral
+- a line integral into a surface integral
+- a volume integral into a line integral
+- a time integral into a space integral
+~ Gauss.
+= Flux through the closed surface = sum of all sources inside the volume.
+Stokes' theorem joins line and surface.
+? M The distance between two point charges is doubled. The force becomes
++ one quarter
+- one half
+- double
+- four times
+~ $1/R^2$.
+= $1/(2R)^2=1/(4R^2)$.
+? E Across the boundary of two dielectrics without surface charge, which is continuous?
++ tangential E and normal D
+- normal E and tangential D
+- normal E and normal D
+- tangential D only
+~ $E_t$ and $D_n$.
+= From $\oint E\cdot dl=0$: tangential E is equal on both sides.
+From Gauss's law without charge: normal D is equal.
+? E The work done in moving a charge along an equipotential surface is
++ zero
+- maximum
+- $QV$
+- negative
+~ Walking on level ground.
+= $W=Q\Delta V$ and $\Delta V=0$.
+? M The divergence of $\vec A=x\hat x+y\hat y+z\hat z$ is
++ 3
+- 0
+- 1
+- $x+y+z$
+~ Differentiate each part by its own letter.
+= $\partial x/\partial x+\partial y/\partial y+\partial z/\partial z=1+1+1=3$.
+? M A field with zero divergence everywhere is called
++ solenoidal
+- irrotational
+- conservative
+- uniform
+~ No taps, no drains.
+= Zero divergence: solenoidal, like the magnetic field.
+Zero curl: irrotational or conservative.
+? M The electric field of a dipole at a large distance falls as
++ $1/r^3$
+- $1/r^2$
+- $1/r$
+- $1/r^4$
+~ The two opposite charges nearly cancel.
+= One charge gives $1/r^2$.
+Two opposite ones close together leave only a small difference, which falls one power faster.
+? M The time in which charge inside a conductor moves to its surface is decided by
++ $\varepsilon/\sigma$
+- $\sigma/\varepsilon$
+- $\varepsilon\sigma$
+- $\mu\sigma$
+~ A good conductor must have a very small time.
+= Relaxation time $\tau=\varepsilon/\sigma$.
+A large $\sigma$ gives a very small time, about $10^{-19}$ s for copper.

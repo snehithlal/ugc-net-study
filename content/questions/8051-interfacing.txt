@@ -1,0 +1,115 @@
+? E In a 16 × 2 LCD, RS = 0 means that the byte is
++ a command
+- a character
+- ignored
+- the busy flag only
+~ Register Select.
+= RS = 0 selects the command register.
+RS = 1 selects the data register, for characters.
+? E The LCD takes the byte on its data pins when
++ EN goes from high to low
+- RS goes high
+- the supply is switched on
+- R/W is high
+~ A pulse says "now".
+= The falling edge of the EN pulse latches the byte.
+? E A 4 × 4 matrix keyboard needs how many port lines?
++ 8
+- 16
+- 4
+- 32
+~ Rows + columns.
+= 4 rows + 4 columns = 8 lines for 16 keys.
+? E Key debouncing is needed because
++ the contacts jump several times when pressed
+- the key is too slow
+- the port is open drain
+- the crystal is unstable
+~ One press may look like ten.
+= A metal contact bounces for 5 to 20 ms.
+Without a wait, the program counts many presses.
+? E A stepper motor with a step angle of 1.8° needs how many steps for one turn?
++ 200
+- 180
+- 100
+- 360
+~ Divide.
+= $360/1.8=200$.
+? E A motor cannot be joined directly to an 8051 pin because
++ the pin gives too little current
+- the motor needs AC only
+- the pin voltage is too high
+- the motor is digital
+~ A feather and a stone.
+= A pin can handle only a few mA.
+A motor needs hundreds of mA, so a driver is used.
+? E The IC ULN2003 contains
++ Darlington transistor drivers
+- timers
+- an ADC
+- NAND gates
+~ It drives relays and steppers.
+= It has seven Darlington pairs with protection diodes.
+? E To turn a DC motor in both directions, we use
++ an H-bridge
+- a single transistor
+- a Zener diode
+- a voltage regulator
+~ The current must be able to reverse.
+= Four switches in the shape of an H connect the motor either way round.
+L293D contains two such bridges.
+? E The speed of a DC motor is controlled by a microcontroller mostly with
++ PWM
+- a longer cable
+- a serial port
+- the watchdog
+~ Quick on and off.
+= The average voltage is duty cycle × supply.
+Changing the duty cycle changes the speed with little loss of power.
+? M The LCD command to move the cursor to the beginning of line 2 is
++ C0H
+- 80H
+- 01H
+- 38H
+~ Line 2 begins at address 40H.
+= The command is 80H + address.
+Line 2 starts at 40H: 80H + 40H = C0H.
+? E A freewheeling diode is placed across a relay coil to
++ protect the driver from the voltage spike at switch off
+- light the coil
+- double the current
+- make the relay AC
+~ $L\,di/dt$.
+= The coil current cannot stop at once.
+The diode gives it a path, and no high voltage appears.
+? M Compared with full stepping, half stepping gives
++ a step of half the angle and smoother motion
+- twice the angle
+- no torque
+- the opposite direction
+~ One coil, two coils, one coil...
+= Between two full positions there is one in the middle.
+So the angle halves and the number of steps doubles.
+? M In a common anode seven segment display, a segment lights when its line is
++ 0
+- 1
+- high impedance
+- at −5 V
+~ The other end is at +5 V.
+= All anodes are joined to +5 V.
+Current flows only if the cathode is pulled to 0.
+? E Which serial bus uses only two wires, SDA and SCL?
++ I²C
+- SPI
+- RS232
+- CAN
+~ Data and clock.
+= I²C has one data line and one clock line, and each device has an address.
+SPI needs four wires.
+? M An LM35 gives 10 mV per °C. At 37 °C its output is
++ 370 mV
+- 37 mV
+- 3.7 V
+- 27 mV
+~ Multiply.
+= $37\times10=370$ mV.

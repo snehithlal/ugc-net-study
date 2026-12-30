@@ -1,0 +1,120 @@
+? E After `MUL BL`, the product is in
++ AX
+- BX
+- DX only
+- AL only
+~ 8 bits × 8 bits needs 16 bits.
+= AL is multiplied by BL.
+The result may need 16 bits, so it is put in AX.
+? E After `DIV BL`, the remainder is in
++ AH
+- AL
+- BL
+- DX
+~ Quotient in the low half.
+= AX is divided by BL.
+Quotient → AL, remainder → AH.
+? E `PUSH AX` changes the stack pointer by
++ −2
+- +2
+- −1
+- +1
+~ The stack grows downwards, one word at a time.
+= AX has 2 bytes.
+The stack grows to lower addresses, so SP becomes SP − 2.
+? E `LOOP` uses which register as its counter?
++ CX
+- AX
+- BX
+- DX
+~ C for count.
+= LOOP takes 1 from CX and jumps while CX is not zero.
+? E `XOR AX,AX` makes AX equal to
++ 0000H
+- FFFFH
+- its old value
+- 0001H
+~ A bit XOR itself.
+= Equal bits give 0.
+Every bit is XORed with itself, so all become 0.
+? E Which instruction compares two numbers without changing them?
++ CMP
+- SUB
+- MOV
+- XCHG
+~ It subtracts but throws away the answer.
+= CMP subtracts, sets the flags and does not store the result.
+SUB stores it.
+? E To clear the upper 4 bits of AL and keep the lower 4, use
++ `AND AL,0FH`
+- `OR AL,0FH`
+- `XOR AL,0FH`
+- `AND AL,F0H`
+~ AND with 0 clears, AND with 1 keeps.
+= 0FH = 0000 1111.
+The upper bits meet 0 and are cleared; the lower bits meet 1 and stay.
+? M In `REP MOVSB`, the source address is given by
++ DS:SI
+- ES:DI
+- SS:SP
+- CS:IP
+~ S for source.
+= SI is the Source Index and works with DS.
+The destination is ES:DI.
+? E Which instruction sends control back to the calling program?
++ RET
+- CALL
+- JMP
+- HLT
+~ It takes the address from the stack.
+= CALL puts the return address on the stack.
+RET takes it back into IP.
+? M AL = FFH. After `ADD AL,01H`, the flags are
++ CF = 1, ZF = 1
+- CF = 0, ZF = 1
+- CF = 1, ZF = 0
+- CF = 0, ZF = 0
+~ FF + 1 = 100H, but AL holds only 8 bits.
+= The result is 100H.
+AL = 00H, so ZF = 1.
+The ninth bit is the carry, so CF = 1.
+? M AL = 0AH. After `SHL AL,1` twice, AL holds
++ 28H
+- 14H
+- 05H
+- 40H
+~ Each shift doubles.
+= 0AH = 10.
+Two shifts: ×4 = 40.
+40 = 28H.
+? E `DW 1234H` keeps how many bytes of memory?
++ 2
+- 1
+- 4
+- 8
+~ W for word.
+= A word in the 8086 is 16 bits = 2 bytes.
+? M Compared with a procedure, a macro
++ makes the program longer but runs a little faster
+- makes the program shorter
+- needs CALL and RET
+- is stored only once
+~ Copied each time, or called each time?
+= The assembler copies the macro code at every use.
+So there is no CALL and RET (faster), but the code is longer.
+? E Which instruction does **not** change any flag?
++ MOV
+- ADD
+- AND
+- CMP
+~ Copying is not calculating.
+= ADD, AND and CMP set flags from their result.
+MOV only copies.
+? M The unsigned jump "if above" is
++ JA
+- JG
+- JL
+- JO
+~ Above and below: unsigned. Greater and less: signed.
+= JA uses CF and ZF: unsigned.
+JG uses SF, OF and ZF: signed.

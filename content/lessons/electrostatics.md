@@ -1,0 +1,121 @@
+## The story
+
+::: story The invisible hills
+Rub a comb on your hair and it lifts small pieces of paper without touching them. For two thousand years this was a party trick. Then people asked: *how does the paper know that the comb is there?*
+
+The answer is a beautiful idea: the **field**. A charge changes the space around it, as if it made an invisible **hill**. A positive charge is a mountain and a negative charge is a pit. Another charge simply rolls on this landscape. The **height** of the hill is the **potential V**. The **steepness** is the **electric field E**. Nearly everything in this lesson is about hills and slopes.
+:::
+
+## The tools: vector calculus
+
+A **scalar** has only size (temperature, V). A **vector** has size and direction (E, wind).
+
+- **Dot product:** $\vec A\cdot\vec B=AB\cos\theta$ (a number; zero if perpendicular).
+- **Cross product:** $|\vec A\times\vec B|=AB\sin\theta$ (a vector; zero if parallel).
+
+**del:** $\nabla=\hat x\dfrac\partial{\partial x}+\hat y\dfrac\partial{\partial y}+\hat z\dfrac\partial{\partial z}$
+
+| Operation | Acts on → gives | Picture |
+|---|---|---|
+| **Gradient** $\nabla V$ | scalar → vector | the **steepest** way up a hill |
+| **Divergence** $\nabla\cdot\vec A$ | vector → scalar | is there a **tap** (+) or a **drain** (−) here? |
+| **Curl** $\nabla\times\vec A$ | vector → vector | would a small **paddle wheel** turn here? |
+| **Laplacian** $\nabla^2V$ | scalar → scalar | divergence of the gradient |
+
+Two rules that are always true:
+
+$$\nabla\times(\nabla V)=0\qquad\nabla\cdot(\nabla\times\vec A)=0$$
+
+Zero divergence: **solenoidal** (B). Zero curl: **irrotational, conservative** (static E).
+
+**Two theorems:**
+
+- **Divergence (Gauss):** $\oint_S\vec A\cdot d\vec s=\int_V\nabla\cdot\vec A\,dv$: surface ↔ volume.
+- **Stokes:** $\oint_L\vec A\cdot d\vec l=\int_S(\nabla\times\vec A)\cdot d\vec s$: line ↔ surface.
+
+::: example gradient and divergence
+**Question.** $V=x^2y+z$. Find $\nabla V$ at (1, 2, 0). And find $\nabla\cdot\vec A$ for $\vec A=x^2\hat x+xy\,\hat y$.
+
+$\nabla V=2xy\,\hat x+x^2\hat y+\hat z=\mathbf{4\hat x+\hat y+\hat z}$.
+
+$\nabla\cdot\vec A=2x+x=\mathbf{3x}$.
+:::
+
+## Coulomb's law and the field
+
+$$F=\frac{Q_1Q_2}{4\pi\varepsilon R^2}\qquad E=\frac FQ\qquad\frac1{4\pi\varepsilon_0}=9\times10^9$$
+
+$\varepsilon=\varepsilon_r\varepsilon_0$, $\varepsilon_0=8.854\times10^{-12}$ F/m. In water ($\varepsilon_r=80$) the force is 80 times smaller; that is why salt dissolves.
+
+**Flux density** $\vec D=\varepsilon\vec E$ (C/m²). D does not depend on the material.
+
+## Gauss's law
+
+$$\oint\vec D\cdot d\vec s=Q_{inside}\qquad\nabla\cdot\vec D=\rho_v$$
+
+In words: *the flux coming out of a closed surface equals the charge inside.* Charges outside do not matter.
+
+| Charge | Field | Falls as |
+|---|---|---|
+| Point | $\dfrac Q{4\pi\varepsilon r^2}$ | $1/r^2$ |
+| Infinite line | $\dfrac{\rho_L}{2\pi\varepsilon r}$ | $1/r$ |
+| Infinite sheet | $\dfrac{\rho_s}{2\varepsilon}$ | does not fall |
+| Between two opposite sheets | $\dfrac{\rho_s}\varepsilon$ | constant |
+| Dipole | $\propto1/r^3$ | $V\propto1/r^2$ |
+| Inside a uniformly charged ball | $\dfrac{\rho r}{3\varepsilon}$ | grows with $r$ |
+| Inside a hollow charged shell | **0** | |
+
+{{fig:field-lines}}
+
+## Potential
+
+$$V=\frac Q{4\pi\varepsilon r}\qquad\vec E=-\nabla V\qquad W=QV$$
+
+The minus sign says: the field points **downhill**. On an **equipotential** surface no work is done, and E is perpendicular to it.
+
+**Poisson and Laplace:** put $\vec E=-\nabla V$ in Gauss's law:
+
+$$\nabla^2V=-\frac{\rho_v}\varepsilon\ \text{(Poisson)}\qquad\nabla^2V=0\ \text{(Laplace, no charge)}$$
+
+::: example is it a possible potential?
+**Question.** Can $V=x^2-y^2$ exist in charge-free space?
+
+$\nabla^2V=2-2=0$. It satisfies Laplace's equation, so **yes**.
+:::
+
+## Conductors, dielectrics, capacitors
+
+**Conductor in a static field:** inside, $E=0$ and $\rho=0$; all charge is on the surface; the surface is an equipotential; E outside is perpendicular, $E=\rho_s/\varepsilon$.
+
+**Boundary between two dielectrics:**
+
+- Tangential E is continuous: $E_{1t}=E_{2t}$.
+- Normal D is continuous (no surface charge): $D_{1n}=D_{2n}$.
+
+**Capacitance:** $C=\dfrac{\varepsilon A}d$ (plates); $\dfrac{2\pi\varepsilon L}{\ln(b/a)}$ (coaxial); $4\pi\varepsilon R$ (single sphere).
+
+**Energy density:** $\frac12\varepsilon E^2$. **Force between plates:** $F=\dfrac{Q^2}{2\varepsilon A}$ (each plate sits in the field of the *other* only, which is half).
+
+**Continuity equation** (charge is never lost): $\nabla\cdot\vec J=-\dfrac{\partial\rho}{\partial t}$. **Relaxation time** $\tau=\varepsilon/\sigma$: how quickly charge moves to the surface.
+
+::: check Why is a car a safe place in a thunderstorm?
+Its metal body is a closed conductor. The charge stays on the outside, and the field inside is zero (a **Faraday cage**).
+:::
+
+::: exam
+Gradient or divergence of a given function, unit of D, how fields fall with distance, Poisson and Laplace, force between plates.
+:::
+
+::: mistake
+- **"The field of an infinite sheet falls with distance."** It does not.
+- **Dropping the minus sign** in $\vec E=-\nabla V$.
+- **Divergence gives a vector.** It gives a number.
+:::
+
+::: summary
+- Gradient: slope. Divergence: source. Curl: turning.
+- $\nabla\cdot D=\rho$, $\nabla\times E=0$ (static), $E=-\nabla V$.
+- Point $1/r^2$, line $1/r$, sheet constant, dipole $1/r^3$.
+- Poisson $\nabla^2V=-\rho/\varepsilon$; Laplace: 0.
+- $E_t$ and $D_n$ are continuous. Inside a conductor E = 0.
+:::

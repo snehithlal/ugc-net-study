@@ -1,0 +1,114 @@
+? E In mode 2, an 8051 timer works as an
++ 8-bit timer with auto-reload
+- 16-bit timer
+- 13-bit timer
+- 8-bit timer without reload
+~ TH is copied into TL.
+= Mode 0: 13 bits. Mode 1: 16 bits.
+Mode 2: 8 bits, and TH reloads TL at each overflow.
+? E The timer mode normally used to set the baud rate is
++ mode 2 of Timer 1
+- mode 1 of Timer 0
+- mode 0 of Timer 1
+- mode 3 of Timer 0
+~ A steady rate needs automatic reload.
+= The baud clock must be regular.
+Auto-reload (mode 2) does this without program help.
+The serial port uses Timer 1.
+? E The timer overflow flags TF0 and TF1 are in
++ TCON
+- TMOD
+- SCON
+- PCON
+~ Control, not mode.
+= TMOD only sets the modes.
+TCON has the run bits TR and the flags TF.
+? E Which bit starts Timer 0?
++ TR0
+- TF0
+- ET0
+- IT0
+~ R for run.
+= TR0 = 1 lets the timer count.
+TF0 is the overflow flag and ET0 allows its interrupt.
+? E The 8051 serial port can send and receive at the same time because
++ SBUF is really two separate registers
+- it has two processors
+- it uses two crystals
+- port 0 is open drain
+~ Full duplex.
+= Writing to SBUF loads the transmit register.
+Reading SBUF reads the receive register.
+They work independently.
+? E The chip MAX232 is used to
++ change TTL levels to RS232 levels and back
+- increase the baud rate
+- store data
+- drive a motor
+~ RS232 uses positive and negative voltages.
+= RS232 has about ±10 V and TTL has 0 and 5 V.
+MAX232 makes these voltages from a single 5 V supply.
+? E In an asynchronous frame, the first bit sent is the
++ start bit, 0
+- start bit, 1
+- stop bit
+- MSB of the data
+~ The line rests at 1.
+= The resting line is at 1.
+A change to 0 tells the receiver that a byte begins.
+Then the LSB comes first.
+? E The interrupt with the highest default priority in the 8051 is
++ INT0
+- Timer 0
+- INT1
+- serial
+~ The lowest vector address after reset.
+= Default order: INT0, TF0, INT1, TF1, serial.
+? M The vector address of the Timer 0 interrupt is
++ 000BH
+- 0003H
+- 0013H
+- 001BH
+~ 03, 0B, 13, 1B, 23.
+= Vectors are 8 bytes apart, beginning at 0003H.
+INT0: 0003H, Timer 0: 000BH.
+? E The main switch for all interrupts is the bit
++ EA
+- ES
+- ET0
+- TR1
+~ Enable All.
+= EA is bit 7 of IE.
+If it is 0, no interrupt is accepted.
+? E An 8051 interrupt routine must end with
++ RETI
+- RET
+- IRET
+- LJMP
+~ IRET belongs to the 8086.
+= RETI returns and also tells the interrupt system that the service is finished.
+With RET, others of the same priority would stay blocked.
+? M With a 12 MHz crystal, the longest delay of one run in mode 1 is about
++ 65.5 ms
+- 256 µs
+- 8.2 ms
+- 1 s
+~ 65536 counts of 1 µs.
+= One count is 1 µs.
+A 16-bit timer has 65536 counts: 65.536 ms.
+? M Setting SMOD = 1 makes the baud rate
++ double
+- half
+- unchanged
+- zero
+~ $2^{SMOD}$.
+= The formula has $2^{SMOD}/32$.
+With SMOD = 1 it becomes 2/32, twice as large.
+? E When a complete byte has been received, the 8051 sets
++ RI
+- TI
+- TF1
+- REN
+~ R for receive.
+= RI = 1 tells the program to read SBUF.
+The program must then clear RI.

@@ -1,0 +1,124 @@
+? E `MOV A,#30H` uses which addressing mode?
++ immediate
+- direct
+- register
+- indexed
+~ Look at the sign #.
+= # means "this number itself".
+The data is inside the instruction: immediate.
+? E `MOV A,30H` loads A with
++ the content of RAM address 30H
+- the number 30H
+- the content of R3
+- the content of code memory 30H
+~ There is no #.
+= Without #, 30H is an address.
+So the byte stored there is copied: direct addressing.
+? E `MOV A,@R1` uses
++ register indirect addressing
+- register addressing
+- immediate addressing
+- direct addressing
+~ @ means "at the address in".
+= R1 holds the address, not the data.
+The data is at that address.
+? E To read a table stored in program memory, the 8051 uses
++ MOVC
+- MOVX
+- MOV
+- XCH
+~ C for code.
+= MOVC A,@A+DPTR reads a byte from code memory.
+MOVX is for outside data memory.
+? E After `MUL AB`, the high byte of the product is in
++ B
+- A
+- DPH
+- R0
+~ Low in A.
+= The 16-bit product is split: low byte in A, high byte in B.
+? E After `DIV AB`, register B holds the
++ remainder
+- quotient
+- divisor unchanged
+- carry
+~ Quotient in A.
+= A gets the quotient and B gets the remainder.
+? E The instruction that decreases a register and jumps if it is not zero is
++ DJNZ
+- CJNE
+- SJMP
+- JNZ
+~ Decrement, Jump if Not Zero.
+= DJNZ joins two steps in one instruction and is used for loops.
+CJNE compares two values.
+? E Which registers can hold an address for indirect access to internal RAM?
++ R0 and R1
+- all of R0 to R7
+- only A
+- R6 and R7
+~ Only two of them may follow @.
+= The instruction has one bit to choose the pointer.
+So only R0 or R1 can be used.
+? E `SETB P1.3` is an example of a
++ bit instruction
+- byte transfer
+- 16-bit instruction
+- jump
+~ Only one pin changes.
+= It makes bit 3 of port 1 equal to 1.
+The other pins do not change.
+? M A holds 57H. After `SWAP A` it holds
++ 75H
+- A8H
+- 57H
+- AEH
+~ The halves change places.
+= High half 5 and low half 7 are exchanged: 75H.
+? M A = 0F0H. After `ADD A,#20H`, A and CY are
++ 10H and 1
+- 110H and 0
+- 10H and 0
+- D0H and 1
+~ F0 + 20 = 110H.
+= The sum is 110H, nine bits.
+A keeps 10H and the ninth bit goes to CY = 1.
+? E The 8051 instruction with the longest reach is
++ LJMP
+- SJMP
+- AJMP
+- JZ
+~ L for long.
+= SJMP: −128 to +127. AJMP: 2 KB block. LJMP: all 64 KB.
+? M How many machine cycles does `MUL AB` take?
++ 4
+- 1
+- 2
+- 12
+~ It is one of the two slowest.
+= Most instructions take 1 or 2 cycles.
+Only MUL and DIV take 4.
+? M After `CLR C`, `MOV A,#25H`, `SUBB A,#35H`, the accumulator holds
++ F0H, with CY = 1
+- 10H, with CY = 0
+- F0H, with CY = 0
+- 5AH, with CY = 1
+~ 25H is smaller than 35H.
+= 25H − 35H = −10H.
+In 8 bits: 100H − 10H = F0H.
+A borrow was needed, so CY = 1.
+? E `MOVX A,@DPTR` reads from
++ outside data memory
+- inside RAM
+- code memory
+- port 1
+~ X for external.
+= DPTR gives a 16-bit address in the outside data memory.
+? M A = 95H. After `ANL A,#0FH`, A holds
++ 05H
+- 90H
+- 9FH
+- 0FH
+~ Mask the upper half.
+= 95H = 1001 0101.
+AND with 0000 1111 keeps only 0101 = 05H.

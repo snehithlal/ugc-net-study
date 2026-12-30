@@ -1,0 +1,110 @@
+## The story
+
+::: story Giving the brain hands and eyes
+A brain alone in a box can do nothing. It needs eyes to see, a mouth to speak and hands to move things. The 8051 is the brain. **Keys and sensors** are its eyes. **LEDs and the LCD** are its mouth. **Relays and motors** are its hands.
+
+But there is a problem of strength. The brain can lift only a feather, about **1.6 mA** from a pin. A motor needs a thousand times more. So between them we always put a strong servant who obeys the feather: a **driver**. If you remember "small signal, driver, big load", you understand all of interfacing.
+:::
+
+## LED
+
+An 8051 pin can **sink** current better than it can give it. So join the LED from +5 V through a resistor to the pin. **Writing 0 turns it on.**
+
+$$R=\frac{5-V_{LED}}{I}$$
+
+::: example LED resistor
+2 V LED at 10 mA: $(5-2)/0.01=\mathbf{300\ \Omega}$; use 330 Ω.
+:::
+
+**Seven segment display:** seven LEDs (a to g) and a dot. *Common anode*: 0 lights a segment. *Common cathode*: 1 lights it. For common cathode with a = D0: digit 0 = 3FH, 1 = 06H, 7 = 07H, 8 = 7FH. Several digits share lines by **multiplexing**: light each for a few ms in turn, faster than the eye can see.
+
+## Keys
+
+- A key joins the pin to ground, with a pull-up. Pressed = 0.
+- **Bounce:** a mechanical contact jumps for about 5 to 20 ms. One press may be read many times. **Debounce:** wait 20 ms and read again.
+- **4 × 4 matrix keyboard:** 16 keys with only **8 lines** (4 rows + 4 columns). Ground one row at a time and read the columns. The pair (row, column) gives the key.
+
+An $m\times n$ matrix needs $m+n$ lines for $mn$ keys.
+
+{{fig:keypad}}
+
+## 16 × 2 LCD (HD44780)
+
+16 characters in 2 lines. Pins: 8 data lines D0 to D7 and three control lines:
+
+| Pin | Meaning |
+|---|---|
+| **RS** | **0 = command, 1 = data** (character) |
+| **R/W̅** | 0 = write, 1 = read |
+| **EN** | a high-to-low pulse makes the LCD take the byte |
+
+| Command | Does |
+|---|---|
+| **01H** | clear screen |
+| 02H | cursor home |
+| 06H | move cursor right after each character |
+| 0EH | display on, cursor on |
+| **38H** | 8-bit data, 2 lines, 5 × 7 dots |
+| **80H** | cursor to line 1, first place |
+| **C0H** | cursor to line 2, first place |
+
+**Busy flag** = D7: read it with RS = 0, R/W = 1; if it is 1, wait. In **4-bit mode**, each byte goes in two halves and saves 4 pins.
+
+To show 'A': RS = 1, R/W = 0, data = 41H, pulse EN.
+
+## Relay, DC motor, optocoupler
+
+- **Relay:** driven by a transistor or the **ULN2003** (7 Darlington drivers with diodes inside). Always a **freewheeling diode** across the coil.
+- **DC motor:** **H-bridge** (four switches) allows both directions; IC **L293D** or L298. Speed is controlled by **PWM**: average voltage = duty × supply.
+- **Optocoupler:** LED + phototransistor; keeps the high-voltage side electrically separate.
+
+## Stepper motor
+
+It moves in fixed **steps**, one for each pattern. No feedback is needed.
+
+$$\text{Steps in one turn}=\frac{360°}{\text{step angle}}\qquad\text{rpm}=\frac{\text{steps per second}\times60}{\text{steps per turn}}$$
+
+| Way | Patterns | Note |
+|---|---|---|
+| **Wave** (one coil) | 8, 4, 2, 1 | least power |
+| **Full step** (two coils) | 9, C, 6, 3 | more torque |
+| **Half step** | 9, 8, C, 4, 6, 2, 3, 1 | half the angle, smoother |
+
+Send the patterns in the opposite order to turn back. The usual motor has 1.8° = **200 steps**. A **driver** (ULN2003) is always needed.
+
+::: example stepper
+**Question.** A 1.8° motor must turn 90°. How many steps?
+
+$90/1.8=\mathbf{50\ steps}$.
+:::
+
+## ADC, DAC, sensors
+
+- **ADC0804:** 8 bits; signals CS, RD, **WR** (start), **INTR** (ready). **ADC0808/0809:** 8 channels.
+- **LM35:** 10 mV per °C. With an ADC step of 10 mV, the number read *is* the temperature.
+- **DAC0808:** makes waves. Counting up and starting again gives a sawtooth; a table of numbers gives a sine.
+- **DS1307** (clock, I²C), **DS18B20** (temperature, one wire).
+
+**Serial buses:** UART (2 wires, no clock), **I²C** (2 wires SDA and SCL, addresses, many devices), **SPI** (4 wires, fastest).
+
+::: check The LCD shows strange symbols when you send 01H to clear it. Which pin is probably wrong?
+**RS.** It is 1, so 01H is taken as a character and not as a command.
+:::
+
+::: exam
+"RS = 0 is command", stepper steps, "stepper needs a driver", number of lines for a keyboard, port 0 pull-ups.
+:::
+
+::: mistake
+- **Joining a motor directly to a pin.**
+- **Forgetting debounce.**
+- **RS upside down.** 1 = data.
+:::
+
+::: summary
+- LED: pin sinks current, 0 = on.
+- Matrix: $m+n$ lines for $mn$ keys; debounce 20 ms.
+- LCD: RS 0 command, 1 data; EN falling edge; 01H clear, 38H set-up, 80H and C0H lines.
+- Stepper: 360/step angle; patterns 9, C, 6, 3.
+- ULN2003 driver, L293D H-bridge, freewheeling diode.
+:::
