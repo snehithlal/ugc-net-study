@@ -1,0 +1,106 @@
+? E The fastest type of ADC is
++ flash
+- dual slope
+- successive approximation
+- counter type
+~ All levels are compared at once.
+= Flash uses one comparator for every level.
+All decide at the same time, so one step is enough.
+? E The ADC mostly used in digital multimeters is
++ dual slope
+- flash
+- tracking
+- parallel
+~ Accuracy matters more than speed.
+= The dual slope type is slow but accurate.
+R, C and the clock cancel, and mains hum is averaged out.
+? E An n-bit flash ADC needs how many comparators?
++ $2^n-1$
+- $2^n$
+- $n$
+- $2n$
+~ Fence posts: 8 regions need 7 borders.
+= n bits give $2^n$ regions.
+Between them there are $2^n-1$ borders, and each needs a comparator.
+? E An 8-bit successive approximation ADC needs how many clock cycles for one conversion?
++ 8
+- 255
+- 256
+- 1
+~ One question for each bit.
+= It decides one bit in each clock, from the MSB to the LSB.
+So 8 bits need 8 clocks (some chips add one or two for control).
+? E The main advantage of the R-2R ladder over the weighted resistor DAC is that it
++ needs only two resistor values
+- needs no resistors
+- has no op-amp
+- works without a reference
+~ Which resistors are hard to make: many very different ones, or two?
+= The weighted type needs R, 2R, 4R, 8R...
+Making them exact is difficult.
+The ladder uses only R and 2R.
+? E The largest quantisation error of an ideal ADC is
++ ±½ LSB
+- ±1 LSB
+- ±2 LSB
+- zero
+~ Rounding to the nearest step.
+= A value is rounded to the nearest level.
+The furthest it can be is half a step.
+? M Each extra bit of an ADC improves the ideal signal to quantisation noise ratio by about
++ 6 dB
+- 3 dB
+- 10 dB
+- 1 dB
+~ $6.02n+1.76$.
+= One more bit halves the step.
+Noise voltage halves, and $20\log2=6$ dB.
+? M In a dual slope ADC, the result does **not** depend on
++ the values of R and C
+- the reference voltage
+- the input voltage
+- the counter reading
+~ The same R and C are used in both slopes.
+= $V_{in}t_1/RC=V_{ref}t_2/RC$.
+RC cancels.
+$V_{in}=V_{ref}t_2/t_1$.
+? E To avoid aliasing, the filter placed before an ADC is
++ a low-pass filter
+- a high-pass filter
+- an all-pass filter
+- a notch at the sampling frequency only
+~ Which frequencies cause trouble?
+= Frequencies above half the sampling rate fold back as false low ones.
+A low-pass filter removes them first.
+? E The circuit that keeps the input voltage constant during conversion is
++ sample and hold
+- comparator
+- multiplexer
+- Schmitt trigger
+~ Freeze the picture.
+= If the input moved during conversion, the bits would not agree.
+A switch and a capacitor hold the value.
+? M In a counter type ADC of n bits, the longest conversion time is about
++ $2^n$ clock periods
+- $n$ clock periods
+- 1 clock period
+- $n^2$ clock periods
+~ It climbs one step at a time.
+= The counter starts at zero and counts up until the DAC output passes the input.
+For the largest input it must count nearly $2^n$ steps.
+? E A DAC whose output never decreases when the input number increases is called
++ monotonic
+- linear only
+- bipolar
+- weighted
+~ "Mono" = one direction.
+= The output may have unequal steps, but it always goes up.
+That property is called monotonicity.
+? E A successive approximation ADC decides first the
++ most significant bit
+- least significant bit
+- sign of the clock
+- middle bit
+~ Ask the biggest question first.
+= It compares first with half of the full scale.
+That decides the MSB. Then a quarter, an eighth and so on.

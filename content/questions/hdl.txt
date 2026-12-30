@@ -1,0 +1,233 @@
+? E In VHDL, the external pins of a design are described in the
++ entity
+- architecture
+- process
+- configuration
+~ The outside view.
+= The entity lists the ports.
+The architecture describes what happens inside.
+? E In VHDL, the inside behaviour of a design is described in the
++ architecture
+- entity
+- library
+- port map only
+~ The inside view.
+= The architecture body holds the statements that connect outputs to inputs.
+? E In Verilog, the basic unit of a design is the
++ module
+- entity
+- package
+- function
+~ It ends with `endmodule`.
+= Verilog has one unit for both the pins and the inside: the module.
+? E For clocked logic in Verilog, the recommended assignment is
++ non-blocking `<=`
+- blocking `=`
+- `:=`
+- `==`
+~ All registers must change together.
+= Non-blocking assignments read all right sides first and update together.
+That is how flip-flops with one clock behave.
+? E In VHDL, a variable is assigned with
++ `:=`
+- `<=`
+- `=`
+- `=>`
+~ Signal and variable use different signs.
+= Signals use `<=` and change at the end of the process.
+Variables use `:=` and change at once.
+? E Describing a circuit by joining ready-made components is called
++ structural modelling
+- behavioural modelling
+- dataflow modelling
+- timing modelling
+~ Like a circuit drawing in words.
+= Structural code only says which parts are used and how they are connected.
+? E Which statement describes Verilog correctly?
++ it is case sensitive
+- it is not case sensitive
+- it has no modules
+- it can describe only analog circuits
+~ VHDL is the one that is not.
+= In Verilog `Clk` and `clk` are different names.
+In VHDL they are the same.
+? M In Verilog, `4'b1010` means
++ a 4-bit binary number equal to decimal 10
+- four numbers of value 1010
+- a 1010-bit number
+- decimal 1010
+~ Size ' base value.
+= 4 is the number of bits, b is binary.
+1010 in binary is 10.
+? M The code `if (s) y = a;` in a combinational always block without an else part makes
++ a latch
+- a multiplexer
+- an XOR gate
+- nothing
+~ What must y be when s = 0?
+= Nothing is written for s = 0, so y must keep its old value.
+Keeping a value needs memory: a latch is added.
+? E A testbench is used to
++ apply inputs and check outputs in simulation
+- make the masks
+- program the FPGA
+- supply power
+~ It is never made into hardware.
+= It drives the design with test inputs and observes the results on the computer.
+? E Statements written directly in a VHDL architecture (outside a process) are
++ concurrent
+- sequential
+- ignored
+- run only once
+~ Gates work all the time, together.
+= Outside a process, all statements act at the same time.
+Inside a process they are executed in order.
+? M After `a <= b; b <= a;` in a clocked Verilog block with a = 0 and b = 1, the values are
++ a = 1, b = 0
+- a = 1, b = 1
+- a = 0, b = 0
+- a = 0, b = 1
+~ Both right sides are read first.
+= The old values are b = 1 and a = 0.
+Then a gets 1 and b gets 0: they are exchanged.
+? M After `a = b; b = a;` in a Verilog block with a = 0 and b = 1, the values are
++ a = 1, b = 1
+- a = 1, b = 0
+- a = 0, b = 0
+- a = 0, b = 1
+~ Blocking: finish one line, then the next.
+= First line: a becomes 1.
+Second line: b gets the new a, which is 1.
+So both are 1.
+? E In `std_logic`, the value 'Z' means
++ high impedance
+- zero
+- unknown
+- don't care
+~ The third state of a tri-state output.
+= Z: not driving the line.
+Zero is '0', unknown is 'X' and don't care is '-'.
+? E `assign y = s ? b : a;` describes a
++ 2-to-1 multiplexer
+- D flip-flop
+- half adder
+- decoder
+~ If s is 1 take b, else take a.
+= s chooses between a and b.
+That is a 2-to-1 multiplexer.
+? E Which line describes a positive edge triggered flip-flop?
++ `always @(posedge clk) q <= d;`
+- `assign q = d;`
+- `always @(d) q = d;`
+- `initial q = d;`
+~ Look for the clock edge.
+= `posedge clk` means the block works only at the rising edge.
+`assign` is only a wire.
+? E In Verilog, a value written inside an always block must be declared as
++ `reg`
+- `wire`
+- `input`
+- `parameter`
+~ It holds its value between two runs of the block.
+= Wires are driven continuously by `assign`.
+Procedural blocks write to `reg` (or `logic` in SystemVerilog).
+? M A VHDL process without a wait statement runs again when
++ a signal in its sensitivity list changes
+- the computer restarts
+- a variable changes
+- one second passes
+~ Who wakes it up?
+= The sensitivity list names the signals to watch.
+A change of any of them wakes the process.
+? E Which is **not** synthesisable?
++ `#10` delay
+- `assign y = a & b;`
+- `always @(posedge clk)`
+- a case statement with all cases
+~ Can a factory build "wait exactly 10 ns" from code?
+= A written delay is only for the simulator.
+Real delays come from the gates themselves.
+? E VHDL stands for
++ VHSIC hardware description language
+- very high data language
+- Verilog hardware design library
+- virtual hardware data logic
+~ VHSIC = very high speed integrated circuit.
+= It came from the VHSIC programme of the US Department of Defense.
+? M `assign {c, s} = a + b;` with 1-bit a and b describes a
++ half adder
+- comparator
+- latch
+- decoder
+~ The sum of two bits needs two bits.
+= a + b gives a 2-bit result.
+The higher bit is the carry c and the lower one is the sum s.
+? E In VHDL, the statement that chooses which architecture belongs to an entity is the
++ configuration
+- package
+- library
+- generic
+~ One entity may have several architectures.
+= The configuration binds one architecture to the entity.
+? E The language that looks most like C is
++ Verilog
+- VHDL
+- ABEL
+- FORTRAN
+~ Symbols like `&`, `|`, `?:`.
+= Verilog took many symbols from C.
+VHDL follows Ada.
+? E "Behavioural" description tells
++ what the circuit does
+- which gates are used
+- the size of the transistors
+- the package type
+~ Not how, only what.
+= It uses if, case and arithmetic to describe the function.
+The tool finds the gates.
+? M The code `q3 <= q2; q2 <= q1; q1 <= d;` in one clocked block makes
++ a 3-stage shift register
+- one flip-flop
+- three latches in parallel with d
+- a 3-bit counter
+~ All old values are read first.
+= At each clock q1 takes d, q2 takes the old q1 and q3 takes the old q2.
+Data move one step: a shift register.
+? E A `generic` in VHDL (or `parameter` in Verilog) is used to
++ make a design with an adjustable size
+- store data
+- generate a clock
+- add comments
+~ One design for 8, 16 or 32 bits.
+= A width written as a generic can be changed when the design is used.
+? E Comments in VHDL begin with
++ `--`
+- `//`
+- `#`
+- `/*` only
+~ Verilog uses the same as C.
+= VHDL: two dashes.
+Verilog: `//` or `/* */`.
+? M In Verilog `a && b` differs from `a & b` because it
++ gives one true or false result for the full values
+- works bit by bit
+- is an addition
+- is not allowed
+~ Logical against bitwise.
+= `&` ANDs each pair of bits.
+`&&` asks: is a non-zero and b non-zero? The result is one bit.
+? E An `initial` block in Verilog runs
++ once at the beginning of the simulation
+- at every clock
+- never
+- only when reset is active
+~ The name says it.
+= It starts at time zero and runs one time.
+It is used mostly in testbenches.
+? E The conversion of HDL to a gate-level network is called
++ synthesis
+- simulation
+- tape-out
+- verification
+~ From words to gates.
+= Synthesis tools read the code and create a netlist of gates or LUTs.

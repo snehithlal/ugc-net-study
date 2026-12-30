@@ -1,6 +1,6 @@
 // Diagrams are drawn by code so they stay sharp, follow dark mode and are easy to edit.
 const fig = (w, h, body, caption) => `<figure class="fig"><svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${caption.replace(/"/g, '')}">${body}</svg><figcaption>${caption}</figcaption></figure>`;
-const sub = (s) => s.replace(/([VR])_(\w+)/g, '$1<tspan dy="3" font-size="9">$2</tspan><tspan dy="-3">\u200b</tspan>');
+const sub = (s) => String(s).replace(/([VR])_(\w+)/g, '$1<tspan dy="3" font-size="9">$2</tspan><tspan dy="-3">\u200b</tspan>');
 const t = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${sub(s)}</text>`;
 const mid = 'text-anchor="middle"';
 const ln = (d, c = 'w') => `<path class="${c}" d="${d}"/>`;
@@ -313,4 +313,63 @@ export const figures = {};
   const p = (x, n, w, gap) => { let d = `M${x} 116`; for (let i = 0; i < n; i++) d += `h${gap}v-20h${w}v20`; return d + 'h6'; };
   const b = B(40, 'V/F', 'converter') + B(148, 'long', 'cable') + B(256, 'F/V', 'converter') + ln('M8 51H40M106 51H148M214 51H256M322 51H352M34 46l6 5-6 5M142 46l6 5-6 5M250 46l6 5-6 5') + ln(p(30, 5, 4, 14), 'c1') + ln(p(200, 11, 4, 7), 'c2') + t(76, 136, 'low voltage: few pulses', mid) + t(266, 136, 'high voltage: many pulses', mid) + t(8, 42, 'volts') + t(352, 42, 'volts', 'text-anchor="end"');
   figures['vf-chain'] = fig(360, 146, b, 'The information is in the number of pulses, not in their height.');
+}
+
+{ // Noise margins
+  const col = (x, a, name) => `<rect class="part" x="${x}" y="20" width="76" height="150"/>` + a.map(([y0, y1, c]) => `<rect class="${c}" x="${x}" y="${y0}" width="76" height="${y1 - y0}"/>`).join('') + t(x + 38, 188, name, mid);
+  let b = col(80, [[20, 58, 'nside'], [146, 170, 'pside']], 'output gives') + col(204, [[20, 80, 'nside'], [122, 170, 'pside']], 'input accepts');
+  b += t(118, 42, 'high', mid) + t(118, 162, 'low', mid) + t(242, 52, 'high', mid) + t(242, 150, 'low', mid) + ln('M156 58H204M156 80H204M156 122H204M156 146H204', 'dash') + t(180, 73, 'NM<tspan dy="3" font-size="9">H</tspan>', mid) + t(180, 138, 'NM<tspan dy="3" font-size="9">L</tspan>', mid);
+  b += t(74, 62, 'V<tspan dy="3" font-size="9">OH</tspan>', 'text-anchor="end"') + t(74, 150, 'V<tspan dy="3" font-size="9">OL</tspan>', 'text-anchor="end"') + t(286, 84, 'V<tspan dy="3" font-size="9">IH</tspan>') + t(286, 126, 'V<tspan dy="3" font-size="9">IL</tspan>');
+  figures['noise-margin'] = fig(360, 196, b, 'The gaps between what the output gives and what the input accepts are the noise margins.');
+}
+{ // K-map
+  const G = ['00', '01', '11', '10'], N = [[0, 1, 3, 2], [4, 5, 7, 6], [12, 13, 15, 14], [8, 9, 11, 10]], on = [0, 2, 8, 10, 5, 7, 13, 15]; let b = '';
+  N.forEach((r, i) => r.forEach((n, j) => { const x = 110 + j * 44, y = 44 + i * 36; b += `<rect x="${x}" y="${y}" width="44" height="36" class="w" fill="none"/>` + t(x + 22, y + 24, on.includes(n) ? '1' : '0', mid) + t(x + 5, y + 11, n, 'class="sm" opacity=".6"'); }));
+  G.forEach((s, i) => { b += t(132 + i * 44, 38, s, mid) + t(102, 67 + i * 36, s, 'text-anchor="end"'); });
+  b += t(198, 18, 'CD', mid) + t(62, 120, 'AB', mid) + '<rect x="157" y="83" width="82" height="66" rx="12" class="c1"/>' + ln('M110 72H140Q148 72 148 64V44M242 44V64Q242 72 250 72H286M110 156H140Q148 156 148 164V188M242 188V164Q242 156 250 156H286', 'c2') + t(300, 120, 'BD', '') + t(300, 60, 'B′D′', '');
+  figures.kmap = fig(360, 196, b, 'The four corners are neighbours (orange). The middle square (blue) is the other group.');
+}
+{ // 4-to-1 multiplexer
+  let b = '<path class="part" d="M140 16L220 40V126L140 150Z"/>' + t(180, 88, 'MUX', mid);
+  [0, 1, 2, 3].forEach((i) => { const y = 38 + i * 30; b += ln(`M80 ${y}H140`, i === 2 ? 'c2' : 'w') + t(74, y + 4, `I<tspan dy="3" font-size="9">${i}</tspan>`, 'text-anchor="end"') + t(146, y + 4, ['00', '01', '10', '11'][i], 'class="sm"'); });
+  b += ln('M220 83H290', 'c2') + t(296, 87, 'Y') + ln('M166 142V172M194 134V172') + t(166, 186, 'S<tspan dy="3" font-size="9">1</tspan> = 1', mid) + t(206, 186, 'S<tspan dy="3" font-size="9">0</tspan> = 0', mid);
+  figures.mux = fig(360, 194, b, 'With select lines 1 0, input number 2 reaches the output.');
+}
+{ // Shift register
+  let b = ''; [0, 1, 2, 3].forEach((i) => { const x = 50 + i * 76; b += `<rect class="part" x="${x}" y="24" width="48" height="50"/>` + t(x + 8, 42, 'D') + t(x + 34, 42, 'Q') + ln(`M${x + 48} 38H${x + 76}M${x + 24} 74V96`) + t(x + 24, 64, ['1', '0', '1', '1'][i], mid + ' class="big"'); });
+  b += ln('M12 38H50M44 33l6 5-6 5M12 96H302') + t(12, 30, 'in') + t(346, 30, 'out', 'text-anchor="end"') + t(12, 90, 'clock');
+  figures['shift-reg'] = fig(360, 108, b, 'At each clock pulse, every bit moves one place to the right.');
+}
+
+{ // SRAM and DRAM cells
+  let b = '<rect class="part" x="46" y="44" width="92" height="56"/>' + t(92, 68, '6 transistors', mid) + t(92, 84, '(flip-flop)', mid) + ln('M10 22H174M22 14V130M162 14V130M46 72H22M138 72H162') + t(92, 16, 'word line', mid) + t(92, 146, 'SRAM', mid) + t(16, 140, 'bit', 'class="sm"') + t(154, 140, 'bit', 'class="sm"');
+  b += ln('M200 22H345M222 14V130M222 70H252M252 58V82M252 60H270M252 80H270M270 60V44M258 44H282') + ln('M264 22V44') + ln('M222 80H252M270 80V92M256 92H284M256 98H284M270 98V112') + gnd(270, 112) + t(292, 100, 'capacitor') + t(272, 146, 'DRAM', mid) + t(300, 16, 'word line', mid) + t(214, 140, 'bit', 'class="sm"');
+  b = '<rect class="part" x="46" y="44" width="92" height="56"/>' + t(92, 68, '6 transistors', mid) + t(92, 84, '(flip-flop)', mid) + ln('M10 24H174M22 14V126M162 14V126M46 72H22M138 72H162M60 24V44M124 24V44') + t(92, 14, 'word line', mid) + t(92, 146, 'SRAM', mid);
+  b += ln('M200 24H345M222 14V126M222 72H256V58M286 58V72H310V88M296 88H324M296 95H324M310 95V108') + ln('M252 54H290M254 47H288M271 47V24') + gnd(310, 108) + t(330, 95, 'C') + t(292, 44, '1 transistor') + t(300, 14, 'word line', mid) + t(262, 146, 'DRAM', mid);
+  figures['ram-cells'] = fig(360, 154, b, 'SRAM holds the bit in a flip-flop. DRAM holds it as charge on one tiny capacitor, which leaks.');
+}
+{ // R-2R ladder
+  let b = ''; const h = (x, n) => `<rect class="part" x="${x}" y="33" width="34" height="14"/>` + t(x + 17, 28, n, mid), v = (x, n, y = 58) => `<rect class="part" x="${x - 7}" y="${y}" width="14" height="32"/>` + t(x + 11, y + 20, n);
+  b += ln('M40 40H290M40 40V58M40 90V104');
+  [['LSB', 'b4'], ['', 'b3'], ['', 'b2'], ['MSB', 'b1']].forEach(([n, q], i) => { const x = 86 + i * 64; b += ln(`M${x} 40V58M${x} 90V112`) + v(x, '2R') + dot(x, 40) + t(x, 126, q, mid) + (n ? t(x, 141, n, mid + ' class="sm"') : ''); if (i < 3) b += h(x + 15, 'R'); });
+  b += v(40, '2R') + gnd(40, 104) + ln('M278 40H330') + t(332, 32, 'output', 'text-anchor="end"');
+  figures.r2r = fig(350, 148, b, 'An R-2R ladder needs only two resistor values, however many bits there are.');
+}
+{ // Moore state machine
+  const c = (x, y, n) => `<circle class="part" cx="${x}" cy="${y}" r="26"/>` + t(x, y - 1, n, mid) ;
+  let b = c(60, 70, '₹0') + c(180, 70, '₹10') + c(300, 70, '₹20') + t(60, 84, 'wait', mid + ' class="sm"') + t(180, 84, 'wait', mid + ' class="sm"') + t(300, 84, 'ticket', mid + ' class="sm"');
+  b += ln('M86 62H152M146 57l6 5-6 5M206 62H272M266 57l6 5-6 5') + ln('M284 92C240 142 120 142 76 92M78 100l-2-8 8 2') + t(119, 54, 'coin', mid) + t(239, 54, 'coin', mid) + t(180, 146, 'next clock', mid);
+  figures.fsm = fig(360, 154, b, 'The ticket machine as a state diagram. The output depends only on the state, so it is a Moore machine.');
+}
+{ // AND-OR arrays
+  let b = '<rect class="part" x="110" y="20" width="76" height="96"/><rect class="part" x="226" y="20" width="76" height="96"/>' + t(148, 64, 'AND', mid) + t(148, 80, 'array', mid) + t(264, 64, 'OR', mid) + t(264, 80, 'array', mid);
+  for (const y of [40, 68, 96]) b += ln(`M66 ${y}H110M186 ${y}H226M302 ${y}H336`);
+  b += t(60, 72, 'inputs', 'text-anchor="end"') + t(206, 14, 'products', mid) + t(338, 14, 'outputs', 'text-anchor="end"') + t(148, 134, 'PAL, PLA: you choose', mid) + t(264, 134, 'PROM, PLA: you choose', mid + ' class="sm"');
+  figures.pla = fig(360, 142, b, 'Every sum of products needs an AND array and an OR array. The devices differ in which one you can program.');
+}
+{ // HDL flow
+  const S = ['write HDL', 'simulate', 'synthesise', 'place, route', 'load chip']; let b = '';
+  S.forEach((s, i) => { const x = 4 + i * 71; b += `<rect class="part" x="${x}" y="20" width="62" height="36"/>` + t(x + 31, 42, s, mid + ' class="sm"') + (i < 4 ? ln(`M${x + 62} 38h9`) : ''); });
+  b += ln('M106 56V74H35V56M31 62l4-6 4 6') + t(70, 88, 'fix and repeat', mid);
+  figures['hdl-flow'] = fig(360, 96, b, 'From words to a working chip. Most time is spent in the first loop.');
 }

@@ -1,0 +1,109 @@
+? E A combinational circuit is one whose output depends on
++ present inputs only
+- present inputs and past outputs
+- the clock only
+- past inputs only
+~ No memory.
+= It has no flip-flops, so it cannot remember.
+Its output follows only the inputs that are present now.
+? E The sum output of a half adder is
++ $A\oplus B$
+- $AB$
+- $A+B$
+- $\overline{A\oplus B}$
+~ $1+1=10$: sum 0.
+= The sum is 1 only when exactly one input is 1.
+That is XOR. AB is the carry.
+? E A full adder can be made from
++ two half adders and one OR gate
+- two half adders only
+- one half adder and one AND gate
+- three OR gates
+~ Add two bits, then add the carry.
+= The first half adder adds A and B.
+The second adds the carry.
+An OR gate joins the two possible carries.
+? E A multiplexer is also called a
++ data selector
+- data distributor
+- decoder
+- register
+~ It selects one of many.
+= A MUX selects one input and sends it to the output.
+A demultiplexer is a data distributor.
+? E A decoder with an enable input can be used as a
++ demultiplexer
+- multiplexer
+- adder
+- counter
+~ Give the data to the enable pin.
+= The address inputs choose one output.
+If the data goes to the enable, only the chosen output follows it.
+That is a demultiplexer.
+? M How many 2-to-1 multiplexers are needed to build an 8-to-1 multiplexer?
++ 7
+- 8
+- 4
+- 3
+~ Like a knockout tournament.
+= First level 4, second level 2, third level 1.
+$4+2+1=7=2^3-1$.
+? M How many 3-to-8 decoders are needed to build a 6-to-64 decoder?
++ 9
+- 8
+- 7
+- 16
+~ 64 outputs, plus one to choose between them.
+= 64 ÷ 8 = 8 decoders give the outputs.
+One more uses the top 3 bits to enable them.
+Total 9.
+? E The advantage of a carry look-ahead adder over a ripple carry adder is
++ speed
+- fewer gates
+- lower cost
+- fewer inputs
+~ Nobody waits for the previous stage.
+= All carries are calculated together from G and P.
+So the delay does not grow with the number of bits as in a ripple adder.
+It needs more gates.
+? E To change serial data back to parallel, one can use a
++ demultiplexer (with storage)
+- multiplexer
+- half adder
+- comparator
+~ One line to many.
+= A MUX puts parallel data on one line.
+At the other end a DEMUX sends each bit to its own line.
+? M A 3-to-8 decoder and OR gates are used to make a full adder. The sum output is the OR of the minterms
++ 1, 2, 4, 7
+- 3, 5, 6, 7
+- 0, 1, 2, 3
+- 1, 3, 5, 7
+~ An odd number of 1s gives sum = 1.
+= Numbers with one or three 1s: 001, 010, 100, 111.
+These are 1, 2, 4, 7.
+The carry uses 3, 5, 6, 7.
+? E In an even parity system, the data 1011001 gets the parity bit
++ 0
+- 1
+- either
+- neither
+~ Count the 1s.
+= 1011001 has four 1s, which is even already.
+So the parity bit is 0.
+? E If two inputs of a priority encoder are active together, the output is the code of the
++ input with the higher priority
+- sum of both
+- lower input always
+- average
+~ The name says it.
+= A simple encoder would give a wrong mixed code.
+A priority encoder answers only for the highest active input.
+? E A binary number is subtracted using an adder by adding its
++ 2's complement
+- Gray code
+- excess-3 code
+- parity bit
+~ $A-B=A+(-B)$.
+= −B is written as the 2's complement of B: turn over the bits and add 1.
+So the same adder can subtract.

@@ -1,0 +1,112 @@
+? E Which memory needs regular refreshing?
++ DRAM
+- SRAM
+- EPROM
+- flash
+~ Where does it keep its bit?
+= DRAM stores a bit as charge on a tiny capacitor.
+The charge leaks away in milliseconds.
+So it must be read and written again regularly.
+? E A DRAM cell is made of
++ one transistor and one capacitor
+- six transistors
+- one flip-flop and a resistor
+- two capacitors
+~ It must be as small as possible.
+= The capacitor holds the bit and the transistor is the door.
+Six transistors make an SRAM cell.
+? E An EPROM is erased by
++ ultraviolet light
+- a magnet
+- infrared light
+- switching off the supply
+~ It has a small glass window.
+= UV light gives energy to the charge on the floating gates.
+It escapes, and the full chip is erased.
+? E Cache memory is normally made of
++ SRAM
+- DRAM
+- EPROM
+- magnetic disk
+~ The desk must be instant.
+= Cache must keep up with the processor.
+SRAM is the fastest and needs no refresh.
+? E Which memory keeps its data when power is switched off?
++ flash
+- SRAM
+- DRAM
+- processor registers
+~ Non-volatile.
+= Flash stores charge on an insulated floating gate for years.
+The others lose data without power.
+? E A memory with 12 address lines and 8 data lines has a capacity of
++ 4 KB
+- 12 KB
+- 8 KB
+- 96 bytes
+~ $2^{12}$.
+= $2^{12}=4096=4K$ words.
+Each word is 8 bits = 1 byte. So 4 KB.
+? M How many 1K × 4 chips are needed to make a 4K × 8 memory?
++ 8
+- 4
+- 16
+- 2
+~ Total bits ÷ bits in one chip.
+= $\dfrac{4K\times8}{1K\times4}=4\times2=8$.
+? E EEPROM differs from EPROM because it
++ is erased electrically, byte by byte
+- is erased by UV light
+- cannot be erased
+- needs refresh
+~ The first E stands for Electrically.
+= Electrically Erasable PROM.
+It can be changed in the circuit, one byte at a time.
+? E In flash memory, erasing is done
++ block by block
+- bit by bit
+- with UV light
+- by burning fuses
+~ That is why it is quick, like a flash.
+= A full block of cells is erased together.
+This makes flash fast and dense compared with EEPROM.
+? E "Random access" means that
++ every location takes the same time to reach
+- data are stored in random places
+- data are lost at random
+- only one location can be read
+~ Compare with a tape.
+= On a tape, far places take longer.
+In RAM (and ROM) any address takes the same time.
+? M Reading a DRAM cell
++ destroys its content, so it must be written back
+- does not change it at all
+- erases the full chip
+- needs UV light
+~ The small charge is shared with the long bit line.
+= The charge of the cell spreads to the bit line.
+A sense amplifier detects it and writes the full value back.
+? E A stack works as
++ last in, first out
+- first in, first out
+- random access only
+- content addressable
+~ Plates on a table.
+= The last plate put on top is taken first: LIFO.
+A queue is FIFO.
+? M In EPROM and flash, a bit is stored as charge on
++ a floating gate
+- a capacitor that leaks in milliseconds
+- a magnetic layer
+- the bonding wire
+~ An island of silicon surrounded by oxide.
+= The floating gate is insulated on all sides.
+Electrons on it stay for years and change the threshold voltage.
+? E A memory in which data is found by its content and not by its address is
++ associative (CAM)
+- FIFO
+- mask ROM
+- DRAM
+~ "Who has this value?"
+= In a content addressable memory all words are compared with the input at once.
+The matching address is given.

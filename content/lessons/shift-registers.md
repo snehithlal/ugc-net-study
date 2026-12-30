@@ -1,0 +1,94 @@
+## The story
+
+::: story The queue at the ration shop
+People stand in a queue. When the bell rings, everybody moves one step forward. The first one leaves, and a new one may join at the back. Nobody can jump over another.
+
+A **shift register** is this queue. The people are bits, the places are flip-flops, and the bell is the **clock**. It is a simple idea, but it can store data, delay it, turn a serial message into parallel, multiply by two, and even make running lights on a festival building.
+:::
+
+## What it is
+
+A chain of **D flip-flops** with one common clock. Each output goes to the next input. $n$ flip-flops store $n$ bits.
+
+{{fig:shift-reg}}
+
+| Type | Load (clocks) | Read (clocks) | Example |
+|---|---|---|---|
+| **SISO** serial in, serial out | $n$ | $n$ (first bit is ready at once, so $n-1$ more) | delay line |
+| **SIPO** serial in, parallel out | $n$ | 0 | 74164; serial to parallel |
+| **PISO** parallel in, serial out | 1 | $n-1$ | 74165; parallel to serial |
+| **PIPO** parallel in, parallel out | 1 | 0 | storage register |
+
+**Universal shift register (74194):** hold, shift left, shift right, parallel load; chosen by two mode lines (a 4-to-1 MUX at each input).
+
+::: example time in a SISO
+**Question.** An 8-bit SISO register has a 2 MHz clock. How long is the data delayed?
+
+One clock = 0.5 µs. $8\times0.5=\mathbf{4\ \mu s}$.
+:::
+
+## Uses
+
+- **Serial ↔ parallel** conversion (USB, UART, SPI)
+- **Delay:** $t=n/f$
+- **Arithmetic:** shift **left** = ×2; shift **right** = ÷2 (if no 1 falls off)
+- Sequence and pseudo-random number generators
+- Ring and Johnson counters
+
+**Arithmetic shift right** copies the sign bit, so negative numbers stay negative. **Logical shift** fills with 0. **Rotate** brings the lost bit back to the other end.
+
+## Ring counter
+
+Join the last output back to the first input. Start with a single 1: 1000 → 0100 → 0010 → 0001 → 1000.
+
+- $n$ flip-flops give **$n$ states** (mod-$n$).
+- Needs no decoder: each state has its own output.
+- Unused states: $2^n-n$. It must be started correctly, and a wrong state stays for ever unless it is **self-starting**.
+- Output frequency $=f/n$.
+
+## Johnson (twisted ring) counter
+
+Join the **inverted** last output back. 000 → 100 → 110 → 111 → 011 → 001 → 000.
+
+- $n$ flip-flops give **$2n$ states** (mod-$2n$).
+- Decoding needs one **2-input** gate per state.
+- Unused: $2^n-2n$.
+- Output frequency $=f/2n$, with a 50% duty cycle.
+- Also called switch-tail or walking ring counter.
+
+| $n$ flip-flops | States |
+|---|---|
+| Binary counter | $2^n$ |
+| Johnson | $2n$ |
+| Ring | $n$ |
+
+::: example choose the counter
+**Question.** A mod-10 counter is needed. How many flip-flops for ring, Johnson and binary?
+
+Ring **10**, Johnson **5**, binary **4** ($2^4=16\ge10$).
+:::
+
+## LFSR: random-looking numbers
+
+A **linear feedback shift register** feeds back the XOR of some stages. With the right taps it passes through $2^n-1$ states before it repeats. The all-zero state must be avoided. Used in CDMA, encryption, chip testing and CRC.
+
+::: check A 4-bit register holds 1011. It is shifted right twice with 0 entering. What is left?
+1011 → 0101 → **0010**.
+:::
+
+::: exam
+Number of flip-flops, states of ring and Johnson counters, "PISO loads all bits together", and SISO as a delay.
+:::
+
+::: mistake
+- **"A parallel-in register loads bit by bit."** It loads all in one clock.
+- **Swapping $n$ and $2n$.** Ring $n$, Johnson $2n$.
+- **"Shifting left divides by 2."** It multiplies.
+:::
+
+::: summary
+- $n$ flip-flops store $n$ bits.
+- SISO delay $n/f$. SIPO: serial to parallel. PISO: parallel to serial.
+- Left shift ×2, right shift ÷2.
+- Ring: $n$ states. Johnson: $2n$. Binary: $2^n$. LFSR: $2^n-1$.
+:::

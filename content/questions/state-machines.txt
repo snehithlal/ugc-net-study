@@ -1,0 +1,105 @@
+? E In a Moore machine, the output depends on
++ the present state only
+- the present state and the input
+- the input only
+- the clock frequency
+~ Me**a**ly has "a" for "also input".
+= Moore: output is a function of the state only.
+Mealy: state and input.
+? E In a Mealy machine, the output depends on
++ the present state and the present input
+- the present state only
+- the next state only
+- the power supply
+~ It can react at once.
+= The output logic also receives the inputs.
+So a change of input can change the output before the next clock.
+? E A state machine with 12 states needs at least how many flip-flops (binary code)?
++ 4
+- 12
+- 3
+- 6
+~ $2^n\ge12$.
+= $2^3=8$ is too small.
+$2^4=16$ is enough. So 4.
+? E To detect a sequence of 4 bits, a Mealy machine normally needs how many states?
++ 4
+- 5
+- 3
+- 16
+~ Remember how much of the sequence has already come.
+= States: 0, 1, 2 or 3 correct bits seen.
+That is 4 states. A Moore machine needs one more.
+? E Two states are equivalent if, for every input, they
++ give the same output and go to the same (or equivalent) next states
+- have the same code
+- are next to each other
+- have different outputs
+~ Nobody outside can tell them apart.
+= If outputs and next states agree for all inputs, the two behave alike.
+One can be removed.
+? E In fundamental mode, it is assumed that
++ only one input changes at a time and the circuit settles before the next change
+- all inputs change together
+- there is a clock
+- there is no feedback
+~ Give the circuit time to rest.
+= Asynchronous circuits have no clock to wait for.
+If two inputs changed together, the result could depend on delays.
+So only one may change, and then we wait.
+? E A race in which the final state depends on which variable changes first is called
++ a critical race
+- a non-critical race
+- a cycle
+- a static hazard
+~ Is the end result in danger?
+= If the final state is the same whatever the order, it is non-critical.
+If it can be different, it is critical and must be avoided.
+? M For a JK flip-flop to change from 0 to 1, its inputs must be
++ J = 1, K = X
+- J = X, K = 1
+- J = 0, K = 1
+- J = 0, K = X
+~ Set or toggle: both give 0 → 1.
+= J = 1, K = 0 sets it.
+J = 1, K = 1 toggles it, from 0 to 1.
+So K does not matter: X.
+? E The time for which data must be steady before the clock edge is the
++ setup time
+- hold time
+- propagation delay
+- rise time
+~ Set up the camera before clicking.
+= Setup: before the edge.
+Hold: after the edge.
+? E A flip-flop that stays undecided between 0 and 1 for some time is
++ metastable
+- astable
+- monostable
+- tri-state
+~ A ball balanced on the top of a hill.
+= If data change within the setup or hold time, the flip-flop may hang between the levels.
+After an unknown time it falls to one side. This is metastability.
+? E In one-hot coding, a machine with 6 states uses
++ 6 flip-flops
+- 3 flip-flops
+- 2 flip-flops
+- 64 flip-flops
+~ One flip-flop for each state.
+= Only one flip-flop is 1 at a time.
+So there must be as many as states.
+? E The first step in designing a synchronous sequential circuit is to
++ draw the state diagram from the description
+- choose the flip-flop type
+- draw the final circuit
+- assign binary codes
+~ Understand the story first.
+= Words → state diagram → table → reduce → codes → flip-flops → equations → circuit.
+? M A static hazard in a combinational circuit can be removed by
++ adding a redundant product term
+- removing a gate
+- lowering the supply voltage
+- adding a flip-flop to the input only
+~ Cover the gap between two groups in the K-map.
+= The glitch appears when the input moves from one group to a neighbouring one.
+An extra term (consensus) covers both cells and keeps the output steady.

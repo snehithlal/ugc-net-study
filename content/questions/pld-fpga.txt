@@ -1,0 +1,245 @@
+? E In a PAL
++ the AND array is programmable and the OR array is fixed
+- the AND array is fixed and the OR array is programmable
+- both arrays are programmable
+- both arrays are fixed
+~ In PA**L** the OR is **L**ocked.
+= PAL: programmable AND, fixed OR.
+PROM is the opposite and PLA has both programmable.
+? E In a PLA
++ both AND and OR arrays are programmable
+- only the AND array is programmable
+- only the OR array is programmable
+- neither is programmable
+~ PL**A** = **A**ll.
+= It is the most flexible of the three.
+? E A PROM used as a logic device has
++ a fixed AND array and a programmable OR array
+- a programmable AND array and a fixed OR array
+- no AND array
+- no OR array
+~ The address decoder never changes.
+= The decoder makes all minterms: a fixed AND array.
+The stored bits decide which minterms are joined: a programmable OR array.
+? E A look-up table with 4 inputs stores
++ 16 bits
+- 4 bits
+- 8 bits
+- 256 bits
+~ One bit for each row of the truth table.
+= 4 inputs give $2^4=16$ rows.
+Each row needs one bit.
+? E Most FPGAs must be loaded again after power is switched on because their configuration is stored in
++ SRAM
+- antifuses
+- ROM masks
+- EPROM
+~ Volatile memory.
+= SRAM loses its content without power.
+So the bitstream is loaded again from an outside flash chip.
+? E Which programming technology can be programmed only once?
++ antifuse
+- SRAM
+- flash
+- EEPROM
+~ It is a permanent connection.
+= A high voltage makes a permanent conducting path in an antifuse.
+It cannot be opened again.
+? E Compared with an FPGA, a CPLD has
++ a more predictable delay
+- many more flip-flops
+- a larger capacity
+- a volatile configuration always
+~ One central switch matrix.
+= In a CPLD every signal passes the same central matrix.
+So the delay is nearly fixed.
+In an FPGA it depends on the routing.
+? E The logic blocks of an FPGA are joined by
++ programmable interconnections
+- fixed metal wires only
+- bonding wires
+- optical fibres
+~ The user decides the wiring.
+= Switch matrices controlled by configuration bits connect the wires.
+So the user can make any network.
+? M A sequential PLD differs from a simple PAL because it also has
++ flip-flops at its outputs with feedback
+- a larger package
+- an analog output
+- an oscillator crystal
+~ What is needed to remember?
+= Sequential circuits need memory.
+Flip-flops at the outputs, fed back to the AND array, make counters and state machines possible.
+? E The file that is loaded in an FPGA to configure it is called a
++ bitstream
+- netlist diagram
+- stick diagram
+- data sheet
+~ A stream of configuration bits.
+= After place and route, the tool makes a long string of bits.
+Each bit sets a switch or a LUT cell.
+? M For very large production numbers, an ASIC is preferred to an FPGA because it has
++ lower cost per piece, lower power and higher speed
+- no design cost
+- the possibility of being changed later
+- a shorter design time
+~ The mould is expensive but each toy is cheap.
+= The mask cost is shared by many chips.
+Also, only the needed circuit is on the chip, so it is smaller and faster.
+? E GAL is
++ an electrically erasable form of PAL
+- a type of analog filter
+- a one-time PROM
+- a microprocessor
+~ It has output macrocells.
+= Generic Array Logic uses E²CMOS cells.
+It can be erased and used again, and its macrocells can copy many PAL types.
+? E The step that turns HDL code into gates or LUTs is
++ synthesis
+- simulation
+- bonding
+- lithography
+~ From words to hardware.
+= Simulation only tests the behaviour.
+Synthesis creates the network of gates.
+? M How many different logic functions can one 3-input LUT make?
++ 256
+- 8
+- 9
+- 64
+~ Each of its bits can be 0 or 1.
+= A 3-input LUT has 8 bits.
+$2^8=256$ different contents, so 256 functions.
+? E A CPLD can start working immediately after power on because its configuration is
++ stored in non-volatile memory
+- loaded from the internet
+- made of SRAM
+- fixed by the factory for ever
+~ EEPROM or flash inside.
+= The configuration stays without power.
+Nothing has to be loaded.
+? E Which device is best suited for a large digital signal processing design with changing requirements?
++ FPGA
+- PROM
+- PAL
+- mask ROM
+~ It needs many multipliers and must be re-programmable.
+= FPGAs have thousands of LUTs, DSP blocks and memory.
+They can also be changed at any time.
+? M A PLA is preferred to a PROM when the function has
++ many inputs but few product terms
+- very few inputs
+- every possible minterm
+- no outputs
+~ A PROM doubles with every new input.
+= A PROM with n inputs always stores $2^n$ words.
+A PLA makes only the products that are needed.
+? E A macrocell in a CPLD normally contains
++ AND-OR logic and a flip-flop
+- only a resistor
+- a DRAM cell
+- an op-amp
+~ It can be combinational or registered.
+= The sum of products goes to a flip-flop, which can be used or bypassed.
+? E JTAG in FPGA work is used for
++ loading and testing the chip through a few pins
+- cooling the chip
+- drawing schematics
+- supplying power
+~ Its other name is boundary scan.
+= JTAG is a serial test interface with four or five pins.
+It can load the bitstream and test connections.
+? E An FPGA is called "field programmable" because it can be programmed
++ by the user after it leaves the factory
+- only in an electric field
+- only at the factory
+- by a magnetic field
+~ "In the field" = at the place of use.
+= The customer decides its function, not the maker.
+? M The number of product term lines entering each OR gate of a PAL is
++ fixed by the maker
+- set by the user
+- always one
+- equal to the number of inputs
+~ Which array is locked?
+= In a PAL the OR array is fixed.
+Each OR gate has a given number of product terms, for example 8.
+? E An advantage of replacing many 74xx chips by one PLD is
++ less board space and wiring
+- higher power use
+- more solder joints
+- fixed function for ever
+~ One chip in place of twenty.
+= Fewer chips means fewer connections, a smaller board and better reliability.
+? M Which FPGA technology is preferred in space because it resists radiation?
++ antifuse
+- SRAM
+- DRAM based
+- none
+~ Radiation can flip a stored bit.
+= In SRAM a particle can change a configuration bit.
+An antifuse is a permanent physical link and cannot flip.
+? E In an FPGA, the flip-flops are found in the
++ configurable logic blocks
+- bonding pads
+- power rails
+- package pins
+~ Next to the LUTs.
+= Each CLB has LUTs and flip-flops.
+So both combinational and sequential circuits can be built.
+? E Place and route is the step that
++ puts the logic in real blocks and chooses the wires between them
+- writes the HDL code
+- tests the package
+- makes the masks
+~ "Place" and "route".
+= The mapped logic is given positions on the chip.
+Then the tool finds wiring paths that meet the timing.
+? E A chip with a fixed set of transistors on which only the final metal layers are made for the customer is a
++ mask programmed gate array
+- FPGA
+- PAL
+- PROM
+~ Who does the programming: the user or the factory?
+= In a gate array the factory adds the metal layers for each customer.
+In an FPGA the user programs it.
+? M A design needs 20 flip-flops and little logic, plus an instant start. The better choice is a
++ CPLD
+- SRAM based FPGA
+- PROM
+- mask ROM
+~ Small and ready at power on.
+= A CPLD has enough flip-flops for 20 and starts at once.
+An SRAM FPGA is larger and must be loaded first.
+? E The interconnection matrix of a CPLD joins
++ its PAL-like blocks
+- the bonding wires
+- the power supply pins only
+- two separate chips
+~ One centre, many blocks.
+= Each block's outputs go to the central matrix, which feeds any other block.
+? H A PLA with 4 inputs, 6 product terms and 3 outputs has how many programmable points in both arrays?
++ 66
+- 72
+- 42
+- 24
+~ AND: each term sees each input and its inverse. OR: each output sees each term.
+= AND array: $2\times4\times6=48$.
+OR array: $6\times3=18$.
+Total: $48+18=66$.
+? E HDL code for an FPGA is first checked by
++ simulation
+- burning a fuse
+- X-ray diffraction
+- measuring current
+~ Test on the computer before the hardware.
+= Simulation shows if the logic behaves correctly.
+It is quick and costs nothing.
+? E The part of a modern FPGA made for fast multiplication is the
++ DSP block
+- I/O block
+- JTAG port
+- bonding pad
+~ Digital signal processing.
+= DSP blocks contain hardware multipliers and adders.
+They are used in filters and in machine learning.

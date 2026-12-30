@@ -1,0 +1,105 @@
+? E The logic family with the lowest static power is
++ CMOS
+- ECL
+- TTL
+- RTL
+~ In either state, one of the two transistors is off.
+= No path exists from the supply to ground when nothing changes.
+So static power is almost zero.
+? E ECL is fast because its transistors
++ never go into saturation
+- work with a higher voltage
+- are made of germanium
+- have no base
+~ What slows a BJT is stored charge.
+= In saturation, charge is stored in the base and must be removed.
+ECL transistors stay in the active region, so no charge has to be removed.
+? E An unconnected input of a TTL gate behaves as
++ logic 1
+- logic 0
+- the last input
+- an output
+~ No current flows out of the emitter.
+= A 0 input needs current to flow out of the emitter to ground.
+With an open input no current flows, as for a 1.
+? E An unused input of a CMOS gate should be
++ tied to $V_{DD}$ or ground
+- left open
+- joined to an antenna
+- cut off
+~ A floating gate picks up any charge.
+= CMOS inputs take almost no current, so an open one can drift to any voltage.
+Both transistors may conduct and waste power.
+So it must be fixed high or low.
+? E Several gates can share one bus line if their outputs are
++ tri-state
+- totem pole
+- saturated
+- grounded
+~ Only one talks at a time; the others must disappear.
+= A tri-state output has a high-impedance state.
+Then it is as if it were disconnected.
+Totem-pole outputs would fight each other.
+? E Joining the outputs of open collector gates to one pull-up resistor gives
++ wired-AND
+- wired-XOR
+- a short circuit
+- a memory
+~ Any one of them can pull the line low.
+= The line is high only when every output is off (high).
+All must be 1 for the result to be 1: AND.
+? E Fan-out means the
++ number of similar gates that one output can drive
+- number of inputs of a gate
+- delay of a gate
+- power of a gate
+~ How many children can hold one hand?
+= Fan-in counts inputs.
+Fan-out counts the gates that the output can feed without losing correct levels.
+? M The dynamic power of a CMOS gate is proportional to
++ $CV^2f$
+- $CVf^2$
+- $V/f$
+- $C/V^2$
+~ Energy per charge and discharge is $CV^2$.
+= Each full cycle takes $CV^2$ from the supply.
+$f$ cycles a second: $P=CV^2f$.
+? E Which family gives OR and NOR outputs at the same time?
++ ECL
+- TTL
+- CMOS
+- DTL
+~ A differential amplifier has two outputs.
+= The two collectors of the differential pair are opposite to each other.
+So one gives OR and the other NOR.
+? E The TTL chip with four 2-input NAND gates is
++ 7400
+- 7402
+- 7404
+- 7432
+~ 00 is the most famous one.
+= 7400 NAND, 7402 NOR, 7404 NOT, 7432 OR.
+? M Which list shows increasing speed (classic families)?
++ CMOS 4000, TTL, Schottky TTL, ECL
+- ECL, TTL, Schottky TTL, CMOS 4000
+- TTL, CMOS 4000, ECL, Schottky TTL
+- Schottky TTL, ECL, TTL, CMOS 4000
+~ Delays: about 50, 10, 3, 1 ns.
+= A shorter delay means a higher speed.
+CMOS 4000 about 50 ns, TTL 10 ns, Schottky TTL 3 ns, ECL 1 ns.
+? E A totem-pole output has the advantage of
++ fast switching in both directions
+- easy wired-AND
+- no need for a supply
+- a high impedance state
+~ One pushes, one pulls.
+= One transistor charges the load and the other discharges it.
+Both have a low resistance, so both edges are fast.
+? M A transmission gate uses both nMOS and pMOS because
++ nMOS passes a weak 1 and pMOS a weak 0
+- one of them is always broken
+- it needs more capacitance
+- it must amplify
+~ Each one is good at one level only.
+= An nMOS stops at $V_{DD}-V_T$ and a pMOS stops at $|V_T|$.
+Together they pass both levels fully.

@@ -1,0 +1,111 @@
+## The story
+
+::: story Four kinds of messenger
+A king needs messengers. **ECL** is the runner who never sits down: the fastest, but he eats a mountain of food. **TTL** is the old reliable postman: quite fast, eats a normal meal. **RTL** and **DTL** are the retired ones we meet only in history books. And **CMOS** is the wise one: he sleeps whenever there is no message, so he hardly eats anything.
+
+When the king had ten messengers, food did not matter. When he needed **ten billion**, only the one who sleeps could be chosen. That is why every phone and computer today is made of CMOS.
+:::
+
+## Words on the data sheet
+
+- **Propagation delay** $t_p=\dfrac{t_{PHL}+t_{PLH}}2$: how late the output follows.
+- **Power dissipation** per gate.
+- **Speed-power product** = delay × power (in pJ). Smaller is better.
+- **Fan-out:** how many similar gates one output can drive.
+
+$$\text{Fan-out}=\min\left(\frac{I_{OH}}{I_{IH}},\frac{I_{OL}}{I_{IL}}\right)$$
+
+- **Fan-in:** number of inputs.
+- **Noise margin:** how much noise is allowed:
+
+$$NM_H=V_{OH}-V_{IH}\qquad NM_L=V_{IL}-V_{OL}$$
+
+{{fig:noise-margin}}
+
+::: example TTL numbers
+**Question.** Standard TTL: $V_{OH}=2.4$, $V_{IH}=2.0$, $V_{IL}=0.8$, $V_{OL}=0.4$ V; $I_{OL}=16$ mA, $I_{IL}=1.6$ mA, $I_{OH}=400$ µA, $I_{IH}=40$ µA. Find the noise margins and fan-out.
+
+**Step 1.** $NM_H=2.4-2.0=0.4$ V. $NM_L=0.8-0.4=0.4$ V.
+
+**Step 2.** Low: $16/1.6=10$. High: $400/40=10$. Fan-out $=\mathbf{10}$.
+:::
+
+## Saturated or not?
+
+A saturated BJT stores charge, and clearing it takes time. So:
+
+- **Saturated families:** RTL, DTL, TTL, I²L, HTL. Slower.
+- **Non-saturated:** **Schottky TTL**, **ECL**. Faster.
+
+## TTL
+
+The input is a **multi-emitter transistor**. The output is a **totem pole**: one transistor pulls up and one pulls down, so it is fast both ways.
+
+- Never join two totem-pole outputs. If one is high and the other low, a large current flows.
+- **Open collector** outputs may be joined with one pull-up resistor: **wired-AND**.
+- **Tri-state** outputs have a third state, **high impedance**, so many can share a bus.
+- An open TTL input acts as **logic 1**.
+- Supply 5 V ± 5%. Series 74 (0 to 70 °C), 54 (military).
+- Versions: 74 (10 ns, 10 mW), 74S, **74LS** (10 ns, 2 mW), 74AS, 74ALS, 74F.
+
+## ECL
+
+A **differential amplifier** steers the current to one side or the other. Transistors never saturate.
+
+- **Fastest** (1 ns or less). **Most power** (25 to 60 mW).
+- Gives **OR and NOR** together.
+- Negative supply (−5.2 V), small swing (0.8 V), so a **small noise margin** (about 0.25 V).
+- Joining outputs gives **wired-OR**.
+
+## CMOS
+
+A pMOS pulls up and an nMOS pulls down. In either state one of them is off, so there is **no path** from supply to ground.
+
+- **Static power almost zero.** Dynamic power $P=\alpha CV^2f$.
+- **Largest noise margin** (about 45% of supply): output swings **rail to rail**.
+- Wide supply range (3 to 15 V for the 4000 series).
+- Very high input resistance, so large fan-out (50 or more), limited only by speed.
+- **Never leave an input open.** It floats; the gate may take current and give random output. Protect from static electricity.
+
+| Family | Delay (ns) | Power (mW) | Fan-out | Noise margin (V) |
+|---|---|---|---|---|
+| RTL | 12 | 12 to 30 | 5 | 0.2 |
+| DTL | 30 | 8 to 10 | 8 | 0.7 |
+| TTL | 10 | 10 | 10 | 0.4 |
+| Schottky TTL | 3 | 20 | 10 | 0.3 to 0.7 |
+| ECL | 1 to 2 | 25 to 60 | 25 | 0.25 |
+| CMOS (4000) | about 50 to 100 | 0.01 at rest | over 50 | 0.45 $V_{DD}$ |
+
+Values differ a little between books. Learn the **order**.
+
+- **I²L** (integrated injection logic): bipolar, very dense, no resistors.
+- **BiCMOS:** CMOS inside, bipolar outputs for driving heavy loads.
+- **HTL:** high noise margin (7 V) for factories.
+- **NMOS:** dense, but has static power.
+- **Pass transistor logic:** fewest transistors; makes XOR and multiplexers cheaply. One nMOS loses $V_T$, so a **transmission gate** (nMOS and pMOS together) is used.
+
+## Joining TTL and CMOS
+
+TTL output high may be only 2.4 V, but 5 V CMOS wants 3.5 V. Add a **pull-up resistor**, or use **74HCT**, which accepts TTL levels.
+
+::: check A CMOS chip and its battery: you double the clock frequency and halve the supply voltage. What happens to dynamic power?
+$P\propto V^2f$: $\frac14\times2=$ **half**.
+:::
+
+::: exam
+"Fastest, slowest, lowest power", the reason why ECL and Schottky TTL are fast, order by power, matching special features, and gate numbers: 7400 NAND, 7402 NOR, 7404 NOT, 7408 AND, 7432 OR, 7486 XOR.
+:::
+
+::: mistake
+- **"CMOS is the fastest because it is modern."** In the classic comparison, ECL is.
+- **"An open TTL input is 0."** It acts as 1.
+- **Taking the larger of the two fan-out values.** Take the smaller.
+:::
+
+::: summary
+- Fastest: ECL. Lowest static power, best noise margin: CMOS.
+- Schottky clamp and ECL avoid saturation.
+- $NM_H=V_{OH}-V_{IH}$, $NM_L=V_{IL}-V_{OL}$. TTL: 0.4 V, fan-out 10.
+- Totem pole: do not join. Open collector: wired-AND. Tri-state: bus.
+- CMOS: $P=CV^2f$; no floating inputs.
+:::
