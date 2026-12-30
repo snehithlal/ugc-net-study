@@ -17,8 +17,9 @@ let bankP; const bank = () => (bankP ||= fetch(base + 'bank.json').then((r) => {
 
 /* Theme and text size */
 const root = document.documentElement;
-const paint = () => { const n = root.dataset.theme === 'night'; $('#theme').setAttribute('aria-label', n ? 'Switch to day colours' : 'Switch to night colours'); $('meta[name=theme-color]').content = n ? '#14232b' : '#e4eff2'; };
-$('#theme').onclick = () => { S.theme = root.dataset.theme = root.dataset.theme === 'night' ? 'day' : 'night'; save(); paint(); };
+const THEMES = { day: ['Day', '#ffffff'], paper: ['Paper', '#f6efe0'], night: ['Night', '#1b1b1d'] };
+const paint = () => { const t = THEMES[root.dataset.theme] || THEMES.day; $('#theme').setAttribute('aria-label', `Reading colours: ${t[0]}. Tap to change`); $('meta[name=theme-color]').content = t[1]; };
+$('#theme').onclick = () => { const o = Object.keys(THEMES); S.theme = root.dataset.theme = o[(o.indexOf(root.dataset.theme) + 1) % 3]; save(); paint(); toast(`${THEMES[S.theme][0]} colours`); };
 $('#size').onclick = () => { const o = ['m', 'l', 'xl', 's']; S.size = root.dataset.size = o[(o.indexOf(root.dataset.size) + 1) % 4]; save(); toast({ s: 'Small text', m: 'Normal text', l: 'Large text', xl: 'Extra large text' }[S.size]); };
 paint();
 

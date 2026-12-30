@@ -6,7 +6,8 @@ const count = (id) => pastQuestions.filter((q) => q.paper === id).length;
 ---
 <Layout title="Past papers" page="papers">
   <h1>Past papers</h1>
-  <p class="lede">Open the original PDF and try it. Papers with solved questions here have the full working for each one.</p>
-  <ul class="papers">{papers.map((p) => <li><div><b>{p.title}</b><small>{p.date}</small></div><div class="row">{count(p.id) > 0 && <a class="btn" href={url(`papers/${p.id}/`)}>{count(p.id)} solved</a>}<a class="btn quiet" href={p.url} target="_blank" rel="noopener">Original PDF<span class="sr"> of {p.title}</span></a></div><small>From {p.host}</small></li>)}</ul>
-  <div class="note idea"><h3>Before you use these</h3><p>The answers here are worked out by us, not taken from an official key. NTA puts final answer keys on <a href="https://ugcnet.nta.nic.in/archive/">its archive page</a>.</p><p>The syllabus changed in June 2019. Papers before that also ask about the 8085, C and FORTRAN, which are no longer in the syllabus.</p><p>We found the PDF links on public pages and could not open every file, so a few may not work.</p></div>
+  <p class="lede">Read and solve everything here. Tap an option to try, or the eye to see the full working.</p>
+  <ul class="papers">{papers.filter((p) => count(p.id)).map((p) => <li><a href={url(`papers/${p.id}/`)}><b>{p.title}</b><small>{count(p.id)} questions with solutions</small></a></li>)}</ul>
+  <p class="soon">Still to add: {papers.filter((p) => !count(p.id)).map((p) => p.title).join(', ')}.</p>
+  <div class="note"><h3>Before you use these</h3><p>The answers are worked out by us, not taken from an official key.</p><p>The syllabus changed in June 2019. Older papers also ask about the 8085, C and FORTRAN. We left out C and FORTRAN questions.</p></div>
 </Layout>

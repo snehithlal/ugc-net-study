@@ -1,0 +1,209 @@
+Q1 | jfet | E
+In a FET, $V_{GS}$ changes from −5.2 V to −5 V and $I_D$ rises from 1 mA to 1.3 mA. The transconductance is
+1) 29 µmho
+2) 510 µmho
+3) 1500 µmho
+4) 1620 µmho
+= 3 $g_m=\Delta I_D/\Delta V_{GS}=0.3\text{ mA}/0.2\text{ V}=1.5$ mA/V, which is 1500 µmho.
+
+Q9 | 8086-instructions | M
+An 8085 program runs `MVI A,55H`, `MVI C,25H`, `ADD C`, `DAA`. What is left in A?
+1) 22H
+2) 50H
+3) 80H
+4) 7AH
+= 3 55H + 25H = 7AH. The low digit A is above 9, so DAA adds 06H: 7AH + 06H = 80H.
+This is just decimal addition: 55 + 25 = 80.
+
+Q10 | 8086-instructions | E
+What is the ALE line of the 8085 for?
+1) Latching the output of an I/O instruction
+2) Switching off the chip select of memory
+3) Finding the state of the TRAP interrupt
+4) Latching the address on AD0 to AD7 into an external latch
+= 4 The same pins carry the low address first and data later. ALE tells the latch when to catch the address. The 8086 uses ALE in the same way.
+
+Q15 | am-fm | E
+A 1 MHz carrier is amplitude modulated by a 5 kHz tone. The upper and lower side frequencies are
+1) 1005 kHz and 995 kHz
+2) 1.05 MHz and 9.05 MHz
+3) 1.5 MHz and 0.95 MHz
+4) 1010 kHz and 990 kHz
+= 1 $f_c\pm f_m=1000\pm5$ kHz.
+
+Q19 | control-stability | M
+Adding a pole to the forward path of a closed-loop system usually makes the maximum overshoot
+1) decrease
+2) increase
+3) stay fixed
+4) unaffected
+= 2 An extra pole adds phase lag and pushes the root locus to the right, so the system swings more. Adding a **zero** does the opposite.
+
+Q22 | zener-tunnel | M
+The static I-V curve of a tunnel diode is made of
+1) tunnelling plus thermal current, and also tunnelling current alone
+2) only tunnelling current
+3) tunnelling, excess and thermal current together
+4) thermal and excess current only, and also all three
+= 3 Tunnelling current gives the peak, excess current fills the valley, and normal thermal (diode) current takes over at higher voltage.
+
+Q24 | network-theorems | M
+Which statements about Thevenin's theorem are **incorrect**? (a) The Thevenin voltage is found across shorted terminals. (b) It is found at open terminals. (c) To find the resistance, a voltage source is replaced by an open circuit. (d) A voltage source is replaced by a short circuit.
+1) a and b
+2) b and c
+3) a and c
+4) b and d
+= 3 The voltage is measured with the terminals **open**, and a voltage source is switched off by a **short**. So (a) and (c) are wrong.
+
+Q28 | adc-dac | E
+A dual slope A/D converter contains (a) a differentiator, (b) a comparator, (c) an integrator, (d) a binary counter.
+1) a, b and d
+2) all four
+3) c, b and d
+4) c and d
+= 3 The integrator makes the two slopes, the comparator finds the zero crossing, and the counter measures the time. There is no differentiator.
+
+Q29 | 8086-interfacing | E
+Hardware interrupts are (a) never maskable, (b) asynchronous, (c) synchronous, (d) requested by outside devices.
+1) a, c and d
+2) a and c
+3) b and d
+4) c and d
+= 3 A device can ask at any moment, so they are asynchronous. Many of them can be masked, for example INTR.
+
+Q30 | 8086-architecture | M
+Memory words 20, 30, 40 and 50 hold 40, 50, 60 and 70. Which instructions put 60 in the accumulator? (a) Load immediate 60 (b) Load direct 30 (c) Load indirect 20 (d) Load indirect 30
+1) a and c
+2) a and b
+3) a and d
+4) c and d
+= 1 Immediate uses the number itself: 60. Indirect 20: word 20 holds 40, and word 40 holds 60. Direct 30 gives 50, and indirect 30 gives 70.
+
+Q33 | optical | M
+In a p-i-n photodiode, the thickness of the depletion region can be chosen to improve (a) quantum efficiency, (b) frequency response, (c) efficiency but never response, (d) response but never efficiency.
+1) a and b
+2) a and c
+3) b and d
+4) a and d
+= 1 A thick layer absorbs more light (better efficiency). A thin one is crossed faster (better response). The designer can tune for either.
+
+Q35 | receivers | M
+In a superheterodyne receiver: (a) an RF amplifier improves image rejection, (b) the IF tuned circuits reject the image, (c) the IF tuned circuits cannot reject the image, (d) the RF amplifier has no effect on the image.
+1) a and c are not correct
+2) b and d are not correct, but nothing else is said
+3) a and c are correct
+4) b and d are correct
+= 3 After mixing, the image also lands exactly on the IF, so the IF stage cannot tell them apart. It must be stopped earlier, in the RF stage.
+Option 2 is logically true as well, so the wording of this question is weak. Option 3 is the direct answer.
+
+Q36 | digital-modulation | M
+Which are correct? (a) PAM is detected with a band-pass filter. (b) PWM needs more power than PPM. (c) Raising the sampling rate removes noise. (d) PCM is a digital modulation method.
+1) c and d
+2) a and c
+3) b and d
+4) b and c
+= 3 PWM pulses have changing width, so they use more power than the narrow, equal PPM pulses. PAM needs a **low-pass** filter.
+
+Q40 | control-stability | M
+Steady-state error of a unity feedback system: (a) type 0, step: zero (b) type 0, ramp: infinite (c) type 1, step: zero (d) type 1, step: infinite.
+1) a and b
+2) b and d
+3) a and d
+4) b and c
+= 4 Type 0 leaves an error $1/(1+K_p)$ for a step and cannot follow a ramp at all. Type 1 follows a step perfectly.
+
+Q45 | 8086-architecture | M
+Match the addressing mode (a) indirect, (b) immediate, (c) base register, (d) indexed with its use: (i) constants, (ii) relocatable code, (iii) arrays, (iv) pointers.
+1) a-ii, b-iii, c-iv, d-i
+2) a-iv, b-i, c-ii, d-iii
+3) a-iii, b-iv, c-i, d-ii
+4) a-i, b-ii, c-iii, d-iv
+= 2 A pointer holds an address (indirect). A constant sits in the instruction (immediate). Moving a program only needs a new base. An index walks along an array.
+
+Q51 | amplifiers | M
+Arrange by increasing current gain: (a) CE, (b) CB, (c) CC, (d) op-amp.
+1) a, b, c, d
+2) d, c, b, a
+3) b, a, c, d
+4) c, d, a, b
+= 3 CB is $\alpha<1$, CE is $\beta$, CC is $\beta+1$. An op-amp takes almost no input current, so its current gain is enormous.
+
+Q53 | energy-bands | E
+Arrange by increasing band gap: (a) Si, (b) Ge, (c) GaN, (d) GaAs.
+1) c, d, a, b
+2) a, b, d, c
+3) b, a, d, c
+4) d, c, a, b
+= 3 Ge 0.66, Si 1.12, GaAs 1.42, GaN 3.4 eV.
+
+Q54 | logic-families | M
+Arrange by decreasing power dissipation: (a) CMOS, (b) ECL, (c) TTL, (d) MOS.
+1) a, d, b, c
+2) a, b, d, c
+3) b, c, d, a
+4) c, b, d, a
+= 3 ECL transistors conduct all the time, so it uses the most. CMOS uses almost none at rest.
+
+Q57 | microwave-devices | E
+Arrange the bands by increasing frequency: (a) W, (b) P, (c) Q, (d) C.
+1) b, d, c, a
+2) a, b, c, d
+3) d, b, c, a
+4) a, c, b, d
+= 1 P is below 1 GHz, C is 4 to 8 GHz, Q is about 33 to 50 GHz, W is 75 to 110 GHz.
+
+Q59 | optical | M
+Arrange the fibres by increasing bandwidth: (a) multimode graded index, (b) single-mode step index, (c) multimode step index.
+1) c, b, a
+2) c, a, b
+3) a, c, b
+4) b, a, c
+= 2 Many modes spread the pulse. Graded index evens out their travel times, and single mode has no such spreading at all.
+
+Q69 | optical | M
+Assertion (A): In multimode graded index fibre, rays near the cladding travel further but faster, so pulses spread less than in step index fibre. Reason (R): The refractive index increases with distance from the axis.
+1) Both are true and R explains A
+2) Both are true but R does not explain A
+3) A is true but R is false
+4) A is false but R is true
+= 3 The index **decreases** away from the axis. A lower index means higher speed, which is why the outer rays catch up.
+
+Q71 | biomedical | E
+Blood pressure is measured with a
+1) manometer
+2) sphygmomanometer
+3) viscometer
+4) air bubbler
+= 2 It is the arm cuff with a pressure gauge. The word joins *sphygmos* (pulse) and *manometer*.
+
+Q72 | biomedical | E
+An ECG shows the electrical activity of the heart as a changing
+1) voltage
+2) current
+3) pressure
+4) blood concentration
+= 1 Electrodes on the skin pick up small voltages, plotted against time.
+
+Q73 | process-measurement | E
+Which instrument measures acidity or alkalinity?
+1) Hair hygrometer
+2) Humister hygrometer
+3) pH meter
+4) Chromatograph
+= 3 A glass electrode gives about 59 mV per pH unit at 25 °C. Hygrometers measure humidity.
+
+Q74 | biomedical | E
+The usual size of an ECG signal is
+1) 0.001 mV
+2) 1 mV
+3) 10 mV
+4) 20 mV
+= 2 About 1 mV at the skin. EEG is far smaller, about 10 to 100 µV.
+
+Q75 | biomedical | E
+An ERG records the electrical activity of the
+1) heart
+2) brain
+3) retina
+4) muscles
+= 3 Electro-**retino**-gram. Heart: ECG. Brain: EEG. Muscles: EMG.

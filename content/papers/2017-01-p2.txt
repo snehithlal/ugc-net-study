@@ -1,0 +1,199 @@
+Q1 | fermi-carriers | M
+The concentration of ionised donors is
+1) $\dfrac{N_D}{1+2e^{(E_F-E_D)/kT}}$
+2) $\dfrac{N_D}{1-2e^{(E_F-E_D)/kT}}$
+3) $\dfrac{N_D}{1+e^{(E_F-E_D)/kT}}$
+4) $\dfrac{N_D}{1-e^{(E_F-E_D)/kT}}$
+= 1 The 2 appears because a donor level can hold an electron with either of two spins. When $E_F$ is far below $E_D$ the exponential vanishes and all donors are ionised.
+
+Q5 | 8086-architecture | H
+In the 8086, which queue status code means "no operation" (idle)?
+1) QS0 = 0, QS1 = 0
+2) QS0 = 1, QS1 = 0
+3) QS0 = 0, QS1 = 1
+4) QS0 = 1, QS1 = 1
+= 1 00 no operation, 01 first byte of an opcode, 10 queue emptied, 11 next byte (written QS1 QS0).
+
+Q8 | am-fm | E
+A single balanced modulator produces
+1) SSB
+2) DSB
+3) VSB
+4) DSB with full carrier
+= 2 It multiplies message and carrier. The carrier cancels and both sidebands remain.
+
+Q9 | am-fm | M
+In FM, the deviation is kept constant and the modulating frequency is doubled. The modulation index
+1) doubles
+2) does not change
+3) becomes half
+4) becomes a quarter
+= 3 $m_f=\Delta f/f_m$, so doubling the bottom halves the result.
+
+Q11 | rectifiers-regulators | E
+A half wave rectifier has source resistance $R_S$, diode resistance $R_f$ and load $R_L$. The peak load current is
+1) $V_m/(R_L+R_S)$
+2) $V_m/(R_S+R_f+R_L)$
+3) $V_m/(R_f+R_S-R_f)$
+4) $V_m/(R_L-R_f-R_S)$
+= 2 All three resistances are in series, so they add.
+
+Q12 | resonance-filters | M
+A good filter should have (a) impedance matched to the line, (b) a cut-off that separates pass and stop bands, (c) high attenuation in the pass band, (d) low attenuation in the stop band.
+1) a and b
+2) b and c
+3) c and d
+4) b and d
+= 1 (c) and (d) are the wrong way round. The pass band should lose little and the stop band should lose much.
+
+Q14 | boolean-kmap | M
+To change binary 110011 to Gray code we need (a) AND gates, (b) 6 gates, (c) XOR gates, (d) 5 gates.
+1) a and b
+2) b and c
+3) c and d
+4) a and d
+= 3 Copy the first bit, then XOR each neighbouring pair: $n$ bits need $n-1$ gates. 110011 becomes 101010.
+
+Q20 | control-stability | E
+The root locus (a) starts at poles, K = 0, (b) ends at poles, K = ∞, (c) ends at zeros, K = ∞, (d) starts at zeros, K = 0.
+1) a and b
+2) b and c
+3) a and c
+4) b and d
+= 3 Start at poles and end at zeros. If there are fewer zeros than poles, the rest go to infinity.
+
+Q22 | fourier | M
+Match (a) 1, (b) $u(t)$, (c) $\delta(t)$, (d) $|t|$ with the transforms (i) $\pi\delta(\omega)+1/j\omega$, (ii) 1, (iii) $-2/\omega^2$, (iv) $2\pi\delta(\omega)$.
+1) a-iv, b-i, c-ii, d-iii
+2) a-iv, b-ii, c-iii, d-i
+3) a-ii, b-iii, c-iv, d-i
+4) a-ii, b-i, c-iv, d-iii
+= 1 A constant has only zero frequency, so it is a spike at $\omega=0$. An impulse in time contains every frequency equally, so it is 1.
+
+Q23 | zener-tunnel | E
+Match the inventor (a) Shockley, (b) Kilby, (c) Esaki, (d) Lilienfeld with (i) BJT, (ii) tunnel diode, (iii) integrated circuit, (iv) field-effect (MOS) transistor.
+1) a-i, b-ii, c-iii, d-iv
+2) a-i, b-iii, c-ii, d-iv
+3) a-ii, b-iii, c-iv, d-i
+4) a-iii, b-iv, c-i, d-ii
+= 2 The tunnel diode is also called the Esaki diode. Kilby built the first integrated circuit in 1958.
+
+Q24 | logic-families | E
+Match (a) 7400, (b) 7402, (c) 7408, (d) 7432 with (i) NOR, (ii) AND, (iii) OR, (iv) NAND.
+1) a-iv, b-ii, c-i, d-iii
+2) a-iv, b-i, c-ii, d-iii
+3) a-iii, b-ii, c-i, d-iv
+4) a-iv, b-iii, c-ii, d-i
+= 2 Each chip has four 2-input gates: 7400 NAND, 7402 NOR, 7408 AND, 7432 OR. Also 7404 is NOT and 7486 is XOR.
+
+Q25 | 8086-interfacing | M
+For the 8255, match (a) control register, (b) port A, (c) port B, (d) port C with the address lines A1 A0: (i) 01, (ii) 00, (iii) 10, (iv) 11.
+1) a-iv, b-i, c-iii, d-ii
+2) a-iv, b-ii, c-i, d-iii
+3) a-i, b-iii, c-ii, d-iv
+4) a-iii, b-ii, c-iv, d-i
+= 2 Count up: A = 00, B = 01, C = 10, control = 11.
+
+Q27 | electrostatics | E
+Match the relative permittivity: (a) air, (b) ethyl alcohol, (c) glass, (d) fresh water with (i) 25, (ii) 4 to 7, (iii) 80, (iv) 1.
+1) a-iv, b-ii, c-i, d-iii
+2) a-iv, b-i, c-iii, d-ii
+3) a-iii, b-i, c-iv, d-ii
+4) a-iv, b-i, c-ii, d-iii
+= 4 Water is very high, about 80, because its molecules are strongly polar.
+
+Q29 | optical | M
+Match the fibre formulas: (a) one with NA/λ, (b) $10\log(P_{in}/P_{out})$, (c) one with $dt/d\lambda$, (d) $L(n_1-n_2)n_1/(n_2c)$ with (i) attenuation, (ii) intermodal delay, (iii) dispersion, (iv) number of modes.
+1) a-ii, b-iii, c-i, d-iv
+2) a-iv, b-ii, c-iii, d-i
+3) a-iv, b-i, c-iii, d-ii
+4) a-iii, b-i, c-iv, d-ii
+= 3 NA/λ appears in the V number, which counts modes. A log of powers is attenuation. Delay that changes with wavelength is dispersion.
+
+Q30 | pid | M
+Match (a) lag, (b) lead, (c) lag-lead, (d) rate controllers with (i) increases bandwidth, (ii) attenuation, (iii) increases damping, (iv) second order.
+1) a-iii, b-i, c-iv, d-ii
+2) a-ii, b-i, c-iv, d-iii
+3) a-ii, b-iv, c-i, d-iii
+4) a-iii, b-iv, c-i, d-ii
+= 2 A lead network speeds the system up. A lag network works by attenuating high frequencies. Rate feedback adds damping.
+
+Q31 | thin-films | E
+Assertion (A): The value of a thin film resistor can be changed after it is made. Reason (R): This is done by trimming.
+1) Both are true and R explains A
+2) Both are true but R does not explain A
+3) A is true but R is false
+4) A is false but R is true
+= 1 A laser cuts a small notch. The current path gets narrower, so resistance rises to the exact value.
+
+Q38 | pid | M
+Assertion (A): A PI controller adds a pole and raises the order and type of a system by one. Reason (R): A higher type reduces steady-state error.
+1) Both are true and R explains A
+2) Both are true but R does not explain A
+3) A is true but R is false
+4) A is false but R is true
+= 2 Both are facts. R tells the **benefit** of a higher type, but the added pole itself comes from the $1/s$ of the integral action. Some keys may mark option 1.
+
+Q41 | emerging-materials | M
+Arrange by increasing band gap: (a) Ge, (b) diamond, (c) SiC, (d) AlN.
+1) a, c, b, d
+2) a, b, c, d
+3) b, c, d, a
+4) c, d, a, b
+= 1 Ge 0.66, SiC about 3, diamond 5.5, AlN about 6.2 eV.
+
+Q44 | magnetostatics | E
+Arrange by increasing conductivity: (a) sea water, (b) graphite, (c) bronze, (d) tungsten.
+1) a, c, d, b
+2) b, a, c, d
+3) a, b, c, d
+4) d, b, c, a
+= 3 Sea water about 4 S/m, graphite around $10^4$ to $10^5$, bronze about $10^7$, tungsten about $1.8\times10^7$ S/m.
+
+Q45 | transmission-lines | E
+Arrange by increasing frequency capability: (a) waveguide, (b) parallel wire, (c) rigid coax, (d) flexible coax.
+1) b, d, c, a
+2) b, c, d, a
+3) c, d, b, a
+4) c, b, d, a
+= 1 Open wires radiate at high frequency. Coax is shielded, and rigid coax loses less. A waveguide has no centre conductor at all.
+
+Q46 | plane-waves | E
+The free-space wave number is
+1) $\omega\sqrt{\mu_0\varepsilon_0}$
+2) $\omega\sqrt{\mu_0/\varepsilon_0}$
+3) $\omega/\sqrt{\mu_0\varepsilon_0}$
+4) $\omega/\sqrt{\varepsilon_0/\mu_0}$
+= 1 $k_0=\omega/c$, and $1/c=\sqrt{\mu_0\varepsilon_0}$.
+
+Q47 | antennas | E
+Directive gain is normally compared with
+1) an infinitesimal dipole
+2) an isotropic antenna
+3) an elementary dipole
+4) a half-wave dipole
+= 2 An isotropic antenna radiates equally in all directions. It cannot be built, but it is a neat reference: gain in dBi.
+
+Q48 | plane-waves | E
+$\nabla^2E_s=-k^2E_s$ is called the
+1) vector Helmholtz equation
+2) Poisson equation
+3) Coulomb gauge equation
+4) diffusion equation
+= 1 It is the wave equation for a single frequency, written with phasors.
+
+Q49 | antennas | E
+The directivity of a half-wave dipole is
+1) 1.76 dB
+2) 3.14 dB
+3) 2.15 dB
+4) 1.64 dB
+= 3 $10\log_{10}1.64=2.15$ dB. The 1.64 is the plain ratio, not dB. A short dipole is 1.5, or 1.76 dB.
+
+Q50 | antennas | M
+Which antenna is **not** wide band?
+1) Discone
+2) Helical
+3) Folded dipole
+4) Marconi
+= 4 A Marconi (quarter-wave) antenna is resonant, so it works well only near one frequency.

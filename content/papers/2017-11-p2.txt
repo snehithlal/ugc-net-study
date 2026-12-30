@@ -1,0 +1,145 @@
+Q1 | pn-junction | E
+The depletion region of a junction diode contains
+1) mobile donor and acceptor ions
+2) fixed donor and acceptor ions
+3) mostly majority carriers
+4) mostly minority carriers
+= 2 The free carriers have recombined. The dopant ions are locked in the crystal and stay.
+
+Q3 | rectifiers-regulators | E
+In a full wave rectifier, each diode conducts for
+1) half of the input cycle
+2) the whole input cycle
+3) a quarter of the cycle
+4) three quarters of the cycle
+= 1 The diodes take turns, one half cycle each.
+
+Q8 | receivers | E
+The ability of a receiver to reject unwanted signals is its
+1) selectivity
+2) sensitivity
+3) fidelity
+4) distortion
+= 1 **Selectivity** picks one station. **Sensitivity** hears weak ones. **Fidelity** reproduces all sounds equally.
+
+Q9 | led-lcd | H
+A GaAs LED ($\varepsilon_r=12.9$) emits into air. Its external quantum efficiency is about
+1) 2.31%
+2) 23.1%
+3) 13.1%
+4) 1.31%
+= 4 $n=\sqrt{12.9}=3.59$. $\eta_{ext}\approx\dfrac{1}{n(n+1)^2}=\dfrac{1}{3.59\times21.1}=1.3\%$.
+Most of the light is trapped inside by total internal reflection.
+
+Q10 | electrical-measurement | M
+The sensitivity of a potentiometer rises when we
+1) shorten the wire
+2) lengthen the wire
+3) reduce the wire current
+4) reduce the series rheostat
+= 2 A longer wire spreads the same voltage over more centimetres. Each cm then means a smaller voltage, so finer differences can be read.
+Reducing the current also lowers volts per cm, so option 3 can be argued too. The longer wire is the standard textbook answer.
+
+Q11 | jfet | E
+A JFET works with (a) minority carriers, (b) majority carriers, (c) very high input impedance, (d) negative resistance.
+1) b and c
+2) a and b
+3) c and d
+4) c and a
+= 1 It is a unipolar device (majority carriers only) and its gate junction is reverse biased, so almost no current enters.
+
+Q12 | network-theorems | M
+Which are correct? (a) Tellegen's theorem fits any lumped network. (b) Reciprocity fits linear bilateral networks. (c) Thevenin's and (d) Norton's theorems fit two-terminal linear active networks.
+1) a, b and c
+2) a, b and d
+3) all four
+4) b, c and d
+= 3 All are standard statements of the theorems.
+
+Q14 | 8086-instructions | E
+Which are 16-bit registers in the 8085? (a) SP (b) PC (c) Accumulator (d) W
+1) a and b
+2) c and d
+3) a, b and c
+4) b, c and d
+= 1 SP and PC hold 16-bit addresses. The accumulator and W are 8 bits.
+
+Q17 | am-fm | M
+An FM detector gives 1.2 V peak to peak for a deviation of 10 kHz. Which are right? (a) The peak is 0.6 V. (b) The sensitivity is 6 µV/Hz. (c) The peak is 2.4 V. (d) The sensitivity is 60 µV/Hz.
+1) a and b
+2) b and c
+3) c and d
+4) a and d
+= 4 Peak is half of peak to peak: 0.6 V. Sensitivity = 0.6 V ÷ 10,000 Hz = 60 µV/Hz.
+
+Q19 | control-stability | E
+For a step input of size R: (a) type 0 has $e_{ss}=R/(1+K_p)$, (b) type 0 has zero error, (c) type 1 has zero error, (d) type 1 has infinite error.
+1) a and b
+2) b and c
+3) a and c
+4) a and d
+= 3 One pole at the origin (type 1) is enough to remove the error for a constant input.
+
+Q38 | oxidation-lithography | M
+Assertion (A): The type of lithography is chosen by the feature size. Reason (R): UV lithography is easily used for nanometre-size circuits.
+1) Both are true and R explains A
+2) Both are true but R does not explain A
+3) A is true but R is false
+4) A is false but R is true
+= 3 Ordinary UV light has a wavelength of hundreds of nm, so diffraction blurs very small features. Electron beams or extreme UV are used instead.
+
+Q39 | shift-registers | M
+Assertion (A): A parallel-in serial-out register loads data one bit at a time. Reason (R): A serial-in serial-out register can be used as a time delay.
+1) Both are true and R explains A
+2) Both are true but R does not explain A
+3) A is true but R is false
+4) A is false but R is true
+= 4 Parallel-in means all bits load **together**. A SISO register of $n$ stages delays data by $n$ clock periods.
+
+Q42 | low-dimensional | M
+Assertion (A): A HEMT is based on a modulation-doped GaAs-AlGaAs heterojunction. Reason (R): It has a very high noise figure and very low gain at microwave frequencies.
+1) Both are true and R explains A
+2) Both are true but R does not explain A
+3) A is true but R is false
+4) A is false but R is true
+= 3 The HEMT is popular for the opposite reason: **low** noise and **high** gain, as in satellite dish receivers.
+
+Q43 | noise | M
+Assertion (A): Shot noise comes from random changes of current in active devices. Reason (R): Current is a flow of carriers, each with a finite charge.
+1) Both are true and R explains A
+2) Both are true but R does not explain A
+3) A is true but R is false
+4) A is false but R is true
+= 1 Think of raindrops on a roof. Because charge arrives in separate drops, the current is never perfectly smooth.
+
+Q46 | antennas | M
+A simple dipole has impedance $Z$. A folded dipole with $n$ equal wires has impedance
+1) $nZ$
+2) $n^2Z$
+3) $Z/n$
+4) $Z/n^2$
+= 2 The current divides among $n$ wires for the same power, so impedance rises by $n^2$. For $n=2$: $4\times73\approx292$ Ω, a good match to 300 Ω cable.
+
+Q47 | antennas | M
+The ratio of the directivity of a small loop to that of a short dipole is
+1) 2:1
+2) 1:2
+3) 1:1
+4) 1:4
+= 3 Both have the same doughnut-shaped pattern, $\sin^2\theta$, and directivity 1.5.
+
+Q48 | antennas | E
+A patch antenna usually has
+1) high gain and wide band
+2) high gain and narrow band
+3) low gain and narrow band
+4) low gain and wide band
+= 3 It is flat and cheap, like the one in a phone, but it is a sharp resonator with a small aperture.
+
+Q50 | antennas | M
+Helical antennas are used to track satellites at VHF because of
+1) troposcatter
+2) super-refraction
+3) ionospheric refraction
+4) the Faraday effect
+= 4 The ionosphere rotates the direction of a linearly polarised wave. A helix is circularly polarised, so rotation does not matter.

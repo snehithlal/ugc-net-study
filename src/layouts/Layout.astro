@@ -1,5 +1,5 @@
 ---
-import '@fontsource-variable/atkinson-hyperlegible-next/index.css';
+import '@fontsource-variable/source-sans-3/index.css';
 import 'katex/dist/katex.min.css';
 import '../styles/site.css';
 import { base, url } from '../lib/url.mjs';
@@ -19,7 +19,7 @@ const nav = [
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{title} | Electronic Science Guide</title>
   <meta name="description" content={desc} />
-  <meta name="theme-color" content="#e4eff2" />
+  <meta name="theme-color" content="#ffffff" />
   <link rel="icon" href={url('icon.svg')} type="image/svg+xml" />
   <link rel="apple-touch-icon" href={url('icon-192.png')} />
   <link rel="manifest" href={url('manifest.webmanifest')} />
@@ -38,7 +38,7 @@ const nav = [
     <div class="tools">
       <a class="icon" href={url('search/')} aria-label="Search topics"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 5 5" /></svg></a>
       <button class="icon" id="size" type="button" aria-label="Change text size"><b aria-hidden="true">Aa</b></button>
-      <button class="icon" id="theme" type="button" aria-label="Switch day and night"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2" /></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" /></svg></button>
+      <button class="icon" id="theme" type="button" aria-label="Change reading colours"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2" /></svg><svg class="leaf" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5ZM8.500 10h7M8.500 14h7" /></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" /></svg></button>
     </div>
   </header>
   <main id="main"><slot /></main>

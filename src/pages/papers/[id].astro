@@ -9,6 +9,6 @@ const { p, qs } = Astro.props;
 <Layout title={p.title} page="papers">
   <p class="crumb"><a href={url('papers/')}>Past papers</a></p>
   <h1>{p.title}</h1>
-  <p class="lede">{qs.length} questions, solved. We restate each one briefly. The numbers match the <a href={p.url} target="_blank" rel="noopener">original PDF</a>. Questions that need a figure or are outside the syllabus are left out.</p>
+  <p class="lede">{qs.length} questions with full solutions, restated briefly with the original numbers. Questions that need a figure, or are outside the syllabus, are left out.</p>
   {qs.map((q) => <><Fragment set:html={questionCard({ ...q, source: '' }, q.no)} /><p class="under">Topic: <a href={url(`learn/${q.topic}/`)}>{bySlug[q.topic].title}</a></p></>)}
 </Layout>
