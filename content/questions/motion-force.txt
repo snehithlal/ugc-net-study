@@ -1,0 +1,107 @@
+? E The output of an LVDT with its core exactly in the centre is
++ zero
+- maximum
+- half of the maximum
+- equal to the supply
+~ The two secondaries oppose each other.
+= Both secondaries have equal voltages.
+Connected in opposition, they cancel.
+? E An LVDT measures
++ displacement
+- temperature
+- light
+- humidity
+~ Linear Variable **Differential** Transformer.
+= The movement of its core changes the coupling to the two secondaries.
+? E A tachogenerator is used to measure
++ speed
+- force
+- displacement
+- pressure
+~ It is a small generator.
+= Its EMF is proportional to the speed of turning.
+? E A load cell usually works with
++ strain gauges
+- thermocouples
+- photodiodes
+- tachogenerators
+~ A metal block is pressed a little.
+= Force makes a small strain.
+Gauges in a bridge change it into a voltage.
+? E A piezoelectric transducer cannot measure
++ a steady force
+- a sudden shock
+- vibration
+- a quickly changing force
+~ What happens to the charge with time?
+= The charge leaks away through the crystal and the amplifier.
+So a constant force soon reads zero.
+? E Strain gauges for torque are placed at which angle to the shaft axis?
++ 45°
+- 0°
+- 90°
+- 30°
+~ Twist a wet cloth and look at the folds.
+= Under pure twist, the largest stretching and pressing are at ±45°.
+? E The direction of movement in an LVDT is found from the
++ phase of the output
+- size of the output
+- frequency of the output
+- supply current
+~ 0° or 180°.
+= On one side the output is in phase with the primary, on the other side opposite.
+? E An absolute optical encoder uses Gray code because
++ only one bit changes at a time
+- it needs fewer bits than binary
+- it is easier to add
+- it needs no light
+~ What if two bits change not quite together?
+= In binary, several bits may change at once and give a false reading for a moment.
+Gray code avoids this.
+? M An accelerometer should have
++ a high natural frequency
+- a low natural frequency
+- no damping at all
+- a very heavy mass and a soft spring
+~ It must work well below resonance.
+= Below $\omega_n$, the shift is proportional to the acceleration.
+A soft spring and a heavy mass make a vibrometer.
+? E Which instrument makes a turning wheel seem to stand still?
++ stroboscope
+- LVDT
+- load cell
+- manometer
+~ Flashing light.
+= If the light flashes once per turn, the eye always sees the same position.
+? E The amplifier used with a piezoelectric sensor is the
++ charge amplifier
+- lock-in amplifier only
+- audio amplifier
+- Darlington pair
+~ The sensor gives a charge.
+= It has a capacitor in the feedback: $V_o=-q/C_f$.
+So the length of the cable does not matter.
+? M The capacitance of a parallel-plate sensor changes with the distance d between the plates as
++ $1/d$
+- $d$
+- $d^2$
+- $1/d^2$
+~ $C=\varepsilon A/d$.
+= Halving the distance doubles the capacitance.
+The relation is not linear, but very sensitive.
+? M The displacement signal is obtained from an accelerometer signal by
++ integrating twice
+- differentiating twice
+- integrating once
+- amplifying
+~ a → v → x.
+= Acceleration is the second derivative of displacement.
+So we integrate two times.
+? E A potentiometer sensor has the drawback that
++ its sliding contact wears out
+- it needs AC
+- it cannot measure displacement
+- it has no output
+~ Something rubs.
+= The wiper rubs on the track.
+Contact-free sensors such as the LVDT live longer.

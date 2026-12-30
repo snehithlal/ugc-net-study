@@ -1,0 +1,94 @@
+? E Which bridge is used to measure a very low resistance?
++ Kelvin double bridge
+- Wheatstone bridge
+- Schering bridge
+- Wien bridge
+~ Contact resistance must be cancelled.
+= It has a second pair of ratio arms that cancels the lead and contact resistance.
+? E Capacitance and its loss are measured by the
++ Schering bridge
+- Hay bridge
+- Maxwell bridge
+- Kelvin bridge
+~ Used for high-voltage insulation.
+= Schering gives $C_x$ and the dissipation factor.
+? E The Hay bridge is suited to coils with
++ high Q
+- low Q
+- zero Q
+- no inductance
+~ It has R in series with C.
+= For high Q, Maxwell would need a very large resistor.
+Hay avoids this.
+? E Which bridge can measure frequency?
++ Wien
+- Schering
+- Kelvin
+- Anderson
+~ It is also used in an oscillator.
+= Its balance condition contains the frequency: $f=1/2\pi RC$.
+? E The balance condition of an AC bridge needs
++ both magnitudes and phase angles to match
+- only magnitudes to match
+- only phase angles to match
+- equal resistances
+~ Impedances have a size and an angle.
+= $Z_1Z_4=Z_2Z_3$ is an equation of complex numbers.
+Both parts must be equal.
+? E Insulation resistance of many megaohms is measured by a
++ Megger
+- Kelvin bridge
+- Maxwell bridge
+- potentiometer
+~ It has its own high voltage.
+= It applies 500 V or more and measures the tiny current.
+? E A potentiometer measures the true EMF of a cell because at balance
++ no current is taken from the cell
+- the cell is short-circuited
+- the current is maximum
+- the cell is heated
+~ No current, no drop in the internal resistance.
+= Terminal voltage = E − Ir.
+With I = 0, it is equal to E.
+? E The Maxwell inductance-capacitance bridge is best for coils with
++ Q between 1 and 10
+- Q above 100
+- Q near zero
+- any capacitor
+~ Medium.
+= Low Q: Anderson. Medium Q: Maxwell. High Q: Hay.
+? M An important advantage of the Maxwell bridge is that its balance equations
++ do not contain the frequency
+- need no resistors
+- contain only the detector
+- depend on the supply voltage
+~ $L_x=R_2R_3C_1$.
+= A change of the supply frequency has no effect.
+? E The Wagner earth connection removes the effect of
++ stray capacitance to earth
+- thermal EMF
+- supply frequency
+- contact resistance
+~ It brings the detector to earth potential.
+= If the detector ends are at earth potential, no current flows through their stray capacitance.
+? M A bridge has arm angles $\theta_1=0°$, $\theta_2=30°$, $\theta_3=0°$. For balance ($Z_1Z_4=Z_2Z_3$), $\theta_4$ must be
++ 30°
+- 0°
+- −30°
+- 60°
+~ $\theta_1+\theta_4=\theta_2+\theta_3$.
+= $0+\theta_4=30+0$, so 30°.
+? E The dissipation factor of a capacitor is
++ $1/Q$
+- $Q$
+- $Q^2$
+- $\omega L/R$
+~ A good capacitor has a small one.
+= $D=\tan\delta=\omega CR=1/Q$.
+? M In a Q meter at resonance, 20 mV is applied and 2 V appears across the capacitor. Q is
++ 100
+- 10
+- 40
+- 1000
+~ $V_C/V$.
+= $2/0.02=100$.

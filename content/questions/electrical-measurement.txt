@@ -1,0 +1,105 @@
+? E A PMMC instrument measures
++ the average value of DC
+- the RMS value of AC
+- the peak value
+- the frequency
+~ Its needle cannot follow 50 Hz.
+= Torque is proportional to the current at each moment.
+The needle shows the average.
+? E To make an ammeter with a larger range from a galvanometer, we connect
++ a low resistance in parallel
+- a high resistance in series
+- a low resistance in series
+- a capacitor in parallel
+~ The extra current needs another road.
+= The shunt carries most of the current past the meter.
+? E An ideal voltmeter has
++ infinite resistance
+- zero resistance
+- 50 Ω resistance
+- a resistance equal to the load
+~ It should take no current.
+= With infinite resistance the circuit is not disturbed.
+? E The two-wattmeter method: one meter reads zero. The power factor is
++ 0.5
+- 1
+- 0
+- 0.866
+~ $\cos(30°+\phi)=0$.
+= $30°+\phi=90°$, so $\phi=60°$ and $\cos60°=0.5$.
+? E The commercial unit of electrical energy is
++ kWh
+- kW
+- kVA
+- ampere-hour
+~ Your electricity bill.
+= 1 unit = 1 kWh = 3.6 MJ.
+? E Which meter can be used for both AC and DC and as a wattmeter?
++ electrodynamometer
+- PMMC
+- induction type
+- rectifier type
+~ It has two coils.
+= The torque goes as the product of the two coil currents.
+One coil carries the load current and the other a current proportional to the voltage.
+? E The secondary of a current transformer must never be
++ open when the primary carries current
+- short-circuited
+- earthed
+- connected to an ammeter
+~ What would balance the primary's magnetism?
+= Without secondary current, the whole primary current magnetises the core.
+A dangerous high voltage appears.
+? E Readings that repeat closely but are far from the true value are
++ precise but not accurate
+- accurate but not precise
+- both accurate and precise
+- neither
+~ Arrows close together but away from the centre.
+= Repeating: precise. Far from the truth: not accurate.
+? E For high-frequency current, the suitable meter is the
++ thermocouple type
+- PMMC
+- moving iron
+- induction type
+~ It measures heat.
+= The heating of a wire does not depend on the frequency.
+Coils and iron give errors at high frequency.
+? M To measure a very low frequency accurately, a digital counter should measure
++ the period
+- the frequency with a 1 ms gate
+- the amplitude
+- the phase
+~ How many cycles pass in one second?
+= At 2 Hz only 2 counts are made in one second: ±1 is a 50% error.
+Counting clock pulses during one period gives many counts.
+? E The rectifier type AC meter is correct only for
++ sine waves
+- square waves
+- triangular waves
+- all waves
+~ Its scale is multiplied by 1.11.
+= 1.11 is the form factor of a sine wave.
+Other shapes have other form factors.
+? M Two resistors are measured with errors of 2% and 3%. The largest error of their product is
++ 5%
+- 1%
+- 6%
+- 2.5%
+~ Relative errors add.
+= For products and quotients: 2% + 3%.
+? E The damping in a PMMC meter is usually produced by
++ eddy currents
+- oil
+- a second spring
+- friction of the pointer
+~ The coil is wound on an aluminium frame.
+= The frame moves in the magnetic field.
+Eddy currents in it oppose the movement and stop the swinging.
+? M A voltmeter with a sensitivity of 20 kΩ/V is used on its 10 V range. Its resistance is
++ 200 kΩ
+- 20 kΩ
+- 2 kΩ
+- 2 MΩ
+~ Multiply by the range.
+= $20\times10=200$ kΩ.

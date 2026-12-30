@@ -1,0 +1,108 @@
+? E Which DC motor has a high starting torque and must not run without load?
++ series motor
+- shunt motor
+- separately excited motor
+- compound motor with strong shunt field
+~ Its field is made by the load current.
+= Little load → little current → little flux.
+Speed goes as 1/φ and becomes dangerously high.
+? E The synchronous speed of a 4-pole motor at 50 Hz is
++ 1500 rpm
+- 3000 rpm
+- 1000 rpm
+- 750 rpm
+~ $120f/P$.
+= $120\times50/4=1500$.
+? E The job of the commutator in a DC motor is to
++ reverse the armature current at the right moments
+- increase the field
+- cool the motor
+- measure the speed
+~ Without it the rotor would only swing.
+= When a coil passes the neutral line, its current is reversed.
+So the torque always acts in the same direction.
+? E The speed of a DC motor above its rated value is obtained by
++ reducing the field flux
+- increasing the armature resistance
+- reducing the armature voltage
+- increasing the load
+~ $N\propto1/\phi$.
+= At rated voltage, only a weaker field can raise the speed.
+? E At the moment of starting, the slip of an induction motor is
++ 1
+- 0
+- 0.05
+- infinite
+~ N = 0.
+= $s=(N_s-0)/N_s=1$.
+? E An induction motor cannot run at synchronous speed because
++ no current would then be induced in the rotor
+- the bearings are weak
+- the supply is AC
+- its field does not rotate
+~ What cuts the rotor bars?
+= At equal speed the field does not move relative to the bars.
+No induction, no current, no torque.
+? E Back EMF of a DC motor at the moment of starting is
++ zero
+- equal to the supply
+- half of the supply
+- infinite
+~ $E_b\propto\phi N$.
+= The speed is zero at the start.
+That is why the starting current is so large and a starter is needed.
+? E The best method of controlling the speed of an induction motor over a wide range is
++ keeping V/f constant
+- changing the voltage only
+- changing the frequency only
+- adding load
+~ The flux should stay the same.
+= Flux goes as V/f.
+If only f falls, the iron saturates. So V and f are changed together.
+? E Which motor turns by a fixed angle for each pulse?
++ stepper motor
+- universal motor
+- series motor
+- induction motor
+~ Printers and 3D printers use it.
+= Each pulse moves it by one step angle such as 1.8°.
+? E A single-phase induction motor needs a starting winding because
++ its field only pulsates and does not rotate
+- its rotor has no bars
+- it runs on DC
+- its slip is negative
+~ One winding cannot make a turning field.
+= A second winding with a phase difference (from a capacitor) makes a turning field at the start.
+? M Star-delta starting reduces the line current at start to
++ one third
+- one half
+- $1/\sqrt3$
+- one tenth
+~ Voltage falls by √3 in each phase, and there is another √3 in the line.
+= Phase voltage is $1/\sqrt3$, so phase current is $1/\sqrt3$.
+In delta the line current was √3 times the phase current.
+Together: 1/3. The torque also falls to 1/3.
+? M To reverse a DC shunt motor, one should reverse
++ either the armature or the field connection
+- both armature and field connections
+- the supply only
+- the brushes' colour
+~ Torque goes as φ × I.
+= If only one factor changes sign, the torque changes sign.
+If both change, nothing is changed.
+? E The motor in a kitchen mixer, which works on AC and DC, is the
++ universal motor
+- synchronous motor
+- stepper motor
+- shaded pole motor
+~ Like a DC series motor.
+= In a series motor, field and armature change sign together.
+So the torque stays in one direction on AC as well.
+? M For a lap wound DC machine, the number of parallel paths equals
++ the number of poles
+- 2
+- the number of brushes minus one
+- the number of conductors
+~ Wave winding has 2.
+= Lap: A = P. Wave: A = 2.
+Lap is for large currents, wave for high voltages.

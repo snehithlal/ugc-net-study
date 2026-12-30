@@ -1,0 +1,105 @@
+? E Which control action removes the steady-state offset?
++ integral
+- proportional
+- derivative
+- on-off
+~ It adds up the past.
+= As long as an error exists, the integral keeps growing.
+It stops only when the error is zero.
+? E Which control action amplifies noise?
++ derivative
+- integral
+- proportional
+- on-off
+~ Noise changes quickly.
+= The derivative of a fast change is large.
+So small quick noise becomes big.
+? E A refrigerator with a simple thermostat uses
++ on-off control
+- PID control
+- PD control
+- open loop control
+~ The motor is either running or not.
+= It starts above one temperature and stops below another.
+? E A proportional controller alone leaves
++ an offset
+- no error
+- an infinite error
+- noise
+~ Output = gain × error.
+= To hold a non-zero output, it needs a non-zero error.
+? E Derivative action is never used alone because
++ it gives no output for a constant error
+- it is too slow
+- it makes the system unstable always
+- it needs a computer
+~ The derivative of a constant.
+= $de/dt=0$ when the error is constant.
+So a steady error would never be corrected.
+? E The transfer function of a PID controller is
++ $K_p+K_i/s+K_ds$
+- $K_p+K_is+K_d/s$
+- $K_pK_iK_ds$
+- $K_p/(s+K_i)$
+~ Integral = 1/s, derivative = s.
+= Laplace: $\int\to1/s$, $d/dt\to s$.
+? E The proportional band of a controller with a gain of 5 is
++ 20%
+- 5%
+- 500%
+- 50%
+~ 100/gain.
+= $100/5=20\%$.
+? M A PI controller behaves like a
++ lag compensator
+- lead compensator
+- pure delay
+- notch filter
+~ It improves the steady state.
+= The integral adds phase lag and raises the low-frequency gain.
+PD is like a lead compensator.
+? M Adding derivative action to a controller mainly
++ reduces the overshoot
+- removes the offset
+- raises the type of the system
+- lengthens the settling time
+~ It brakes before the line.
+= D acts against quick changes, so it adds damping.
+? E The differential gap in an on-off controller is used to
++ avoid too frequent switching
+- remove the offset
+- increase the gain
+- measure the error
+~ The motor should rest a little.
+= Between the two limits nothing changes.
+So relays and compressors last longer.
+? M Integral windup happens when
++ the actuator is at its limit but the integral goes on growing
+- the derivative is too large
+- the error is zero
+- the proportional band is 100%
+~ The valve is fully open already.
+= The controller keeps adding error although nothing more can be done.
+Later it takes a long time to come back, with a large overshoot.
+? M In the Ziegler-Nichols ultimate gain method, the PID gain $K_p$ is set to
++ $0.6K_u$
+- $0.5K_u$
+- $0.45K_u$
+- $K_u$
+~ P: 0.5, PI: 0.45.
+= PID: $K_p=0.6K_u$, $T_i=T_u/2$, $T_d=T_u/8$.
+? E Increasing the proportional gain usually
++ makes the response quicker but with more overshoot
+- makes the response slower
+- removes the error completely
+- reduces the overshoot
+~ A stronger push.
+= The same error gives a stronger correction.
+It arrives faster but passes the target.
+? M An op-amp circuit with a capacitor in the feedback path and a resistor at the input gives
++ integral action
+- derivative action
+- proportional action
+- on-off action
+~ $1/RC$.
+= $v_o=-\frac1{RC}\int v_i\,dt$: an integrator.

@@ -1,0 +1,109 @@
+? E A snubber circuit across an SCR protects it against
++ high dv/dt
+- high di/dt
+- low temperature
+- small gate current
+~ A capacitor opposes sudden change of voltage.
+= The capacitor lets the voltage rise only slowly.
+So the junction capacitance passes little current and there is no false firing.
+? E High di/dt is limited by
++ an inductor in series
+- a capacitor in series
+- a resistor across the gate
+- a fuse
+~ An inductor opposes sudden change of current.
+= $di/dt=V/L$: a small L in series is enough.
+? E A simple resistance firing circuit can control the firing angle up to
++ 90°
+- 180°
+- 45°
+- 360°
+~ Where is the peak of a sine wave?
+= The gate voltage is in phase with the supply.
+If it does not reach the needed value until the peak at 90°, it never will.
+? E For an inductive load, the best gate signal is
++ a train of pulses
+- one very short pulse
+- a negative voltage
+- no signal
+~ The current grows slowly.
+= A single pulse may end before the current reaches the latching value.
+With many pulses, one of them will succeed.
+? E A pulse transformer in a trigger circuit is used for
++ isolation between control and power circuits
+- making DC
+- measuring the current
+- cooling
+~ The mains must not reach the control board.
+= The pulse goes through the magnetic field.
+There is no electrical connection.
+? E Turning on an SCR by a voltage above the breakover voltage is
++ avoided because it may damage the device
+- the normal method
+- used only for lamps
+- impossible
+~ Forcing a door open.
+= The gate method is gentle and controlled.
+Breakover can destroy the junction.
+? E Dv/dt triggering happens because of the
++ capacitance of junction J2
+- inductance of the leads
+- gate resistance
+- heat sink
+~ $i=C\,dv/dt$.
+= J2 is reverse biased and has a capacitance.
+A quick voltage rise drives a charging current through it, which acts like a gate current.
+? E Which device protects against short overvoltage pulses?
++ metal oxide varistor
+- inductor
+- heat sink
+- pulse transformer
+~ Its resistance falls when the voltage is high.
+= A MOV conducts strongly above its rated voltage and clamps the pulse.
+? M The resistor in an RC snubber is needed to
++ limit the discharge current of the capacitor when the SCR turns on
+- increase dv/dt
+- heat the SCR
+- start the oscillation
+~ Where does the charge go?
+= At turn-on the charged capacitor empties into the SCR.
+R keeps this current, and its di/dt, small.
+? M A UJT relaxation oscillator has a longer period if
++ R or C is increased
+- the pulse transformer is removed
+- η is decreased
+- the supply frequency rises
+~ $T=RC\ln\frac1{1-\eta}$.
+= A larger RC charges more slowly.
+A smaller η makes the period shorter.
+? E SCRs are connected in series to
++ share a high voltage
+- share a large current
+- fire faster
+- reduce the gate power
+~ Series adds voltages.
+= No single SCR can block hundreds of kilovolts.
+In HVDC lines many are connected in series.
+? E A fuse for SCR protection must have an $I^2t$ value that is
++ smaller than that of the SCR
+- larger than that of the SCR
+- equal to zero
+- not important
+~ Who should die first?
+= $I^2t$ is the energy needed to melt.
+The cheap fuse must melt before the SCR.
+? M Increasing the gate current of an SCR makes its forward breakover voltage
++ smaller
+- larger
+- unchanged
+- infinite
+~ Look at the family of curves.
+= More gate current starts the feedback at a lower anode voltage.
+With enough gate current, the SCR behaves like a diode.
+? E The intrinsic stand-off ratio belongs to a
++ UJT
+- MOSFET
+- DIAC
+- LASCR
+~ $V_P=\eta V_{BB}+V_D$.
+= $\eta=R_{B1}/(R_{B1}+R_{B2})$ of a unijunction transistor, usually 0.5 to 0.8.

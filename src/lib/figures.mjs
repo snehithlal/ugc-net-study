@@ -501,3 +501,77 @@ export const figures = {};
   const ar = (x) => ln(`M${x} 46H${x + 17}M${x + 11} 41l6 5-6 5`);
   figures.iot = fig(350, 104, bx(6, 'nside', 'sensor', 'node') + ar(75) + bx(94, 'part', 'gateway', 'radio, IP') + ar(163) + bx(182, 'dep1', 'cloud', 'or edge') + ar(251) + bx(270, 'pside', 'app', 'people') + ln('M304 68V88H40V68M35 75l5-7 5 7') + t(172, 102, 'command to an actuator', mid), 'Data goes up, decisions come back.');
 }
+
+{ // SCR characteristic
+  const b = ln('M20 100H340M170 10V180') + ln('M174 98C220 96 262 94 276 88', 'c1') + ln('M276 88C250 74 206 66 196 58L188 48C196 40 202 24 206 12', 'c2') + ln('M166 102C110 104 60 106 48 108C42 112 40 140 40 172', 'c1') + ln('M276 88V104M186 48H160', 'dash') + t(276, 118, 'breakover voltage', mid) + t(246, 88, '', mid) + t(218, 18, 'on: 1 to 2 V, large current') + t(156, 52, 'holding', 'text-anchor="end"') + t(156, 64, 'current', 'text-anchor="end"') + t(228, 134, 'forward blocking', mid) + t(52, 150, 'reverse breakdown') + t(336, 94, 'V', 'text-anchor="end"') + t(162, 18, 'I', 'text-anchor="end"');
+  figures['scr-iv'] = fig(350, 188, b, 'The SCR blocks (blue) until the gate or a high voltage switches it to the on state (orange).');
+}
+{ // Thyristor symbols
+  const v = (x) => ln(`M${x} 16V44M${x} 68V100`);
+  const b = v(60) + ln('M46 44H74L60 68ZM46 68H74', 'w') + ln('M60 68L36 88', 'c2') + t(30, 92, 'G', mid) + t(68, 22, 'A') + t(68, 98, 'K')
+    + v(176) + ln('M152 44H200M152 68H200M156 44L166 68L176 44M176 68L186 44L196 68', 'w') + ln('M196 68L212 88', 'c2') + t(220, 92, 'G', mid)
+    + v(292) + ln('M268 44H316M268 68H316M272 44L282 68L292 44M292 68L302 44L312 68', 'w') + t(60, 122, 'SCR: one way', mid) + t(176, 122, 'TRIAC: both ways', mid) + t(292, 122, 'DIAC: no gate', mid);
+  figures.thyristors = fig(350, 130, b, 'Three symbols to know by sight.');
+}
+{ // UJT trigger
+  const b = ln('M30 18H200M70 18V32') + res(63, 32, 70, 46) .replace(/^/, '') ;
+  const c = ln('M30 18H176M66 18V34M66 78V92M176 18V34M176 78V88M176 124V132M176 168V176M30 176H176M66 92H146M66 106V176') + ln('M54 100H78M54 106H78', 'w') + `<rect class="part" x="59" y="34" width="14" height="44"/><rect class="part" x="169" y="34" width="14" height="44"/><rect class="part" x="169" y="132" width="14" height="36"/>` + ln('M160 88V124', 'w') + ln('M176 88H160M176 124H160', 'w') + ln('M146 92L160 102M152 101l8 1-3-7', 'c1') + ln('M176 128H214M208 123l6 5-6 5', 'c2') + dot(66, 92) + t(48, 60, 'R', mid) + t(88, 118, 'C') + t(20, 14, '+V') + t(128, 82, 'E') + t(192, 154, 'R₁') + t(222, 132, 'to the gate') + ln('M224 62L244 30V62L264 30V62L284 30V62', 'c1') + t(300, 48, 'C') + ln('M224 100H243V80V100H263V80V100H283V80V100H300', 'c2') + t(306, 98, 'R₁');
+  figures['ujt-trigger'] = fig(350, 184, c, 'C charges through R. At the peak voltage the UJT fires and gives a sharp pulse on R₁.');
+}
+{ // Snubber
+  const b = ln('M24 30H60M108 30H176M176 30V62M176 86V140M24 140H176M176 48H246V60M246 92V100M246 106V126H176') + `<path class="w" d="M60 30c0-14 16-14 16 0c0-14 16-14 16 0c0-14 16-14 16 0"/>` + ln('M162 62H190L176 86ZM162 86H190', 'w') + ln('M176 86L156 104', 'c2') + `<rect class="part" x="239" y="60" width="14" height="32"/>` + ln('M234 100H258M234 106H258', 'w') + dot(176, 48) + dot(176, 126) + t(84, 52, 'L: limits di/dt', mid) + t(264, 80, 'R') + t(264, 108, 'C') + t(290, 90, 'snubber:') + t(290, 104, 'dv/dt') + t(146, 110, 'G', mid) + t(18, 90, 'supply');
+  figures.snubber = fig(350, 152, b, 'A coil in series against fast current, an RC snubber across against fast voltage.');
+}
+{ // DC motor curves
+  const b = ln('M50 14V130H320') + ln('M50 44L300 62', 'c1') + ln('M66 16C76 74 140 104 300 112', 'c2') + t(304, 66, 'shunt') + t(304, 116, 'series') + t(56, 12, 'speed') + t(200, 146, 'load (torque)', mid) + t(84, 28, 'danger without load');
+  figures['dc-motors'] = fig(350, 152, b, 'The shunt motor keeps its speed. The series motor slows down under load and races without it.');
+}
+{ // Choppers
+  const L = (x, y) => `<path class="w" d="M${x} ${y}c0-10 10-10 10 0c0-10 10-10 10 0c0-10 10-10 10 0"/>`, S = (x, y) => ln(`M${x} ${y}L${x + 20} ${y - 9}`, 'c2') + dot(x, y) + dot(x + 22, y), Dn = (x, y) => ln(`M${x - 7} ${y + 12}H${x + 7}L${x} ${y}ZM${x - 7} ${y}H${x + 7}`, 'w'), C = (x, y) => ln(`M${x - 8} ${y}H${x + 8}M${x - 8} ${y + 5}H${x + 8}`, 'w');
+  const buck = ln('M10 30H28M50 30H76M106 30H150M62 30V52M62 64V90M130 30V56M130 61V90M10 90H150') + S(28, 30) + L(76, 30) + Dn(62, 52) + C(130, 56) + t(80, 112, 'buck: DVᵢ', mid);
+  const o = 180, boost = ln(`M${o} 30H${o + 18}M${o + 48} 30H${o + 80}M${o + 92} 30H${o + 150}M${o + 62} 30V48M${o + 62} 70V90M${o + 126} 30V56M${o + 126} 61V90M${o} 90H${o + 150}`) + L(o + 18, 30) + ln(`M${o + 62} 48L${o + 53} 68`, 'c2') + dot(o + 62, 48) + dot(o + 62, 70) + ln(`M${o + 80} 23V37L${o + 92} 30ZM${o + 92} 23V37`, 'w') + C(o + 126, 56) + t(o + 76, 112, 'boost: Vᵢ/(1 − D)', mid);
+  figures.choppers = fig(340, 120, buck + boost, 'The same four parts (switch in orange, coil, diode, capacitor) in a different order.');
+}
+{ // UPS
+  const bx = (x, y, w, a, c = 'part') => `<rect class="${c}" x="${x}" y="${y}" width="${w}" height="32" rx="3"/>` + t(x + w / 2, y + 20, a, mid), ar = (x, y, e) => ln(`M${x} ${y}H${e}M${e - 6} ${y - 5}l6 5-6 5`);
+  const b = t(26, 50, 'mains', mid) + ar(46, 46, 70) + bx(70, 30, 68, 'rectifier') + ln('M138 46H200') + ar(170, 46, 200) + bx(200, 30, 62, 'inverter', 'nside') + ar(262, 46, 292) + t(316, 50, 'load', mid) + ln('M170 46V82') + bx(138, 82, 64, 'battery', 'dep1') + dot(170, 46);
+  figures.ups = fig(340, 122, b, 'Online UPS: the load always runs from the inverter, so a mains failure is not felt at all.');
+}
+
+{ // Feedback loop
+  const b = ln('M14 44H54M48 39l6 5-6 5M78 44H130M124 39l6 5-6 5M200 44H320M314 39l6 5-6 5M270 44V108H200M206 103l-6 5 6 5M130 108H66V56M61 62l5-6 5 6') + '<circle class="part" cx="66" cy="44" r="12"/><rect class="nside" x="130" y="26" width="70" height="36" rx="3"/><rect class="pside" x="130" y="90" width="70" height="36" rx="3"/>' + dot(270, 44) + t(165, 49, 'G', mid) + t(165, 113, 'H', mid) + t(24, 36, 'R') + t(104, 36, 'E', mid) + t(300, 36, 'C') + t(48, 34, '+', mid) + t(54, 68, '−', mid);
+  figures.feedback = fig(340, 134, b, 'The output C comes back through H and is compared with the wanted value R.');
+}
+{ // Signal flow graph
+  const n = [30, 100, 170, 240, 310]; let b = ''; n.forEach((x, i) => { if (i < 4) b += ln(`M${x} 70H${x + 70}M${x + 32} 65l7 5-7 5`); }); b += ln('M170 70C160 110 110 110 100 70M138 96l-7 4 6 5', 'c2') + ln('M310 70C300 110 250 110 240 70M278 96l-7 4 6 5', 'c2') + n.map((x) => `<circle class="dot" cx="${x}" cy="70" r="5"/>`).join('') + ['1', 'G₁', 'G₂', 'G₃'].map((a, i) => t(65 + i * 70, 58, a, mid)).join('') + t(135, 120, '−H₁', mid) + t(275, 120, '−H₃', mid) + t(30, 52, 'R', mid) + t(310, 52, 'C', mid);
+  figures.sfg = fig(340, 130, b, 'Two loops (orange) with no common node: they do not touch each other.');
+}
+{ // Second order steps
+  let b = ln('M36 12V130H330') + ln('M36 62H326', 'dash') + t(30, 66, '1', 'text-anchor="end"'); const c = ['c2', 'c1', 'w'];
+  [0.2, 0.7, 1.6].forEach((z, k) => { let d = ''; for (let i = 0; i <= 140; i++) { const T = i / 140 * 16; let y; if (z < 1) { const w = Math.sqrt(1 - z * z); y = 1 - Math.exp(-z * T) * (Math.cos(w * T) + z / w * Math.sin(w * T)); } else { const q = Math.sqrt(z * z - 1), a = z - q, e = z + q; y = 1 - (e * Math.exp(-a * T) - a * Math.exp(-e * T)) / (e - a); } d += (i ? 'L' : 'M') + (36 + i * 2.05).toFixed(1) + ' ' + (130 - 68 * y).toFixed(1); } b += ln(d, c[k]); });
+  b += t(92, 20, 'ζ = 0.2') + t(140, 92, 'ζ = 1.6: slow') + t(182, 146, 'time', mid) + t(262, 40, 'ζ = 0.7: good', mid);
+  figures['second-order'] = fig(345, 152, b, 'Step response for three damping ratios.');
+}
+{ // P, PI, PID responses
+  let b = ln('M36 12V130H330') + ln('M36 52H326', 'dash') + t(322, 46, 'set point', 'text-anchor="end"'); const mk = (fn, c) => { let d = ''; for (let i = 0; i <= 140; i++) { const T = i / 140 * 14; d += (i ? 'L' : 'M') + (36 + i * 2.05).toFixed(1) + ' ' + (130 - 78 * fn(T)).toFixed(1); } return ln(d, c); };
+  b += mk((x) => 0.74 * (1 - Math.exp(-0.6 * x) * (Math.cos(1.5 * x) + 0.4 * Math.sin(1.5 * x))), 'w') + mk((x) => 1 - Math.exp(-0.33 * x) * (Math.cos(1.05 * x) + 0.3 * Math.sin(1.05 * x)), 'c2') + mk((x) => 1 - Math.exp(-1.1 * x) * (Math.cos(0.7 * x) + 1.2 * Math.sin(0.7 * x)), 'c1') + t(260, 88, 'P: offset stays') + t(108, 16, 'PI: no offset, overshoot') + t(150, 112, 'PID (blue): quick and calm') + t(182, 146, 'time', mid);
+  figures['pid-response'] = fig(345, 152, b, 'The same oven with three controllers.');
+}
+
+{ // Accelerometer
+  const b = '<rect class="part" x="50" y="20" width="230" height="90" rx="4" style="fill:none"/><rect class="nside" x="150" y="44" width="56" height="42" rx="2"/>' + ln('M50 54H64L70 44L80 64L90 44L100 64L110 44L120 64L126 54H150M206 65H232M232 50V80M280 65H238M226 48H246V82H226', 'w') + t(178, 69, 'mass m', mid) + t(96, 84, 'spring k', mid) + t(238, 98, 'damper', mid) + ln('M300 36H336M328 30l8 6-8 6', 'c2') + t(318, 26, 'case moves', mid) + ln('M178 86V118M168 118H188M178 118V126') + t(178, 140, 'the mass stays behind by x', mid);
+  figures.accel = fig(350, 146, b, 'The case accelerates, the mass is late. The small shift x shows the acceleration.');
+}
+{ // Orifice
+  const b = ln('M20 44H160V64M160 84V104H20M170 44H330M170 104H330M170 44V64M170 84V104M160 44H170M160 104H170', 'w') + ln('M26 58C100 58 140 70 176 71C220 72 260 60 326 58M26 74H326M26 90C100 90 140 78 176 77C220 76 260 88 326 90', 'c1') + ln('M130 44V22M200 44V34') + t(130, 16, 'high pressure', mid) + t(222, 28, 'low pressure', mid) + t(180, 122, 'fast here', mid) + t(50, 122, 'flow →', mid);
+  figures.orifice = fig(350, 130, b, 'The narrow opening makes the fluid faster and its pressure lower. The difference shows the flow.');
+}
+{ // Bridge
+  const b = ln('M175 16L85 86L175 156L265 86ZM85 86H150M200 86H265') + '<circle class="part" cx="175" cy="86" r="24"/>' + t(175, 84, 'detector', mid + ' class="sm"') + t(175, 96, '0', mid) + [['Z₁', 130, 51], ['Z₂', 220, 51], ['Z₃', 130, 121], ['Z₄', 220, 121]].map(([a, x, y]) => `<rect class="nside" x="${x - 17}" y="${y - 11}" width="34" height="22" rx="3"/>` + t(x, y + 5, a, mid)).join('') + ln('M175 16H40V74M40 98V156H175') + '<circle class="part" cx="40" cy="86" r="12"/>' + ln('M33 86c4-8 6-8 7 0s4 8 7 0', 'w') + dot(175, 16) + dot(175, 156) + dot(85, 86) + dot(265, 86);
+  figures.bridge = fig(330, 172, b, 'No current in the detector: Z₁/Z₃ = Z₂/Z₄, which is the same as Z₁Z₄ = Z₂Z₃.');
+}
+{ // Meter range
+  const m = (x, y) => `<circle class="part" cx="${x}" cy="${y}" r="15"/>` + t(x, y + 5, 'M', mid);
+  const b = ln('M10 40H40V26H58M88 26H130V40H156M40 40V74H68M104 74H130V40') + m(73, 26) + '<rect class="nside" x="68" y="66" width="36" height="16"/>' + t(86, 98, 'shunt', mid) + dot(40, 40) + dot(130, 40) + t(86, 120, 'ammeter', mid) + ln('M190 40H212M252 40H284M314 40H336') + '<rect class="pside" x="212" y="32" width="40" height="16"/>' + m(299, 40) + t(232, 66, 'multiplier', mid) + t(262, 120, 'voltmeter', mid);
+  figures['meter-range'] = fig(346, 128, b, 'A small resistor beside the meter, or a large one in front of it.');
+}

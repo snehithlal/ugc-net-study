@@ -1,0 +1,98 @@
+? E An SCR has
++ four layers and three junctions
+- three layers and two junctions
+- two layers and one junction
+- five layers and four junctions
+~ P-N-P-N.
+= Four layers touch each other at three places.
+? E After an SCR is on, removing the gate signal
++ has no effect
+- turns it off
+- doubles the current
+- destroys it
+~ It is a latch.
+= The two inner transistors feed each other.
+The gate is needed only to start.
+? E An SCR turns off when its current falls below the
++ holding current
+- latching current
+- gate current
+- leakage current
+~ Latching is for turning on.
+= Below the holding current, the inner transistors cannot keep each other on.
+? E The relation between latching and holding current is
++ latching current is larger
+- holding current is larger
+- they are equal
+- both are zero
+~ It is harder to start than to go on.
+= $I_L$ is about 2 to 3 times $I_H$.
+? E Which device conducts in both directions and has a gate?
++ TRIAC
+- SCR
+- DIAC
+- Shockley diode
+~ Like two SCRs in opposite directions.
+= A DIAC conducts both ways too but has no gate.
+? E The device most often used to trigger a TRIAC is the
++ DIAC
+- LED
+- Zener diode
+- power MOSFET
+~ It breaks over at the same voltage on both sides.
+= At about ±32 V the DIAC suddenly conducts and gives a sharp pulse.
+Because it is symmetrical, both half-waves are treated equally.
+? E An IGBT joins the advantages of
++ a MOSFET input and a BJT output
+- a JFET input and an SCR output
+- a diode and a resistor
+- two BJTs
+~ I**G** and **BT**.
+= The gate is controlled by voltage like a MOSFET.
+The on-state loss is small like in a BJT.
+? E In the forward blocking state of an SCR, the junction that blocks is
++ J2
+- J1
+- J3
+- J1 and J3
+~ The middle one.
+= With the anode positive, J1 and J3 are forward biased.
+Only J2 is reverse biased.
+? E Which device is best for a 200 kHz low-voltage converter?
++ power MOSFET
+- SCR
+- GTO
+- IGBT
+~ No stored minority carriers.
+= A MOSFET has only majority carriers, so it switches fastest.
+? E A GTO differs from an SCR because it
++ can be turned off by a negative gate pulse
+- conducts in both directions
+- has no gate
+- has only two layers
+~ Gate Turn-Off.
+= A negative gate current pulls out carriers and stops the latch.
+? M MOSFETs can be put in parallel easily because their on-resistance
++ rises with temperature
+- falls with temperature
+- is zero
+- depends on the frequency
+~ What happens to the one that gets hotter?
+= A hotter MOSFET has a larger resistance and takes less current.
+So the currents share themselves equally.
+? M A single-phase full converter with continuous current works as an inverter when α is
++ more than 90°
+- less than 90°
+- exactly 0°
+- exactly 90°
+~ $V_o=\frac{2V_m}\pi\cos\alpha$.
+= For α > 90° the cosine is negative.
+The output voltage is negative while the current keeps its direction, so power returns to the supply.
+? M In DC circuits, an SCR needs forced commutation because
++ the current never reaches zero by itself
+- the gate is too weak
+- DC has no voltage
+- the SCR is reversed
+~ Compare with AC at each half-wave.
+= AC crosses zero 100 times a second and switches the SCR off.
+DC never does, so a circuit with a capacitor must force it.

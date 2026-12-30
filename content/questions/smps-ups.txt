@@ -1,0 +1,106 @@
+? E The output of an ideal buck converter with duty cycle D is
++ $DV_i$
+- $V_i/(1-D)$
+- $V_i/D$
+- $(1-D)V_i$
+~ It steps down.
+= The average inductor voltage is zero: $(V_i-V_o)D=V_o(1-D)$.
+So $V_o=DV_i$.
+? E The main advantage of an SMPS over a linear supply is its
++ high efficiency
+- low noise
+- simple circuit
+- larger size
+~ The transistor is either fully on or fully off.
+= On: little voltage. Off: no current.
+In both cases the loss is small.
+? E Which UPS has no transfer time?
++ online UPS
+- offline UPS
+- standby UPS
+- line interactive UPS
+~ Its inverter never sleeps.
+= In the online type the load is always fed by the inverter.
+When the mains fails, only the source of the DC link changes.
+? E The transformer of an SMPS is small because
++ it works at a high frequency
+- it carries no power
+- it has no core
+- it works with DC
+~ $E=4.44fN\phi$.
+= With large f, fewer turns and less iron give the same voltage.
+? E Which converter gives an output with reversed polarity?
++ buck-boost
+- buck
+- boost
+- forward
+~ $-\frac D{1-D}V_i$.
+= When the switch is off, the inductor pushes its current through the load in the opposite sense.
+? E An inverter changes
++ DC into AC
+- AC into DC
+- DC into DC
+- low AC into high AC
+~ Home battery backup.
+= Rectifier: AC to DC. Chopper: DC to DC. Inverter: DC to AC.
+? E A chopper is a
++ DC to DC converter
+- AC to DC converter
+- DC to AC converter
+- frequency meter
+~ It chops a steady voltage.
+= By switching quickly, it changes a fixed DC into a variable DC.
+? M In steady state, the average voltage across the inductor of a converter is
++ zero
+- equal to the input
+- equal to the output
+- half of the input
+~ Otherwise its current would grow for ever.
+= $v=L\,di/dt$. In steady state the current returns to the same value in each period.
+So the average voltage is zero.
+? M A boost converter with D = 0.5 and a 10 V input gives
++ 20 V
+- 5 V
+- 10 V
+- 15 V
+~ $V_i/(1-D)$.
+= $10/0.5=20$ V.
+? E A drawback of an SMPS is
++ electromagnetic interference
+- low efficiency
+- a large weight
+- a large heat loss
+~ Fast switching makes radio noise.
+= Sharp edges contain high harmonics.
+So filters and shields are needed.
+? E The method usually used to hold the output of an SMPS constant is
++ pulse width modulation
+- frequency modulation of the mains
+- changing the transformer
+- adding load resistors
+~ Change the time for which the tap is open.
+= The controller compares the output with a reference and changes the duty cycle.
+? M An ideal boost converter raises 12 V to 24 V for a load of 1 A. The input current is
++ 2 A
+- 1 A
+- 0.5 A
+- 4 A
+~ Power in = power out.
+= $24\times1=24$ W.
+$24/12=2$ A.
+? E Which converter is common in small phone chargers?
++ flyback
+- full bridge
+- cycloconverter
+- push-pull
+~ One switch, few parts, isolated.
+= Flyback needs only one switch and its transformer also stores the energy.
+It suits powers below about 150 W.
+? M The opto-coupler in the feedback of an SMPS is used to
++ keep the output isolated from the mains
+- increase the power
+- light a display
+- store energy
+~ Safety for your fingers.
+= The information crosses as light.
+So no wire connects the mains side with the output side.

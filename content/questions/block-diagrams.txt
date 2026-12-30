@@ -1,0 +1,107 @@
+? E Which one is an open loop system?
++ a washing machine with a timer
+- an air conditioner with a thermostat
+- cruise control in a car
+- human body temperature
+~ Does it look at the result?
+= The washing machine stops when the time is over, even if the clothes are still dirty.
+The others measure their output.
+? E The closed loop transfer function with negative feedback is
++ $G/(1+GH)$
+- $G/(1-GH)$
+- $GH/(1+G)$
+- $1/(1+GH)$
+~ $C=G(R-HC)$.
+= $C+GHC=GR$, so $C/R=G/(1+GH)$.
+? E A transfer function is defined with initial conditions
++ equal to zero
+- equal to one
+- at infinity
+- of any value
+~ Only the input should matter.
+= Otherwise the output would depend on the past as well as the input.
+? E Blocks in series are combined by
++ multiplying
+- adding
+- subtracting
+- dividing
+~ The output of one is the input of the next.
+= $C=G_2(G_1R)=G_1G_2R$.
+? E Negative feedback makes the sensitivity of the system to changes of G
++ smaller by $1+GH$
+- larger by $1+GH$
+- equal to 1
+- infinite
+~ $1/(1+GH)$.
+= Open loop: 1.
+Closed loop: $1/(1+GH)$, which is much smaller for a large loop gain.
+? E A second-order system with ζ = 1 is
++ critically damped
+- underdamped
+- undamped
+- unstable
+~ The border case.
+= ζ < 1: underdamped. ζ = 1: critically damped. ζ > 1: overdamped.
+? E A signal flow graph loop is a path that
++ starts and ends at the same node
+- goes from input to output
+- touches no node
+- has a gain of 1
+~ Loop = circle.
+= It returns to its first node without passing any other node twice.
+? M Mason's Δ for two loops $L_1$ and $L_2$ that touch each other is
++ $1-L_1-L_2$
+- $1-L_1-L_2+L_1L_2$
+- $1+L_1+L_2$
+- $L_1L_2$
+~ The product appears only for non-touching loops.
+= $\Delta=1-(L_1+L_2)$.
+Because they touch, there is no product term.
+? M A take-off point is moved from before a block G to after it. The branch must then contain
++ $1/G$
+- $G$
+- $1+G$
+- $-G$
+~ The signal there is now G times larger.
+= Before: the branch carried x.
+After: it would carry Gx. Divide by G to get x again.
+? E The main danger of a closed loop system is that it may become
++ unstable
+- too cheap
+- insensitive
+- linear
+~ Correcting too much and too late.
+= A delayed and too strong correction makes the error grow.
+Think of a beginner on a bicycle.
+? E The characteristic equation of a closed loop system is
++ $1+G(s)H(s)=0$
+- $G(s)H(s)=0$
+- $G(s)=0$
+- $1-G(s)=0$
+~ The denominator of T.
+= The roots of the denominator are the closed loop poles.
+They decide the stability.
+? M The transfer function of a system is $\dfrac{1}{s+1}$. Its impulse response is
++ $e^{-t}u(t)$
+- $u(t)$
+- $te^{-t}u(t)$
+- $(1-e^{-t})u(t)$
+~ The Laplace transform of an impulse is 1.
+= Output = T(s) × 1.
+The inverse of $1/(s+1)$ is $e^{-t}$. The last option is the step response.
+? E Overshoot in a second-order system depends only on
++ the damping ratio
+- the natural frequency
+- the gain of the input
+- the time
+~ $e^{-\pi\zeta/\sqrt{1-\zeta^2}}$.
+= $\omega_n$ is not in the formula.
+It only makes the response faster or slower.
+? M In a closed loop system with large loop gain, the overall gain is about
++ $1/H$
+- $G$
+- $GH$
+- $H$
+~ Neglect the 1.
+= $G/(1+GH)\approx G/GH=1/H$.
+So the accuracy depends on the feedback path.

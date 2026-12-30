@@ -1,0 +1,111 @@
+? E Which temperature sensor makes its own voltage?
++ thermocouple
+- RTD
+- thermistor
+- Pt100
+~ Seebeck effect.
+= Two different metals with junctions at different temperatures give an EMF.
+RTD and thermistor need a supply.
+? E Which temperature sensor is the most sensitive over a small range?
++ thermistor
+- RTD
+- thermocouple
+- bimetal strip
+~ A few per cent per degree.
+= A thermistor changes by about 4% per °C, an RTD by about 0.4%.
+? E A Bourdon tube measures
++ pressure
+- temperature
+- flow
+- humidity
+~ A paper party whistle that unrolls when you blow.
+= The curved tube straightens under pressure, and its end moves a pointer.
+? E The Pirani gauge measures
++ vacuum
+- high pressure
+- pH
+- flow of liquid
+~ Heat loss of a hot wire.
+= With fewer gas molecules, the wire loses less heat and gets hotter.
+Its resistance shows the pressure.
+? E The flow through an orifice is proportional to
++ the square root of the pressure difference
+- the pressure difference
+- the square of the pressure difference
+- the inverse of the pressure difference
+~ Bernoulli: $\frac12\rho v^2=\Delta P$.
+= $v\propto\sqrt{\Delta P}$, and Q = Av.
+? E An electromagnetic flow meter works only with
++ conducting liquids
+- gases
+- oils
+- pure distilled water
+~ Faraday: a moving conductor in a field.
+= The liquid itself is the moving conductor.
+Oil and gas do not conduct.
+? E A glass electrode at 25 °C changes its voltage for each pH unit by about
++ 59 mV
+- 5.9 V
+- 1 mV
+- 41 µV
+~ Nernst equation.
+= $2.303RT/F=59.2$ mV at 25 °C.
+? E Which gauge is used as a standard for calibrating other vacuum gauges?
++ McLeod gauge
+- Pirani gauge
+- Bourdon gauge
+- thermocouple gauge
+~ It uses only lengths and Boyle's law.
+= Its reading follows from its geometry, not from the kind of gas.
+? E In a rotameter, the quantity that changes with flow is the
++ area around the float
+- pressure difference
+- magnetic field
+- temperature
+~ The tube becomes wider upwards.
+= The float rises until the opening is large enough.
+The pressure difference stays the same.
+? E If the wet bulb and dry bulb show the same temperature, the relative humidity is
++ 100%
+- 0%
+- 50%
+- not known
+~ Does the wet cloth dry?
+= In air full of vapour nothing evaporates, so the wet bulb does not cool.
+? E A three-wire connection for an RTD is used to
++ cancel the lead resistance
+- increase the current
+- make it linear
+- measure two temperatures
+~ The wires also have resistance.
+= The leads are placed in opposite arms of the bridge.
+Their effects cancel.
+? M The thickness of moving hot steel sheet is measured without contact by
++ absorption of gamma rays
+- a micrometer screw
+- a Bourdon tube
+- an LVDT touching the sheet
+~ $I=I_0e^{-\mu x}$.
+= A thicker sheet absorbs more.
+Nothing touches the hot and fast moving steel.
+? E An instrument that measures the temperature of molten steel from a distance is the
++ pyrometer
+- mercury thermometer
+- thermistor
+- LM35
+~ It looks at the glow.
+= Hot bodies radiate. A pyrometer finds T from the radiation.
+? M A pH meter needs an amplifier with a very high input impedance because
++ the glass electrode has a very high resistance
+- the solution is acid
+- the signal is very fast
+- the voltage is too large
+~ 100 MΩ in the source.
+= With a normal amplifier most of the voltage would be lost in the glass.
+? E Thermocouple type K is made of
++ Chromel and Alumel
+- Iron and Constantan
+- Copper and Constantan
+- Platinum and Rhodium
+~ J has iron; T has copper.
+= K: Chromel-Alumel. J: Iron-Constantan. T: Copper-Constantan. S and R: Platinum-Rhodium.
