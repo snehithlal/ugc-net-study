@@ -25,4 +25,21 @@ export default {
     num('M', { a: [300, 500, 800, 1000], b: [100, 200, 300, 400] }, ({ a, b }) => a <= b ? null : [`Two wattmeters on a three-phase load read ${a} W and ${b} W. The power factor is about`, Math.cos(Math.atan(sq(3) * (a - b) / (a + b))), '', [(a - b) / (a + b), b / a, Math.sin(Math.atan(sq(3) * (a - b) / (a + b)))], `tan φ = √3(${a} − ${b})/(${a} + ${b}) = ${g(sq(3) * (a - b) / (a + b))}.\ncos φ = @.`], { d: 3 }),
     num('M', { s: [100, 150, 200, 300], a: [1, 1.5, 2], r: [25, 50, 75] }, ({ s, a, r }) => [`A voltmeter with a ${s} V range and an accuracy of ${a}% of full scale reads ${r} V. The largest error, in per cent of the reading, is`, s * a / r, '%', [a, a * r / s, s * a / r / 2], `Largest error = ${a}% of ${s} = ${f(s * a / 100)} V.\n${f(s * a / 100)}/${r} = @.`], { n: 3 }),
   ],
+  'instruments-cro': [
+    num('E', { b: [5, 10, 20, 35, 50, 100, 200, 500] }, ({ b }) => [`An oscilloscope has a bandwidth of ${b} MHz. Its rise time is about`, 350 / b, 'ns', [1000 / b, 35 / b, 700 / b], `t<sub>r</sub> = 0.35/BW = 0.35/(${b} × 10⁶) = @.`], { n: 4 }),
+    num('E', { h: [4, 5, 6, 8], v: [0.5, 1, 2, 5] }, ({ h, v }) => [`A sine wave is ${h} divisions high (peak to peak) at ${v} V/div. Its RMS value is`, h * v / 2 / sq(2), 'V', [h * v / sq(2), h * v / 2, h * v], `V<sub>pp</sub> = ${h} × ${v} = ${h * v} V. Peak = ${h * v / 2} V.\nPeak/√2 = @.`]),
+    num('E', { d: [2, 4, 5, 8], t: [0.1, 0.5, 1, 2, 5] }, ({ d, t }) => [`One cycle covers ${d} divisions at ${t} ms/div. The frequency is`, 1000 / (d * t), 'Hz', [d * t, 500 / (d * t), 1000 * t / d === 1000 / (d * t) ? 3 : 1000 * t / d], `T = ${d} × ${t} = ${f(d * t)} ms.\nf = 1/T = @.`]),
+    num('M', { a: [3, 6, 12, 24, 40], s: [4, 5, 10, 9] }, ({ a, s }) => [`A pulse with a rise time of ${a} ns is seen on a scope with a rise time of ${s} ns. The screen shows`, sq(a * a + s * s), 'ns', [a + s, Math.abs(a - s) || 1, Math.max(a, s)], `Add as squares: √(${a}² + ${s}²) = @.`], { n: 3 }),
+  ],
+  biomedical: [
+    num('E', { d: [10, 15, 20, 25, 30] }, ({ d }) => [`On ECG paper at 25 mm/s, two R peaks are ${d} mm apart. The heart rate is`, 1500 / d, 'per minute', [300 / d * 10 / 4, 60 * d / 25 === 1500 / d ? 72 : 60 * d / 25, 750 / d], `RR = ${d}/25 = ${f(d / 25)} s.\n60/${f(d / 25)} = @.`], { d: 0, n: 4 }),
+    num('E', { a: [0.5, 0.8, 1, 1.2], b: [0.3, 0.4, 0.6, 0.7] }, ({ a, b }) => [`At one moment, ECG lead I shows ${a} mV and lead III shows ${b} mV. Lead II shows`, a + b, 'mV', [Math.abs(a - b), a * b, (a + b) / 2], `Einthoven: II = I + III = ${a} + ${b} = @.`], { n: 3 }),
+    num('E', { s: [110, 120, 130, 140, 150], d: [70, 80, 90] }, ({ s, d }) => [`The blood pressure is ${s}/${d} mm Hg. The mean arterial pressure is about`, d + (s - d) / 3, 'mm Hg', [(s + d) / 2, s - d, s - (s - d) / 6], `P<sub>mean</sub> = ${d} + (${s} − ${d})/3 = @.`], { d: 1, n: 4 }),
+    num('M', { c: [80, 100, 120], g2: [100, 1000], h: [0.1, 0.5, 1] }, ({ c, g2, h }) => [`An ECG amplifier has a differential gain of ${g2} and a CMRR of ${c} dB. A common-mode hum of ${h} V appears at the output as`, h * g2 / 10 ** (c / 20) * 1000, 'mV', [h * g2 / 10 ** (c / 10) * 1e6, h * g2 / 10 ** (c / 20) * 1e4, h / 10 ** (c / 20) * 1000 * 7], `CMRR = 10<sup>${c / 20}</sup>.\nCommon-mode gain = ${g2}/10<sup>${c / 20}</sup> = ${f(g2 / 10 ** (c / 20))}.\nTimes ${h} V = @.`], { d: 3, n: 4 }),
+  ],
+  'mems-iot': [
+    num('M', { a: [0.1, 0.5, 1, 2], d: [1, 2, 3, 5] }, ({ a, d }) => [`A MEMS capacitor has plates of ${a} mm² and a gap of ${d} µm in air. Its capacitance is`, 8.854 * a / d, 'pF', [8.854 * d / a, 0.8854 * a / d, 17.708 * a / d], `C = ε₀A/d = 8.854 × 10<sup>−12</sup> × ${a} × 10<sup>−6</sup>/(${d} × 10<sup>−6</sup>) = @.`], { d: 3, n: 5 }),
+    num('E', { g3: [100, 120, 150], e: [100, 200, 500, 1000] }, ({ g3, e }) => [`A silicon piezoresistor has a gauge factor of ${g3}. A strain of ${e} microstrain changes its resistance by`, g3 * e * 1e-4, '%', [2 * e * 1e-4, g3 * e * 1e-3, g3 * e * 1e-5], `ΔR/R = ${g3} × ${e} × 10<sup>−6</sup> = ${f(g3 * e * 1e-6)} = @.`], { d: 3, n: 3 }),
+    num('E', { d: [1.5, 2, 3, 6, 9] }, ({ d }) => [`An electrostatic parallel-plate actuator has a gap of ${d} µm. It snaps down after moving about`, d / 3, 'µm', [d / 2, d, d / 6], `Pull-in happens at one third of the gap: ${d}/3 = @.`], { n: 3 }),
+  ],
 };

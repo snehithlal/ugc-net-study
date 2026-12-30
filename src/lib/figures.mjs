@@ -575,3 +575,21 @@ export const figures = {};
   const b = ln('M10 40H40V26H58M88 26H130V40H156M40 40V74H68M104 74H130V40') + m(73, 26) + '<rect class="nside" x="68" y="66" width="36" height="16"/>' + t(86, 98, 'shunt', mid) + dot(40, 40) + dot(130, 40) + t(86, 120, 'ammeter', mid) + ln('M190 40H212M252 40H284M314 40H336') + '<rect class="pside" x="212" y="32" width="40" height="16"/>' + m(299, 40) + t(232, 66, 'multiplier', mid) + t(262, 120, 'voltmeter', mid);
   figures['meter-range'] = fig(346, 128, b, 'A small resistor beside the meter, or a large one in front of it.');
 }
+
+{ // CRT
+  const b = ln('M20 60H150L230 24H300C314 50 314 98 300 124H230L150 88H20Z', 'w') + ln('M30 74H170C200 72 240 56 306 46', 'c1') + ln('M34 64V84', 'c2') + ln('M50 62V70M50 78V86M72 62H90M72 86H90') + ln('M108 66H138M108 82H138', 'c2') + ln('M156 62L176 54M156 86L176 94', 'w') + `<circle class="elec" cx="307" cy="46" r="4"/>` + t(34, 104, 'cathode', mid) + t(52, 52, 'grid', mid) + t(82, 118, 'focus', mid) + ln('M82 108V90') + t(122, 52, 'Y plates', mid) + t(178, 112, 'X plates', mid) + t(268, 140, 'screen', mid);
+  figures.crt = fig(330, 148, b, 'The electron beam is made, focused, then bent up and down (Y) and sideways (X).');
+}
+{ // Lissajous
+  const l = (cx, fy, ph) => { let d = ''; for (let i = 0; i <= 120; i++) { const a = i / 120 * 2 * Math.PI; d += (i ? 'L' : 'M') + (cx + 34 * Math.sin(a)).toFixed(1) + ' ' + (52 - 34 * Math.sin(fy * a + ph)).toFixed(1); } return ln(d, 'c1'); };
+  figures.lissajous = fig(345, 122, l(46, 1, 0) + l(130, 1, Math.PI / 4) + l(214, 1, Math.PI / 2) + l(298, 2, 0) + t(46, 106, '0°', mid) + t(130, 106, '45°', mid) + t(214, 106, '90°', mid) + t(298, 106, 'fᵧ = 2fₓ', mid), 'Equal frequencies with three phase differences, and one figure with a doubled vertical frequency.');
+}
+{ // ECG
+  const beat = (x) => `H${x + 14}C${x + 20} 84 ${x + 26} 84 ${x + 32} 96H${x + 44}L${x + 48} 102L${x + 56} 24L${x + 63} 114L${x + 68} 96H${x + 84}C${x + 92} 74 ${x + 104} 74 ${x + 112} 96`;
+  const b = ln('M14 96' + beat(14) + beat(160) + 'H332', 'c2') + t(37, 78, 'P', mid) + t(56, 112, 'Q', mid) + t(82, 30, 'R', mid) + t(84, 124, 'S', mid) + t(112, 72, 'T', mid) + ln('M70 14V20M216 14V20M70 14H216') + t(143, 10, 'RR = one beat', mid);
+  figures.ecg = fig(345, 132, b, 'P: atria work. QRS: ventricles work. T: ventricles recover.');
+}
+{ // Micromachining
+  const b = '<path class="nside" d="M14 40H154V96H120L98 52H70L48 96H14Z"/>' + ln('M48 96L70 52H98L120 96', 'w') + t(84, 32, 'thin membrane', mid) + t(84, 118, 'bulk: cut into the wafer', mid) + '<rect class="nside" x="190" y="70" width="140" height="26"/><path class="pside" d="M200 70V52H318V60H214V70Z"/>' + t(262, 46, 'free beam', mid) + ln('M232 66H312', 'dash') + t(260, 118, 'surface: build on top,', mid) + t(260, 132, 'then remove what is below', mid);
+  figures.micromachining = fig(345, 140, b, 'Two ways of making moving parts from silicon.');
+}

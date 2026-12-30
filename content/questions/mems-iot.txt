@@ -1,0 +1,144 @@
+? E MEMS stands for
++ micro-electro-mechanical systems
+- micro-electronic memory systems
+- modern electric motor systems
+- multiple electrode measuring systems
+~ Moving parts and electronics together.
+= Small mechanical parts and electronics on one chip.
+? E The process that builds structures on top of the wafer and removes a sacrificial layer is
++ surface micromachining
+- bulk micromachining
+- LIGA
+- wafer dicing
+~ On the surface.
+= A polysilicon layer lies on oxide.
+When the oxide is removed, the silicon part is free to move.
+? E A MEMS gyroscope works on the
++ Coriolis effect
+- Hall effect
+- Seebeck effect
+- photoelectric effect
+~ A vibrating mass that is turned.
+= When the device turns, the vibrating mass is pushed sideways.
+This push is proportional to the rate of turning.
+? E The sensor that starts an airbag is
++ an accelerometer
+- a gyroscope
+- a thermistor
+- a microphone
+~ A sudden stop.
+= A crash is a very large negative acceleration.
+? E In bulk micromachining, the structure is made by
++ etching into the silicon wafer
+- adding layers of metal only
+- printing with ink
+- melting the wafer
+~ Like carving a statue from stone.
+= Material is removed from the wafer itself, for example to make a thin membrane.
+? E In the micro world, which forces become most important?
++ surface forces
+- gravity
+- nuclear forces
+- buoyancy of water only
+~ Compare $L^2$ and $L^3$.
+= Weight falls with $L^3$, surface forces only with $L^2$.
+So for tiny parts the surface wins: an ant walks on the ceiling.
+? E Digital projectors often use a MEMS device with millions of small
++ mirrors
+- lenses
+- motors
+- coils
+~ DMD.
+= Each mirror tilts to send light to the screen or away from it.
+? E A MEMS pressure sensor usually has
++ a thin membrane with piezoresistors
+- a mercury column
+- a rotating disk
+- a glass electrode
+~ Pressure bends something thin.
+= The membrane bends and the piezoresistors on it change their value.
+? M Pull-in of an electrostatic parallel-plate actuator happens when the plate has moved by
++ one third of the gap
+- half of the gap
+- the whole gap
+- one tenth of the gap
+~ After this the electric force grows faster than the spring force.
+= Spring force grows as x, electric force as $1/(d-x)^2$.
+At $x=d/3$ the balance is lost and the plate snaps down.
+? E The unwanted sticking of MEMS parts to the surface is called
++ stiction
+- friction welding
+- diffusion
+- sputtering
+~ Static + friction.
+= Water that dries between the parts pulls them together.
+Special drying and coatings help.
+? E Deep trenches with straight walls in silicon are made by
++ DRIE
+- KOH etching of (100) wafers
+- spin coating
+- annealing
+~ Bosch process.
+= Deep reactive ion etching repeats short steps of etching and wall protection.
+KOH gives sloping walls of 54.7°.
+? E An important demand on sensors for IoT nodes is
++ very low power use
+- a high supply voltage
+- a large size
+- an analog pointer
+~ They live on a small battery for years.
+= Most of the time the node sleeps.
+So the sensor must need microamperes only.
+? E A smart sensor contains, besides the sensing element,
++ signal conditioning, ADC, processing and communication
+- only a longer cable
+- a printer
+- a second identical sensor only
+~ It speaks digital.
+= It gives a clean digital value, often through I²C or SPI.
+? M LIGA is a process known for
++ tall, precise metal microstructures
+- very cheap thin films
+- making transistors only
+- printing paper
+~ X-ray lithography, plating, moulding.
+= X-rays go deep into the resist, so walls can be hundreds of micrometres high.
+? M The gauge factor of silicon piezoresistors compared with metal strain gauges is
++ much larger
+- much smaller
+- the same
+- zero
+~ About 100 against 2.
+= In silicon, strain changes the mobility of carriers, not only the shape.
+But it depends more on temperature.
+? E Which sensor detects a person moving in a room by body heat?
++ PIR sensor
+- gyroscope
+- pH electrode
+- LVDT
+~ Passive infrared.
+= A warm body radiates infrared at about 10 µm.
+The sensor notices the change.
+? M Which source is an example of energy harvesting for a sensor on a machine?
++ vibration of the machine
+- a lithium battery
+- the 230 V mains
+- a diesel generator
+~ Energy that is already there.
+= A piezoelectric or electromagnetic harvester turns vibration into a little electricity.
+? E A 6-axis inertial measurement unit contains
++ a 3-axis accelerometer and a 3-axis gyroscope
+- six thermometers
+- six microphones
+- a GPS and a camera
+~ 3 + 3.
+= Three directions of acceleration and three of turning.
+With a magnetometer it has 9 axes.
+? M The electrostatic force between two plates changes with the voltage V as
++ $V^2$
+- $V$
+- $1/V$
+- $\sqrt V$
+~ $F=\varepsilon AV^2/2d^2$.
+= The charge goes as V and the field as V.
+Their product goes as V², so the force is always attractive.

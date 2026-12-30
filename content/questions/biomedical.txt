@@ -1,0 +1,117 @@
+? E In an ECG, the QRS complex shows the
++ contraction (depolarisation) of the ventricles
+- contraction of the atria
+- recovery of the ventricles
+- opening of the lungs
+~ The biggest peak belongs to the biggest muscles.
+= P: atria. QRS: ventricles. T: ventricles recover.
+? E EEG records the electrical activity of the
++ brain
+- heart
+- muscles
+- eye
+~ E for encephalon.
+= ECG: heart (cardio). EMG: muscle (myo). EEG: brain.
+? E The typical size of an EEG signal on the scalp is
++ 10 to 100 µV
+- 1 to 5 mV
+- 0.1 to 1 V
+- 10 V
+~ Much smaller than ECG.
+= The skull weakens it.
+ECG is about 1 mV.
+? E For ECG leads, Einthoven's law says
++ II = I + III
+- I = II + III
+- III = I + II
+- I + II + III = 1
+~ I = LA − RA, III = LL − LA. Add them.
+= $(LA-RA)+(LL-LA)=LL-RA$ = lead II.
+? E Which electrode is most common for ECG?
++ silver-silver chloride
+- pure copper
+- aluminium
+- carbon steel
+~ Stable, with little noise.
+= Ag-AgCl hardly polarises, so its own voltage stays steady.
+? E The amplifier for biological signals must have a high CMRR to
++ reject the 50 Hz hum picked up by both electrodes
+- increase the heartbeat
+- save battery power
+- filter light
+~ The same noise is on both wires.
+= Hum is a common-mode signal.
+A high CMRR removes it and leaves the small difference.
+? E EEG waves of 8 to 13 Hz in a relaxed person with closed eyes are called
++ alpha
+- beta
+- delta
+- theta
+~ Beta is thinking, delta is deep sleep.
+= Delta < 4, theta 4 to 8, alpha 8 to 13, beta above 13 Hz.
+? E When a cuff is slowly released, the first Korotkoff sound marks the
++ systolic pressure
+- diastolic pressure
+- mean pressure
+- venous pressure
+~ Blood begins to pass through.
+= Blood breaks through only at the highest pressure: systolic.
+When the sound vanishes: diastolic.
+? E The distance between two R peaks is 1 second. The heart rate is
++ 60 per minute
+- 72 per minute
+- 100 per minute
+- 120 per minute
+~ 60/RR.
+= $60/1=60$.
+? E The inside of a resting nerve cell compared with the outside is at about
++ −70 mV
+- +70 mV
+- 0 mV
+- −1 V
+~ Resting potential.
+= Potassium leaks out and leaves the inside negative.
+? E A pulse oximeter measures
++ oxygen saturation of blood
+- blood pressure
+- blood sugar
+- brain waves
+~ Two colours of light through the finger.
+= Blood with and without oxygen absorbs red and infrared differently.
+? M In recording ECG, the electrode on the right leg serves as
++ the reference (ground)
+- lead I
+- lead II
+- a chest lead
+~ It does not enter the leads I, II, III.
+= Leads use RA, LA and LL.
+The right leg fixes the common level and reduces hum.
+? M Averaging 100 responses improves the signal-to-noise voltage ratio by
++ 10 times
+- 100 times
+- 2 times
+- 50 times
+~ $\sqrt n$.
+= The signal adds as n, random noise as √n.
+So the ratio improves by $\sqrt{100}=10$.
+? E Isolation in medical instruments is needed to
++ protect the patient from electric shock
+- make the signal larger
+- speed up the paper
+- change the heart rate
+~ A few microamperes at the heart are dangerous.
+= Optical or transformer isolation breaks any path from the mains to the patient.
+? E Which medical imaging method uses a strong magnet and radio waves?
++ MRI
+- CT
+- X-ray
+- ultrasound
+~ M for magnetic.
+= CT and X-ray use X-rays, ultrasound uses sound.
+? M The frequency range needed for a diagnostic ECG is about
++ 0.05 to 150 Hz
+- 20 Hz to 20 kHz
+- 1 to 10 MHz
+- 0 to 1 Hz
+~ Slow mountains with one sharp peak.
+= The slow T wave needs very low frequencies, the sharp QRS needs up to about 150 Hz.

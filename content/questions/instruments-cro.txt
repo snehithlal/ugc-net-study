@@ -1,0 +1,105 @@
+? E The brightness of the spot on a CRO is controlled by the
++ grid voltage
+- focusing anode
+- vertical plates
+- time base
+~ How many electrons are let through?
+= The negative grid controls the number of electrons.
+The anodes focus and accelerate them.
+? E The signal on the horizontal plates of a CRO in normal use is a
++ sawtooth wave
+- sine wave
+- square wave
+- constant voltage
+~ Steady move to the right, quick return.
+= A linear rise moves the spot with constant speed.
+The quick fall brings it back.
+? E A Lissajous figure is a circle. The two signals have equal frequency, equal size and a phase difference of
++ 90°
+- 0°
+- 180°
+- 45°
+~ x = cos, y = sin.
+= $x^2+y^2=1$ needs a sine and a cosine: 90° apart.
+? E A spectrum analyser shows
++ amplitude against frequency
+- amplitude against time
+- phase against time
+- frequency against time
+~ Which notes are in the music?
+= A CRO shows the time domain, a spectrum analyser the frequency domain.
+? E An oscilloscope has a bandwidth of 35 MHz. Its rise time is
++ 10 ns
+- 1 ns
+- 35 ns
+- 100 ns
+~ 0.35/BW.
+= $0.35/(35\times10^6)=10^{-8}$ s = 10 ns.
+? E The delay line in a CRO is put in the
++ vertical channel
+- horizontal channel
+- power supply
+- grid circuit
+~ The sweep needs a moment to start.
+= The signal is delayed a little until the sweep has begun.
+So the front edge is visible.
+? E A DSO can show the signal before the trigger because
++ it stores samples continuously in memory
+- it has a faster beam
+- it predicts the future
+- it uses a longer cable
+~ A camera that is always recording.
+= Old samples are in the memory when the trigger comes.
+They can be shown too.
+? E A 3½ digit multimeter can show at most
++ 1999
+- 3500
+- 9999
+- 999
+~ The half digit is only 0 or 1.
+= One digit 0 or 1, and three full digits: 1999.
+? E The ADC in most digital multimeters is the
++ dual slope type
+- flash type
+- sigma-delta radio type
+- R-2R type
+~ Slow but accurate, and it rejects the mains hum.
+= Its integration over 20 ms cancels 50 Hz noise.
+Flash is fast but not needed here.
+? M A ×10 probe is used to
++ reduce the loading of the circuit
+- increase the signal
+- change AC to DC
+- store the wave
+~ Its resistance is 10 MΩ.
+= The probe has 9 MΩ in series with the 1 MΩ of the scope.
+The signal becomes 10 times smaller, but the circuit is hardly disturbed.
+? M On the screen, a Lissajous figure touches the horizontal line at 3 points and the vertical line at 2 points. $f_y/f_x$ is
++ 3/2
+- 2/3
+- 6
+- 1
+~ Horizontal touches belong to y.
+= $f_y/f_x=3/2$.
+? E If the sampling rate of a DSO is too low, the display shows
++ a false low-frequency wave (aliasing)
+- no wave
+- a brighter wave
+- a wave of larger amplitude
+~ Wheels turning backwards in films.
+= Below twice the signal frequency, the samples fit a slower wave.
+? M For showing two low-frequency signals with one beam, the best mode is
++ chop
+- alternate
+- X-Y
+- single sweep
+~ In alternate mode the screen would flicker.
+= In chop mode the beam jumps quickly between the two signals during one sweep.
+Alternate mode suits high frequencies.
+? E Which instrument looks at many digital lines at the same time?
++ logic analyser
+- wave analyser
+- distortion meter
+- spectrum analyser
+~ Ones and zeros of a bus.
+= It records 16 or more channels as logic levels against time.
