@@ -1,38 +1,24 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { units, topics, ready, pastQuestions } from '../lib/content.mjs';
-import { unitMark } from '../lib/resistor.mjs';
 import { url } from '../lib/url.mjs';
 const practice = ready.reduce((n, t) => n + t.practice.length, 0);
 ---
 <Layout title="Home" page="home">
   <section class="hero">
-    <div>
-      <h1 id="hello">Learn it again, simply.</h1>
-      <p id="herotext">MSc Electronic Science for UGC NET, explained in plain English, with solved papers and plenty of practice.</p>
-      <p class="row"><a class="btn" id="resume" href={url('learn/pn-junction/')}>Start with the PN junction</a><a class="btn quiet" href={url('practice/#daily')}>Today's five questions</a></p>
-    </div>
-    <figure class="resistor">
-      <svg viewBox="0 0 420 130" role="img" aria-label="A resistor whose colour bands show how many questions you have solved">
-        <path class="lead" d="M0 65H70M350 65H420" />
-        <path class="body" d="M70 65c0-30 18-40 42-40 16 0 22 8 40 8h116c18 0 24-8 40-8 24 0 42 10 42 40s-18 40-42 40c-16 0-22-8-40-8H152c-18 0-24 8-40 8-24 0-42-10-42-40Z" />
-        <rect id="b1" class="b-black" x="104" y="25" width="20" height="80" /><rect id="b2" class="b-black" x="166" y="33" width="20" height="64" /><rect id="b3" class="b-black" x="210" y="33" width="20" height="64" /><rect class="b-gold" x="296" y="25" width="16" height="80" />
-      </svg>
-      <figcaption id="bandtext">This resistor counts the questions you solve. Read its colour code.</figcaption>
-    </figure>
+    <h1 id="hello">Learn it again, simply.</h1>
+    <p id="herotext">Electronic Science for UGC NET in plain English, with solved papers and plenty of practice.</p>
+    <p class="row"><a class="btn" id="resume" href={url('learn/pn-junction/')}>Start reading</a><a class="btn quiet" href={url('practice/#daily')}>Today's five questions</a></p>
   </section>
   <section class="stats" id="stats" hidden></section>
-  <section>
-    <h2>Paper 2: Electronic Science</h2>
-    <ul class="units">{units.filter((u) => u.paper === 2).map((u) => <li><a href={url('learn/#' + u.id)}><Fragment set:html={unitMark(u)} /><span><b>{u.title}</b><small>{u.topics.length} topics</small></span><meter data-unit={u.id} data-topics={u.topics.map((t) => t.slug).join(' ')} min="0" max={u.topics.length} value="0" aria-label={`${u.title}: topics finished`}></meter></a></li>)}</ul>
-  </section>
-  <section>
-    <h2>Paper 1: Teaching and research aptitude</h2>
-    <ul class="units">{units.filter((u) => u.paper === 1).map((u) => <li><a href={url('learn/#' + u.id)}><Fragment set:html={unitMark(u)} /><span><b>{u.title}</b><small>{u.topics.length} topics, for everyone who takes UGC NET</small></span><meter data-topics={u.topics.map((t) => t.slug).join(' ')} min="0" max={u.topics.length} value="0" aria-label={`${u.title}: topics finished`}></meter></a></li>)}</ul>
+  <nav class="pills" aria-label="Units">{units.map((u) => <a href={url('learn/#' + u.id)}>{u.title}</a>)}</nav>
+  <section class="feed">
+    {ready.map((t) => <article><a href={url(`learn/${t.slug}/`)} data-topic={t.slug}><small>{t.paper === 1 ? 'Paper 1' : `Unit ${t.unitNo}`}, {t.unitTitle}</small><h2>{t.title}</h2><p>{t.excerpt}</p><small>{t.minutes} min read<span>{t.practice.length + t.past.length} questions</span></small></a></article>)}
+    <p class="row"><a class="btn quiet" href={url('learn/')}>See all {topics.length} topics</a><a class="btn quiet" href={url('papers/')}>Past papers</a></p>
   </section>
   <section class="facts">
     <h2>The exam in short</h2>
     <p>Three hours, both papers together, on a computer. Paper 1 has 50 questions for 100 marks. Paper 2 has 100 questions for 200 marks. There are no negative marks, so answer everything.</p>
-    <p class="fine">{ready.length} full lessons, {topics.length - ready.length} topics with quick notes, {practice} practice questions and {pastQuestions.length} solved past questions so far.</p>
+    <p class="fine">So far: {ready.length} full lessons, {practice} practice questions and {pastQuestions.length} solved past questions.</p>
   </section>
 </Layout>

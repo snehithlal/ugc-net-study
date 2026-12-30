@@ -1,6 +1,5 @@
 // Everything the browser does. All progress lives in localStorage under one key.
 import { questionCard } from '../lib/question.mjs';
-import { BANDS } from '../lib/resistor.mjs';
 
 const KEY = 'esg:v1', DAY = 864e5;
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -17,7 +16,7 @@ let bankP; const bank = () => (bankP ||= fetch(base + 'bank.json').then((r) => {
 
 /* Theme and text size */
 const root = document.documentElement;
-const THEMES = { day: ['Day', '#ffffff'], paper: ['Paper', '#f6efe0'], night: ['Night', '#1b1b1d'] };
+const THEMES = { day: ['Day', '#ffffff'], paper: ['Paper', '#faf4e6'], night: ['Night', '#121212'] };
 const paint = () => { const t = THEMES[root.dataset.theme] || THEMES.day; $('#theme').setAttribute('aria-label', `Reading colours: ${t[0]}. Tap to change`); $('meta[name=theme-color]').content = t[1]; };
 $('#theme').onclick = () => { const o = Object.keys(THEMES); S.theme = root.dataset.theme = o[(o.indexOf(root.dataset.theme) + 1) % 3]; save(); paint(); toast(`${THEMES[S.theme][0]} colours`); };
 $('#size').onclick = () => { const o = ['m', 'l', 'xl', 's']; S.size = root.dataset.size = o[(o.indexOf(root.dataset.size) + 1) % 4]; save(); toast({ s: 'Small text', m: 'Normal text', l: 'Large text', xl: 'Extra large text' }[S.size]); };
@@ -54,10 +53,6 @@ if ($('#stats')) { const a = Object.values(S.q), ok = a.filter((x) => x.ok).leng
 /* Home */
 if (page === 'home') {
   if (S.last) { const r = $('#resume'); r.href = base + `learn/${S.last.slug}/${S.last.sec ? '#' + S.last.sec : ''}`; r.textContent = `Continue: ${S.last.title}`; const h = new Date().getHours(); $('#hello').textContent = h < 5 || h >= 21 ? 'Good evening. A little before bed?' : h < 12 ? 'Good morning. Ready to continue?' : h < 17 ? 'Good afternoon. Ready to continue?' : 'Good evening. Ready to continue?'; $('#herotext').textContent = S.last.secName ? `You stopped at "${S.last.secName}".` : 'Pick up where you stopped.'; }
-  const n = Object.values(S.q).filter((x) => x.ok).length;
-  if (n) { // First two digits, then a multiplier, exactly like a real resistor
-    let two = n, m = 0; while (two > 99) { two = Math.floor(two / 10); m++; } const c = [Math.floor(two / 10), two % 10, m]; c.forEach((x, i) => $('#b' + (i + 1)).setAttribute('class', 'b-' + BANDS[x]));
-    $('#bandtext').textContent = `${c.map((x) => BANDS[x]).join(', ')}: ${n > 99 ? 'about ' : ''}${two * 10 ** m} question${n === 1 ? '' : 's'} solved correctly.`.replace(/^./, (x) => x.toUpperCase()); }
 }
 
 /* Topic list */

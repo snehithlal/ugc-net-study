@@ -2,7 +2,6 @@
 import Layout from '../../layouts/Layout.astro';
 import { topics, units } from '../../lib/content.mjs';
 import { questionCard } from '../../lib/question.mjs';
-import { unitMark } from '../../lib/resistor.mjs';
 import { url } from '../../lib/url.mjs';
 export const getStaticPaths = () => topics.map((t, i) => ({ params: { slug: t.slug }, props: { t, prev: topics[i - 1], next: topics[i + 1] } }));
 const { t, prev, next } = Astro.props;
@@ -12,12 +11,13 @@ const search = 'https://www.youtube.com/results?search_query=' + encodeURICompon
 ---
 <Layout title={t.title} page="learn" desc={`${t.title}: simple theory, examples and solved questions for UGC NET Electronic Science.`}>
   <article class="topic" data-slug={t.slug} data-title={t.title} data-full={t.lesson ? '1' : ''}>
-    <p class="crumb"><a href={url('learn/#' + unit.id)}><Fragment set:html={unitMark(unit)} />{unit.title}</a></p>
+    <p class="crumb"><a href={url('learn/#' + unit.id)}>{unit.title}</a></p>
     <h1>{t.title}</h1>
+    <p class="meta">{t.lesson ? `${t.minutes} min read` : 'Short notes'}{t.practice.length > 0 && <span>{t.practice.length} practice questions</span>}{t.past.length > 0 && <span>{t.past.length} from past papers</span>}</p>
     <nav class="jump" aria-label="On this page">
       <a href="#lesson">{t.lesson ? 'Lesson' : 'Notes'}</a>
-      {t.past.length > 0 && <a href="#past">Past questions <b>{t.past.length}</b></a>}
-      {t.practice.length > 0 && <a href="#practice">Practice <b>{t.practice.length}</b></a>}
+      {t.past.length > 0 && <a href="#past">Past questions</a>}
+      {t.practice.length > 0 && <a href="#practice">Practice</a>}
       <a href="#watch">Watch and read</a>
     </nav>
     <section id="lesson" class="prose">

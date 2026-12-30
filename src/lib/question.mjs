@@ -1,6 +1,6 @@
 // One question card. Used while building pages and again in the browser for quizzes.
-const EYE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>';
-const STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21Z"/></svg>';
+const EYE = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.750 10.750 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.750 10.750 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>';
+const STAR = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>';
 const LEVEL = { E: 'Easy', M: 'Medium', H: 'Hard' };
 export function questionCard(q, n, { eye = true } = {}) {
   return `<article class="q" id="${q.id}" data-q="${q.id}" data-a="${q.answer}" data-level="${q.level}">

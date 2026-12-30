@@ -15,13 +15,11 @@ npm run preview    # serve dist/, including offline mode
 
 ## Deploy
 
-**GitHub Pages.** In the repository: Settings, Pages, Source, choose **GitHub Actions**. Every push to `main` then publishes the site. If a run failed before you did this, open the Actions tab and re-run it.
+**Cloudflare (in use).** The Worker `ugc-net-study` is connected to this repository. Every push to `main` builds and publishes the site at https://ugc-net-study.pssnehithlal.workers.dev. Build command `npm run build`, deploy command `npx wrangler deploy`.
 
-**Cloudflare, later.** Pick one:
-- Connect the repository in the Cloudflare dashboard. Build command `npm run build`, deploy command `npx wrangler deploy`.
-- Or add the secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` to this repository and run the "Deploy to Cloudflare" workflow by hand.
+**GitHub Pages (backup).** Settings, Pages, Source: GitHub Actions. Then run "Deploy to GitHub Pages" by hand from the Actions tab.
 
-Progress belongs to one web address. When you move from GitHub Pages to Cloudflare, use **My progress, Save a backup file** on the old address and open it on the new one.
+Progress belongs to one web address. If you ever change the address, use **My progress, Save a backup file** on the old address and open it on the new one.
 
 ## Where things are
 

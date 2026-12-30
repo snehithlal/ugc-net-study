@@ -13,8 +13,10 @@
   },
   "dependencies": {
     "@fontsource-variable/source-sans-3": "^6.0.2",
+    "@fontsource-variable/source-serif-4": "^6.0.3",
     "astro": "^7.5.5",
     "katex": "^0.19.5",
+    "lucide-static": "^1.97.0",
     "marked": "^18.4.5"
   },
   "engines": {

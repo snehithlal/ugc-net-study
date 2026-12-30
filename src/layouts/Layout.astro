@@ -1,15 +1,18 @@
 ---
 import '@fontsource-variable/source-sans-3/index.css';
+import '@fontsource-variable/source-serif-4/index.css';
+import '@fontsource-variable/source-serif-4/wght-italic.css';
 import 'katex/dist/katex.min.css';
 import '../styles/site.css';
 import { base, url } from '../lib/url.mjs';
+import { icon } from '../lib/icons.mjs';
 const { title, page = '', desc = 'Simple lessons, solved past papers and practice for UGC NET Electronic Science.' } = Astro.props;
 const nav = [
-  ['home', '', 'Home', 'M3 11 12 4l9 7v9h-6v-6H9v6H3Z'],
-  ['learn', 'learn/', 'Learn', 'M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4Zm16 0h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6Z'],
-  ['practice', 'practice/', 'Practice', 'M4 20l1-5L16 4l4 4L9 19Z'],
-  ['papers', 'papers/', 'Papers', 'M6 3h9l4 4v14H6ZM9 12h7M9 16h7'],
-  ['revise', 'revise/', 'Revise', 'M4 12a8 8 0 1 1 3 6M4 20v-5h5'],
+  ['home', '', 'Home', 'house'],
+  ['learn', 'learn/', 'Learn', 'book-open'],
+  ['practice', 'practice/', 'Practice', 'pencil-line'],
+  ['papers', 'papers/', 'Papers', 'file-text'],
+  ['revise', 'revise/', 'Revise', 'rotate-ccw'],
 ];
 ---
 <!doctype html>
@@ -33,12 +36,12 @@ const nav = [
 <body data-page={page} data-base={base}>
   <a class="skip" href="#main">Skip to content</a>
   <header class="top">
-    <a class="brand" href={url()}><img src={url('icon.svg')} alt="" width="30" height="30" /><span>Electronic Science Guide</span></a>
-    <nav aria-label="Main">{nav.map(([id, href, name, d]) => <a href={url(href)} aria-current={page === id ? 'page' : undefined}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={d} /></svg>{name}</a>)}</nav>
+    <a class="brand" href={url()}>Electronic Science</a>
+    <nav aria-label="Main">{nav.map(([id, href, name, ic]) => <a href={url(href)} aria-current={page === id ? 'page' : undefined}><Fragment set:html={icon(ic)} />{name}</a>)}</nav>
     <div class="tools">
-      <a class="icon" href={url('search/')} aria-label="Search topics"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 5 5" /></svg></a>
-      <button class="icon" id="size" type="button" aria-label="Change text size"><b aria-hidden="true">Aa</b></button>
-      <button class="icon" id="theme" type="button" aria-label="Change reading colours"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2" /></svg><svg class="leaf" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5ZM8.500 10h7M8.500 14h7" /></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" /></svg></button>
+      <a class="icon" href={url('search/')} aria-label="Search topics" set:html={icon('search')} />
+      <button class="icon" id="size" type="button" aria-label="Change text size" set:html={icon('a-large-small')} />
+      <button class="icon" id="theme" type="button" aria-label="Change reading colours" set:html={icon('sun', 'sun') + icon('coffee', 'leaf') + icon('moon', 'moon')} />
     </div>
   </header>
   <main id="main"><slot /></main>

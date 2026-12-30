@@ -1,7 +1,6 @@
 name: Deploy to GitHub Pages
+# Cloudflare publishes the site on every push. This one runs only from the Actions tab.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
