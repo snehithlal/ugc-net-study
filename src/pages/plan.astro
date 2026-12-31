@@ -2,17 +2,21 @@
 import Layout from '../layouts/Layout.astro';
 import { units } from '../lib/content.mjs';
 import { url } from '../lib/url.mjs';
-// 24 weeks: 20 of new topics, 4 of revision and mocks. Paper 1 topics are spread across the first 20.
-const order = ['u0', 'u1', 'u2', 'u3', 'u4', 'u5', 'u6', 'u7', 'u8', 'u9', 'u10'];
-const p2 = order.flatMap((id) => units.find((u) => u.id === id).topics), p1 = units.find((u) => u.paper === 1).topics;
-const weeks = Array.from({ length: 20 }, (_, i) => [...p2.slice(Math.round(i * p2.length / 20), Math.round((i + 1) * p2.length / 20)), ...(i % 2 ? [p1[(i - 1) / 2]] : [])]);
-const last = ['Revise units 1 to 5 from the one-minute sheets. Mock exams 4 and 5.', 'Revise units 6 to 10. Mock exams 6 and 7.', 'Mock exams 8 and 9. Redo every question you got wrong.', 'Mock exam 10 at the start of the week. Then light revision, formulas and rest.'], mid = { 10: 1, 14: 2, 18: 3 };
+// Three speeds. The last 4 weeks are always revision and mock exams. Paper 1 lessons and three mocks are spread over the weeks before.
+const p2 = units.filter((u) => u.paper === 2).flatMap((u) => u.topics), p1 = units.find((u) => u.paper === 1).topics;
+const last = ['Revise units 1 to 5 from the one-minute sheets and the formula sheets. Mock exams 4 and 5.', 'Revise units 6 to 10. Mock exams 6 and 7.', 'Mock exams 8 and 9. Redo every question you got wrong.', 'Mock exam 10 at the start of the week. Then light revision, formulas and rest.'];
+const plans = [['quick', 24, 'Quick', 'about 90 minutes a day, 5 days a week'], ['steady', 36, 'Steady', 'about 60 minutes a day, 5 days a week'], ['calm', 52, 'Calm', 'about 40 minutes a day, 5 days a week']].map(([id, all, name, time]) => {
+  const n = all - 4, at = (k, i) => Math.round((i + 1) * n / k) - 1;
+  return { id, all, name, time, weeks: Array.from({ length: n }, (_, i) => ({ t: [...p2.slice(Math.round(i * p2.length / n), Math.round((i + 1) * p2.length / n)), ...p1.filter((_, k) => at(p1.length, k) === i)], mock: [.5, .7, .9].findIndex((x) => Math.round(x * n) - 1 === i) + 1 })) };
+});
 ---
 <Layout title="Study plan" page="plan">
-  <h1>A 24-week plan</h1>
-  <p class="lede">It takes about 90 minutes a day, five days a week. Keep the weekend for revision and rest. Change the start date and the weeks move with it.</p>
+  <h1>Study plan</h1>
+  <p class="lede">Choose a speed that fits your life. There is no race. The exam comes twice a year, usually in June and December, so if you are not ready for one, take the next.</p>
+  <div class="speeds" role="group" aria-label="Speed">{plans.map((p) => <button type="button" data-pace={p.id} aria-pressed="false"><b>{p.name}: {p.all} weeks</b><small>{p.time}</small></button>)}</div>
   <label class="find">Start date<input id="start" type="date" /></label>
-  <p class="fine">The June 2027 exam dates are not announced. Last year the June exam began on 22 June.</p>
-  <ol class="weeks">{weeks.map((w, i) => <li data-week={i}><h2>Week {i + 1}<small></small></h2><ul>{w.map((t) => <li><a href={url(`learn/${t.slug}/`)} data-topic={t.slug}>{t.title}</a></li>)}{mid[i + 1] && <li><a href={url('mock/')}><b>Mock exam {mid[i + 1]}</b></a></li>}</ul></li>)}
-    {last.map((s, i) => <li data-week={20 + i}><h2>Week {21 + i}<small></small></h2><p>{s} {<a href={url('mock/')}>Open the mock exams</a>}</p></li>)}</ol>
+  <p id="ends" class="fine" role="status"></p>
+  <p class="fine">Missed a week? Do not try to catch up in one night. Change the start date, and the weeks move with it.</p>
+  {plans.map((p) => <ol class="weeks" data-plan={p.id} hidden>{p.weeks.map((w, i) => <li data-week={i}><h2>Week {i + 1}<small></small></h2><ul>{w.t.map((t) => <li><a href={url(`learn/${t.slug}/`)} data-topic={t.slug}>{t.title}</a></li>)}{w.mock > 0 && <li><a href={url('mock/')}><b>Mock exam {w.mock}</b></a></li>}</ul></li>)}
+    {last.map((s, i) => <li data-week={p.weeks.length + i}><h2>Week {p.weeks.length + i + 1}<small></small></h2><p>{s} <a href={url('mock/')}>Open the mock exams</a></p></li>)}</ol>)}
 </Layout>

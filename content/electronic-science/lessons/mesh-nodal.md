@@ -102,6 +102,79 @@ If all are equal: $R_\Delta=3R_Y$.
 
 - **Source change:** a voltage source $V$ with series $R$ = a current source $V/R$ with parallel $R$.
 
+## The method, slowly
+
+**Nodal: think of water pipes.** What flows into a corner must flow out again.
+
+1. Choose the corner with the most wires as **ground** (0 V).
+2. Give the other corners names: $V_1,V_2$...
+3. At each corner write: *sum of all currents that **leave** = 0*. The current that leaves through a resistor is always (**my** voltage − **the neighbour's** voltage) ÷ R.
+4. Multiply by the common number, so that the fractions go away.
+5. Solve. Then check one corner with numbers.
+
+**Mesh: think of walking in a circle.** Walk round one window and add the voltages. In a shared resistor use (my current − the neighbour's current).
+
+**Special corners**
+
+- A **voltage source between two nodes:** take both nodes together (**supernode**), and add the simple equation of the source.
+- A **current source between two meshes:** walk round the outside of both (**supermesh**), and add the equation of the source.
+
+## More solved examples
+
+::: try two nodes
+10 V feeds $V_1$ through 2 Ω. $V_1$ has 4 Ω to ground and 4 Ω to $V_2$. $V_2$ has 4 Ω to ground, and a source pushes 0.5 A into it. Find both voltages.
+---
+**Step 1. Node 1:** $\dfrac{V_1-10}2+\dfrac{V_1}4+\dfrac{V_1-V_2}4=0$.
+
+Multiply by 4: $2V_1-20+V_1+V_1-V_2=0$, so $4V_1-V_2=20$.
+
+**Step 2. Node 2:** $\dfrac{V_2-V_1}4+\dfrac{V_2}4=0.5$.
+
+Multiply by 4: $2V_2-V_1=2$, so $V_1=2V_2-2$.
+
+**Step 3.** Put it in: $4(2V_2-2)-V_2=20$, so $7V_2=28$.
+
+**Answer.** $V_2=\mathbf{4\ V}$, $V_1=\mathbf{6\ V}$.
+
+**Check node 1.** $-2+1.5+0.5=0$. Good.
+:::
+
+::: try a supernode
+A 6 V source joins $V_1$ (plus) and $V_2$ (minus). $V_1$ has 2 Ω to ground, $V_2$ has 4 Ω to ground. 6 A flow into $V_1$. Find the voltages.
+---
+**Step 1.** We do not know the current in the voltage source. So we take both nodes together: $\dfrac{V_1}2+\dfrac{V_2}4=6$.
+
+**Step 2.** The source says: $V_1=V_2+6$.
+
+**Step 3.** $\dfrac{V_2+6}2+\dfrac{V_2}4=6$, so $0.75V_2=3$.
+
+**Answer.** $V_2=\mathbf{4\ V}$, $V_1=\mathbf{10\ V}$. Check: $5+1=6$ A.
+:::
+
+::: try a supermesh
+Mesh 1 has 20 V and 4 Ω. Mesh 2 has 6 Ω. Between them is a 2 A current source, so that $i_2-i_1=2$. Find the currents.
+---
+**Step 1.** Walk round the outside, not through the current source: $20=4i_1+6i_2$.
+
+**Step 2.** Put in $i_2=i_1+2$: $20=4i_1+6i_1+12$.
+
+**Step 3.** $10i_1=8$.
+
+**Answer.** $i_1=\mathbf{0.8\ A}$, $i_2=\mathbf{2.8\ A}$. Check: $3.2+16.8=20$ V.
+:::
+
+::: try a dependent source
+12 V feeds node $V$ through 3 Ω. From the node, 6 Ω go to ground, and a dependent source takes away $0.5V$ amperes. Find $V$.
+---
+**Step 1.** Write it like any other current: $\dfrac{V-12}3+\dfrac V6+0.5V=0$.
+
+**Step 2.** Multiply by 6: $2V-24+V+3V=0$.
+
+**Step 3.** $6V=24$, so $V=\mathbf{4\ V}$.
+
+**Remember.** A dependent source is not frightening. Write it down with its letter, and it joins the other terms.
+:::
+
 ::: exam
 The number of equations, supernode and supermesh, star-delta of equal resistors, and short node-voltage problems.
 :::

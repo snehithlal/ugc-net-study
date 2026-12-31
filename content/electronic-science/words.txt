@@ -1,0 +1,227 @@
+# word, other forms | meaning in one or two short sentences | lesson that explains it (the word is not marked there) | where to mark it: units, "!lesson" for not there, "-" for nowhere (optional)
+voltage, potential difference | The push that moves charge through a circuit. Unit: volt (V). | basics-electricity | -
+current | The flow of charge, like the flow of water in a pipe. Unit: ampere (A). | basics-electricity | -
+resistance | How strongly a part holds the current back. Unit: ohm (Ω). | basics-electricity | -
+impedance | Resistance for AC. It counts resistors, coils and capacitors together, and it also shifts the phase. Unit: ohm. | basics-signals
+reactance | The part of the impedance that comes from coils and capacitors. It stores energy and does not use it up. | basics-signals
+conductance | How easily current flows: 1 divided by resistance. Unit: siemens (S). | basics-electricity
+admittance | How easily AC flows: 1 divided by impedance. | two-port
+inductance | How strongly a coil resists a change of current. Unit: henry (H). | basics-parts
+capacitance | How much charge a part stores for each volt. Unit: farad (F). | basics-parts
+inductor, coil | A coil of wire. It stores energy in a magnetic field and does not let the current jump. | basics-parts
+capacitor | Two plates with an insulator between. It stores charge and does not let the voltage jump. | basics-parts
+ground | The point we call 0 volt. All other voltages are measured from it. | basics-electricity | u3 u4 u5 u6 !amplifiers
+load | The part that uses the power, such as a lamp, a speaker or a resistor at the output. | basics-electricity | u0 u1 u3 u4 u7 u9
+short circuit | A connection with almost no resistance. The voltage across it is zero. | network-theorems
+open circuit | A break in the path. No current can flow. | network-theorems
+in series | One after the other, so the same current flows through all. | basics-electricity
+in parallel | Side by side, so all have the same voltage. | basics-electricity
+voltage divider | Two resistors in series that split a voltage in the ratio of their values. | network-theorems
+node | A point where parts are joined. | mesh-nodal | u3
+mesh | A closed loop with no other loop inside it, like one window of a net. | mesh-nodal | u3
+dependent source, controlled source | A source whose value is set by another voltage or current in the same circuit. | network-theorems
+independent source | A source whose value is fixed and does not depend on the circuit. | network-theorems
+frequency | How many times a wave repeats in one second. Unit: hertz (Hz). | basics-signals | -
+wavelength | The length of one full wave: speed divided by frequency. | basics-signals
+amplitude | The largest value of a wave, measured from the middle. | basics-signals
+phase | How far a wave is ahead of or behind another one, measured as an angle. | basics-signals | !crystal-growth !thin-films !characterization !memories
+in phase | Two waves rise and fall at the same moment. | basics-signals
+RMS | The DC value that would give the same heat. For a sine wave: peak divided by 1.414. | basics-signals
+decibel | A way to write ratios with a logarithm. For power, 10 dB is 10 times; for voltage, 20 dB is 10 times. | basics-maths
+logarithm | The question "which power of the base gives this number?" log 1000 = 3, because 10 × 10 × 10 = 1000. | basics-maths
+complex number, complex numbers | A number with two parts, a + jb. We use it to keep size and phase together. | basics-maths
+exponential, exponentially | A change that is always in proportion to what is there: quick at first, then slower and slower (or faster and faster). | basics-maths
+bandwidth | The range of frequencies that a circuit passes or a signal needs. | amplifiers
+cut-off frequency | The frequency where the output power has fallen to half (−3 dB). | resonance-filters
+resonance | The frequency at which coil and capacitor cancel each other, so the circuit answers most strongly. | resonance-filters
+quality factor | How sharp a resonance is: resonant frequency divided by bandwidth. | resonance-filters
+damping | How quickly a swinging dies away. | block-diagrams
+time constant | The time in which a change does 63% of its way. RC or L/R. | transient
+transient | The short time just after switching, before everything is steady again. | transient
+steady state, steady-state | The state after a long time, when nothing changes its pattern any more. | transient
+linear | Double input gives double output, and effects of several inputs simply add. | network-theorems | u3 u9 !motors
+transfer function | Output divided by input, written with s. It describes the whole system in one fraction. | bode
+pole, poles | A value of s (or z) that makes the bottom of the transfer function zero. Poles decide stability. | bode | u3 u4 u9 !motors
+zeros | Values of s (or z) that make the top of the transfer function zero. | bode | u3 u4 u9 !sampling-dsp !z-transform !fourier
+stable | A small push dies away by itself. | control-stability | u3 u9
+unstable | A small push grows larger and larger. | control-stability | u3 u9
+impulse | A very short and very high pulse with the area 1. | laplace | u3 u9
+convolution | The way to get the output from the input and the impulse response: slide, multiply, add. | laplace | u3
+spectrum | The list of frequencies in a signal, and how strong each one is. | fourier
+harmonic, harmonics | Whole multiples of the main frequency: 2 times, 3 times and so on. | fourier
+fundamental | The lowest and main frequency of a repeating signal. | fourier | u3 u4 u8 !network-graphs
+filter | A circuit that lets some frequencies pass and stops others. | resonance-filters | u3 u4 u8 u9 u10
+low-pass, low pass | Lets low frequencies pass and stops high ones. | resonance-filters
+high-pass, high pass | Lets high frequencies pass and stops low ones. | resonance-filters
+band-pass, band pass | Lets only a certain range of frequencies pass. | resonance-filters
+semiconductor, semiconductors | A material between metal and insulator. Heat, light or added atoms change how well it conducts. | energy-bands
+conduction band | The energy range in which electrons are free to move and carry current. | energy-bands
+valence band | The energy range of the electrons that hold the atoms together. | energy-bands
+band gap | The energy an electron needs to become free. Silicon: 1.12 eV. | energy-bands
+direct gap | An electron can fall straight down and give light. Good for LEDs. | energy-bands
+hole, holes | An empty place where an electron is missing. It moves like a positive charge. | energy-bands | u1
+doping, doped | Adding a very small number of foreign atoms to change how a semiconductor conducts. | fermi-carriers
+donor, donors | An added atom that gives one free electron (phosphorus in silicon). | fermi-carriers
+acceptor, acceptors | An added atom that takes one electron and so makes a hole (boron in silicon). | fermi-carriers | u1
+n-type | Doped so that electrons are in the majority. | fermi-carriers
+p-type | Doped so that holes are in the majority. | fermi-carriers
+intrinsic | Pure, without added atoms. | fermi-carriers | u1 u8
+majority carriers, majority carrier | The kind of charge of which there is most: electrons in n-type, holes in p-type. | fermi-carriers
+minority carriers, minority carrier | The kind of charge of which there is little. | fermi-carriers
+mobility | How quickly a charge moves in a given electric field. | fermi-carriers
+drift | Charges move because an electric field pushes them. | fermi-carriers | u1
+diffusion | Particles spread from where there are many to where there are few. | fermi-carriers
+Fermi level | The energy at which the chance of finding an electron is exactly one half. | fermi-carriers
+recombination, recombine | An electron falls into a hole and both disappear. The energy becomes light or heat. | energy-bands
+depletion region, depletion layer | The zone at a junction where no free charges are left. | pn-junction
+forward bias, forward biased | Voltage in the direction that lets a diode conduct. | pn-junction
+reverse bias, reverse biased | Voltage in the direction that blocks a diode. | pn-junction
+bias, biasing | A steady DC voltage or current that puts a device at its working point. | bjt-biasing | !pid
+breakdown | The reverse voltage is so high that a large current suddenly flows. | zener-tunnel
+tunnelling, tunneling | A particle passes through a thin wall of energy although it has not enough energy to go over it. | zener-tunnel
+negative resistance | In some range the current falls when the voltage rises. | zener-tunnel
+rectifier | A circuit that changes AC into one direction only. | rectifiers-regulators
+ripple | The small waves that are left on a DC voltage after filtering. | rectifiers-regulators
+Q-point, operating point | The DC voltage and current of a transistor when no signal is there. | bjt-biasing
+saturation | For a BJT: fully on, a closed switch. For a FET: the flat part of its curve, where it amplifies. | bjt-biasing | u1 u4 u5 u9
+threshold voltage | The gate voltage at which a MOSFET starts to conduct. | mosfet-basics
+pinch-off | The point at which the channel of a FET is squeezed shut at one end. | jfet
+transconductance | How much the output current changes for each volt at the input. | jfet
+gain | Output divided by input. A gain of 10 makes the signal 10 times larger. | amplifiers
+input resistance, input impedance | What the source sees when it looks into the circuit. | amplifiers
+output resistance, output impedance | The inner resistance of a circuit at its output. Low is good for a voltage output. | amplifiers
+common-mode | The part of the signal that is the same on both inputs, usually disturbance. | instrumentation-amp
+CMRR | How well an amplifier ignores what is the same on both inputs. Large is good. | op-amps
+slew rate | How fast the output of an op-amp can change, in volts per microsecond. | op-amps
+virtual ground, virtual short | With negative feedback the two inputs of an op-amp have nearly the same voltage, although they are not joined. | op-amps
+offset | A small unwanted DC error. | op-amps | u4
+negative feedback | A part of the output is subtracted from the input. Less gain, but steadier and cleaner. | feedback
+positive feedback | A part of the output is added to the input. It makes oscillators and switches. | feedback
+oscillator | A circuit that makes a wave by itself, without an input. | oscillators
+distortion | The output does not have the same shape as the input. | amplifiers
+hysteresis | The way back is different from the way there: switching on and off happen at different levels. | comparators-schmitt
+comparator | A circuit that tells which of two voltages is larger. | comparators-schmitt
+trigger, triggered | A short signal that starts something. | multivibrators | u4 u9 u10
+sawtooth | A wave that rises in a straight line and then falls at once. | multivibrators
+duty cycle | The part of the time for which a pulse is on. | multivibrators
+VCO | Voltage controlled oscillator: a voltage sets its frequency. | pll
+noise margin | How much disturbance a logic signal can bear and still be read correctly. | logic-families
+fan-out | How many inputs one output can drive. | logic-families
+propagation delay | The time from a change at the input to the change at the output. | logic-families
+flip-flop, flip-flops | A circuit that remembers one bit until the clock lets it change. | flip-flops-counters
+latch | A simple memory for one bit that follows its input while it is enabled. | flip-flops-counters | u5
+clock | A regular pulse that tells all parts of a digital circuit when to act. | flip-flops-counters | u5 u6 u8
+multiplexer | A switch that chooses one of many inputs. | combinational
+decoder | A circuit that switches on one output line for each code at its input. | combinational | u5 u6
+register, registers | A small and very fast memory for one number inside a chip. | shift-registers | u5 u6
+ADC | Changes a voltage into a number. | adc-dac | u5 u8 u10 !8086-instructions
+DAC | Changes a number into a voltage. | adc-dac
+quantisation | Rounding a value to the nearest allowed level. | adc-dac
+resolution | The smallest step that can be told apart. | adc-dac | u5 u7 u10
+sampling, sampled | Measuring a signal again and again at equal times. | sampling-dsp
+aliasing | A high frequency shows up as a false low one, because the signal was sampled too slowly. | sampling-dsp
+bus | A group of wires that several parts share. | 8086-architecture | u6
+hexadecimal | Numbers with 16 digits, 0 to 9 and A to F. One digit is 4 bits. | boolean-kmap
+stack | A part of the memory where the last thing put in comes out first. | 8086-architecture
+interrupt, interrupts | A signal that makes the processor stop its work for a moment, do something urgent and come back. | 8086-interfacing
+subroutine, subroutines | A piece of program that can be called from many places. | 8051-instructions
+opcode | The number that tells the processor which instruction to do. | 8086-instructions
+flag, flags | A single bit that tells something about the last result, such as "it was zero". | 8086-architecture | u6
+polling | Asking again and again "are you ready?" in place of waiting for an interrupt. | 8051-timers-serial
+baud rate | How many symbols are sent in one second. | data-communication
+substrate | The slice of material on which the chip is built. | crystal-growth
+wafer | A thin round slice of a crystal on which chips are made. | crystal-growth
+epitaxy, epitaxial | Growing a new crystal layer that continues the pattern of the crystal below. | crystal-growth
+photoresist | A light-sensitive film used to copy a pattern onto a wafer. | oxidation-lithography
+etching | Removing material in chosen places with liquid or plasma. | doping-etching
+annealing, annealed | Heating a material for a while to repair its crystal. | doping-etching
+isotropic | The same in all directions. | doping-etching
+anisotropic | Different in different directions. | doping-etching
+sputtering | Heavy ions hit a block of material and knock out atoms, which then form a thin film. | thin-films
+polysilicon | Silicon made of many small crystals. Used for the gates of MOS transistors. | mosfet-basics
+latch-up | An unwanted thyristor in a CMOS chip switches on and shorts the supply. | mos-inverter
+electric field | The force that one unit of charge would feel at a point. Unit: V/m. | electrostatics
+magnetic field | The region in which moving charges and magnets feel a force. | magnetostatics
+flux | How much field passes through a surface. | electrostatics
+permittivity | How much a material helps an electric field to store energy. Symbol ε. | electrostatics
+permeability | How easily a material lets a magnetic field build up. Symbol µ. | magnetostatics
+dielectric, dielectrics | An insulator that can store electric energy. | electrostatics
+gradient | Shows the direction in which something rises most steeply, and how steeply. | electrostatics | u7
+divergence | Tells how much flows out of a point. | electrostatics | u7
+curl | Tells how strongly a field turns around a point. | electrostatics | u7 !magnetostatics
+skin depth | The depth at which a wave in a conductor has fallen to 37%. | plane-waves
+attenuation | The loss of strength on the way. | transmission-lines
+attenuator | A part that makes a signal weaker by a known amount. | waveguides
+polarisation | The direction in which the electric field of a wave swings. | wave-optics
+matched, matching | The load fits the line or source, so nothing is reflected. | transmission-lines | u7
+reflection coefficient | Which part of the wave comes back from the load. | transmission-lines
+VSWR | How strong the standing wave on a line is. 1 is perfect. | transmission-lines
+characteristic impedance | The impedance a wave feels on a line. It does not depend on the length. | transmission-lines
+standing wave, standing waves | A wave pattern that stays in place, made by a wave going and coming back. | transmission-lines
+directivity | How well an antenna collects its power in one direction. | antennas
+beam width, beamwidth | The angle in which an antenna sends at least half of its strongest power. | antennas
+line of sight | The straight path between two antennas with nothing between. | antennas
+carrier wave | The fast wave on which a message is loaded. | am-fm
+modulation, modulated | Loading a message on a fast wave by changing its size, frequency or phase. | am-fm | u8
+demodulation, demodulator | Getting the message back from the carrier. | am-fm
+sideband, sidebands | The frequencies just above and below the carrier that hold the message. | am-fm
+baseband | The original signal before modulation. | am-fm
+coherent | Two waves keep a fixed phase to each other. | wave-optics
+intermediate frequency | The fixed frequency to which a receiver changes every station. | receivers
+signal to noise ratio, signal-to-noise ratio, SNR | How much stronger the signal is than the noise. | noise
+white noise | Noise with the same strength at all frequencies. | noise
+noise figure | How much an amplifier spoils the signal to noise ratio. | noise
+entropy | The average information in one symbol, in bits. | information-theory
+redundancy | Extra bits that carry no new information but can help to find errors. | information-theory
+parity | An extra bit that makes the number of 1s even (or odd). | error-coding
+Hamming distance | In how many places two code words differ. | error-coding
+constellation | A picture with one point for each symbol of a digital modulation. | digital-modulation
+transponder | The part of a satellite that receives, changes the frequency and sends back. | mobile-satellite
+handoff, handover | A phone call is passed from one cell to the next. | mobile-satellite
+total internal reflection | Light stays inside a denser material because it hits the wall at a flat angle. | optical
+dispersion | Parts of a pulse travel at different speeds, so the pulse becomes wider. | optical
+thyristor, thyristors | A family of power switches with four layers. The best known is the SCR. | power-devices
+holding current | The smallest current that keeps an SCR on. | power-devices
+latching current | The current an SCR must reach before the gate pulse may end. | power-devices
+firing angle | How long after the zero crossing an SCR is switched on, as an angle. | scr-triggering
+commutation | Switching a thyristor off. | scr-triggering | !motors
+snubber | A resistor and a capacitor that protect a switch from sudden voltage. | scr-triggering
+chopper | A fast switch that changes DC to a different DC voltage. | smps-ups
+inverter | In power electronics: changes DC to AC. In logic: turns 0 into 1 and 1 into 0. | smps-ups
+slip | How much slower the rotor turns than the magnetic field, in per cent. | motors | u9
+rotor | The part of a motor that turns. | motors
+stator | The part of a motor that stands still. | motors
+back EMF | The voltage a turning motor makes against its own supply. | motors
+torque | A turning force. Unit: Nm. | motors
+open loop, open-loop | No measuring of the result, so no correction. | block-diagrams
+closed loop, closed-loop | The result is measured and used to correct the input. | block-diagrams | u4 u9
+overshoot | How far the output shoots above its final value. | block-diagrams
+settling time | The time until the output stays near its final value. | block-diagrams
+steady-state error | The error that is still left after a long time. | control-stability
+transducer, transducers | A part that changes one kind of quantity into another, for example pressure into voltage. | transducers-bridges
+strain | How much a body is stretched, divided by its length. | transducers-bridges | u1 u10
+gauge factor | How strongly the resistance of a strain gauge answers to strain. | transducers-bridges
+LVDT | A transformer with a moving core that measures small movements. | motion-force
+thermocouple | Two different metals joined together. The joint gives a small voltage when it is hot. | process-measurement
+thermistor | A resistor that changes strongly with temperature. | process-measurement
+piezoelectric | Gives a voltage when it is pressed, and moves when it gets a voltage. | transducers-bridges
+Hall effect | A current in a magnetic field makes a small voltage across the conductor. | fermi-carriers
+sensitivity | How much the output changes for one unit of input. | electrical-measurement | u4 u8 u10
+accuracy | How near a reading is to the true value. | electrical-measurement
+precision | How near repeated readings are to each other. | electrical-measurement | u10
+null | The point where the meter shows zero because the bridge is in balance. | ac-bridges | u10
+electrode, electrodes | A contact through which current enters or leaves, for example on the skin. | biomedical
+hypothesis | A guess that can be tested. | research-aptitude
+variable, variables | Something that can have different values. | research-aptitude
+validity | The test measures what it should measure. | research-aptitude
+reliability | The test gives the same result again. | research-aptitude
+population | All people or things that a study is about. | research-aptitude | p1
+plagiarism | Using the words or ideas of others as if they were your own. | research-aptitude
+premise, premises | A sentence from which a conclusion is drawn. | logical-reasoning
+syllogism | Two premises and one conclusion. | logical-reasoning
+fallacy, fallacies | A mistake in an argument that looks right at first. | logical-reasoning
+pedagogy | The science of teaching. | teaching-aptitude
+autonomy, autonomous | The right to decide for oneself. | higher-education
+accreditation | An official check that an institution is good enough. | higher-education
+stakeholder, stakeholders | Everybody who is affected by a decision. | ict
+eutrophication | Too much fertiliser in water, so algae grow and fish die. | environment

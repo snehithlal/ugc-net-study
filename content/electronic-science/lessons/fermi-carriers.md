@@ -118,6 +118,53 @@ $$V_H=\frac{IB}{nqt}\qquad R_H=\frac{1}{nq}$$
 
 The **sign** tells n-type from p-type. The size gives $n$, and with conductivity it gives mobility: $\mu=\sigma|R_H|$.
 
+## The method, slowly
+
+1. **Which doping wins?** More donors: n-type with $n=N_D-N_A$. More acceptors: p-type with $p=N_A-N_D$.
+2. **The other carrier** comes from $np=n_i^2$.
+3. **Where is the Fermi level?** Distance to the band: $kT\ln\dfrac{N_c}{n}$. More doping = nearer to the band. At room temperature $kT=0.026$ eV, and each factor of 10 moves it by **0.06 eV**.
+4. **Current:** drift needs a field, $J=q\,n\,\mu E$. Diffusion needs a slope, $J=q\,D\,\dfrac{dn}{dx}$. The two are related by $D=\mu\dfrac{kT}q$.
+
+## More solved examples
+
+::: try both kinds of doping
+Silicon has $N_A=10^{17}$ and $N_D=4\times10^{16}$ cm⁻³. Find the type, $p$ and $n$. ($n_i=1.5\times10^{10}$)
+---
+**Step 1.** More acceptors: **p-type**.
+
+**Step 2.** $p=10^{17}-4\times10^{16}=\mathbf{6\times10^{16}\ cm^{-3}}$.
+
+**Step 3.** $n=\dfrac{(1.5\times10^{10})^2}{6\times10^{16}}=\mathbf{3750\ cm^{-3}}$. Almost nothing.
+:::
+
+::: try the place of the Fermi level
+$n=10^{16}$ cm⁻³ and $N_c=2.8\times10^{19}$ cm⁻³ at 300 K. How far below the conduction band is $E_F$?
+---
+**Step 1.** $E_c-E_F=kT\ln\dfrac{N_c}n=0.026\times\ln2800$.
+
+**Step 2.** $\ln2800=7.94$.
+
+**Answer.** $\mathbf{0.206\ eV}$. With ten times more doping it would be $0.206-0.06=0.146$ eV.
+:::
+
+::: try drift current
+$n=10^{16}$ cm⁻³, $\mu_n=1250$ cm²/Vs, field 10 V/cm. Find the current density.
+---
+$J=qn\mu E=1.6\times10^{-19}\times10^{16}\times1250\times10=\mathbf{20\ A/cm^2}$.
+:::
+
+::: try diffusion current
+Electrons fall from $10^{16}$ cm⁻³ to zero over 1 µm in a straight line. $\mu_n=1250$ cm²/Vs. Find the current density.
+---
+**Step 1.** $D=\mu\dfrac{kT}q=1250\times0.026=32.5$ cm²/s.
+
+**Step 2.** Slope: 1 µm = $10^{-4}$ cm, so $\dfrac{10^{16}}{10^{-4}}=10^{20}$ cm⁻⁴.
+
+**Step 3.** $J=1.6\times10^{-19}\times32.5\times10^{20}=\mathbf{520\ A/cm^2}$.
+
+**Look:** much larger than the drift current above. This is how a diode and a bipolar transistor work.
+:::
+
 ## Also asked in the exam
 
 **Continuity:** $\dfrac{\partial n}{\partial t}=G_n-U_n+\dfrac1q\nabla\cdot J_n$ and $\dfrac{\partial p}{\partial t}=G_p-U_p-\dfrac1q\nabla\cdot J_p$.

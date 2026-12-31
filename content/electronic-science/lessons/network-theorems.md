@@ -104,6 +104,70 @@ For $V_{TH}=8$ V and $R_{TH}=2.4$ Ω: choose $R_L=2.4$ Ω and get $64/9.6=\mathb
 The superposition example above: $V_X=\dfrac{12/4+6/2+0/4}{1/4+1/2+1/4}=\dfrac{6}{1}=\mathbf{6\ V}$. Same answer in one line.
 :::
 
+## The method, slowly
+
+**Which theorem should I take?**
+
+| The question says | Use |
+|---|---|
+| "current in the 5 Ω resistor" and only that one matters | Thevenin |
+| several sources, simple resistors | superposition or Millman |
+| "maximum power", "best load" | Thevenin first, then $R_L=R_{TH}$ |
+| "short circuit current" | Norton |
+
+**Thevenin without fear**
+
+1. Put your finger on the load and **take it out**. Mark the two open ends A and B.
+2. **Voltage between A and B:** no current flows in the open wire, so resistors that lead only to A or B have no voltage drop.
+3. **Resistance between A and B:** make voltage sources a wire, cut the current sources. Stand at A and B and look in.
+4. Draw the small circuit: $V_{TH}$, $R_{TH}$, load. One line of Ohm's law finishes it.
+
+## More solved examples
+
+::: try a bridge circuit
+20 V feeds two arms. Left arm: 6 Ω on top, 4 Ω below. Right arm: 3 Ω on top, 7 Ω below. A 1.5 Ω resistor joins the two middle points. Find its current.
+---
+**Step 1.** Take the 1.5 Ω out. Now there are two separate dividers.
+
+**Step 2.** Left middle: $20\times4/10=8$ V. Right middle: $20\times7/10=14$ V. So $V_{TH}=14-8=6$ V.
+
+**Step 3.** Make the source a wire. Then 6 and 4 are in parallel: 2.4 Ω. And 3 and 7 are in parallel: 2.1 Ω. From A to B we pass both: $R_{TH}=4.5$ Ω.
+
+**Step 4.** $I=\dfrac6{4.5+1.5}=\mathbf{1\ A}$, from the right to the left.
+:::
+
+::: try a current source inside
+A 5 A source has 10 Ω in parallel. Another 10 Ω leads from there to terminal A. Find $V_{TH}$, $R_{TH}$ and $I_N$.
+---
+**Step 1.** A is open, so nothing flows in the second resistor. All 5 A go through the first one: $V_{TH}=5\times10=\mathbf{50\ V}$.
+
+**Step 2.** Cut the current source. From A we see $10+10=\mathbf{20\ \Omega}$.
+
+**Step 3.** $I_N=50/20=\mathbf{2.5\ A}$.
+:::
+
+::: try with a dependent source
+12 V feeds terminal A through 4 Ω. The current in this resistor is $i_x$. A dependent source pushes $2i_x$ into A as well. Find the Thevenin equivalent.
+---
+**Step 1. Open circuit.** Nothing can leave A, so $i_x+2i_x=0$ and $i_x=0$. No drop on the 4 Ω: $V_{TH}=\mathbf{12\ V}$.
+
+**Step 2. Short circuit.** A is at 0 V. $i_x=12/4=3$ A. The short carries $i_x+2i_x=9$ A.
+
+**Step 3.** $R_{TH}=V_{oc}/I_{sc}=12/9=\mathbf{1.33\ \Omega}$.
+
+**Notice.** Just looking in and seeing "4 Ω" would be **wrong**. A dependent source changes the resistance.
+:::
+
+::: try maximum power with AC
+$V_{TH}=20$ V (RMS), $Z_{TH}=6+j8$ Ω. Find the largest power (a) with any load, (b) with only a resistor.
+---
+**(a)** Load $6-j8$. The two reactances cancel. $P=\dfrac{V^2}{4R}=\dfrac{400}{24}=\mathbf{16.7\ W}$.
+
+**(b)** $R_L=|6+j8|=10$ Ω. Total impedance $16+j8$, size $\sqrt{256+64}=17.9$ Ω.
+
+$I=20/17.9=1.118$ A. $P=1.118^2\times10=\mathbf{12.5\ W}$. Less than in (a), because the reactance is still there.
+:::
+
 ## Also asked in the exam
 
 **Symmetry and reciprocity** are often mixed up. Reciprocal: $Z_{12}=Z_{21}$. Symmetrical: $Z_{11}=Z_{22}$.

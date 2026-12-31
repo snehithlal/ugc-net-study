@@ -98,6 +98,72 @@ $T=20$ ns, so $f=\mathbf{50\ MHz}$.
 Binary: **4** ($2^4=16\ge9$). One-hot: **9**.
 :::
 
+## The method, slowly
+
+1. **What must the machine remember?** Each thing to remember is one state. Give it a name in words: "nothing yet", "saw a 1", "saw 10".
+2. **Draw a circle for each state** and an arrow for each possible input. From **every** circle there must be an arrow for 0 and one for 1.
+3. **Give numbers** to the states. $n$ flip-flops can number $2^n$ states.
+4. **Write the table:** old state, input → new state, output.
+5. **With D flip-flops it is easy:** D is simply the new state. For JK use this table (X = does not matter):
+
+| Q now → Q next | J | K |
+|---|---|---|
+| 0 → 0 | 0 | X |
+| 0 → 1 | 1 | X |
+| 1 → 0 | X | 1 |
+| 1 → 1 | X | 0 |
+
+6. Simplify with a K-map.
+
+## More solved examples
+
+::: try design a mod-3 counter
+It counts 00 → 01 → 10 → 00. Use D flip-flops.
+---
+**Step 1.** Table: from 00 to 01, from 01 to 10, from 10 to 00.
+
+**Step 2.** $D_1$ (the new $Q_1$) is 1 only when the old state is 01. The state 11 never comes, so it is a "don't care": $D_1=\mathbf{Q_0}$.
+
+**Step 3.** $D_0$ is 1 only when the old state is 00: $D_0=\mathbf{\bar Q_1\bar Q_0}$.
+
+**Step 4.** What if noise puts it in 11? $D_1=1$, $D_0=0$: it goes to 10, and then on normally. Good, it helps itself.
+:::
+
+::: try the detector for 101, arrow by arrow
+The output is 1 whenever the last three bits were 1, 0, 1. Overlap is allowed (Mealy).
+---
+**States.** A: nothing useful yet. B: the last bit was 1. C: the last two were 1, 0.
+
+| Now | input 0 | input 1 |
+|---|---|---|
+| A | A, out 0 | B, out 0 |
+| B | C, out 0 | B, out 0 |
+| C | A, out 0 | B, **out 1** |
+
+**Why does C go to B and not to A?** The last 1 can already be the **first** 1 of the next 101. That is the meaning of overlap.
+
+**Test it** with 1 0 1 0 1: the states are B, C, B, C, B and the output is 0 0 **1** 0 **1**.
+:::
+
+::: try are two states the same?
+| Now | next for 0 | next for 1 | out |
+|---|---|---|---|
+| A | B | C | 0 |
+| B | D | C | 0 |
+| C | A | D | 1 |
+| D | B | C | 0 |
+
+Can we remove a state?
+---
+**Step 1.** Same output **and** same next states mean: the same state.
+
+**Step 2.** A and D: both go to B for 0 and to C for 1, both have output 0. So **A = D**. Write A for D.
+
+**Step 3.** Now B goes to A for 0 and to C for 1. A goes to B and C. Are A and B the same? If they were, "A" and "B" would be one state, and then both go to themselves for 0 and to C for 1, with output 0. Nothing disagrees, so **A = B** too.
+
+**Answer.** Only **2 states** are left: A and C.
+:::
+
 ## Also asked in the exam
 
 **How many functions?** n variables have $2^n$ rows and $2^{2^n}$ possible logic functions.

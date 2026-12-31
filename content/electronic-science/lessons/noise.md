@@ -90,6 +90,54 @@ Noise cannot be predicted, only described by averages.
 It **doubles** (+3 dB). So never use more bandwidth than the signal needs.
 :::
 
+## The method, slowly
+
+1. **Never put dB into a formula.** Change first: $F=10^{NF/10}$. 3 dB → 2, 6 dB → 4, 10 dB → 10, 1 dB → 1.26.
+2. **Noise figure or noise temperature?** $T_e=290(F-1)$. For very quiet amplifiers the temperature is easier.
+3. **Several stages:** the first one counts most. Every later stage is divided by the gain before it.
+4. **A lossy cable** with a loss of $L$ has the noise figure $L$ and the gain $1/L$.
+5. **Noise power:** $N=kTB$. In dBm at 290 K: $-174+10\log B$.
+
+## More solved examples
+
+::: try the noise floor of a receiver
+Bandwidth 200 kHz, noise figure 6 dB. How strong is the noise at the input, in dBm?
+---
+**Step 1.** $10\log200000=53$ dB.
+
+**Step 2.** $-174+53=-121$ dBm.
+
+**Step 3.** Add the noise figure: $\mathbf{-115\ dBm}$.
+
+**Use.** If the receiver needs 9 dB more signal than noise, the smallest useful signal is −106 dBm.
+:::
+
+::: try cable first or amplifier first?
+A cable loses 3 dB. An amplifier has $F=1.26$ and a gain of 100. Compare both orders.
+---
+**Cable first:** $F=2+\dfrac{1.26-1}{0.5}=2.52$, that is **4 dB**.
+
+**Amplifier first:** $F=1.26+\dfrac{2-1}{100}=1.27$, that is **1 dB**.
+
+**Lesson.** The amplifier must sit **at the antenna**, not at the end of the cable.
+:::
+
+::: try a satellite receiver
+The antenna has 50 K, the amplifier 75 K. The bandwidth is 1 MHz. Find the noise power.
+---
+**Step 1.** Temperatures are simply added: 125 K.
+
+**Step 2.** $N=kTB=1.38\times10^{-23}\times125\times10^6=\mathbf{1.7\times10^{-15}\ W}$.
+
+**Step 3.** In dBm: $10\log(1.7\times10^{-12})=\mathbf{-117.6\ dBm}$.
+:::
+
+::: try signal to noise ratio
+40 dB go into an amplifier with a noise figure of 6 dB. What comes out?
+---
+Noise figure means exactly this: how many dB of quality are lost. $40-6=\mathbf{34\ dB}$. Signal and noise are both larger now, but the noise has grown more.
+:::
+
 ## Also asked in the exam
 
 **Cascade of two stages (Friis):** $F=F_1+\dfrac{F_2-1}{G_1}$, with ratios and not dB. For $F_1=2.03$, $F_2=1.54$ and $G_1=62$: $F=2.04$. The first stage decides.

@@ -112,6 +112,66 @@ Solve $V_{GS}=V_G-I_DR_S$ together with the square law.
 **Saturation.** It is a closed switch.
 :::
 
+## The method, slowly
+
+1. **First guess: the transistor is active.** Then $V_{BE}=0.7$ V and $I_C=\beta I_B$.
+2. **Walk through the base side** and find $I_B$ (or $I_E$).
+3. **Multiply** and get $I_C$.
+4. **Walk through the collector side:** $V_{CE}=V_{CC}-I_CR_C-I_ER_E$.
+5. **Test the guess.** $V_{CE}$ more than about 0.2 V: the guess was right. Zero or negative: the transistor is **saturated**. Then use $V_{CE}=0.2$ V and forget β.
+
+**With a voltage divider at the base** the shortest way is: base voltage → minus 0.7 → emitter voltage → divided by $R_E$ → emitter current. β is not even needed, if the divider is strong.
+
+## More solved examples
+
+::: try fixed bias, and why nobody likes it
+$V_{CC}=12$ V, $R_B=565$ kΩ, $R_C=3$ kΩ, β = 100. Find $I_C$ and $V_{CE}$. What happens with β = 200?
+---
+**Step 1.** $I_B=\dfrac{12-0.7}{565\text{ k}}=20$ µA.
+
+**Step 2.** $I_C=100\times20\ \mu A=\mathbf{2\ mA}$. $V_{CE}=12-2\times3=\mathbf{6\ V}$. Perfect, in the middle.
+
+**Step 3.** With β = 200: $I_C$ would be 4 mA and $V_{CE}=0$. The transistor is **saturated**.
+
+**Lesson.** The working point depends completely on β. Two transistors from the same box behave differently.
+:::
+
+::: try a resistor from collector to base
+$V_{CC}=10$ V, $R_C=2$ kΩ, $R_B=100$ kΩ from collector to base, β = 100.
+---
+**Step 1.** Through $R_C$ flows $I_C+I_B=101I_B$.
+
+**Step 2.** Walk: $10=101I_B\times2\text{ k}+I_B\times100\text{ k}+0.7$.
+
+**Step 3.** $I_B=\dfrac{9.3}{302\text{ k}}=30.8$ µA. $I_C=\mathbf{3.08\ mA}$.
+
+**Step 4.** $V_{CE}=10-3.11\times2=\mathbf{3.8\ V}$.
+
+**Why better?** If $I_C$ grows, the collector voltage falls, so $I_B$ falls too. It corrects itself.
+:::
+
+::: try active or saturated?
+$V_{CC}=5$ V, $R_C=1$ kΩ, $R_B=10$ kΩ, the input is 5 V, β = 100.
+---
+**Step 1.** $I_B=(5-0.7)/10\text{ k}=0.43$ mA.
+
+**Step 2.** β would allow $43$ mA. But the circuit can give at most $(5-0.2)/1\text{ k}=4.8$ mA.
+
+**Answer.** **Saturated.** $I_C=4.8$ mA. It works as a closed switch.
+:::
+
+::: try self bias of a JFET
+$I_{DSS}=8$ mA, $V_P=-4$ V, $R_S=1$ kΩ, the gate is at 0 V. Find $I_D$.
+---
+**Step 1.** $V_{GS}=-I_DR_S$. With mA and kΩ: $V_{GS}=-I_D$.
+
+**Step 2.** $I_D=8\left(1-\dfrac{I_D}4\right)^2$.
+
+**Step 3.** Try whole numbers. $I_D=2$: $8\times0.5^2=2$. It fits.
+
+**Answer.** $I_D=\mathbf{2\ mA}$, $V_{GS}=\mathbf{-2\ V}$. (The equation has a second answer, 8 mA. There $V_{GS}=-8$ V would be beyond pinch-off, so it is impossible.)
+:::
+
 ## Also asked in the exam
 
 **Stability for $V_{BE}$:** fixed bias $-\beta/R_B$, emitter bias $\dfrac{-\beta/R_E}{\beta+R_B/R_E}$, divider the same with $R_{Th}$, collector feedback $\dfrac{-\beta/R_C}{\beta+R_B/R_C}$. A small S is good.

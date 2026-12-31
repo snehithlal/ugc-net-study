@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { words, bySlug } from '../lib/content.mjs';
+import { url } from '../lib/url.mjs';
+const list = [...words].sort((a, b) => a.word.localeCompare(b.word, 'en', { sensitivity: 'base' })), id = (w) => 'w-' + w.word.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+---
+<Layout title="Word list" page="learn">
+  <h1>Word list</h1>
+  <p class="lede">{words.length} words in simple English. In the lessons, tap any word with a dotted line to see its meaning there.</p>
+  <label class="find">Find a word<input id="wfilter" type="search" placeholder="Try: impedance, doping, slip" autocomplete="off" /></label>
+  <p id="nofind" class="empty" hidden>This word is not in the list. Try the search at the top of the page.</p>
+  <dl class="words">{list.map((w) => <div id={id(w)} data-find={`${w.forms.join(' ')} ${w.m}`.toLowerCase()}><dt>{w.word[0].toUpperCase() + w.word.slice(1)}</dt><dd>{w.m} <a href={url(`learn/${w.slug}/`)}>{bySlug[w.slug].title}</a></dd></div>)}</dl>
+</Layout>

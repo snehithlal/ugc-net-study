@@ -111,6 +111,69 @@ For more than about 5 variables use the **Quine-McCluskey** (tabular) method; a 
 **Three.** Two of them invert A and B; the third gives $\overline{\bar A\bar B}=A+B$.
 :::
 
+## The method, slowly
+
+**The K-map, without mistakes**
+
+1. Write the order of rows and columns as **00, 01, 11, 10**. Never 00, 01, 10, 11.
+2. Put a 1 in every place of the list, an X for "don't care".
+3. Make the **largest** groups first: 8, then 4, then 2, then 1. Edges are neighbours, and so are the four corners.
+4. Use an X only if it makes a group larger. Nobody has to cover an X.
+5. Every 1 must be in at least one group. Stop when all are covered.
+6. **Read a group:** which letters keep the same value everywhere in the group? Only those stay. Value 1: the letter. Value 0: the letter with a bar.
+
+A group of 2 removes one letter, 4 removes two, 8 removes three.
+
+## More solved examples
+
+::: try with don't cares
+$F(A,B,C,D)=\Sigma m(1,3,7,11,15)$, don't care 0, 2, 5.
+---
+**Step 1.** The column CD = 11 holds 3, 7, 15, 11: a group of 4. In it only C and D stay the same: **CD**.
+
+**Step 2.** The 1 at place 1 is still free. The first row (AB = 00) holds 0, 1, 3, 2. With the X at 0 and 2 this is a group of 4: $\mathbf{\bar A\bar B}$.
+
+**Step 3.** All 1s are covered. The X at 5 is not needed.
+
+**Answer.** $F=\mathbf{CD+\bar A\bar B}$.
+:::
+
+::: try number changes
+Write $45.625$ in binary and in hexadecimal.
+---
+**Step 1.** Whole part: $45=32+8+4+1$, so 101101.
+
+**Step 2.** After the point, multiply by 2 and take the whole number: $0.625\times2=\mathbf1.25$, $0.25\times2=\mathbf0.5$, $0.5\times2=\mathbf1.0$. So .101.
+
+**Step 3.** Binary: **101101.101**.
+
+**Step 4.** Make groups of four from the point: 0010 1101 . 1010. Hexadecimal: **2D.A**.
+:::
+
+::: try subtract with 2's complement
+Calculate $9-14$ with 8 bits.
+---
+**Step 1.** 14 = 0000 1110. Turn every bit over: 1111 0001. Add 1: 1111 0010. This is −14.
+
+**Step 2.** Add 9: 0000 1001 + 1111 0010 = 1111 1011.
+
+**Step 3.** The first bit is 1, so the result is negative. Turn over and add 1: 0000 0101 = 5.
+
+**Answer.** **−5**.
+:::
+
+::: try only NAND gates
+Build $F=AB+CD$ with NAND gates only.
+---
+**Step 1.** Put two bars over it. That changes nothing: $F=\overline{\overline{AB+CD}}$.
+
+**Step 2.** De Morgan inside: $\overline{AB+CD}=\overline{AB}\cdot\overline{CD}$.
+
+**Step 3.** So $F=\overline{\overline{AB}\cdot\overline{CD}}$. Every bar over a product is one NAND gate.
+
+**Answer.** **Three** NAND gates. Remember: a sum of products becomes NAND-NAND directly.
+:::
+
 ## Also asked in the exam
 
 **Entered variable map:** a small Karnaugh map with variables inside its cells. **Watch out:** a big group is not needed when smaller necessary groups already cover it, for example Σm(3, 4, 5, 7, 9, 13, 14, 15).

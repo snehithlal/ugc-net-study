@@ -34,12 +34,14 @@ Progress belongs to one web address. If you ever change the address, use **My pr
 | `content/electronic-science/solutions.txt` | Step-by-step working for past questions |
 | `content/electronic-science/mock/` | Facts for the mock exams: true and false statements, pairs and orders for each topic, and reading passages |
 | `src/lib/mocks.mjs` | Builds the 10 mock exams (50 + 100 questions each) in the pattern of the real papers |
+| `content/electronic-science/words.txt` | The word list. Marked words in lessons open their meaning on a tap |
+| `content/electronic-science/formulas.txt` | Formula sheets, one for each unit |
 | `content/subjects.json` | The subjects on the first screen |
 | `src/lib/figures.mjs` | Diagrams |
 
 ## Add content
 
-**A lesson:** create `content/electronic-science/lessons/<topic>.md`, using a topic name from `syllabus.txt`. Maths goes in `$...$` or `$$...$$`. Blocks start with `::: story`, `idea`, `recall`, `example`, `check`, `exam`, `mistake` or `summary` and end with `:::`. A diagram is `{{fig:name}}`. The build stops if a full lesson has fewer than 30 practice questions.
+**A lesson:** create `content/electronic-science/lessons/<topic>.md`, using a topic name from `syllabus.txt`. Maths goes in `$...$` or `$$...$$`. Blocks start with `::: story`, `idea`, `recall`, `example`, `check`, `exam`, `mistake` or `summary` and end with `:::`. Use `::: try Title` for an example with hidden steps: the question, a line with `---`, then the steps. A diagram is `{{fig:name}}`. The build stops if a full lesson has fewer than 30 practice questions.
 
 **Practice questions:** the right answer comes first. The site shuffles them.
 

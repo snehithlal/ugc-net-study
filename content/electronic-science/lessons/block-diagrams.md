@@ -102,6 +102,76 @@ $\omega_n=\mathbf5$. $2\zeta\times5=6$, so $\zeta=\mathbf{0.6}$. $M_p=e^{-\pi\ti
 **Open loop.** If a camera counted the cars, it would be closed.
 :::
 
+## The method, slowly
+
+**Blocks**
+
+1. Look for the **innermost** loop. Replace it by one block: $\dfrac{G}{1+GH}$.
+2. Blocks in a row multiply. Blocks side by side add.
+3. Go one loop further out. Repeat until one block is left.
+
+**Mason, when the picture is tangled**
+
+1. Write all **forward paths** from input to output: $P_1,P_2$...
+2. Write all **loops** with their signs: $L_1,L_2$...
+3. Which loops do **not touch** each other (no common point)? Write their products.
+4. $\Delta=1-(\text{sum of loops})+(\text{products of two that do not touch})$.
+5. $\Delta_k$ is $\Delta$ again, but only with the loops that do not touch path $k$.
+
+## More solved examples
+
+::: try one loop inside another
+The inner loop has $G_2=\dfrac5{s+1}$ and $H_2=2$. A block of 4 stands before it. The outer loop has unity feedback. Find $T$.
+---
+**Step 1.** Inner loop: $\dfrac{5/(s+1)}{1+10/(s+1)}$. Multiply top and bottom by $(s+1)$: $\dfrac5{s+1+10}=\dfrac5{s+11}$.
+
+**Step 2.** With the block of 4: $\dfrac{20}{s+11}$.
+
+**Step 3.** Outer loop: $\dfrac{20}{s+11+20}=\mathbf{\dfrac{20}{s+31}}$.
+
+**Short way.** For unity feedback: top ÷ (bottom + top).
+:::
+
+::: try Mason with two paths
+Path 1 is $2\times3=6$. Path 2 is 4. There is one loop, $L=-1$. It touches path 1 but not path 2. Find $T$.
+---
+**Step 1.** $\Delta=1-(-1)=2$.
+
+**Step 2.** Path 1 touches the loop: $\Delta_1=1$. Path 2 does not: $\Delta_2=1-(-1)=2$.
+
+**Step 3.** $T=\dfrac{6\times1+4\times2}2=\dfrac{14}2=\mathbf7$.
+:::
+
+::: try from wishes to numbers
+We want about 9.5% overshoot and a settling time of 2 s (2% rule). Find ζ and $\omega_n$.
+---
+**Step 1.** An overshoot of 9.5% belongs to $\zeta=0.6$. (Good to know: 0.5 → 16%, 0.6 → 9.5%, 0.7 → 4.6%.)
+
+**Step 2.** $t_s=\dfrac4{\zeta\omega_n}=2$, so $\zeta\omega_n=2$.
+
+**Step 3.** $\omega_n=2/0.6=\mathbf{3.33\ rad/s}$.
+:::
+
+::: try why feedback makes things steady
+$G=100$, $H=0.09$. Because of heat G falls by 10%. How much does the closed loop change?
+---
+**Step 1.** $1+GH=1+9=10$. $T=100/10=10$.
+
+**Step 2.** The change is divided by $1+GH$: $10\%/10=\mathbf{1\%}$ (about).
+
+**Check.** New G = 90: $T=90/(1+8.1)=9.89$. That is 1.1% less. Good.
+:::
+
+::: try the error that stays
+$G(s)=\dfrac{20}{s+4}$ with unity feedback and a unit step. Find the steady-state error.
+---
+**Step 1.** $K_p=G(0)=20/4=5$.
+
+**Step 2.** Error $=\dfrac1{1+K_p}=\dfrac16=\mathbf{16.7\%}$.
+
+**How to remove it?** Add an integrator ($1/s$). Then $K_p$ becomes infinite and the error is zero.
+:::
+
 ## Also asked in the exam
 
 **Signal flow graph:** signals go only with the arrow. A node adds the signals that *enter* and sends the sum into the branches that *leave*.

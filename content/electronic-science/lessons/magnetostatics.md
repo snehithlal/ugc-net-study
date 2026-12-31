@@ -91,6 +91,58 @@ $e=100\times\dfrac{4\times10^{-3}}{20\times10^{-3}}=\mathbf{20\ V}$.
 The moving magnet induces **eddy currents** in the pipe. By Lenz's law, their field opposes the motion.
 :::
 
+## The method, slowly
+
+1. **Straight wire, coil or loop?** The three formulas are $\dfrac I{2\pi r}$, $\dfrac{NI}l$ and $\dfrac I{2a}$. All give H in A/m.
+2. **From H to B:** multiply by $\mu=\mu_0\mu_r$, with $\mu_0=4\pi\times10^{-7}$.
+3. **Direction:** right hand. For a wire: thumb = current, fingers = field. For a coil: fingers = current, thumb = field.
+4. **Force on a wire:** $F=BIL\sin\theta$. If wire and field are parallel, there is no force.
+5. **Induced voltage:** how fast does the flux change? Times the turns. The direction always works **against** the change (Lenz).
+
+## More solved examples
+
+::: try the centre of a loop
+A loop of radius 10 cm carries 5 A. Find H and B in the middle.
+---
+**Step 1.** $H=\dfrac I{2a}=\dfrac5{2\times0.1}=\mathbf{25\ A/m}$.
+
+**Step 2.** $B=\mu_0H=4\pi\times10^{-7}\times25=\mathbf{31.4\ \mu T}$.
+
+For comparison: the field of the earth is about 30 to 60 µT.
+:::
+
+::: try a long coil
+500 turns on 25 cm, 2 A. Find H and B. What does an iron core with $\mu_r=1000$ change?
+---
+**Step 1.** $H=\dfrac{NI}l=\dfrac{500\times2}{0.25}=\mathbf{4000\ A/m}$.
+
+**Step 2.** Air: $B=4\pi\times10^{-7}\times4000=\mathbf{5.03\ mT}$.
+
+**Step 3.** With iron the formula gives 5 T. Real iron cannot do this: it **saturates** at about 1.5 to 2 T. H stays 4000 A/m.
+:::
+
+::: try a rod that moves
+A 40 cm rod moves with 10 m/s across a field of 0.5 T. The circuit has 4 Ω. Find the voltage, the current, and the force you need.
+---
+**Step 1.** $e=Blv=0.5\times0.4\times10=\mathbf{2\ V}$.
+
+**Step 2.** $I=2/4=\mathbf{0.5\ A}$.
+
+**Step 3.** $F=BIl=0.5\times0.5\times0.4=\mathbf{0.1\ N}$, against the movement (Lenz).
+
+**Check with energy.** You give $Fv=0.1\times10=1$ W. The resistor takes $I^2R=0.25\times4=1$ W. Exactly equal.
+:::
+
+::: try an electron in a field
+An electron with $10^6$ m/s enters a field of 1 mT at a right angle. Find the radius of its circle.
+---
+**Step 1.** The magnetic force keeps it on the circle: $qvB=\dfrac{mv^2}r$.
+
+**Step 2.** $r=\dfrac{mv}{qB}=\dfrac{9.11\times10^{-31}\times10^6}{1.6\times10^{-19}\times10^{-3}}=\mathbf{5.7\ mm}$.
+
+**Remember.** The magnetic force turns a charge but never makes it faster. It does no work.
+:::
+
 ## Also asked in the exam
 
 **Conductivity from low to high:** sea water (about 4 S/m), graphite, bronze (about $10^7$), tungsten ($1.8\times10^7$), then copper and silver.

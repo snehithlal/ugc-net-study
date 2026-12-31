@@ -82,6 +82,65 @@ At standstill $s=1$. At full load 2 to 5%.
 The **DC series** motor. With little current the flux is tiny and $N\propto1/\phi$ becomes dangerous.
 :::
 
+## The method, slowly
+
+**DC motor**
+
+1. $E_b=V-I_aR_a$. This is always the first line.
+2. Speed is proportional to $E_b/\phi$. With the same flux: $\dfrac{N_2}{N_1}=\dfrac{E_{b2}}{E_{b1}}$.
+3. Torque is proportional to $\phi I_a$.
+4. Mechanical power: $E_bI_a$. Torque in Nm: $\dfrac{E_bI_a}{2\pi N/60}$.
+
+**Induction motor**
+
+1. $N_s=\dfrac{120f}P$. At 50 Hz: 2 poles 3000, 4 poles 1500, 6 poles 1000 rpm.
+2. Slip $s=\dfrac{N_s-N}{N_s}$. Rotor frequency $=sf$.
+3. Power that crosses the air gap: the part $s$ becomes **heat in the rotor**, the part $(1-s)$ becomes **mechanical power**.
+
+## More solved examples
+
+::: try speed with load
+A 220 V shunt motor has $R_a=0.5$ Ω. Without load it takes 2 A in the armature at 1500 rpm. What is its speed at 40 A?
+---
+**Step 1.** Without load: $E_b=220-2\times0.5=219$ V.
+
+**Step 2.** With load: $E_b=220-40\times0.5=200$ V.
+
+**Step 3.** $N=1500\times\dfrac{200}{219}=\mathbf{1370\ rpm}$. It loses only 9%: a shunt motor keeps its speed.
+
+**Step 4.** Torque: $\dfrac{200\times40}{2\pi\times1370/60}=\mathbf{55.8\ Nm}$.
+:::
+
+::: try where does the power go?
+10 kW cross the air gap of an induction motor. The slip is 4%. Find the rotor loss and the mechanical power.
+---
+**Step 1.** Heat in the rotor: $0.04\times10=\mathbf{0.4\ kW}$.
+
+**Step 2.** Mechanical: $0.96\times10=\mathbf{9.6\ kW}$.
+
+**Lesson.** A large slip means a hot rotor. That is why the slip is kept small.
+:::
+
+::: try slower with an inverter
+A 400 V, 50 Hz, 4-pole motor should run slower, at 30 Hz with the same flux. Which voltage? Which synchronous speed?
+---
+**Step 1.** The flux stays the same if $V/f$ stays the same: $400/50=8$ V per Hz.
+
+**Step 2.** $8\times30=\mathbf{240\ V}$.
+
+**Step 3.** $N_s=120\times30/4=\mathbf{900\ rpm}$.
+:::
+
+::: try from speed to poles
+A motor runs at 950 rpm on 50 Hz. How many poles does it have, what is the slip, and the rotor frequency?
+---
+**Step 1.** The synchronous speed must be a little higher: 1000 rpm. So $P=120\times50/1000=\mathbf6$ poles.
+
+**Step 2.** Slip: $50/1000=\mathbf{5\%}$.
+
+**Step 3.** Rotor frequency: $0.05\times50=\mathbf{2.5\ Hz}$.
+:::
+
 ## Also asked in the exam
 
 **Regenerative braking:** the rotor is quicker than the field, the slip is negative.

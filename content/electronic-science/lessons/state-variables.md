@@ -116,6 +116,68 @@ $AB=\begin{pmatrix}1\\-3\end{pmatrix}$. $Q_c=\begin{pmatrix}0&1\\1&-3\end{pmatri
 **Two.** The two capacitors share one voltage, so they count once.
 :::
 
+## The method, slowly
+
+1. **What stores energy?** Every capacitor gives one state (its voltage), every coil one state (its current). Count them. That is the order.
+2. **One equation for each state.** For a capacitor: $C\,\dot v=$ the current into it. For a coil: $L\,\dot i=$ the voltage across it.
+3. **Only states and inputs may stand on the right side.** Replace everything else.
+4. **Read the numbers into the matrix,** row by row.
+5. For the behaviour you need only $\det(sI-A)=0$. For a 2 × 2 matrix this is
+
+$$s^2-(\text{sum of the diagonal})\,s+\det A=0$$
+
+## More solved examples
+
+::: try from an equation to matrices
+$\dddot y+6\ddot y+11\dot y+6y=u$.
+---
+**Step 1.** Three derivatives, so three states: $x_1=y$, $x_2=\dot y$, $x_3=\ddot y$.
+
+**Step 2.** The first two rows are free: $\dot x_1=x_2$ and $\dot x_2=x_3$.
+
+**Step 3.** The last row is the equation itself: $\dot x_3=-6x_1-11x_2-6x_3+u$.
+
+$$A=\begin{pmatrix}0&1&0\\0&0&1\\-6&-11&-6\end{pmatrix}\quad B=\begin{pmatrix}0\\0\\1\end{pmatrix}\quad C=\begin{pmatrix}1&0&0\end{pmatrix}$$
+
+**Remember.** The numbers come in turned order, with a minus sign.
+:::
+
+::: try from matrices to H(s)
+$A=\begin{pmatrix}0&1\\-6&-5\end{pmatrix}$, $B=\begin{pmatrix}0\\1\end{pmatrix}$, $C=\begin{pmatrix}1&0\end{pmatrix}$.
+---
+**Step 1.** $sI-A=\begin{pmatrix}s&-1\\6&s+5\end{pmatrix}$.
+
+**Step 2.** Determinant: $s(s+5)+6=s^2+5s+6$.
+
+**Step 3.** Inverse: swap the diagonal, change the other signs: $\dfrac1{s^2+5s+6}\begin{pmatrix}s+5&1\\-6&s\end{pmatrix}$.
+
+**Step 4.** $B$ picks the second column, $C$ picks the first row: 1.
+
+**Answer.** $H(s)=\mathbf{\dfrac1{s^2+5s+6}}$. Poles −2 and −3.
+:::
+
+::: try the state after some time
+$A=\begin{pmatrix}0&1\\-2&-3\end{pmatrix}$, no input, start $x_1=1$, $x_2=0$. Find $x_1(t)$.
+---
+**Step 1.** $\det(sI-A)=s^2+3s+2=(s+1)(s+2)$.
+
+**Step 2.** $(sI-A)^{-1}=\dfrac1{(s+1)(s+2)}\begin{pmatrix}s+3&1\\-2&s\end{pmatrix}$.
+
+**Step 3.** We need the first row and the first column: $\dfrac{s+3}{(s+1)(s+2)}=\dfrac2{s+1}-\dfrac1{s+2}$.
+
+**Answer.** $x_1=\mathbf{2e^{-t}-e^{-2t}}$. At $t=0$ it is 1. Good.
+:::
+
+::: try observable or not?
+Same $A$, and $C=\begin{pmatrix}1&1\end{pmatrix}$.
+---
+**Step 1.** $CA=\begin{pmatrix}1\times0+1\times(-2)&1\times1+1\times(-3)\end{pmatrix}=\begin{pmatrix}-2&-2\end{pmatrix}$.
+
+**Step 2.** $\det\begin{pmatrix}1&1\\-2&-2\end{pmatrix}=-2+2=0$.
+
+**Answer.** **Not observable.** With $B=\begin{pmatrix}0\\1\end{pmatrix}$ the reason is easy to see: $H(s)=\dfrac{s+1}{(s+1)(s+2)}$. A zero hides the pole at −1.
+:::
+
 ## Also asked in the exam
 
 **Steps for a network:**

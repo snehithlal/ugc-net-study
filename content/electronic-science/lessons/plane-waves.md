@@ -94,6 +94,58 @@ $\Gamma=\dfrac{1-1.5}{1+1.5}=-0.2$. $|\Gamma|^2=\mathbf{4\%}$.
 **+y**, because $\hat x\times\hat y=\hat z$.
 :::
 
+## The method, slowly
+
+**Reading $E=E_0\cos(\omega t-\beta z)$**
+
+1. The number before $t$ is $\omega$. Divide by $2\pi$: frequency.
+2. The number before $z$ is $\beta$. $2\pi/\beta$: wavelength.
+3. $\omega/\beta$: speed. Compare it with $3\times10^8$ to find $\varepsilon_r$.
+4. **Minus** sign: the wave goes to $+z$. **Plus** sign: to $-z$.
+
+**What kind of material is it?** Calculate the loss tangent $\dfrac\sigma{\omega\varepsilon}$.
+
+| Loss tangent | Material | Use |
+|---|---|---|
+| much less than 1 | good dielectric | $\eta=377/\sqrt{\varepsilon_r}$, little loss |
+| much more than 1 | good conductor | skin depth $\delta=1/\sqrt{\pi f\mu\sigma}$ |
+
+## More solved examples
+
+::: try radio under water
+Sea water: $\sigma=4$ S/m, $\varepsilon_r=81$, $f=1$ MHz. Is it a conductor? How deep does the wave go?
+---
+**Step 1.** $\omega\varepsilon=2\pi\times10^6\times81\times8.85\times10^{-12}=4.5\times10^{-3}$.
+
+**Step 2.** Loss tangent $=4/0.0045\approx890$. Much more than 1: **good conductor**.
+
+**Step 3.** $\delta=\dfrac1{\sqrt{\pi\times10^6\times4\pi\times10^{-7}\times4}}=\dfrac1{\sqrt{15.8}}=\mathbf{0.25\ m}$.
+
+**Meaning.** After 25 cm only 37% is left. This is why submarines need very low frequencies.
+:::
+
+::: try how much is left?
+A wave goes three skin depths into copper. What part of the field is left? How many dB is that?
+---
+**Step 1.** $e^{-3}=0.05$: **5%** of the field.
+
+**Step 2.** $20\log0.05=\mathbf{-26\ dB}$.
+
+**Remember.** One skin depth = 8.7 dB. So three = 26 dB.
+:::
+
+::: try air to a dielectric
+A wave falls straight on a material with $\varepsilon_r=4$. Find Γ, the reflected power, and the standing wave ratio in air.
+---
+**Step 1.** $\eta_1=377$, $\eta_2=377/2=188.5$.
+
+**Step 2.** $\Gamma=\dfrac{188.5-377}{188.5+377}=\mathbf{-\dfrac13}$.
+
+**Step 3.** Power: $(1/3)^2=\mathbf{11.1\%}$ comes back, 88.9% goes in.
+
+**Step 4.** $S=\dfrac{1+1/3}{1-1/3}=\mathbf2$.
+:::
+
 ## Also asked in the exam
 
 **Loss tangent:** $\tan\delta=\dfrac{\sigma}{\omega\varepsilon}$, so $\sigma=\omega\varepsilon\tan\delta$.

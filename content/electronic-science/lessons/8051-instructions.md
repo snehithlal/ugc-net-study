@@ -96,6 +96,65 @@ The indirect mode lets one line reach five places.
 **C3H.** The two halves change places.
 :::
 
+## The method, slowly
+
+1. Look at the sign in front of the number. `#30H` is the **number** 30H. `30H` is the **place** 30H in memory. `@R0` is the place whose address stands in R0.
+2. Make a table with A, the registers and the carry, and go line by line.
+3. For a loop, count the rounds: `DJNZ` takes 1 away and jumps while the result is not 0.
+4. For a delay: rounds × cycles of one round × time of one machine cycle. With 12 MHz one cycle is 1 µs, with 11.0592 MHz it is 1.085 µs.
+
+## More solved examples
+
+::: try a longer delay
+Crystal 12 MHz. How long does this take, roughly?
+```
+      MOV R1, #200
+OUT:  MOV R2, #250
+IN:   DJNZ R2, IN
+      DJNZ R1, OUT
+```
+---
+**Step 1.** One cycle is 1 µs. `DJNZ` needs 2 cycles.
+
+**Step 2.** Inner loop: $250\times2=500$ µs.
+
+**Step 3.** It runs 200 times: $200\times500\ \mu s=\mathbf{100\ ms}$.
+
+**Exact:** each outer round has 3 more cycles, so 100.6 ms. In the exam choose the nearest.
+:::
+
+::: try look for a number
+What does this do?
+```
+      MOV R0, #40H
+      MOV R3, #10
+L1:   CJNE @R0, #55H, NO
+      SETB P1.0
+      SJMP DONE
+NO:   INC R0
+      DJNZ R3, L1
+DONE: ...
+```
+---
+**Step 1.** R0 points to 40H. R3 counts ten bytes.
+
+**Step 2.** `CJNE`: compare, and jump if **not** equal.
+
+**Step 3.** If the byte is 55H, P1.0 becomes 1 and the search ends. If not, take the next byte.
+
+**Answer.** It **searches 55H** in the places 40H to 49H and switches P1.0 on when it is found.
+:::
+
+::: try subtraction with borrow
+A = 25H, R0 = 10H, and the carry is 1. What is A after `SUBB A,R0`?
+---
+**Step 1.** SUBB takes away the number **and** the carry: $25H-10H-1=\mathbf{14H}$.
+
+**Step 2.** No new borrow: C = 0.
+
+**Remember.** The 8051 has no subtraction without the carry. So write `CLR C` before the first SUBB.
+:::
+
 ## Also asked in the exam
 
 **ACALL:** 2 bytes, 11 address bits, 2 KB. **LCALL:** 3 bytes, 64 KB. **MUL AB:** low byte in A, high byte in B, CY = 0, OV = 1 when the result is more than FFH.

@@ -123,6 +123,59 @@ Here $K_p=\lim G$, $K_v=\lim sG$, $K_a=\lim s^2G$ as $s\to0$. These hold only if
 $G=\dfrac{25}{s(s+5)}$. $K_v=25/5=5$. Error $=1/5=\mathbf{0.2}$.
 :::
 
+## The method, slowly
+
+1. **Write the characteristic equation.** With unity feedback it is simply *bottom of G + top of G = 0*.
+2. **Look first.** Is a power missing? Is a sign different? Then it is not stable, stop.
+3. **Second order:** all signs the same means stable. **Third order:** inner product > outer product.
+4. **Fourth order or more:** build the table. Each new number is a small cross calculation:
+
+$$\frac{(\text{left below})\times(\text{right above})-(\text{left above})\times(\text{right below})}{\text{left below}}$$
+
+5. **Read only the first column** and count how often the sign **changes**.
+
+## More solved examples
+
+::: try a table for the fourth order
+$s^4+2s^3+3s^2+4s+5=0$.
+---
+**Row 1:** 1, 3, 5. **Row 2:** 2, 4.
+
+**Row 3:** $\dfrac{2\times3-1\times4}2=1$, and then 5.
+
+**Row 4:** $\dfrac{1\times4-2\times5}1=-6$.
+
+**Row 5:** 5.
+
+**First column:** 1, 2, 1, −6, 5. The signs are +, +, +, −, +: **two changes**.
+
+**Answer.** **Unstable**, with 2 poles on the right.
+:::
+
+::: try phase margin
+$G(s)=\dfrac1{s(s+1)}$ with unity feedback. Find the phase margin.
+---
+**Step 1. Where is the size 1?** $\omega\sqrt{\omega^2+1}=1$. Square it: $\omega^4+\omega^2-1=0$, so $\omega^2=0.618$ and $\omega=0.786$ rad/s.
+
+**Step 2. Phase there:** $-90°-\tan^{-1}(0.786)=-90°-38.2°=-128.2°$.
+
+**Step 3.** Phase margin $=180°-128.2°=\mathbf{51.8°}$. Positive, so it is stable, and well damped.
+:::
+
+::: try the root locus in five lines
+$G(s)=\dfrac K{s(s+2)(s+4)}$. Sketch it in words.
+---
+**1.** Three poles: 0, −2, −4. No zeros. So three branches, and all go to infinity.
+
+**2.** On the real axis: between 0 and −2, and to the left of −4.
+
+**3.** Asymptotes: angles $60°,180°,300°$. Centre: $(0-2-4)/3=-2$.
+
+**4.** Break-away: $K=-(s^3+6s^2+8s)$. $dK/ds=0$ gives $3s^2+12s+8=0$, so $s=-0.85$. (The other root, −3.15, is not on the locus.)
+
+**5.** It crosses the $j\omega$ axis at $\pm j2.83$ with $K=48$, as Routh told us.
+:::
+
 ## Also asked in the exam
 
 **Root locus: drawing rules**

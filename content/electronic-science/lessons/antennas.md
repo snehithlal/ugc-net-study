@@ -94,6 +94,61 @@ $$d=4.12(\sqrt{h_t}+\sqrt{h_r})\text{ km},\quad h\text{ in metres}$$
 **Vertical** too. If they are at right angles, almost nothing is received.
 :::
 
+## The method, slowly
+
+**Work in dB.** Then a radio link is only adding and subtracting.
+
+1. **Transmitter power** in dBm: 1 mW = 0 dBm, 1 W = 30 dBm, 10 W = 40 dBm.
+2. **Add** the gain of both antennas.
+3. **Subtract** the free space loss: $32.45+20\log d_{km}+20\log f_{MHz}$.
+4. The result is the received power in dBm.
+
+**Gain, area and beam belong together:** larger dish = more area = more gain = narrower beam. A shorter wavelength does the same.
+
+## More solved examples
+
+::: try a link in dB
+10 W at 10 GHz over 10 km. Both antennas have 30 dB gain. Find the received power.
+---
+**Step 1.** 10 W = 40 dBm.
+
+**Step 2.** Loss: $32.45+20\log10+20\log10000=32.45+20+80=132.45$ dB.
+
+**Step 3.** $40+30+30-132.45=\mathbf{-32.45\ dBm}$. That is about 0.57 µW.
+:::
+
+::: try gain of a dish
+A 2 m dish works at 10 GHz with an efficiency of 0.6. Find gain and beam width.
+---
+**Step 1.** $\lambda=3$ cm.
+
+**Step 2.** $G=0.6\left(\dfrac{\pi\times2}{0.03}\right)^2=0.6\times43865=26300$.
+
+**Step 3.** $10\log26300=\mathbf{44.2\ dB}$.
+
+**Step 4.** Beam width $\approx70\dfrac\lambda D=70\times0.015=\mathbf{1.05°}$. Very narrow: it must point exactly.
+:::
+
+::: try gain and catching area
+An antenna has a gain of 100 at 3 GHz. How large is its effective aperture? How much does it catch from a wave of 1 mW/m²?
+---
+**Step 1.** $\lambda=0.1$ m.
+
+**Step 2.** $A_e=\dfrac{G\lambda^2}{4\pi}=\dfrac{100\times0.01}{12.57}=\mathbf{0.0796\ m^2}$.
+
+**Step 3.** Power = density × area = $\mathbf{79.6\ \mu W}$.
+:::
+
+::: try cut your own dipole
+Make a half-wave dipole for FM radio at 100 MHz.
+---
+**Step 1.** $\lambda=3$ m. Half is 1.5 m.
+
+**Step 2.** The real wire is about 5% shorter: $143/100=\mathbf{1.43\ m}$. Each arm 71.5 cm.
+
+**Step 3.** Its resistance is 73 Ω, so 75 Ω cable fits almost exactly.
+:::
+
 ## Also asked in the exam
 
 **Small loop:** $R_r=320\pi^4\left(\dfrac{A}{\lambda^2}\right)^2$ Ω. A square with sides of λ/10: 3.1 Ω. Its far fields: $E_\phi=\dfrac{120\pi^2[I]\sin\theta}{r}\dfrac{A}{\lambda^2}$ and $H_\theta=\dfrac{E_\phi}{120\pi}$.

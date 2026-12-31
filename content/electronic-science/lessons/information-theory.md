@@ -78,6 +78,52 @@ $$C_\infty=1.44\frac S{N_0}\qquad\text{Shannon limit: }E_b/N_0=-1.6\text{ dB}$$
 $\log_28=\mathbf3$.
 :::
 
+## The method, slowly
+
+1. **Information = surprise.** A sure thing tells nothing (0 bit). A thing with the chance $1/2$ tells 1 bit, $1/4$: 2 bits, $1/8$: 3 bits.
+2. **Entropy:** for each symbol (chance × its bits), then add. It is largest when all are equally likely: $\log_2M$.
+3. **Logarithm to base 2 on paper:** $\log_2x=3.32\log_{10}x$.
+4. **Capacity:** change the S/N from dB first. Then $C=B\log_2(1+S/N)$. A quick estimate: $C\approx B\times\dfrac{\text{S/N in dB}}3$.
+5. **Huffman:** always join the two **smallest**, write the sum, sort again, repeat.
+
+## More solved examples
+
+::: try a Huffman code
+Four symbols: 0.4, 0.3, 0.2, 0.1. Find the code lengths, the average length and the efficiency.
+---
+**Step 1.** Join the smallest: $0.2+0.1=0.3$. Now 0.4, 0.3, 0.3.
+
+**Step 2.** Join again: $0.3+0.3=0.6$. Now 0.6, 0.4. Join: 1.
+
+**Step 3.** Count the joins for each symbol: 0.4 → **1** bit, 0.3 → **2**, 0.2 → **3**, 0.1 → **3**.
+
+**Step 4.** Average: $0.4\times1+0.3\times2+0.2\times3+0.1\times3=\mathbf{1.9}$ bits.
+
+**Step 5.** Entropy: $0.529+0.521+0.464+0.332=1.846$ bits. Efficiency $=1.846/1.9=\mathbf{97\%}$.
+:::
+
+::: try a channel that makes mistakes
+A binary channel turns 10% of the bits over. How much can it carry?
+---
+**Step 1.** $C=1-H(p)$ with $p=0.1$.
+
+**Step 2.** $H=0.1\times3.32+0.9\times0.152=0.332+0.137=0.469$.
+
+**Answer.** $C=\mathbf{0.531}$ bit for each sent bit.
+
+**Think.** With $p=0.5$ the capacity is 0: it is only coin tossing. With $p=1$ it is 1 again: every bit is wrong, so just turn all of them back.
+:::
+
+::: try which S/N do we need?
+We want 10 kbit/s through 2 kHz.
+---
+**Step 1.** $\log_2(1+S/N)=10/2=5$.
+
+**Step 2.** $1+S/N=2^5=32$, so $S/N=31$.
+
+**Step 3.** $10\log31=\mathbf{14.9\ dB}$.
+:::
+
 ## Also asked in the exam
 
 **Vector quantisation:** a code book with N patterns, blocks of K samples: $r=\dfrac{\log_2N}{K}$ bits per sample.

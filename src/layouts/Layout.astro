@@ -5,7 +5,7 @@ import 'katex/dist/katex.min.css';
 import '../styles/site.css';
 import { base, url } from '../lib/url.mjs';
 import { icon } from '../lib/icons.mjs';
-const { title, page = '', desc = 'Simple lessons, solved past papers and practice for UGC NET Electronic Science.' } = Astro.props;
+const { title, page = '', tab = page, desc = 'Simple lessons, solved past papers and practice for UGC NET Electronic Science.' } = Astro.props;
 const nav = [
   ['home', '', 'Today', 'house'],
   ['learn', 'learn/', 'Lessons', 'route'],
@@ -41,7 +41,7 @@ const nav = [
   <a class="skip" href="#main">Skip to content</a>
   <header class="top">
     <a class="brand" href={url()}>Electronic Science</a>
-    <nav aria-label="Main">{nav.map(([id, href, name, ic]) => <a href={url(href)} aria-current={page === id ? 'page' : undefined}><Fragment set:html={icon(ic)} />{name}</a>)}</nav>
+    <nav aria-label="Main">{nav.map(([id, href, name, ic]) => <a href={url(href)} aria-current={tab === id ? 'page' : undefined}><Fragment set:html={icon(ic)} />{name}</a>)}</nav>
     <div class="tools">
       <a class="icon" href={url('search/')} aria-label="Search topics" set:html={icon('search')} />
       <button class="icon" id="size" type="button" aria-label="Change text size" set:html={icon('a-large-small')} />
@@ -49,7 +49,7 @@ const nav = [
     </div>
   </header>
   <main id="main"><slot /></main>
-  <footer class="foot"><a href={url('syllabus/')}>Syllabus</a><a href={url('plan/')}>Study plan</a><a href={url('exam/')}>About the exam</a><a href={url('notes/')}>My notes</a><a href={url('progress/')}>My progress and backup</a><a href={url('subjects/')}>Change subject</a><span>Not linked with UGC or NTA. Check dates and rules on <a href="https://ugcnet.nta.nic.in">ugcnet.nta.nic.in</a>.</span></footer>
+  <footer class="foot"><a href={url('syllabus/')}>Syllabus</a><a href={url('plan/')}>Study plan</a><a href={url('formulas/')}>Formula sheets</a><a href={url('words/')}>Word list</a><a href={url('exam/')}>About the exam</a><a href={url('notes/')}>My notes</a><a href={url('progress/')}>My progress and backup</a><a href={url('subjects/')}>Change subject</a><span>Not linked with UGC or NTA. Check dates and rules on <a href="https://ugcnet.nta.nic.in">ugcnet.nta.nic.in</a>.</span></footer>
   <div id="toast" role="status" aria-live="polite"></div>
   <script>import '../scripts/app.js';</script>
 </body>

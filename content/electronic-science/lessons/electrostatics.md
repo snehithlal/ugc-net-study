@@ -102,6 +102,75 @@ $\nabla^2V=2-2=0$. It satisfies Laplace's equation, so **yes**.
 Its metal body is a closed conductor. The charge stays on the outside, and the field inside is zero (a **Faraday cage**).
 :::
 
+## The method, slowly
+
+**Which law do I take?**
+
+| Given | Use |
+|---|---|
+| a few point charges | Coulomb for each, then add the **arrows** |
+| a sphere, long line or large sheet | **Gauss** |
+| the voltage as a formula | $\vec E=-\nabla V$ |
+| two plates | $E=V/d$, $C=\varepsilon A/d$ |
+
+**Gauss in three steps**
+
+1. Draw a closed surface that fits the shape (sphere, tube, box). On it E must be the same everywhere.
+2. Count the charge **inside** it. What is outside does not matter.
+3. $E\times\text{area}=Q_{inside}/\varepsilon$.
+
+**The operators in plain words:** *gradient*: in which direction does it get steeper? *Divergence*: does something flow out of this point? *Curl*: would a small wheel turn here?
+
+## More solved examples
+
+::: try force, and the point without field
+1 µC and 4 µC are 30 cm apart. Find the force. Where between them is the field zero?
+---
+**Step 1.** $F=\dfrac{9\times10^9\times1\times10^{-6}\times4\times10^{-6}}{0.3^2}=\dfrac{0.036}{0.09}=\mathbf{0.4\ N}$. Both are positive: they push apart.
+
+**Step 2.** Let the point be $x$ from the small charge. The two fields must be equal: $\dfrac1{x^2}=\dfrac4{(30-x)^2}$.
+
+**Step 3.** Take the root: $30-x=2x$.
+
+**Answer.** $x=\mathbf{10\ cm}$ from the small charge. It must be nearer to the weaker one.
+:::
+
+::: try inside and outside a charged ball
+1 nC is spread evenly in a ball of radius 10 cm. Find E at 5 cm, 10 cm and 20 cm from the centre.
+---
+**At the surface (10 cm):** like a point charge: $\dfrac{9\times10^9\times10^{-9}}{0.1^2}=\mathbf{900\ V/m}$.
+
+**Outside (20 cm):** twice as far, one quarter: $\mathbf{225\ V/m}$.
+
+**Inside (5 cm):** only the charge inside counts: $(5/10)^3=1/8$ of it. The area is 1/4. So $E=900\times\dfrac{1/8}{1/4}=\mathbf{450\ V/m}$.
+
+**Picture.** Inside E grows with $r$, outside it falls with $1/r^2$. In a **metal** ball it would be zero inside.
+:::
+
+::: try a capacitor with a dielectric
+Plates of 100 cm², 1 mm apart, $\varepsilon_r=4$, 100 V. Find C, Q and the energy.
+---
+**Step 1.** Units first: 100 cm² = 0.01 m², 1 mm = 0.001 m.
+
+**Step 2.** $C=\dfrac{4\times8.85\times10^{-12}\times0.01}{0.001}=\mathbf{354\ pF}$.
+
+**Step 3.** $Q=CV=\mathbf{35.4\ nC}$.
+
+**Step 4.** Energy $=\frac12CV^2=\mathbf{1.77\ \mu J}$.
+:::
+
+::: try field from the potential
+$V=3x^2y$ volts. Find $\vec E$ at (1, 2, 0).
+---
+**Step 1.** Change with $x$ (keep $y$ still): $6xy=6\times1\times2=12$.
+
+**Step 2.** Change with $y$ (keep $x$ still): $3x^2=3$. With $z$: 0.
+
+**Step 3.** E points downhill, so put a minus.
+
+**Answer.** $\vec E=\mathbf{-12\hat x-3\hat y}$ V/m. Size $\sqrt{144+9}=12.4$ V/m.
+:::
+
 ## Also asked in the exam
 
 **Relative permittivity:** air 1, glass 4 to 7, ethyl alcohol about 25, fresh water about 80.

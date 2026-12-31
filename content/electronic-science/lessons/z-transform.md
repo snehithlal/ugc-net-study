@@ -117,6 +117,74 @@ In a DFT, lists behave as if written round a circle. $x((n-2))_4$ of {1,2,3,4} i
 **FIR**, because the list ends. It is **always stable**, because a finite sum is finite. It is symmetric, so it also has linear phase.
 :::
 
+## The method, slowly
+
+1. **Remember what $z^{-1}$ means:** "the number before this one". Every question becomes easier with this sentence.
+2. **From a rule to $H(z)$:** write $Y$ for $y[n]$, $z^{-1}Y$ for $y[n-1]$, and the same for $x$. Then solve for $Y/X$.
+3. **Poles:** find where the bottom is zero. Compare each $|z|$ with 1.
+4. **Back to the list:** divide $X(z)$ by $z$, use the cover-up rule, multiply by $z$ again.
+5. **Check the first two numbers** by hand.
+
+## More solved examples
+
+::: try run a filter by hand
+$y[n]=0.5\,y[n-1]+x[n]$. Find the output for an impulse, and for a step.
+---
+**Impulse** (x = 1, 0, 0, 0...): $y[0]=1$. $\;y[1]=0.5\times1=0.5$. $\;y[2]=0.25$. So $h[n]=\mathbf{0.5^n}$.
+
+**Step** (x = 1, 1, 1...): $y[0]=1$. $\;y[1]=0.5+1=1.5$. $\;y[2]=0.75+1=1.75$. It creeps towards **2**.
+
+**Check with z.** $H(z)=\dfrac1{1-0.5z^{-1}}$. For a constant input put $z=1$: $H(1)=1/0.5=2$. Good.
+:::
+
+::: try two poles
+Invert $X(z)=\dfrac{z}{(z-0.5)(z-0.2)}$, $|z|>0.5$.
+---
+**Step 1.** Divide by $z$: $\dfrac Xz=\dfrac1{(z-0.5)(z-0.2)}$.
+
+**Step 2.** Cover-up: at $z=0.5$ we get $1/0.3=3.33$. At $z=0.2$ we get $1/(-0.3)=-3.33$.
+
+**Step 3.** Multiply by $z$: $X=\dfrac{3.33z}{z-0.5}-\dfrac{3.33z}{z-0.2}$.
+
+**Answer.** $x[n]=\mathbf{3.33\,(0.5^n-0.2^n)u[n]}$.
+
+**Check.** $x[0]=0$ and $x[1]=3.33\times0.3=1$.
+:::
+
+::: try convolution by multiplying
+Find $\{1,2\}*\{1,1,1\}$.
+---
+**Step 1.** Write them as polynomials: $(1+2z^{-1})$ and $(1+z^{-1}+z^{-2})$.
+
+**Step 2.** Multiply. First by 1: $1+z^{-1}+z^{-2}$. Then by $2z^{-1}$: $2z^{-1}+2z^{-2}+2z^{-3}$.
+
+**Step 3.** Add: $1+3z^{-1}+3z^{-2}+2z^{-3}$.
+
+**Answer.** $\mathbf{\{1,3,3,2\}}$. Check: sums $3\times3=9$ and $1+3+3+2=9$.
+:::
+
+::: try complex poles
+Is the causal system with the bottom $z^2-z+0.5$ stable?
+---
+**Step 1.** Roots: $z=\dfrac{1\pm\sqrt{1-2}}2=0.5\pm j0.5$.
+
+**Step 2.** Distance from the centre: $\sqrt{0.5^2+0.5^2}=0.707$.
+
+**Step 3.** Is it smaller than 1? Yes. So the system is **stable**. Because the poles are complex, the output swings while it dies away.
+
+**Quick way:** for two complex poles, $|z|^2$ is the last number: $\sqrt{0.5}=0.707$.
+:::
+
+::: try the last value
+$X(z)=\dfrac{z}{(z-1)(z-0.6)}$. Where does $x[n]$ settle?
+---
+**Step 1.** Take $(z-1)$ away: $(z-1)X=\dfrac z{z-0.6}$.
+
+**Step 2.** The other pole, 0.6, is inside the circle. So we may use the theorem.
+
+**Step 3.** Put $z=1$: $1/0.4=\mathbf{2.5}$.
+:::
+
 ## Also asked in the exam
 
 **Region of convergence:**

@@ -108,6 +108,58 @@ Check: $Z_{in}=100^2/200=50$ Ω. It matches, but only near one frequency.
 - **Stub:** a short piece of line, open or shorted, placed in parallel to cancel the reactance
 - **Smith chart:** a map of impedance on the $\Gamma$ circle. The centre is a perfect match. One full turn is $\lambda/2$. Moving towards the generator is clockwise.
 
+## The method, slowly
+
+1. **Start at the load, never at the source.** Calculate $\Gamma=\dfrac{Z_L-Z_0}{Z_L+Z_0}$.
+2. **Think before you calculate:** same as $Z_0$: nothing comes back. Larger: Γ is positive. Smaller: Γ is negative.
+3. **From $|\Gamma|$ you get everything:** VSWR, reflected power, return loss.
+4. **For the input impedance look at the length first.** Is it $\lambda/4$ or $\lambda/2$, or longer by a full $\lambda/2$? Then you do not need the long formula.
+5. $\beta l$ in degrees $=360°\times l/\lambda$. So $\lambda/8$ is 45°, and $\tan45°=1$.
+
+## More solved examples
+
+::: try a complex load
+$Z_0=50$ Ω, $Z_L=50+j50$ Ω. Find $|\Gamma|$ and the VSWR.
+---
+**Step 1.** $\Gamma=\dfrac{j50}{100+j50}=\dfrac{j}{2+j}$.
+
+**Step 2.** Size: size of the top ÷ size of the bottom $=\dfrac1{\sqrt{4+1}}=\mathbf{0.447}$.
+
+**Step 3.** $S=\dfrac{1.447}{0.553}=\mathbf{2.62}$.
+
+**Step 4.** Reflected power: $0.447^2=0.2$, so **20%**.
+:::
+
+::: try a coil made from a piece of line
+A 75 Ω line of length $\lambda/8$ is shorted at the end. Which part does it replace at 100 MHz?
+---
+**Step 1.** Shorted line: $Z_{in}=jZ_0\tan\beta l$.
+
+**Step 2.** $\beta l=360°/8=45°$, $\tan45°=1$. $Z_{in}=\mathbf{+j75\ \Omega}$: a **coil**.
+
+**Step 3.** $L=\dfrac{75}{2\pi\times10^8}=\mathbf{119\ nH}$.
+:::
+
+::: try measuring with a slotted line
+$V_{max}=6$ V, $V_{min}=2$ V, two minima are 20 cm apart, and there is a minimum exactly at the load. $Z_0=50$ Ω, speed $2\times10^8$ m/s. Find the VSWR, the frequency and the load.
+---
+**Step 1.** $S=6/2=\mathbf3$.
+
+**Step 2.** Two minima are half a wavelength apart: $\lambda=40$ cm. $f=\dfrac{2\times10^8}{0.4}=\mathbf{500\ MHz}$.
+
+**Step 3.** A voltage **minimum** at the load means that the load is **smaller** than $Z_0$ and real: $Z_L=50/3=\mathbf{16.7\ \Omega}$.
+:::
+
+::: try Z₀ from two measurements, and loss
+A line shows 100 Ω with an open end and 25 Ω with a shorted end. Find $Z_0$. Another cable loses 3 dB in 100 m. How much of 10 W arrives after 50 m?
+---
+**Step 1.** $Z_0=\sqrt{Z_{oc}Z_{sc}}=\sqrt{100\times25}=\mathbf{50\ \Omega}$.
+
+**Step 2.** 50 m lose 1.5 dB. $10^{-0.15}=0.708$.
+
+**Answer.** $\mathbf{7.1\ W}$ arrive.
+:::
+
 ## Also asked in the exam
 
 **Frequency capability from low to high:** open parallel wire, flexible coax, rigid coax, waveguide.

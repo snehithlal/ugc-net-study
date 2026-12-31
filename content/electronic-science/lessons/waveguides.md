@@ -97,6 +97,72 @@ The dominant mode is TE₁₀₁ (for $b<a<d$). Your microwave oven is a large c
 $a$ must be more than $c/2f=1.5$ m. The pipe would be wider than a door.
 :::
 
+## The method, slowly
+
+1. **Which modes can travel?** Only those with a cut-off **below** your frequency. The lowest is TE₁₀ with $f_c=\dfrac c{2a}$. In centimetres and GHz: $f_c=15/a$.
+2. **Calculate the helper number** $F=\sqrt{1-(f_c/f)^2}$. It is always less than 1.
+3. **Everything else follows from F:**
+
+| | Inside the guide |
+|---|---|
+| wavelength | $\lambda/F$ (longer) |
+| phase velocity | $c/F$ (more than $c$) |
+| group velocity | $cF$ (less than $c$) |
+| $Z_{TE}$ | $377/F$ |
+| $Z_{TM}$ | $377\times F$ |
+
+4. If $f<f_c$ there is no wave. The field only dies away.
+
+## More solved examples
+
+::: try which modes travel?
+A guide has $a=2.286$ cm and $b=1.016$ cm. Which modes can travel at 10 GHz?
+---
+**TE₁₀:** $15/2.286=6.56$ GHz. Below 10: **yes**.
+
+**TE₂₀:** twice as much: 13.1 GHz. No.
+
+**TE₀₁:** $15/1.016=14.8$ GHz. No.
+
+**TE₁₁ and TM₁₁:** $\sqrt{6.56^2+14.8^2}=16.2$ GHz. No.
+
+**Answer.** Only **TE₁₀**. That is how a guide is normally used.
+:::
+
+::: try all values at 10 GHz
+Use the same guide.
+---
+**Step 1.** $F=\sqrt{1-(6.56/10)^2}=\sqrt{0.57}=0.755$.
+
+**Step 2.** In air $\lambda=3$ cm. $\lambda_g=3/0.755=\mathbf{3.97\ cm}$.
+
+**Step 3.** $v_p=3\times10^8/0.755=\mathbf{3.97\times10^8\ m/s}$. $v_g=\mathbf{2.26\times10^8\ m/s}$.
+
+**Step 4.** $Z_{TE}=377/0.755=\mathbf{499\ \Omega}$.
+
+**Check.** $v_pv_g=8.99\times10^{16}=c^2$ (nearly). Good.
+:::
+
+::: try below cut-off
+A guide has a cut-off of 5 GHz. We send 3 GHz. How wide is it, and how quickly does the field die?
+---
+**Step 1.** $a=15/5=\mathbf{3\ cm}$, and $\lambda_c=2a=6$ cm.
+
+**Step 2.** $\alpha=\dfrac{2\pi}{\lambda_c}\sqrt{1-(f/f_c)^2}=\dfrac{2\pi}6\times0.8=0.838$ Np/cm.
+
+**Step 3.** In dB: $0.838\times8.69=\mathbf{7.3\ dB}$ for each centimetre.
+
+**Use.** This is how a waveguide attenuator works.
+:::
+
+::: try a cavity
+A box has $a=d=3$ cm (and $b$ is smaller). Find the lowest resonance, TE₁₀₁.
+---
+**Step 1.** $f=15\sqrt{\left(\dfrac1a\right)^2+\left(\dfrac1d\right)^2}$ GHz, with centimetres.
+
+**Step 2.** $=15\times\dfrac{\sqrt2}3=\mathbf{7.07\ GHz}$.
+:::
+
 ## Also asked in the exam
 
 **Attenuation comes from** reflections at bad joints and obstacles, currents in the walls, and loss in the dielectric. **TEM waves** have no cut-off (zero), but a hollow guide cannot carry them.

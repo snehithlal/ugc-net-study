@@ -1,0 +1,11 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { formulas, unitLabel } from '../../lib/content.mjs';
+import { url } from '../../lib/url.mjs';
+---
+<Layout title="Formula sheets" page="formulas" tab="revise">
+  <h1>Formula sheets</h1>
+  <p class="lede">All formulas of a unit on one page. Use them for quick revision, or print them.</p>
+  <ul class="papers">{formulas.map((f) => <li><a href={url(`formulas/${f.unit.id}/`)}><b>{f.unit.id === 'u0' ? 'Basics' : unitLabel(f.unit)}</b><small>{f.unit.title}</small></a></li>)}</ul>
+  <div class="note"><h3>How to learn a formula</h3><p>Cover the right side with your hand. Say the formula, then look. Next, say what each letter means and its unit. Five a day are enough.</p></div>
+</Layout>

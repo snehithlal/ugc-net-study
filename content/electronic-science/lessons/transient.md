@@ -97,6 +97,89 @@ The same as one coil: $2L/2R=L/R$. For different ones with the same R, it is the
 - Total = natural + forced.
 - **Impulse response** = derivative of the **step response**.
 
+## The method, slowly
+
+Every circuit with **one** capacitor or **one** coil has the same solution. You need only three numbers.
+
+1. **Before the switch:** the circuit has rested for a long time. Draw C as **open** and L as a **wire**. Find $v_C$ or $i_L$.
+2. **Just after the switch:** $v_C$ and $i_L$ are **still the same**. This is the start value. Everything else may jump.
+3. **After a very long time:** again C open, L a wire, in the **new** circuit. This is the final value.
+4. **Time constant:** switch the sources off, look from C (or L) into the circuit and find $R$. Then $\tau=RC$ or $\tau=L/R$.
+5. **Write the answer:** value = final + (start − final) $e^{-t/\tau}$.
+
+| After | of the way is done |
+|---|---|
+| $1\tau$ | 63% |
+| $2\tau$ | 86% |
+| $3\tau$ | 95% |
+| $5\tau$ | 99% |
+
+## More solved examples
+
+::: try a capacitor empties
+100 µF is charged to 20 V and then connected to 10 kΩ. Find the voltage after 2 s. When is it 5 V?
+---
+**Step 1.** Start 20 V. Final 0 V.
+
+**Step 2.** $\tau=RC=10^4\times10^{-4}=1$ s.
+
+**Step 3.** $v=20e^{-t}$. After 2 s: $20\times0.135=\mathbf{2.71\ V}$.
+
+**Step 4.** For 5 V: $e^{-t}=5/20$, so $t=\ln4=\mathbf{1.39\ s}$.
+:::
+
+::: try two resistors and a capacitor
+24 V feeds a node through 4 kΩ. From the node, 12 kΩ and an empty 10 µF capacitor go to ground. Find $v_C(t)$, and its value at 30 ms.
+---
+**Step 1.** Start: 0 V.
+
+**Step 2.** Final: C is open, so we have a simple divider: $24\times\dfrac{12}{16}=18$ V.
+
+**Step 3.** Source off (a wire). C sees 4 kΩ and 12 kΩ **in parallel**: $48/16=3$ kΩ.
+
+**Step 4.** $\tau=3\text{ k}\times10\ \mu=30$ ms.
+
+**Answer.** $v_C=\mathbf{18(1-e^{-t/30\,ms})}$. At 30 ms: $18\times0.632=\mathbf{11.4\ V}$.
+:::
+
+::: try a coil fills up
+10 V, 5 Ω and 1 H in series, switch closed at $t=0$. Find the current at 0.2 s and the energy stored at the end.
+---
+**Step 1.** Start 0 A. Final $10/5=2$ A.
+
+**Step 2.** $\tau=L/R=1/5=0.2$ s.
+
+**Step 3.** At $t=0.2$ s exactly one $\tau$ has passed: $2\times0.632=\mathbf{1.26\ A}$.
+
+**Step 4.** Energy $=\frac12Li^2=\frac12\times1\times2^2=\mathbf{2\ J}$.
+:::
+
+::: try which kind of RLC?
+Series circuit: L = 0.1 H, C = 10 µF, R = 50 Ω. Does it swing? With which frequency? What R stops the swinging?
+---
+**Step 1.** $\omega_0=\dfrac1{\sqrt{LC}}=\dfrac1{\sqrt{10^{-6}}}=1000$ rad/s.
+
+**Step 2.** $\alpha=\dfrac R{2L}=\dfrac{50}{0.2}=250$.
+
+**Step 3.** $\alpha<\omega_0$: **underdamped, it swings**.
+
+**Step 4.** $\omega_d=\sqrt{1000^2-250^2}=\mathbf{968\ rad/s}$.
+
+**Step 5.** Critical damping: $R=2\sqrt{L/C}=2\sqrt{10^4}=\mathbf{200\ \Omega}$.
+:::
+
+::: try AC in the steady state
+100 V (RMS) feeds 30 Ω in series with a reactance of 40 Ω. Find the current, the power factor and the power.
+---
+**Step 1.** $|Z|=\sqrt{30^2+40^2}=50$ Ω. (Not 70: R and X stand at a right angle.)
+
+**Step 2.** $I=100/50=\mathbf{2\ A}$.
+
+**Step 3.** Power factor $=R/|Z|=30/50=\mathbf{0.6}$, lagging, because it is a coil.
+
+**Step 4.** $P=I^2R=4\times30=\mathbf{120\ W}$. Only the resistor uses power.
+:::
+
 ::: exam
 Initial and final conditions, τ with several resistors, critical damping, and combining time constants.
 :::

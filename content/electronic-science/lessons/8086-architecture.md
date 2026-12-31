@@ -126,6 +126,39 @@ If BP replaced BX, the segment would be **SS**.
 
 The lower 16 address lines share pins with data (AD0 to AD15). **ALE** goes high to say "this is an address now", and an 8282 latch stores it.
 
+## The method, slowly
+
+**Physical address in two moves**
+
+1. Write the segment and put a **0** behind it. (That is × 16.)
+2. Add the offset, in hexadecimal.
+
+**Which segment is used?** Code: CS with IP. Stack: SS with SP or BP. Data: DS with BX, SI, DI or a number. String destination: ES with DI.
+
+**Hexadecimal adding:** 9 + 1 = A, F + 1 = 10. If you are unsure, change to decimal: A = 10, B = 11, C = 12, D = 13, E = 14, F = 15.
+
+## More solved examples
+
+::: try what PUSH does
+SS = 5000H, SP = 0100H, AX = 1234H. Where are the bytes after `PUSH AX`?
+---
+**Step 1.** SP goes down by 2: $0100H-2=00FEH$.
+
+**Step 2.** Address: $50000H+00FEH=\mathbf{500FEH}$.
+
+**Step 3.** Low byte at the lower address: 500FEH holds **34H**, 500FFH holds **12H**.
+:::
+
+::: try the way back
+The physical address is 12345H. The segment register holds 1200H. What is the offset? Is this the only pair?
+---
+**Step 1.** Segment × 16: 12000H.
+
+**Step 2.** $12345H-12000H=\mathbf{0345H}$.
+
+**Step 3.** No, there are many pairs. 1234H : 0005H gives the same address, and so does 1000H : 2345H. Segments may overlap.
+:::
+
 ## Also asked in the exam
 
 **Number of transistors:** 8085: 6500. **8086: 29,000.** 80486: about 1.2 million.

@@ -271,9 +271,24 @@ if (page === 'search') {
   let w; inp.oninput = () => { clearTimeout(w); w = setTimeout(go, 120); }; inp.value = new URLSearchParams(location.search).get('q') || ''; go(); inp.focus();
 }
 
+/* Tap a word with a dotted line: its meaning opens near it, or at the bottom on a phone */
+if ($('.wd')) {
+  const box = document.createElement('div'); box.id = 'wordbox'; box.hidden = true; box.setAttribute('role', 'status'); document.body.append(box); let from;
+  const close = () => { box.hidden = true; from?.classList.remove('on'); from = null; };
+  const open = (w) => { if (from === w) return close(); close(); from = w; w.classList.add('on'); const d = w.dataset; box.innerHTML = `<button type="button" aria-label="Close">×</button><b>${esc(d.w[0].toUpperCase() + d.w.slice(1))}</b><p>${esc(d.m)}</p><a href="${base}learn/${d.l}/">Read the lesson about it</a>`; box.hidden = false; box.classList.toggle('sheetbox', innerWidth < 640);
+    if (innerWidth >= 640) { const r = w.getClientRects()[0], x = Math.min(Math.max(12, r.left - 12), document.documentElement.clientWidth - box.offsetWidth - 12), up = r.bottom + box.offsetHeight + 90 > innerHeight; box.style.left = `${x + scrollX}px`; box.style.top = `${(up ? r.top - box.offsetHeight - 8 : r.bottom + 8) + scrollY}px`; } else box.style.cssText = ''; };
+  document.addEventListener('click', (e) => { const w = e.target.closest?.('.wd'); if (w) { if (getSelection().toString().length < 2) open(w); } else if (!e.target.closest?.('#wordbox') || e.target.closest('#wordbox button')) close(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); const w = e.target.closest?.('.wd'); if (w && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); open(w); } });
+}
+if ($('#wfilter')) { const f = $('#wfilter'), rows = $$('.words > div'); f.oninput = () => { const q = f.value.toLowerCase().trim(); let n = 0; rows.forEach((r) => { r.hidden = !r.dataset.find.includes(q); n += !r.hidden; }); $('#nofind').hidden = !!n; }; }
+if ($('#cover')) { const c = $('#cover'), sheet = $('.fsheet'); c.onclick = () => { const on = sheet.classList.toggle('covered'); c.setAttribute('aria-pressed', on); c.textContent = on ? 'Show all formulas' : 'Hide the formulas and test me'; $$('.fx.seen').forEach((x) => x.classList.remove('seen')); }; sheet.addEventListener('click', (e) => { if (sheet.classList.contains('covered')) e.target.closest('dd')?.querySelector('.fx').classList.toggle('seen'); }); }
+
 /* Plan */
 if (page === 'plan') {
-  const i = $('#start'); const draw = () => { const s = new Date(i.value + 'T00:00'); if (isNaN(s)) return; const f = (d) => d.toLocaleDateString(undefined, { day: 'numeric', month: 'short' }); $$('[data-week]').forEach((l) => { const a = new Date(s); a.setDate(a.getDate() + l.dataset.week * 7); const b = new Date(a); b.setDate(b.getDate() + 6); $('small', l).textContent = `${f(a)} to ${f(b)}`; const n = Date.now(); l.classList.toggle('now', n >= +a && n < +b + DAY); }); };
+  const i = $('#start'), f = (d) => d.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
+  const draw = () => { const pace = S.pace || 'steady', s = new Date(i.value + 'T00:00'); $$('[data-pace]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.pace === pace)); $$('[data-plan]').forEach((o) => { o.hidden = o.dataset.plan !== pace; }); if (isNaN(s)) return; const rows = $$(`[data-plan=${pace}] [data-week]`); let end;
+    rows.forEach((l) => { const a = new Date(s); a.setDate(a.getDate() + l.dataset.week * 7); const b = new Date(a); b.setDate(b.getDate() + 6); end = b; const n = Date.now(); $('small', l).textContent = `${a.toLocaleDateString(undefined, { day: 'numeric', month: 'short' })} to ${b.toLocaleDateString(undefined, { day: 'numeric', month: 'short' })}`; l.classList.toggle('now', n >= +a && n < +b + DAY); }); $('#ends').textContent = `This plan ends on ${f(end)}.`; };
+  $$('[data-pace]').forEach((b) => { b.onclick = () => { S.pace = b.dataset.pace; save(); draw(); }; });
   if (!S.start) { const d = new Date(); d.setDate(d.getDate() + ((8 - d.getDay()) % 7)); S.start = today(d); save(); } i.value = S.start; i.onchange = () => { if (i.value) { S.start = i.value; save(); draw(); } }; draw();
 }
 

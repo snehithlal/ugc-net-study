@@ -123,6 +123,93 @@ These are orders to the **assembler**, not to the processor: `DB` (byte), `DW` (
 In **AX**: 000FH.
 :::
 
+## The method, slowly
+
+**To follow a program, make a small table.** One column for each register, one row for each line. Do not try to keep it in your head.
+
+1. Write the start values.
+2. After each line change **only** what this line changes.
+3. After arithmetic, note the flags that the next jump will ask for.
+4. In a loop, do the first round, the second round and the last round. Usually you then see the pattern.
+
+**Three questions that solve most of it:** Is the number hexadecimal? Does this instruction change the flags? Is it a register or, with brackets, a place in memory?
+
+## More solved examples
+
+::: try a division
+AX = 0064H, BL = 07H, then `DIV BL`. What is in AL and AH?
+---
+**Step 1.** 64H = 100 in decimal.
+
+**Step 2.** $100\div7=14$, and 2 is left.
+
+**Step 3.** Quotient in AL: 14 = **0EH**. Remainder in AH: **02H**. So AX = 020EH.
+:::
+
+::: try flags of a subtraction
+AL = 30H, then `SUB AL,50H`. Find AL, CF, ZF and SF.
+---
+**Step 1.** 30H is smaller than 50H, so we must borrow: **CF = 1**.
+
+**Step 2.** $130H-50H=\mathbf{E0H}$.
+
+**Step 3.** Not zero: **ZF = 0**. E0H = 1110 0000, the top bit is 1: **SF = 1**.
+
+**Meaning.** As a signed number E0H is −32, and $48-80=-32$. Right.
+:::
+
+::: try rotate
+AL = 81H and CF = 0. What is the result of `ROL AL,1`? And of `RCL AL,1`?
+---
+81H = 1000 0001.
+
+**ROL:** the top bit comes back at the bottom: 0000 0011 = **03H**, CF = 1.
+
+**RCL:** the old **carry** (0) comes in at the bottom, the top bit goes into the carry: 0000 0010 = **02H**, CF = 1.
+:::
+
+::: try find the largest number
+Read this program. What is in AL at the end?
+```
+      MOV CX, 5
+      LEA SI, LIST
+      MOV AL, 0
+NEXT: CMP AL, [SI]
+      JAE SKIP
+      MOV AL, [SI]
+SKIP: INC SI
+      LOOP NEXT
+```
+---
+**Step 1.** CX counts five numbers. SI points at the first one.
+
+**Step 2.** `CMP AL,[SI]` compares the best number so far with the new one.
+
+**Step 3.** `JAE`: if the old one is larger or equal, keep it. If not, take the new one.
+
+**Step 4.** `INC SI` goes to the next byte. `LOOP` repeats until CX = 0.
+
+**Answer.** AL holds the **largest** unsigned number of the list. Change `JAE` to `JBE` and start with AL = FFH, and you get the smallest.
+:::
+
+::: try exchange with the stack
+```
+PUSH AX
+PUSH BX
+POP AX
+POP BX
+```
+What happened?
+---
+**Step 1.** After the two PUSH: BX is on top, AX below it.
+
+**Step 2.** `POP AX` takes the top one: AX gets the old BX.
+
+**Step 3.** `POP BX` takes the next: BX gets the old AX.
+
+**Answer.** AX and BX are **exchanged**. SP is where it was. `XCHG AX,BX` does the same in one line.
+:::
+
 ## Also asked in the exam
 
 **Searching a table:** `CLD` first (move forward), then `REPNE SCASB`. **JCXZ** jumps when CX is 0. `STC` and `CLC` set and clear the carry flag to carry the result.

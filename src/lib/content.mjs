@@ -122,17 +122,35 @@ function split(lesson) {
   return html.split(/(?=<h2 id=")/).filter((x) => x.trim()).map((h) => ({ id: (h.match(/<h2 id="([^"]*)"/) || [])[1], name: (h.match(/<h2[^>]*>([\s\S]*?)<\/h2>/) || ['', ''])[1].replace(/<annotation[\s\S]*?<\/annotation>|<span class="katex-html"[\s\S]*$/g, '').replace(/<[^>]+>/g, '').trim(), html: h }));
 }
 
+// words.txt: the word list. The first use of a word in a lesson gets a dotted line; a tap shows the meaning.
+export const words = (has('words.txt') ? read('words.txt') : '').split('\n').filter((l) => l.trim() && !l.startsWith('#')).map((l) => { const [w, m, slug, scope = ''] = l.split(' | ').map((x) => x.trim()); if (!m || !slug) throw new Error('Bad word: ' + l); const forms = w.split(',').map((x) => x.trim()); return { word: forms[0], forms, m, slug, scope: scope.split(' ').filter(Boolean) }; });
+const attr = (x) => x.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+const unitOf = Object.fromEntries(units.flatMap((u) => u.topics.map((t) => [t.slug, u.id])));
+function mark(html, slug) {
+  const unit = unitOf[slug], first = {}, fits = words.filter((w) => { const yes = w.scope.filter((x) => !x.startsWith('!')); return w.slug !== slug && (unitOf[w.slug] === 'p1') === (unit === 'p1') && !w.scope.includes('!' + slug) && (!yes.length || yes.includes(unit)); });
+  if (!fits.length) return html;
+  const by = new Map(fits.flatMap((w) => w.forms.map((f) => [f.toLowerCase(), [w, f]]))), re = new RegExp(`(?<![\\w-])(${[...by.keys()].sort((a, b) => b.length - a.length).map((x) => x.replace(/[-]/g, '\\-')).join('|')})(?![\\w-])`, 'gi'), open = [];
+  const skip = (t) => /^<(a|h[1-6]|code|pre|svg|figure|summary|button|th|annotation)\b/.test(t) || /class="(katex|eqs)/.test(t);
+  return html.replace(/<[^>]+>|[^<]+/g, (t) => {
+    if (t[0] === '<') { if (t[1] === '/') open.pop(); else if (!/\/>$|^<(br|hr|img|input|wbr)\b|^<!/.test(t)) open.push(skip(t) || open.at(-1) === true); return t; }
+    if (open.at(-1) === true) return t;
+    return t.replace(re, (x) => { const [w, f] = by.get(x.toLowerCase()); if (first[w.word] || (/[A-Z]{2}/.test(f) && x !== f)) return x; first[w.word] = 1; return `<span class="wd" role="button" tabindex="0" data-m="${attr(w.m)}" data-w="${attr(w.word)}" data-l="${w.slug}">${x}</span>`; });
+  });
+}
+// formulas.txt: "# unit", "@lesson", then "name | formula | note"
+export const formulas = (has('formulas.txt') ? read('formulas.txt') : '').split(/^# /m).slice(1).map((b) => { const [id, ...l] = b.trim().split('\n'), groups = []; for (const x of l) { if (!x.trim()) continue; if (x.startsWith('@')) { if (!unitOf[x.slice(1).trim()]) throw new Error('Unknown lesson in formulas.txt: ' + x); groups.push({ slug: x.slice(1).trim(), rows: [] }); continue; } const [name, f, note] = x.split(' | '); if (!f) throw new Error('Bad formula line: ' + x); groups.at(-1).rows.push({ name: inline(name), f: inline(f.replace(/\\qquad|\\quad/g, '$ $')), note: note && inline(note) }); } return { unit: units.find((u) => u.id === id), groups }; });
+
 export const topics = units.flatMap((u) => u.topics.map((t) => {
   const lesson = has('lessons', t.slug + '.md') ? markdown(read('lessons', t.slug + '.md')) : null;
   const own = has('questions', t.slug + '.txt') ? parseQuestions(read('questions', t.slug + '.txt'), t.slug) : [];
   const order = { E: 0, M: 1, H: 2 };
   const practice = [...own, ...generated(t.slug)].map(html).sort((a, b) => order[a.level] - order[b.level]);
-  if (lesson) lesson.parts = split(lesson);
+  if (lesson) { lesson.html = mark(lesson.html, t.slug); lesson.parts = split(lesson); }
   const recap = lesson ? (lesson.html.match(/<section class="note summary"><h3>[\s\S]*?<\/h3>([\s\S]*?)<\/section>/) || [])[1] : `<ul>${t.notes.map((n) => `<li>${inline(n)}</li>`).join('')}</ul>`;
-  const words = lesson ? lesson.html.replace(/<annotation[\s\S]*?<\/annotation>|<svg[\s\S]*?<\/svg>|<[^>]+>/g, ' ').split(/\s+/).length : 0;
+  const count = lesson ? lesson.html.replace(/<annotation[\s\S]*?<\/annotation>|<svg[\s\S]*?<\/svg>|<[^>]+>/g, ' ').split(/\s+/).length : 0;
   const first = lesson && lesson.html.match(/<section class="note (?:story|idea)">[\s\S]*?<p>([\s\S]*?)<\/p>/);
   const excerpt = first ? first[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : '';
-  return { ...t, recap, minutes: Math.max(1, Math.round(words / 160)), excerpt, unit: u.id, unitNo: u.no, unitTitle: u.title, unitLabel: unitLabel(u), paper: u.paper, lesson, practice, links: links[t.slug] || [],
+  return { ...t, recap, minutes: Math.max(1, Math.round(count / 160)), excerpt, unit: u.id, unitNo: u.no, unitTitle: u.title, unitLabel: unitLabel(u), paper: u.paper, lesson, practice, links: links[t.slug] || [],
     notes: t.notes.map(inline), past: pastQuestions.filter((q) => q.topic === t.slug) };
 }));
 export const bySlug = Object.fromEntries(topics.map((t) => [t.slug, t]));

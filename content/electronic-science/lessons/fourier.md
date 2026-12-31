@@ -114,6 +114,83 @@ An $N$-point DFT needs $N^2$ multiplications; the FFT needs about $\frac N2\log_
 It becomes **twice as wide**: the first zero moves from $1/\tau$ to $2/\tau$. Its height at zero frequency becomes half, because the area is halved.
 :::
 
+## The method, slowly
+
+**For a repeating signal (series)**
+
+1. **Draw one period.** Write down $T$, and then $\omega_0=2\pi/T$.
+2. **Find the average.** Area of one period divided by $T$. That is $a_0$.
+3. **Take the average away and look at the symmetry.** Even: only cosines. Odd: only sines. Second half is the first half upside down: only harmonics 1, 3, 5...
+4. **Only then calculate,** and only what is left.
+
+**For a single pulse (transform)**
+
+1. Is it in the table? A pulse, an exponential, an impulse?
+2. Was it only moved, stretched or multiplied? Then use the property, not the integral.
+3. Check $X(0)$: it must be the **area** of the signal.
+
+## More solved examples
+
+::: try a square wave that never goes negative
+A wave is 10 V for half of the time and 0 V for the other half. Find the DC part, the fundamental and the third harmonic.
+---
+**Step 1.** Average: $(10+0)/2=\mathbf{5\ V}$.
+
+**Step 2.** Take 5 V away. What is left swings between +5 V and −5 V. That is the normal square wave with $A=5$.
+
+**Step 3.** Fundamental peak $=\dfrac{4A}\pi=\dfrac{20}\pi=\mathbf{6.37\ V}$.
+
+**Step 4.** The harmonics fall as $1/n$, so the third is $6.37/3=\mathbf{2.12\ V}$. The second is zero.
+:::
+
+::: try power from the harmonics
+$v(t)=5+10\sin100t+4\cos300t$ V is across 1 Ω. Find the power and the RMS value.
+---
+**Step 1.** Different frequencies do not disturb each other. So add the powers one by one.
+
+**Step 2.** DC: $5^2=25$ W.
+
+**Step 3.** A sine with peak $A$ has the power $A^2/2$: $10^2/2=50$ W and $4^2/2=8$ W.
+
+**Answer.** Total $=25+50+8=\mathbf{83\ W}$. RMS $=\sqrt{83}=\mathbf{9.11\ V}$.
+:::
+
+::: try the spectrum of a pulse
+A pulse is 2 V high and 1 ms wide. What is $X(0)$, and where are the zeros of the spectrum?
+---
+**Step 1.** $X(0)$ is the area: $2\times10^{-3}=\mathbf{2\ mV\cdot s}$.
+
+**Step 2.** The first zero is at $f=1/\tau=1/1\text{ ms}=\mathbf{1\ kHz}$.
+
+**Step 3.** The others are at 2 kHz, 3 kHz and so on.
+
+**Remember.** Make the pulse ten times shorter, and the first zero moves to 10 kHz.
+:::
+
+::: try an exponential and a delay
+$x(t)=e^{-3t}u(t)$. Find the size and phase of the spectrum at $\omega=4$. What changes if the signal comes 2 s later?
+---
+**Step 1.** From the table: $X=\dfrac1{3+j\omega}$.
+
+**Step 2.** At $\omega=4$: the size is $\dfrac1{\sqrt{3^2+4^2}}=\dfrac15=\mathbf{0.2}$.
+
+**Step 3.** Phase: $-\tan^{-1}(4/3)=\mathbf{-53.1°}$.
+
+**Step 4.** A delay of 2 s multiplies by $e^{-j2\omega}$. The size stays **0.2**. The phase gets an extra $-2\times4=\mathbf{-8}$ rad.
+:::
+
+::: try is it periodic?
+Find the period of $\cos2t+\cos3t$.
+---
+**Step 1.** Periods: $T_1=2\pi/2=\pi$ and $T_2=2\pi/3$.
+
+**Step 2.** Ratio $T_1/T_2=3/2$. It is a ratio of whole numbers, so the sum is periodic.
+
+**Step 3.** After 2 periods of the first and 3 of the second both are at the start again: $2\pi$.
+
+**Answer.** $\mathbf{T=2\pi}$ s.
+:::
+
 ## Also asked in the exam
 
 **Pairs to know:** $u(t)\to\pi\delta(\omega)+\dfrac{1}{j\omega}$, $\;n\,x[n]\to j\dfrac{dX}{d\Omega}$, $\;x[n-1]\to e^{-j\Omega}X$. Also $t\,\delta'(t)=-\delta(t)$ and $\delta(at)=\dfrac{1}{\lvert a\rvert}\delta(t)$.

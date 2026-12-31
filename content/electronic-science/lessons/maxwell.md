@@ -95,6 +95,67 @@ According to Poynting, it travels in the **space around the wires**, where E and
 
 At a **perfect conductor**: tangential E = 0 and normal B = 0.
 
+## The method, slowly
+
+**Read the four equations as sentences**
+
+1. *$\nabla\cdot D=\rho$*: electric field lines **begin and end** on charges.
+2. *$\nabla\cdot B=0$*: magnetic lines have **no beginning and no end**.
+3. *$\nabla\times E=-\partial B/\partial t$*: a changing **magnetic** field makes a **ring** of electric field.
+4. *$\nabla\times H=J+\partial D/\partial t$*: a current **or** a changing **electric** field makes a ring of magnetic field.
+
+Numbers 3 and 4 feed each other. Changing E makes H, changing H makes E, and so on through space. That is a radio wave.
+
+**For number questions**
+
+- Which current is larger? Calculate $\dfrac\sigma{\omega\varepsilon}$.
+- Speed? $\dfrac{3\times10^8}{\sqrt{\varepsilon_r\mu_r}}$.
+- Power? $\dfrac{E^2}{2\eta}$ with the peak value, $\dfrac{E^2}\eta$ with the RMS value.
+
+## More solved examples
+
+::: try when does sea water change its nature?
+$\sigma=4$ S/m, $\varepsilon_r=81$. At which frequency are the two currents equal?
+---
+**Step 1.** Equal means $\sigma=\omega\varepsilon$, so $f=\dfrac\sigma{2\pi\varepsilon}$.
+
+**Step 2.** $\varepsilon=81\times8.85\times10^{-12}=7.17\times10^{-10}$ F/m.
+
+**Step 3.** $f=\dfrac4{2\pi\times7.17\times10^{-10}}=\mathbf{888\ MHz}$.
+
+**Meaning.** Far below this it behaves like a conductor, far above like a dielectric.
+:::
+
+::: try find H from E
+In air, $E_x=100\cos(\omega t-\beta z)$ V/m. Find H and the average power density.
+---
+**Step 1.** Direction: $\vec E\times\vec H$ must point to $+z$. $\hat x\times\hat y=\hat z$, so H is along $\hat y$.
+
+**Step 2.** Size: $H=E/\eta=100/377=\mathbf{0.265\ A/m}$, in the same phase.
+
+**Step 3.** $S_{av}=\frac12\times100\times0.265=\mathbf{13.3\ W/m^2}$.
+:::
+
+::: try a transmitter far away
+1 kW is radiated equally in all directions. Find the power density and the peak E at 1 km.
+---
+**Step 1.** The power spreads over a ball: $4\pi r^2=1.26\times10^7$ m².
+
+**Step 2.** $S=\dfrac{1000}{1.26\times10^7}=\mathbf{79.6\ \mu W/m^2}$.
+
+**Step 3.** $S=\dfrac{E^2}{2\eta}$, so $E=\sqrt{2\times377\times79.6\times10^{-6}}=\mathbf{0.245\ V/m}$.
+:::
+
+::: try crossing a surface
+In air, close to a dielectric with $\varepsilon_r=4$ and no surface charge, E has a tangential part of 3 V/m and a normal part of 8 V/m. Find E inside.
+---
+**Step 1.** Tangential E goes through unchanged: **3 V/m**.
+
+**Step 2.** Normal **D** is unchanged: $\varepsilon_0\times8=4\varepsilon_0\times E_n$, so $E_n=\mathbf{2\ V/m}$.
+
+**Step 3.** Size: $\sqrt{9+4}=\mathbf{3.6\ V/m}$.
+:::
+
 ::: exam
 Match point and integral forms, Maxwell's addition (displacement current), the terms of Poynting's theorem, and boundary conditions.
 :::

@@ -87,6 +87,60 @@ At high frequency an amplifier adds phase lag. If the extra lag reaches **180°*
 
 Negative feedback **cannot** reduce noise that enters together with the input signal. It improves only noise and distortion made inside the amplifier.
 
+## The method, slowly
+
+1. **Find $A$ and β.** β is the part of the output that goes back. Often it is a simple divider.
+2. **Calculate the one important number:** $D=1+A\beta$.
+3. **Everything is multiplied or divided by D.**
+
+| | With negative feedback |
+|---|---|
+| gain, distortion, noise, changes | ÷ D |
+| bandwidth (upper limit) | × D |
+| lower limit | ÷ D |
+
+4. **Input and output resistance.** Look at how the feedback is connected.
+   - At the **input**: series → × D. Parallel (shunt) → ÷ D.
+   - At the **output**: takes the **voltage** → ÷ D. Takes the **current** → × D.
+
+If $A\beta$ is much larger than 1, the gain is simply $1/\beta$. The amplifier itself does not matter any more.
+
+## More solved examples
+
+::: try all values at once
+A voltage-series amplifier has $A=1000$, $R_i=2$ kΩ, $R_o=1$ kΩ, bandwidth 20 kHz and β = 0.01.
+---
+**Step 1.** $D=1+1000\times0.01=11$.
+
+**Step 2.** Gain: $1000/11=\mathbf{90.9}$.
+
+**Step 3.** Input in series: $2\times11=\mathbf{22\ k\Omega}$.
+
+**Step 4.** Output takes the voltage: $1000/11=\mathbf{91\ \Omega}$.
+
+**Step 5.** Bandwidth: $20\times11=\mathbf{220\ kHz}$.
+
+**Check.** Gain × bandwidth: $1000\times20=20000$ and $90.9\times220=20000$. The same.
+:::
+
+::: try β from two resistors
+In a non-inverting op-amp circuit 9 kΩ go from the output to the minus input, 1 kΩ from there to ground. Find β and the gain.
+---
+**Step 1.** Divider: $\beta=\dfrac1{1+9}=\mathbf{0.1}$.
+
+**Step 2.** The op-amp gain is very large, so $A_f=1/\beta=\mathbf{10}$. It is the same as $1+9/1$.
+:::
+
+::: try distortion
+An amplifier has a gain of 100 and 10% distortion. We use β = 0.1. What is the distortion now? How many dB of feedback is it?
+---
+**Step 1.** $D=1+100\times0.1=11$.
+
+**Step 2.** Distortion: $10\%/11=\mathbf{0.91\%}$ (for the same output).
+
+**Step 3.** Feedback: $20\log11=\mathbf{20.8\ dB}$.
+:::
+
 ## Also asked in the exam
 
 **All four kinds:**

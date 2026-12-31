@@ -109,6 +109,96 @@ A step of $V$ drives R and C in series. $V_C=\dfrac Vs\cdot\dfrac{1/sC}{R+1/sC}=
 **Yes.** Phasors give only the steady state for sine waves. Laplace gives the transient and the steady state together, with initial conditions.
 :::
 
+## The method, slowly
+
+Most Laplace questions follow the same five steps.
+
+1. **Change every part into the $s$ language.** R stays R, L becomes $sL$, C becomes $1/sC$, a step of $V$ volts becomes $V/s$.
+2. **Solve it with simple algebra.** Use a divider or $V=IR$, as if everything were a resistor.
+3. **Look at the bottom of the fraction.** Its roots are the poles. They tell you which shapes will come: a real root gives $e^{-at}$, a pair of complex roots gives a sine or cosine that dies away.
+4. **Break the fraction into small pieces** that stand in the table.
+5. **Go back and check.** Put $t=0$ and $t\to\infty$ in your answer. Do they make sense in the real circuit?
+
+**Which pieces do I write?**
+
+| Bottom has | Write |
+|---|---|
+| $(s+a)$ | $\dfrac A{s+a}$ |
+| $(s+a)^2$ | $\dfrac A{s+a}+\dfrac B{(s+a)^2}$ |
+| $s^2+bs+c$ with no real roots | complete the square, then sine and cosine |
+
+## More solved examples
+
+::: try a coil and a resistor
+A 12 V step is connected to 4 Ω and 2 H in series. The coil is empty at the start. Find $i(t)$.
+---
+**Step 1.** In the $s$ language: source $12/s$, resistor 4, coil $2s$.
+
+**Step 2.** $I=\dfrac{12/s}{4+2s}=\dfrac{12}{s(2s+4)}=\dfrac{6}{s(s+2)}$. (We divided top and bottom by 2.)
+
+**Step 3.** The poles are $0$ and $-2$. So we expect a constant and an $e^{-2t}$.
+
+**Step 4.** $\dfrac6{s(s+2)}=\dfrac As+\dfrac B{s+2}$. Cover $s$, put $s=0$: $A=6/2=3$. Cover $(s+2)$, put $s=-2$: $B=6/(-2)=-3$.
+
+**Answer.** $i(t)=\mathbf{3(1-e^{-2t})\ A}$.
+
+**Check.** At $t=0$ the current is 0, because a coil does not allow a jump. At the end it is 3 A, which is $12/4$. Good.
+:::
+
+::: try the same factor twice
+Invert $F(s)=\dfrac{1}{s(s+2)^2}$.
+---
+**Step 1.** A repeated factor needs two pieces: $\dfrac As+\dfrac B{s+2}+\dfrac C{(s+2)^2}$.
+
+**Step 2.** Cover $s$, put $s=0$: $A=1/4$.
+
+**Step 3.** Cover $(s+2)^2$, put $s=-2$: $C=1/(-2)=-1/2$.
+
+**Step 4.** $B$ cannot be found by covering. Look at the $s^2$ terms: on the left there are none, on the right $A+B$. So $B=-A=-1/4$.
+
+**Answer.** $f(t)=\mathbf{\tfrac14-\tfrac14e^{-2t}-\tfrac12te^{-2t}}$.
+
+**Check.** $f(0)=\frac14-\frac14=0$. And $\lim_{s\to\infty}sF(s)=0$. Good.
+:::
+
+::: try complex roots
+Invert $F(s)=\dfrac{s+5}{s^2+4s+13}$.
+---
+**Step 1.** Has the bottom real roots? $4^2-4\times13=-36$. Negative, so no.
+
+**Step 2.** Complete the square: half of 4 is 2, and $2^2=4$. So $s^2+4s+13=(s+2)^2+9=(s+2)^2+3^2$.
+
+**Step 3.** The table needs $(s+2)$ on top for the cosine and 3 on top for the sine. Write $s+5=(s+2)+3$.
+
+**Step 4.** $F=\dfrac{s+2}{(s+2)^2+3^2}+\dfrac{3}{(s+2)^2+3^2}$.
+
+**Answer.** $f(t)=\mathbf{e^{-2t}(\cos3t+\sin3t)}$.
+:::
+
+::: try a differential equation
+Solve $y''+3y'+2y=0$ with $y(0)=1$ and $y'(0)=0$.
+---
+**Step 1.** Change each term. $y''\to s^2Y-s\cdot1-0$. $\;y'\to sY-1$.
+
+**Step 2.** Put them in: $(s^2Y-s)+3(sY-1)+2Y=0$.
+
+**Step 3.** Collect $Y$: $Y(s^2+3s+2)=s+3$.
+
+**Step 4.** $Y=\dfrac{s+3}{(s+1)(s+2)}$. By the cover-up rule: $A=\dfrac{2}{1}=2$ and $B=\dfrac{1}{-1}=-1$.
+
+**Answer.** $y=\mathbf{2e^{-t}-e^{-2t}}$. Check: $y(0)=2-1=1$. Good.
+:::
+
+::: try a pulse
+A pulse is 5 V high from $t=0$ to $t=2$ s and zero after that. Find its transform.
+---
+**Step 1.** Build it from two steps: switch on 5 V at $t=0$, then switch on −5 V at $t=2$.
+
+**Step 2.** The first step is $5/s$. The second is delayed by 2, so it is $-\dfrac5se^{-2s}$.
+
+**Answer.** $F(s)=\mathbf{\dfrac5s\left(1-e^{-2s}\right)}$.
+:::
+
 ::: exam
 Partial fractions with a quick check, the two value theorems and when the final one fails, matching pairs with their ROC.
 :::

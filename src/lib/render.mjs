@@ -1,11 +1,12 @@
 // Markdown -> HTML with maths ($...$, $$...$$), figures ({{fig:name}}) and
+// "::: try" is an example whose steps stay hidden: question, a line with ---, steps.
 // callout blocks (::: story | check | exam | idea | recall | example | mistake | summary).
 import { marked } from 'marked';
 import katex from 'katex';
 import { figures } from './figures.mjs';
 
 const tex = (s, displayMode) => katex.renderToString(s.trim(), { displayMode, throwOnError: true, strict: false });
-const NAMES = { story: 'The story', exam: 'What the exam asks', check: 'Quick check', idea: 'In plain words', recall: 'Forgot this?', example: 'Worked example', mistake: 'Common mistakes', summary: 'One-minute revision' };
+const NAMES = { story: 'The story', exam: 'What the exam asks', check: 'Quick check', idea: 'In plain words', recall: 'Forgot this?', example: 'Worked example', try: 'Try this', mistake: 'Common mistakes', summary: 'One-minute revision' };
 
 export function slugify(s) {
   return s.toLowerCase().replace(/<[^>]+>|\$[^$]*\$/g, '').replace(/&#?\w+;/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -27,6 +28,7 @@ export function markdown(src) {
     t = t.replace(/^::: (\w+)[ \t]*(.*)\n([\s\S]*?)\n:::[ \t]*$/gm, (_, kind, title, body) => {
       if (!NAMES[kind]) throw new Error('Unknown block: ' + kind);
       const head = title ? (kind === 'example' ? `Example: ${title}` : title) : NAMES[kind];
+      if (kind === 'try') { const i = body.indexOf('\n---\n'); if (i < 0) throw new Error('No --- in try block: ' + title); return `<section class="note example try"><h3>Example: ${marked.parseInline(title)}</h3>${marked.parse(body.slice(0, i))}<details><summary><span>Show the steps</span><span>Hide the steps</span></summary>${marked.parse(body.slice(i + 5))}</details></section>\n`; }
       const inner = marked.parse(body);
       const label = marked.parseInline(head);
       if (kind === 'check') return `<details class="note check"><summary><small>Quick check</small> ${label}</summary>${inner}</details>\n`;

@@ -98,6 +98,62 @@ It shows the **steady** response to sine waves. It does not directly show the tr
 The system has **three more poles than zeros**.
 :::
 
+## The method, slowly
+
+1. **Write every bracket as $(1+s/\omega)$.** So $(s+20)$ becomes $20(1+s/20)$. Collect all numbers in front.
+2. **Number in front to dB:** $20\log K$. Learn these: 2 = 6 dB, 10 = 20 dB, 100 = 40 dB, half = −6 dB.
+3. **Mark the corners** on the frequency line: each bracket turns at its own $\omega$.
+4. **Walk from left to right.** Each bracket **below** (a pole) turns the line **down** by 20 dB for each decade. Each bracket **on top** (a zero) turns it **up** by 20.
+5. A free $s$ below means the line falls already from the start. Its height at $\omega=1$ is $20\log K$.
+
+**Decade** = 10 times. **Octave** = 2 times. −20 dB per decade is the same as −6 dB per octave.
+
+## More solved examples
+
+::: try from the plot to H(s)
+The line is flat at 20 dB up to 10 rad/s, then falls with 20 dB per decade up to 100 rad/s, then it is flat again. Find $H(s)$.
+---
+**Step 1.** 20 dB is a gain of 10. So $K=10$.
+
+**Step 2.** The line bends down at 10: a **pole** at 10.
+
+**Step 3.** It bends up again at 100: a **zero** at 100.
+
+**Answer.** $H(s)=\mathbf{10\,\dfrac{1+s/100}{1+s/10}}$. Check: after one decade of falling, $20-20=0$ dB, a gain of 1. And for large $s$: $10\times10/100=1$. Good.
+:::
+
+::: try with an integrator
+$H(s)=\dfrac{50}{s(1+s/5)}$. Find the gain at $\omega=1$ and at $\omega=10$ from the straight lines.
+---
+**Step 1.** At $\omega=1$: $20\log50=\mathbf{34\ dB}$. The line falls with 20 dB per decade.
+
+**Step 2.** At $\omega=5$: $34-20\log5=34-14=20$ dB. Here the second pole starts: now 40 dB per decade.
+
+**Step 3.** From 5 to 10 is one octave: −12 dB. So $20-12=\mathbf{8\ dB}$.
+
+**Exact:** $\dfrac{50}{10\sqrt{1+4}}=2.24$, which is 7 dB. The straight lines are only a little wrong.
+:::
+
+::: try two equal poles
+$H(s)=\dfrac1{(1+s/10)^2}$. Find size and phase at $\omega=10$.
+---
+**Step 1.** One pole at its corner gives $1/\sqrt2$, −3 dB and −45°.
+
+**Step 2.** Two of them: $1/2$, that is $\mathbf{-6\ dB}$, and $\mathbf{-90°}$.
+:::
+
+::: try gain margin with numbers
+$G(s)=\dfrac{10}{s(s+1)(s+5)}$. Find the gain margin.
+---
+**Step 1. Where is the phase −180°?** The free $s$ gives −90°. So the other two must give −90° together: $\omega^2=1\times5$, $\omega=2.24$ rad/s.
+
+**Step 2. Size there:** $\dfrac{10}{2.24\times\sqrt{1+5}\times\sqrt{25+5}}=\dfrac{10}{30}=0.333$.
+
+**Step 3.** Gain margin $=1/0.333=3$, that is $20\log3=\mathbf{9.5\ dB}$.
+
+**Meaning.** The gain can become 3 times larger before the system swings. The Routh test says the same: $K<30$.
+:::
+
 ## Also asked in the exam
 
 **Octaves between two frequencies:** $\log_2\dfrac{\omega_2}{\omega_1}=\dfrac{1}{0.301}\log_{10}\dfrac{\omega_2}{\omega_1}$. **Decades:** $\log_{10}\dfrac{\omega_2}{\omega_1}$.
