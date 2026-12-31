@@ -102,6 +102,12 @@ A wider or more heavily doped channel is harder to close.
 
 A JFET has no thermal runaway because its current **falls** when it gets hot (mobility falls).
 
+## Also asked in the exam
+
+**Resistance in the ohmic region** (quick estimate): $R_{DS}=\dfrac{V_P}{I_{DSS}}$. Example: 4 V and 10 mA give 400 Ω.
+
+**N-channel against P-channel:** N-channel uses electrons, so it has a higher mobility, a larger $g_m$ and less noise.
+
 ::: exam
 $\mu=g_mr_d$, $g_{m0}=2I_{DSS}/|V_P|$ and the difference quotient for $g_m$ have all appeared. Watch the units: 1 mA/V = 1 mS = 1000 µmho.
 :::

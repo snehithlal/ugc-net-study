@@ -74,6 +74,10 @@ The best gap for sunlight with a single junction is about **1.1 to 1.5 eV**. Sil
 
 Cells in **series** add voltage. Cells in **parallel** add current. If one cell of a series is shaded it can overheat (a hot spot), so **bypass diodes** are added.
 
+## Also asked in the exam
+
+**Multijunction cell, top to bottom:** the largest band gap is on top. GaInP (1.9 eV) → AlGaAs or GaAs → GaInAs → Ge (0.67 eV).
+
 ::: exam
 Direct number problems on $P_m$, FF and efficiency come often. So does "what happens to $V_{oc}$ and $I_{sc}$ when light or temperature changes".
 :::

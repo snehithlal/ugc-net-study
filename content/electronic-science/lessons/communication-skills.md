@@ -101,6 +101,14 @@ The **voice and face**. When words and body disagree, people trust the body.
 
 **Agenda setting** (McCombs and Shaw) and **diffusion of innovations** (Rogers) belong to mass communication, not to conflict between two people.
 
+**Barrier levels:** a fault in the channel is at the **transmission** level.
+
+**Class teaching** is group communication.
+
+**Five C's of cinematography** (Mascelli), in order: Camera angles, Continuity, Cutting, Close-ups, Composition.
+
+**Films:** Orson Welles: *Citizen Kane*. John Ford: *Stagecoach*. Chaplin: *City Lights*. Hitchcock: *Rear Window*.
+
 ::: exam
 Match type and definition (kinesics, proxemics), models and names, barrier from a short story, media theories, the order of the parts.
 :::

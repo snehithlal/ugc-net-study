@@ -87,6 +87,14 @@ No. Microbes use much oxygen to break down the dirt. Fish cannot breathe.
 
 **Radioactive substances in the body:** iodine-131 → thyroid; strontium-90 → bones; caesium-137 → muscles and soft tissue; plutonium-239 → bones and liver.
 
+**Clean rain** is a little acidic: pH about 5.6, because of carbon dioxide. Below 5.6 it is **acid rain**. **Evaporation** is the step that purifies water.
+
+**Earthquake scales:** Richter: energy (magnitude). **Modified Mercalli:** effects on people and buildings (I to XII).
+
+**Nuclear reactor:** a **moderator** (graphite, heavy water) *slows* neutrons and keeps the reaction going. **Control rods** (cadmium, boron) *absorb* neutrons.
+
+**By-products of chlorine in water:** chloroform CHCl₃, bromodichloromethane CHBrCl₂, dibromochloromethane CHBr₂Cl, bromoform CHBr₃.
+
 ::: exam
 Years and agreements in order, SDG number, pollutant and illness, PM2.5, primary or secondary pollutant, India's targets. Check the newest numbers a week before the exam.
 :::

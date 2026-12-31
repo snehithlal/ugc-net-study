@@ -131,6 +131,12 @@ No. **Summer** causes both. Correlation is not cause.
 
 **Codes of ethics** in social research: British Sociological Association (BSA), Social Research Association (SRA).
 
+**Coefficient of variation:** $\dfrac{\text{standard deviation}}{\text{mean}}\times100$. It compares the spread of different data sets.
+
+**A research proposal has:** problem, review of literature, objectives, methodology. **Fabrication** (inventing data) is misconduct.
+
+**Books:** Ranjit Kumar: *Research Methodology: A Step-by-Step Guide for Beginners*. Wimmer and Dominick: *Mass Media Research*. Ram Ahuja: *Research Methods*.
+
 ::: exam
 Paper 1 usually has about five questions on research: sampling type from a short story, error types, scales, test selection, order of steps, qualitative against quantitative.
 :::

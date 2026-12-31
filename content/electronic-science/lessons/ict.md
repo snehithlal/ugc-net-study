@@ -88,6 +88,16 @@ Kinds: **G2C** (citizens), **G2B** (business), **G2G**, **G2E** (employees). **D
 
 **Educational radio and TV of IGNOU:** Gyan Vani (FM radio), Gyan Darshan (TV). **RJ45** is the plug of a network cable. **MAC** is an address, not a device.
 
+**MAC (physical) address:** 48 bits = six pairs of hexadecimal digits, such as F8:FC:AE:7B:16:CE.
+
+**Direction of communication:** simplex: one way (radio). Half duplex: both ways, one at a time (walkie-talkie). Full duplex: both at once (telephone).
+
+**Parts of a web address:** protocol (http) + domain name (www.ncert.nic.in) + path of the file.
+
+**Time units:** second > ms > µs > ns > ps, each 1000 times smaller.
+
+**OCR** reads printed characters, such as a number plate. A wireless mouse uses radio waves.
+
 ::: exam
 Full forms, unit order (KB to YB), RAM and ROM, which protocol sends mail, scheme and purpose, virus or worm.
 :::

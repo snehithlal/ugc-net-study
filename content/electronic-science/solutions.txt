@@ -2272,3 +2272,600 @@ Fourth: min(1, 1.0) = 1 V.
 ~ The smaller of two ratios.
 High: 400/40 = 10. Low: 16/1.6 = 10.
 Fan-out 10.
+@2025-06-q1
+~ Subtract each year from the next.
+2019: +10. 2020: +13. 2021: −15. 2022: +20. 2023: −18.
+The largest rise is in 2022.
+@2025-06-q2
+~ The number 600 is not needed.
+Boys passed: 100 − 40 = 60%.
+60 − 32 = 28%.
+@2025-06-q3
+~ Turn "failed" and "passed" round where needed.
+Boys passed: 75% of 800 = 600.
+Girls failed: 45% of 700 = 315.
+600 : 315 = 40 : 21.
+@2025-06-q4
+~ Boys who passed: 40%.
+Boys: 320. Girls: 336.
+Total 656.
+@2025-06-q5
+~ "More than the girls": divide by the girls.
+Boys failed: 1000. Girls failed: 58% of 850 = 493.
+(1000 − 493)/493 = 1.0284, so 102.84%.
+@2025-06-q6
+~ Paidos = child, andros = man.
+Pedagogy: children. Andragogy: adults (Malcolm Knowles).
+Self-determined learning is heutagogy.
+@2025-06-q7
+~ Which one goes on during teaching, without marks?
+Formative assessment happens during the lessons: questions, short tasks, feedback.
+Summative assessment is the formal test at the end.
+@2025-06-q8
+~ What must come before entering the class?
+Preplanning is first: B. Only option 4 begins with it.
+Then opening, layout, practice and closure.
+@2025-06-q9
+~ Problem solving needs active pupils.
+E is wrong: listening is not problem solving. That leaves only option 1.
+Note: D is also a true weakness of lectures, but no option has A, B, C and D together.
+@2025-06-q11
+~ Does science stop?
+Science repeats and refines again and again. Option 1 says the opposite.
+Observation, curiosity and hypothesis are normal first steps.
+@2025-06-q13
+~ CV = S/M × 100.
+A: 23.3%. B: 22.9%. C: 6.25%. D: 4.4%.
+Smallest first: D, C, B, A.
+@2025-06-q14
+~ One of them is cheating.
+Fabrication means inventing data: research misconduct.
+So leave out A: option 1.
+@2025-06-q15
+~ Start from Ranjit Kumar or from Wimmer and Dominick.
+Ranjit Kumar wrote the step-by-step guide: A-III. Only option 1 has it.
+Wimmer and Dominick: mass media research, B-IV.
+@2025-06-q16
+~ Which part carries the message?
+The channel carries, or transmits, the message.
+So the fault is at the transmission level.
+@2025-06-q17
+~ How many people take part?
+One teacher and a group of pupils with a common aim: group communication.
+It is also face to face, but the word "class" points to the group.
+@2025-06-q18
+~ It starts with the camera and ends with composition.
+Camera angles, Continuity, Cutting, Close-ups, Composition.
+A, E, D, C, B.
+@2025-06-q19
+~ Two of these are work of the government.
+Roads and taxes are government work: remove A and D.
+B, C and E remain.
+@2025-06-q20
+~ Hitchcock made suspense films.
+Hitchcock: Rear Window, D-III. Only option 2 has it.
+Welles: Citizen Kane. Ford: Stagecoach. Chaplin: City Lights.
+@2025-06-q21
+~ Look at the differences, or at squares.
+Differences: 5, 7, 9, 11, 13, so next 15.
+48 + 15 = 63. Also $n^2-1$: 8² − 1 = 63.
+@2025-06-q22
+~ Read the word from the end.
+Each letter is its place in the alphabet, written backwards.
+HORSE backwards: E, S, R, O, H = 5, 19, 18, 15, 8.
+@2025-06-q23
+~ Change everything into hours.
+Mohan: 63 hours. Shyam: 42 hours.
+Work per hour: 1/63 + 1/42 = 5/126. So 126/5 = 25.2 hours.
+25.2 / 8.4 = 3 days.
+@2025-06-q24
+~ In A, x can only be 1.
+A: x = 1, so 0. Only option 4 has A-III.
+B: $2xy=41-1=40$, so $(x+y)^2=81$ and $x+y=±9$.
+C: $1/x=-1$, so 1 + 1 = 2. D: 3² + 2 = 11.
+@2025-06-q25
+~ Half yearly: 10% for 4 periods.
+Half yearly: 1.1⁴ = 1.4641. Yearly: 1.2² = 1.44.
+The difference is 0.0241 of the sum.
+482 / 0.0241 = ₹20,000.
+@2025-06-q26
+~ The argument goes in a circle.
+The conclusion is already used as a reason.
+This is begging the question (petitio principii).
+@2025-06-q27
+~ Think of the contrapositive.
+All S are P = all non-P are non-S. So A = D.
+B would mean that everything is a poem or an artwork: different. C is weaker than A.
+@2025-06-q28
+~ This is the definition of contradictories.
+Contradictories: A with O, and E with I.
+"All" (A type) and "some are not" (O type): A and C.
+@2025-06-q29
+~ More qualities in the meaning, more intension.
+The widest word has the least intension: literary work.
+Then prose, story, short story: D, A, B, C.
+@2025-06-q30
+~ What does "produced" really prove?
+Whatever is produced is not eternal.
+So the reason proves the opposite: a contradictory middle (viruddha hetvabhasa).
+@2025-06-q31
+~ Count the pairs.
+A MAC address has 48 bits = 6 pairs of hexadecimal digits.
+Only option 4 has six pairs.
+@2025-06-q32
+~ The whole line is the URL.
+http: the protocol. www.ncert.nic.in: the domain name. /textbook/...: the path of the file.
+The DNS changes this name into an IP address.
+@2025-06-q33
+~ Each step is 1000 times smaller.
+s, ms (10⁻³), µs (10⁻⁶), ns (10⁻⁹), ps (10⁻¹²).
+E, A, D, C, B.
+@2025-06-q34
+~ On a walkie-talkie you say "over".
+Walkie-talkie: half duplex, one at a time. So C and D are wrong.
+A telephone is full duplex: E wrong. A and B remain.
+@2025-06-q35
+~ Wireless means radio.
+A-IV leaves options 1 and 3.
+OCR reads characters, such as a number plate: D-I. So option 1.
+@2025-06-q36
+~ What does CO₂ do in water?
+Carbon dioxide of the air makes weak carbonic acid, so clean rain has a pH of about 5.6.
+Below 5.6 it is acid rain. A and E.
+@2025-06-q37
+~ What happens to salt when sea water dries?
+Only the water becomes vapour. Salt and dirt stay behind.
+So evaporation purifies.
+@2025-06-q38
+~ Richter measures the energy.
+Richter: magnitude, from the instrument. A seismogram is the drawn record.
+Modified Mercalli: I to XII, from what people feel and what breaks.
+@2025-06-q40
+~ Moderator slows, control rod absorbs.
+B describes control rods (cadmium, boron).
+Slow neutrons split U-235 better, so A and C are true. Graphite and heavy water are moderators: D.
+@2025-06-q41
+~ What is taught, who teaches, how it is checked.
+Three things must fit together: the curriculum, the teachers and the assessment.
+Option 3.
+@2025-06-q42
+~ Wood's Despatch came later, in 1854.
+1835, in the time of Lord William Bentinck. It put English education first.
+1854: Wood's Despatch. 1857: first three universities.
+@2025-06-q43
+~ Find the oldest: 1978.
+National Adult Education Programme 1978, National Literacy Mission 1988, Sarva Shiksha Abhiyan 2001, Padhna Likhna Abhiyan 2020.
+Only option 2 begins with D.
+@2025-06-q44
+~ Core, application, international.
+The policy (section 23) names: core AI research, application-based research, and international research on global challenges such as health, farming and climate.
+D, B and A: option 1.
+@2025-06-q45
+~ NTA is the newest.
+NTA 2017: C-II, options 2 and 3.
+UGC by the Act of 1956: B-III. So option 3. NCERT 1961, NCTE as a legal body 1995.
+@2025-06-q46
+~ "Limited a little."
+Each person gives up a part so that all can be free.
+That is a reasonable reduction, not a withdrawal.
+@2025-06-q47
+~ The writer wants both kinds.
+Options 1, 2 and 4 name only one side.
+With the rule, liberty becomes real for everybody: option 3.
+@2025-06-q48
+~ How many liberties are named?
+The passage says that both must be kept.
+Option 4.
+@2025-06-q49
+~ Look for the word of the passage itself.
+The passage calls these things "personal".
+Option 3 has nearly the same meaning, but the exact word is in option 1.
+@2025-06-q50
+~ A title covers the whole, not one example.
+Options 1, 2 and 4 are only examples.
+The subject is liberty: option 3.
+@2025-06-q51
+~ p-type needs three outer electrons.
+Boron is in group III: it makes holes.
+As and P are in group V: n-type. Ge is itself a semiconductor.
+@2025-06-q52
+~ Use the corner point of the top curve.
+$R_{DS}=V_P/I_{DSS}$
+= 4 V / 10 mA = 400 Ω.
+This is the simple textbook estimate from the straight line up to pinch-off.
+@2025-06-q53
+~ Take the largest source voltage.
+Voltage across the resistor: 40 − 10 = 30 V.
+30 / 820 = 36.6 mA. All of it flows in the Zener.
+@2025-06-q54
+~ It doubles for every 10 °C.
+95 − 25 = 70 °C: seven doublings.
+5 × 2⁷ = 5 × 128 = 640 nA.
+@2025-06-q55
+~ Poly is 2λ.
+Metal: width 3λ, spacing 3λ. Diffusion: spacing 3λ.
+So 3λ. (The width of diffusion alone is 2λ in the usual rules.)
+@2025-06-q56
+~ Which one passes a strong 1?
+PMOS passes a strong 1, so it goes to $V_{DD}$. In the symbol it has a small circle at the gate.
+NMOS passes a strong 0, so it goes to ground.
+@2025-06-q57
+~ An abrupt junction gives $1/C^2$.
+Abrupt: $C\propto V^{-1/2}$, so $1/C^2$ is straight.
+Linearly graded: $C\propto V^{-1/3}$, so $1/C^3$ is straight.
+@2025-06-q58
+~ More heat, more defects.
+The number must rise with T, so the power is negative: options 1 and 3.
+This Arrhenius form has the constant A in front: option 1.
+@2025-06-q59
+~ An octave is a factor of 2.
+Octaves = $\log_2(\omega_2/\omega_1)$.
+Change the base: divide by $\log_{10}2=0.301$.
+Check: a ratio of 2 gives 0.301/0.301 = 1.
+@2025-06-q60
+~ Both sides look the same.
+Symmetry: input and output side alike, $Z_{11}=Z_{22}$.
+Do not mix it with reciprocity: $Z_{12}=Z_{21}$.
+@2025-06-q61
+~ The reactances must cancel.
+With $Z_R=Z^*$ the reactance of the load cancels that of the network.
+The resistances are then equal, and the power is the largest.
+@2025-06-q62
+~ Write KCL at C and KVL in the L-R branch.
+KCL: $C\dot v_C=i-i_L$, so $\dot v_C=-\frac{1}{C}i_L+\frac1C i$.
+KVL: $L\dot i_L=v_C-Ri_L$, so $\dot i_L=\frac1L v_C-\frac RL i_L$.
+The source acts only in the first line: option 1.
+@2025-06-q63
+~ Both inputs of the phase detector are equal in lock.
+$f_{out}/4=f_{in}$
+$f_{out}=4×40=160$ MHz.
+@2025-06-q64
+~ No current goes into the op-amp or into the gate.
+Virtual short: the point is at 2 V.
+Current: (3 − 2)/4 kΩ = 0.25 mA.
+All of it flows in the 1 kΩ: 0.25 V.
+@2025-06-q65
+~ The gain of 3 is true only for a very large A.
+β = 10/(10 + 20) = 1/3.
+$A_f=\dfrac{A}{1+A\beta}=\dfrac{15}{1+5}$
+= 2.5.
+@2025-06-q66
+~ Gain × bandwidth is constant.
+100 dB = 10⁵.
+10⁹ / 10⁵ = 10⁴ Hz = 10 kHz.
+@2025-06-q67
+~ Divide by 4 again and again and add.
+256/4 = 64, 64/4 = 16, 16/4 = 4, 4/4 = 1.
+64 + 16 + 4 + 1 = 85.
+@2025-06-q68
+~ Write Y for B = 0 and for B = 1.
+$Y=A\bar B+\bar AB$
+This is the exclusive OR.
+@2025-06-q69
+~ What is Y when the select is 0?
+Select = 1: Y = A, it follows. Select = 0: Y = Y, it holds.
+Follow and hold by level: a D latch. A flip-flop would work on an edge.
+@2025-06-q70
+~ XOR with 1 inverts.
+$D=Q\oplus1=\bar Q$, so Q changes at every clock.
+Divided by two: 5 kHz.
+@2025-06-q71
+~ Program and data memory are separate.
+It works with 8 bits at a time.
+Separate spaces for program and data: Harvard.
+@2025-06-q72
+~ The instruction is INTO.
+Type 0 divide error, 1 single step, 2 NMI, 3 breakpoint, 4 overflow.
+INTO causes type 4 when OF = 1.
+@2025-06-q73
+~ It is a chip of 1978.
+6500 is the 8085. 8086: 29,000.
+Millions came with the 80486 (1.2 million) and the Pentium.
+@2025-06-q74
+~ Read the letters: A, A, A.
+ASCII Adjust after Addition.
+In the same way AAS: subtraction, AAM: multiplication, AAD: before division.
+@2025-06-q75
+~ Differentiate each part only by its own letter.
+$\partial(3y^4z^2)/\partial x=0$ and $\partial(4x^3z^2)/\partial y=0$.
+$\partial(3z^2y^2)/\partial z=6zy^2$.
+@2025-06-q76
+~ Gauss: the flux of D is the charge.
+D × area = charge, so D is in C/m².
+Wb/m² is B, V/m is E, A/m² is J.
+@2025-06-q77
+~ One of the others is the impedance.
+$1/\sqrt{\mu_0\varepsilon_0}=3×10^8$ m/s.
+Option 2 is the impedance, 377 Ω.
+@2025-06-q78
+~ It is about 377 Ω.
+$\sqrt{\mu_0/\varepsilon_0}=120\pi$
+= 377 Ω.
+@2025-06-q79
+~ Δf = β × f_m.
+Phase deviation: the number before the sine, 5 rad.
+Δf = 5 × 1 kHz = 5 kHz.
+@2025-06-q80
+~ Useful power divided by total power.
+The message is only in the sidebands.
+η = P_s/P_t. At full modulation it is 33.3%.
+@2025-06-q81
+~ What is on its horizontal axis?
+It shows amplitude against frequency.
+The CRO shows amplitude against time.
+@2025-06-q82
+~ Total internal reflection needs a denser core.
+The index is constant in the core and falls in one step at the cladding.
+Options 2, 3 and 4 would not guide light.
+@2025-06-q83
+~ Too fast a current makes a hot spot near the gate.
+The current first flows in a small area near the gate. If it rises too fast, that area burns.
+So the rating is a maximum. A series inductor protects. Option 3 describes I²t.
+@2025-06-q84
+~ Two options are disadvantages.
+The high frequency makes the transformer and filters small.
+Ripple and noise are its weak points, so options 1, 2 and 4 fall.
+@2025-06-q85
+~ To switch, the gate must be charged.
+$C_{gs}$ and $C_{gd}$ must be charged and discharged through the gate drive.
+Time constant: R of the drive × C of the gate.
+@2025-06-q86
+~ Which one can be put in parallel easily?
+MOSFET: the on-resistance rises with heat, so the current shares itself.
+BJT: the current rises with heat: thermal runaway and second breakdown.
+@2025-06-q87
+~ Its balance contains f.
+Wien: $f=1/(2\pi RC)$ at balance.
+Maxwell: L. Schering: C and loss. Heaviside-Campbell: mutual inductance.
+@2025-06-q88
+~ Stretch a wire: what changes?
+The wire becomes longer and thinner, so R rises.
+It needs a supply, so it is passive.
+@2025-06-q89
+~ $t_r=0.35/BW$
+0.35 / 10⁷ = 3.5 × 10⁻⁸ s
+= 35 ns.
+@2025-06-q90
+~ Count only the full digits.
+R = 1/10ⁿ with n = 4 full digits.
+1/10⁴ = 0.0001, or 0.01%.
+@2025-06-q91
+~ The largest band gap is on top.
+The top layer takes blue light, and the red goes through to the lower ones.
+GaInP about 1.9 eV first, Ge 0.67 eV last. Only option 1 ends with Ge.
+@2025-06-q92
+~ The pattern is cut in the oxide.
+Oxide first, then the pattern in it: C before B.
+Then the gate, source and drain, and the metal last: A, C, B, D, E.
+@2025-06-q93
+~ CMOS is the best and ECL the worst.
+CMOS: about 45% of the supply. ECL: only about 0.2 V.
+C first and A last: option 3.
+@2025-06-q94
+~ You can write the matrix only when nothing else is left.
+Tree, states, equations: A, B, C.
+First remove the other variables (E), then write the matrix (D).
+@2025-06-q95
+~ Class A conducts for the full 360°.
+C: less than 180°. B: 180°. AB: a little more. A: 360°.
+Class D works as a switch and is put first here: E, B, A, C, D.
+@2025-06-q96
+~ Less conduction, less heat.
+A 25 to 50%, AB between, B 78.5%, C more, D near 100%.
+A, B, C, D, E.
+@2025-06-q97
+~ S = simple, C = complex.
+A PAL is one kind of SPLD. Many SPLD blocks make a CPLD.
+The FPGA is the largest: A, B, C, D.
+@2025-06-q98
+~ The carry is bit 0.
+CF 0, PF 2, AF 4, ZF 6, SF 7, TF 8, IF 9, DF 10, OF 11.
+CY, Z, T, D, O: option 4.
+@2025-06-q99
+~ NMI is pin 17.
+NMI 17, INTR 18, LOCK 29, RD 32, MN/MX 33.
+A, B, C, D, E.
+@2025-06-q100
+~ Radio waves are the longest.
+Radio, microwave, infrared, visible, ultraviolet.
+B, A, E, C, D.
+@2025-06-q101
+~ $\eta=\frac{\log_2M}{2}$
+log₂M = 1, 2, 3, 4, 5.
+Divided by two: 0.5, 1, 1.5, 2, 2.5 bit/s/Hz.
+@2025-06-q102
+~ FM = PM of the integrated message.
+Message → integrator → phase modulator: this gives narrowband FM.
+The multiplier makes it wideband.
+@2025-06-q103
+~ First, what do we want?
+Set point → error detector → controller → actuator → plant output.
+C, A, E, D, B.
+@2025-06-q105
+~ $K_H=1/(nq)$: few carriers, large coefficient.
+Semiconductors have few carriers, so silicon is the largest. Only option 4 begins with C.
+Tellurium, a semiconductor with a small gap, is next. Iron and arsenic have very many carriers.
+@2025-06-q106
+~ Degenerate means very heavy doping.
+A is wrong: heavily doped. D is wrong: more doping, narrower region.
+B (8500 against 1350 cm²/V·s) and C are right.
+@2025-06-q107
+~ Electrons are faster than holes.
+Faster electrons give more $g_m$: A, B and D.
+N-channel devices have less noise here, so C is wrong.
+@2025-06-q108
+~ A margin is the distance from danger.
+Positive margins mean that the system is still away from −180° at 0 dB.
+A and D.
+@2025-06-q109
+~ Count the humps in one period.
+Full-wave: two humps, 2f. Half-wave: one, f.
+DC: $V_m/\pi$ against $2V_m/\pi$, so E is wrong. A and D.
+@2025-06-q110
+~ Check the memory statements first.
+SRAM loses its data, ROM keeps it, and SRAM is faster than DRAM: C, D and E are wrong.
+B: $F=\overline{\overline{AB}\cdot\overline C}$: one NAND for AB, one as an inverter for C, one to join them. Three.
+@2025-06-q111
+~ RQ/GT serves other processors.
+A device can interrupt at any time: asynchronous, B is wrong.
+RQ/GT belongs to maximum mode: D is wrong. A, C and E.
+@2025-06-q112
+~ $J=nqv_d$ and $\mu=v_d/E$
+J = 2×10¹⁴ × 1.6×10⁻¹⁹ × 10⁷ = 320 A/cm².
+μ = 10⁷/3200 = 3125, about 3100 cm²/V·s.
+@2025-06-q113
+~ Look at the units in D.
+FM is 88 to 108 MHz. The mixer is the heart of the superhet. Power density cannot be negative.
+A and E remain.
+@2025-06-q114
+~ D and E say the same thing.
+BIBO: B is right.
+Negative real part = left half plane: D and E.
+@2025-06-q115
+~ B is surely right, and A contradicts normal use.
+In x-y mode one channel drives x and the other y: A is wrong, B is right.
+The capacitor of AC coupling would spoil slow signals: D is right.
+The phosphor storage tube has the shorter life: C is wrong.
+@2025-06-q116
+~ Each photon gives one pair.
+Twice the light, twice the current: B.
+$V_{oc}$ changes only with the logarithm. Single crystal is better than poly.
+@2025-06-q117
+~ Positive: the exposed part goes away.
+Positive: light breaks the bonds, more soluble. Negative: light joins the chains, less soluble.
+A, C and D.
+@2025-06-q118
+~ What is 0 V, and what is 0 A?
+0 V is a short circuit. 0 A is an open circuit.
+C and D. Dependent sources stay.
+@2025-06-q119
+~ "Saturation" means different things for the two.
+The amplifier region is saturation for the MOSFET and active for the BJT.
+As a resistor the MOSFET works in the linear region: E is wrong.
+@2025-06-q120
+~ n variables have $2^n$ rows, but how many functions?
+Functions: $2^{2^n}$, so B is wrong. That leaves only option 4.
+The clock waits until glitches have passed, so hazards trouble asynchronous circuits.
+@2025-06-q121
+~ Try to find a wrong one.
+OV is in the PSW. Interrupts: INT0, T0, INT1, T1, serial.
+MOVC A, @A+DPTR is indexed. CJNE: compare and jump if not equal. All are right.
+@2025-06-q122
+~ L goes with R, and C goes with G.
+Series R and L on top, shunt G and C below: A.
+$\beta=\omega\sqrt{LC}$ and $v_p=\omega/\beta=1/\sqrt{LC}$: B and E.
+@2025-06-q123
+~ Test C with 10 log.
+C: 10 log(36/13) = 4.4 dB, wrong. D: it is even, wrong.
+E: Rayleigh's theorem needs the integral from −∞ to ∞.
+A and B remain.
+@2025-06-q124
+~ D and E cannot both be true.
+Four layers have three junctions: A and B.
+Anode positive: forward. Cathode positive: reverse. C and D.
+@2025-06-q125
+~ A quartz crystal can also vibrate.
+E is wrong: a voltage makes the crystal move. C is wrong: the LVDT needs a shield.
+A, B and D.
+@2025-06-q126
+~ The dot is like an atom.
+Dot: separate levels, thin lines. Bulk: √E.
+Well: stairs. Wire: peaks that fall as 1/√E.
+@2025-06-q127
+~ Chirality tells how the sheet is rolled.
+Only a rolled sheet has chirality: nanotube, B-I. So option 2.
+SiC: power devices, carries heat well. ZnO: transparent electronics.
+@2025-06-q128
+~ Full line: the channel is already there.
+B: broken and out: p-channel enhancement, IV. Only option 2 has it.
+The arrow points from p to n: into the channel for an n-channel.
+@2025-06-q129
+~ $V_1=h_{11}I_1+h_{12}V_2$ and $I_2=h_{21}I_1+h_{22}V_2$
+$V_2=0$: $h_{11}=V_1/I_1$ and $h_{21}=I_2/I_1$.
+$I_1=0$: $h_{12}=V_1/V_2$ and $h_{22}=I_2/V_2$. In order: option 1.
+@2025-06-q130
+~ Superposition works only in linear circuits.
+A-II leaves options 2 and 3.
+Impedance is Z: C-I. So option 2.
+@2025-06-q131
+~ The name says what goes through.
+Low pass: high frequencies are stopped, A-II. High pass: B-I.
+Band pass: C-IV. Band reject: D-III.
+@2025-06-q132
+~ TTL has the multiple emitter.
+C-IV leaves options 2 and 3.
+CMOS has nearly no static power: A-II. So option 2. Pseudo-NMOS uses one PMOS for the whole gate, so it is small.
+@2025-06-q133
+~ Flash: all comparators at once.
+Flash is the fastest: A-IV. Only option 4 has it.
+Successive approximation: always n clocks. Dual slope: digital voltmeters.
+@2025-06-q134
+~ The microcontroller is the 8051.
+A-IV: only option 3.
+8257 or 8237: DMA. 8259: interrupts. 8255: ports. 8253: timer.
+@2025-06-q135
+~ Stokes has the curl.
+Curl: B-III, options 1 and 4.
+Divergence: A-II. So option 1.
+@2025-06-q136
+~ Propagation constant: product. Impedance: quotient.
+SWR: A-IV. Reflection: B-III. So option 2.
+γ = √(ZY) and Z₀ = √(Z/Y).
+@2025-06-q137
+~ White noise is flat.
+B-I: only option 3.
+Huffman gives short words to likely symbols, so it must know the probabilities.
+@2025-06-q138
+~ Find ζ from the middle term $2\zeta\omega_n$.
+A: no middle term, ζ = 0, IV.
+B: ω = 6, ζ = 70/12 = 5.8, overdamped, III. C: ζ = 12/12 = 1, critical, I.
+D: ω = 7, ζ = 0.5, underdamped, II.
+@2025-06-q139
+~ 1 is the critical value.
+0: undamped. Below 1: underdamped. 1: critical. Above 1: overdamped.
+A-II, B-I, C-IV, D-III.
+@2025-06-q140
+~ QRS belongs to the heart.
+C-II leaves options 1 and 4.
+Bourdon: pressure, D-IV. So option 4.
+Gating error: the ±1 count of a frequency counter.
+@2025-06-q141
+~ Delay = CV/I. Scale each part.
+C ∝ S (area S², oxide 1/S). V stays. I ∝ 1/S.
+Delay ∝ S × S = 0.49.
+Speed: 1/0.49 = 2.04, about 2 times.
+@2025-06-q142
+~ The drain helps the gate.
+In a short channel the drain field lowers the barrier at the source.
+The gate needs less voltage, so $V_T$ falls as $V_{DS}$ rises.
+@2025-06-q143
+~ P = V × I.
+V is constant. I ∝ $C_{ox}$ ∝ 1/S.
+1/0.7 = 1.43 times.
+@2025-06-q144
+~ Power and area shrink together.
+Power: V × I = 0.7 × 0.7 = 0.49. Area: 0.49.
+The ratio is 1: the power density does not change.
+@2025-06-q145
+~ $I\propto C_{ox}\frac WL V^2$
+$C_{ox}$: 1/S. W/L: the same. V²: S².
+I ∝ S = 0.7.
+@2025-06-q146
+~ One option is measured from the centre of the earth.
+From the centre: 42,200 km. Radius of the earth: 6,400 km.
+42,200 − 6,400 = 35,800 km.
+@2025-06-q147
+~ $NA=\sqrt{n_1^2-n_2^2}$
+2.1025 − 1.96 = 0.1425.
+√0.1425 = 0.3775.
+@2025-06-q148
+~ Two of these make light.
+LED and laser are sources.
+Detectors: PIN diode and APD.
+@2025-06-q149
+~ D/R is the co-channel reuse ratio.
+$D/R=\sqrt{3K}$
+For K = 7: D = 4.58 R.
+@2025-06-q150
+~ The ITU goal for IMT-Advanced.
+High mobility: 100 Mbps. Low mobility or standing still: 1 Gbps.

@@ -109,6 +109,14 @@ The **Kothari Commission** (1964-66).
 
 **Vande Mataram:** written by Bankim Chandra Chatterjee, in the novel *Anandamath*. The paper asked the order of its stanzas. **Dunkel draft:** the 1991 trade text that led to the WTO. **Incheon Declaration (2015):** Education 2030, SDG 4.
 
+**Literacy programmes in order:** National Adult Education Programme 1978, National Literacy Mission 1988, Sarva Shiksha Abhiyan 2001, Padhna Likhna Abhiyan 2020.
+
+**Years of bodies:** UGC 1956 (Act), NCERT 1961, NCTE 1995 (legal body), NTA 2017.
+
+**NEP 2020 and AI, three parts:** core AI research, application-based research, international research on global challenges.
+
+**Integrative learning map:** curriculum development, faculty development, assessment.
+
 ::: exam
 Order of commissions, body and task, ancient centre and founder, NEP numbers, articles of the Constitution. **Look at the news once more in the last week.**
 :::

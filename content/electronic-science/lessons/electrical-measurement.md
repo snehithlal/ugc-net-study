@@ -95,6 +95,8 @@ Energy $=5/600$ kWh in $30/3600$ h. $P=\dfrac{5/600}{1/120}=\mathbf{1\ kW}$.
 
 **Precision of one reading:** $1-\left\lvert\dfrac{x_n-\bar x}{\bar x}\right\rvert$, where $\bar x$ is the mean of all readings.
 
+**Range of an ammeter with a shunt:** $I=I_m\left(1+\dfrac{R_m}{R_{sh}}\right)$. Example: 1 mA meter, $R_m=100$ Ω and $R_{sh}=1.01$ Ω give 100 mA.
+
 ::: exam
 What each meter reads, shunt and multiplier values, two-wattmeter readings at pf 0.5, full-scale error.
 :::

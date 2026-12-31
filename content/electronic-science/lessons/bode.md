@@ -98,6 +98,10 @@ It shows the **steady** response to sine waves. It does not directly show the tr
 The system has **three more poles than zeros**.
 :::
 
+## Also asked in the exam
+
+**Octaves between two frequencies:** $\log_2\dfrac{\omega_2}{\omega_1}=\dfrac{1}{0.301}\log_{10}\dfrac{\omega_2}{\omega_1}$. **Decades:** $\log_{10}\dfrac{\omega_2}{\omega_1}$.
+
 ::: exam
 Slopes, the phase at a corner, "what is a Bode plot not used for", margins, and the definition of the transfer function (Laplace, zero initial conditions).
 :::

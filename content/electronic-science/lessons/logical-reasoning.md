@@ -132,6 +132,16 @@ The red part of tools may lie outside pens. **No.** (The middle term "tools" is 
 
 **Hasty generalisation** is also called *converse accident*.
 
+**Equivalent statements:** "All S are P" = "All non-P are non-S" (contrapositive).
+
+**Contradictories** can neither be true together nor false together: A with O, E with I.
+
+**Begging the question:** the conclusion is already used as a reason (a circle).
+
+**Intension grows, extension falls:** literary work → prose → story → short story.
+
+**Contradictory middle (viruddha):** "Sound is eternal because it is produced". The reason proves the opposite.
+
 ::: exam
 A, E, I, O and their contradiction; two-statement syllogisms; name of a pramana from an example; number of pramanas by school; order of the five steps; fallacies.
 :::

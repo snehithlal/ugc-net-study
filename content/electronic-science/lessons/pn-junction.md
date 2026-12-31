@@ -144,6 +144,10 @@ $m = 1/2$ for an abrupt junction and $1/3$ for a linearly graded one. More rever
 
 **2. Diffusion capacitance**, important in **forward** bias. It comes from carriers stored on their way across, and it rises with current: $C_D = \tau I/(\eta V_T)$.
 
+## Also asked in the exam
+
+**Which plot is straight?** Abrupt junction: $1/C^2$ against V. Linearly graded junction: $1/C^3$ against V.
+
 ::: mistake
 - **"N-type is negatively charged."** No. It is neutral.
 - **"The field points from P to N."** No. It goes from the positive ions (N side) to the negative ions (P side).

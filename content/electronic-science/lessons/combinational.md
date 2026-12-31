@@ -82,6 +82,8 @@ $2^5=32$: **5**.
 
 **Counting:** an n : 1 multiplexer needs n − 1 multiplexers of 2 : 1 (32 : 1 needs 31). A 2 : 1 multiplexer can make every logic function, and even a latch.
 
+**Demultiplexers:** a 1 : 256 made from 1 : 4 needs $64+16+4+1=85$.
+
 ::: exam
 Number of select lines, "BCD to 7 segment is a decoder", add 0110, and functions with a MUX.
 :::

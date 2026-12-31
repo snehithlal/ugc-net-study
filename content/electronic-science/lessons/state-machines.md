@@ -98,6 +98,10 @@ $T=20$ ns, so $f=\mathbf{50\ MHz}$.
 Binary: **4** ($2^4=16\ge9$). One-hot: **9**.
 :::
 
+## Also asked in the exam
+
+**How many functions?** n variables have $2^n$ rows and $2^{2^n}$ possible logic functions.
+
 ::: exam
 Moore or Mealy, number of flip-flops, order of the design steps, and state table ↔ state diagram.
 :::

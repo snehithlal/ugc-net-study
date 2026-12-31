@@ -100,6 +100,17 @@ India's SCL in Mohali makes chips mainly on a **180 nm** CMOS line, for space an
 
 **Order of introduction:** strained silicon (about 2003), high-k metal gate (2007), FinFET (2011), gate-all-around (about 2022).
 
+**When S = 0.7 (sizes become 0.7 times):**
+
+| Quantity | Constant field | Constant voltage |
+|---|---|---|
+| Current | 0.7 | 1.43 |
+| Speed | 1.43 | 2.04 |
+| Power | 0.49 | 1.43 |
+| Power density | 1 | 2.9 |
+
+**DIBL:** drain-induced barrier lowering. The threshold falls when $V_{DS}$ rises.
+
 ::: exam
 Tables of scaling ("what happens to delay, power, power density"), Moore's law, DIBL, and the reason for high-k. Recent papers also asked about process nodes.
 :::

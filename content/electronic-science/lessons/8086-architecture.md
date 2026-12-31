@@ -126,6 +126,14 @@ If BP replaced BX, the segment would be **SS**.
 
 The lower 16 address lines share pins with data (AD0 to AD15). **ALE** goes high to say "this is an address now", and an 8282 latch stores it.
 
+## Also asked in the exam
+
+**Number of transistors:** 8085: 6500. **8086: 29,000.** 80486: about 1.2 million.
+
+**Pins that are asked:** NMI 17, INTR 18, CLK 19, RESET 21, READY 22, TEST 23, INTA/QS1 24, LOCK 29, RD 32, MN/MX 33, BHE 34.
+
+**Flag positions:** CF 0, PF 2, AF 4, ZF 6, SF 7, TF 8, IF 9, DF 10, OF 11.
+
 ::: mistake
 - **"The queue is 8 bytes."** It is 6 in the 8086 and 4 in the 8088.
 - **Multiplying the segment by 10 decimal.** It is 10H, which is 16.

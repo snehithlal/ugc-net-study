@@ -118,6 +118,12 @@ RTD: $R_T=R_0(1+\alpha T)$. **Pt100** is 100 Ω at 0 °C with $\alpha\approx0.00
 At 50 °C: $R=100(1+0.00385\times50)=\mathbf{119.25\ \Omega}$.
 :::
 
+## Also asked in the exam
+
+**Hall coefficient:** $K_H=\dfrac{1}{nq}$. Few carriers give a large value. So: silicon, then tellurium, then iron, then arsenic.
+
+**Piezoelectric materials:** quartz, Rochelle salt, barium titanate, lead zirconate titanate (PZT), **lithium sulphate**. They also work in reverse: a voltage makes them move.
+
 ::: mistake
 - **Calling a strain gauge active.** It needs a supply, so it is passive.
 - **Forgetting that microstrain is $10^{-6}$.**

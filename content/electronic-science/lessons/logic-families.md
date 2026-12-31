@@ -92,6 +92,10 @@ TTL output high may be only 2.4 V, but 5 V CMOS wants 3.5 V. Add a **pull-up res
 $P\propto V^2f$: $\frac14\times2=$ **half**.
 :::
 
+## Also asked in the exam
+
+**Pseudo-NMOS:** a full NMOS network and only **one PMOS** that is always on. Few transistors, so a high packing density, but it uses static power when the output is low. **TTL** is known by its multiple-emitter transistor.
+
 ::: exam
 "Fastest, slowest, lowest power", the reason why ECL and Schottky TTL are fast, order by power, matching special features, and gate numbers: 7400 NAND, 7402 NOR, 7404 NOT, 7408 AND, 7432 OR, 7486 XOR.
 :::

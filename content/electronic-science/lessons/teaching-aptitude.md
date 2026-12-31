@@ -133,6 +133,12 @@ SGPA $=(4\times8+2\times9+4\times7)/10=78/10=\mathbf{7.8}$.
 
 **Outcome-based teaching** starts from what the pupils should be able to do at the end, and plans backwards. **Known to unknown:** first find the pupils' previous knowledge.
 
+**Pedagogy:** children. **Andragogy:** adults (Knowles). **Heutagogy:** self-determined learning.
+
+**Formative assessment** is during teaching and may be informal. **Summative** is formal, at the end.
+
+**Order of a lesson plan:** preplanning, opening, layout, extended practice, closure.
+
 ::: mistake
 - **Formative and summative swapped.** *Formative* forms the learner, while it is still going on.
 - **Choosing punishment, scolding or ignoring** in classroom situation questions. Choose understanding, talking or changing the method.

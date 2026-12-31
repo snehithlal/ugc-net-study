@@ -116,6 +116,18 @@ $AB=\begin{pmatrix}1\\-3\end{pmatrix}$. $Q_c=\begin{pmatrix}0&1\\1&-3\end{pmatri
 **Two.** The two capacitors share one voltage, so they count once.
 :::
 
+## Also asked in the exam
+
+**Steps for a network:**
+
+1. Choose a **normal tree**: all voltage sources, as many capacitors as possible, no inductors if possible.
+2. States: voltages of the tree capacitors, currents of the co-tree inductors.
+3. Write KVL, KCL and the branch relations.
+4. Remove everything that is not a state or an input.
+5. Write $\dot x=Ax+Bu$.
+
+*Example:* a current source i feeds C, in parallel with L and R in series. Then $\dot v_C=\dfrac{i-i_L}{C}$ and $\dot i_L=\dfrac{v_C-Ri_L}{L}$.
+
 ::: exam
 Number of states, eigenvalues as poles, properties of $\Phi(t)$, and controllability of a 2×2 system.
 :::

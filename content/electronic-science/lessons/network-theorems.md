@@ -104,6 +104,10 @@ For $V_{TH}=8$ V and $R_{TH}=2.4$ Ω: choose $R_L=2.4$ Ω and get $64/9.6=\mathb
 The superposition example above: $V_X=\dfrac{12/4+6/2+0/4}{1/4+1/2+1/4}=\dfrac{6}{1}=\mathbf{6\ V}$. Same answer in one line.
 :::
 
+## Also asked in the exam
+
+**Symmetry and reciprocity** are often mixed up. Reciprocal: $Z_{12}=Z_{21}$. Symmetrical: $Z_{11}=Z_{22}$.
+
 ::: mistake
 - **Leaving the load connected** while finding $V_{TH}$ or $R_{TH}$.
 - **Opening a voltage source** when switching it off. It must be shorted.

@@ -90,6 +90,10 @@ During hot epitaxy, dopants may move from the substrate into the new layer. This
 **MBE.** It grows about one atomic layer per second at low temperature, so layers stay sharp and exact.
 :::
 
+## Also asked in the exam
+
+**Number of defects at temperature T:** $N_d=A\,e^{-E_a/kT}$. More heat, more defects.
+
 ::: exam
 Asked before: the definition $K=C_S/C_L$ in zone refining. Other favourites: CZ against FZ (oxygen, purity), Miller indices, and which epitaxy gives atomic control.
 :::
