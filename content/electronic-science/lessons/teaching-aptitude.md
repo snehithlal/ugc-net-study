@@ -29,6 +29,12 @@ It has three kinds of **variables**:
 2. **Interactive:** the actual class
 3. **Post-active:** checking and reflecting afterwards
 
+## Also asked in the exam
+
+**Freud's stages of development:** oral, anal, phallic, latency, genital.
+
+**Kinds of reference in assessment:** norm (rank in the class), criterion (a fixed standard), self (compared with one's own past), competency (can you do the task).
+
 ::: example spot the phase
 A teacher writes objectives on Sunday evening: **pre-active**. She asks questions in class on Monday: **interactive**. She studies the test results on Friday: **post-active**.
 :::

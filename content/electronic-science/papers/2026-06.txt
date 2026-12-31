@@ -1,0 +1,1183 @@
+Q1 | data-interpretation | M
+Students in three colleges:<br>**B:** 500 students, male : female = 4 : 1, 60% of the women are postgraduates<br>**C:** 700 students, 4 : 3, 50% of the women<br>**D:** 600 students, 2 : 1, 30% of the women<br>What percentage of all women in B, C and D are postgraduates?
+1) 55%
+2) 45%
+3) 27.27%
+4) 12.27%
+= 2 270/600 = 45%. (Do not average 60, 50 and 30: the groups have different sizes.)
+
+Q2 | data-interpretation | E
+College A has 400 students, rural : urban = 3 : 7. College B has 500, rural : urban = 1 : 4. The urban students of A and B together are what percentage of all students of these two colleges?
+1) 13.24%
+2) 24.44%
+3) 75.56%
+4) 88.80%
+= 3 680/900 = 75.56%.
+
+Q3 | data-interpretation | E
+College C has 700 students, male : female = 4 : 3. By what percentage is the number of women less than the number of men?
+1) 1%
+2) 15%
+3) 25%
+4) 75%
+= 3 25%. The ratio alone is enough: (4 − 3)/4.
+
+Q4 | data-interpretation | M
+Women in four colleges, and the part who are postgraduates:<br>**A:** 120, 40%<br>**B:** 100, 60%<br>**C:** 300, 50%<br>**D:** 200, 30%<br> How many women postgraduates are there in all?
+1) 720
+2) 318
+3) 2200
+4) 1100
+= 2 = 318. (720 is the number of all women: a trap.)
+
+Q5 | data-interpretation | E
+Four colleges, with rural : urban students:<br>**A:** 400, 3 : 7<br>**B:** 500, 1 : 4<br>**C:** 700, 3 : 4<br>**D:** 600, 1 : 1<br>The number of urban students in all four is
+1) 1380
+2) 1680
+3) 1100
+4) 820
+= 1 = 1380.
+
+Q6 | research-aptitude | M
+Put these methods of data collection in order of the researcher's personal involvement, from high to low: (A) structured interview (B) unstructured interview (C) questionnaire (D) participant observation (E) observation
+1) A, B, C, D, E
+2) D, E, B, A, C
+3) E, A, B, C, D
+4) C, B, A, D, E
+= 2 Only option 2 begins with D and ends with C.
+
+Q8 | higher-education | M
+Match the AICTE scheme and its aim: (A) PRAGATI (B) SAKSHAM (C) QIP (D) MODROB with (I) faculty development and research (II) support for specially-abled students (III) better laboratories (IV) support for girl students in technical education
+1) A-I, B-III, C-IV, D-II
+2) A-IV, B-II, C-I, D-III
+3) A-II, B-I, C-III, D-IV
+4) A-III, B-IV, C-II, D-I
+= 2 A-IV, B-II, C-I, D-III.
+
+Q9 | communication-skills | M
+Match the way of persuading and the sentence: (A) threat (B) altruism (C) promise (D) liking with (I) "You are great. Would you clean the flat?" (II) "I will cook your favourite dinner if you clean the flat." (III) "If you do not clean the flat, I shall be angry." (IV) "Please clean the flat for my sake."
+1) A-III, B-IV, C-II, D-I
+2) A-III, B-II, C-IV, D-I
+3) A-III, B-I, C-IV, D-II
+4) A-IV, B-III, C-II, D-I
+= 1 Liking: friendly words first: I. Altruism: for my sake: IV.
+
+Q10 | teaching-aptitude | E
+Match the kind of assessment and its purpose: (A) norm-referenced (B) criterion-referenced (C) self-referenced (D) competency-based with (I) position of the learner in the class (II) cut-off marks (III) present behaviour compared with earlier behaviour (IV) performing a task effectively
+1) A-III, B-IV, C-II, D-I
+2) A-IV, B-I, C-III, D-II
+3) A-II, B-IV, C-I, D-III
+4) A-I, B-II, C-III, D-IV
+= 4 Self: compared with your own past: III. Competency: can you do the task: IV.
+
+Q11 | teaching-aptitude | E
+The order of Freud's stages of personality development is: (A) phallic (B) oral (C) anal (D) genital (E) latency
+1) B, A, C, E, D
+2) B, C, A, E, D
+3) B, D, E, C, A
+4) A, E, C, D, B
+= 2 B, C, A, E, D.
+
+Q12 | teaching-aptitude | E
+"The teacher is the only source of knowledge." This idea fits the
+1) lecture method
+2) project method
+3) learner-centred method
+4) outcome-based method
+= 1 In the other methods the learners are active.
+
+Q13 | logical-reasoning | M
+The steps of deductive research in order: (A) data collection (B) hypothesis (C) general principle or theory (D) specific result (E) analysis
+1) B, A, C, D, E
+2) A, B, C, D, E
+3) C, B, A, E, D
+4) D, E, A, B, C
+= 3 Data (A), analysis (E), specific result (D).
+
+Q14 | environment | H
+About green accounting: (A) it is the number of individuals of a species that can be sustained (B) it supports the idea of sustainable development (C) it gives an economic view of resources and environmental quality beside GDP (D) it expresses natural resources and environmental quality in money (E) green accounting and carrying capacity are different concepts. The best answer is
+1) A, B, D only
+2) A, C, E only
+3) B, C, E only
+4) B, C, D only
+= 4 E is also a true sentence, but it says nothing about what green accounting is. So 4 is the best choice (the official key may differ).
+
+Q15 | communication-skills | H
+Forms of interpersonal conflict include: (A) pervasive communication (B) innovation diffusion (C) hostile episodes (D) the agenda-setting model (E) disagreeable communication
+1) C, D and E only
+2) A, C and E only
+3) A, C and D only
+4) B, C and D only
+= 2 Take out B and D: A, C and E remain.
+
+Q16 | higher-education | M
+In Vande Mataram the stanzas begin in this order (first words): (A) Sujalam suphalam (B) the line about crores of voices, "saptakoti kantha" (C) Shubhra jyotsna (D) Tvam hi Durga (E) Tumi vidya tumi dharma
+1) A, C, D, E, B
+2) A, C, B, D, E
+3) A, C, B, E, D
+4) D, E, B, A, C
+= 3 Then B, then E, and D follows after E.
+
+Q17 | research-aptitude | H
+A researcher directly intervenes in a natural setting to see what follows from it. In Bryman's book on social research, this is called a field stimulation (printed "simulation" in the paper). The answer is
+1) field simulation
+2) field negotiation
+3) field disturbance
+4) field investigation
+= 1 The researcher stimulates the field, so it is not a mere investigation.
+
+Q18 | ict | E
+The Gyan Vani FM radio channels belong to
+1) AICTE
+2) UGC
+3) IGNOU
+4) NIOS
+= 3 Gyan Vani (radio) and Gyan Darshan (TV) are run by IGNOU for distance learners.
+
+Q20 | teaching-aptitude | M
+About the phases of teaching: (A) arranging the content in order is done in the pre-active phase (B) a quick review of the learners' interest and ability is a post-active step (C) forming objectives is a pre-active step (D) assessment is done in the post-active phase (E) evaluation to measure learning progress is done in the inter-active phase. The correct choice among the options is
+1) A and C only
+2) B and D only
+3) B and E only
+4) A, B, C and E only
+= 1 (D is also usually called true, but no option has A, C and D.)
+
+Q21 | ict | E
+To delete an email for ever: (A) open the inbox (B) click Delete; the mail goes to Trash (C) confirm; the folder becomes empty (D) tick the mails (E) click Empty trash
+1) A, D, B, C, E
+2) A, D, B, E, C
+3) A, B, D, C, E
+4) A, B, D, E, C
+= 2 Open (A), tick (D), delete (B), empty the trash (E), confirm (C).
+
+Q22 | ict | M
+Which are **not** devices used in a network? (A) DJ45 (B) gateway (C) modem (D) RJ45 (E) media access control (MAC)
+1) A and D only
+2) B and C only
+3) A and E only
+4) D and E only
+= 3 A and E.
+
+Q23 | ict | E
+Match: (A) 1 GB (B) 1 KB (C) 1 TB (D) 1 MB with (I) 10¹² bytes (II) 10⁶ bytes (III) 10³ bytes (IV) 10⁹ bytes
+1) A-III, B-IV, C-II, D-I
+2) A-IV, B-I, C-III, D-II
+3) A-III, B-II, C-I, D-IV
+4) A-IV, B-III, C-I, D-II
+= 4 KB 10³, MB 10⁶, GB 10⁹, TB 10¹².
+
+Q24 | higher-education | M
+Match: (A) Charvaka (B) Sharantrayi (C) klesha (D) Mandukya with (I) first step in pabbajja (II) an Upanishad (III) a nastika school of philosophy (IV) asmita is one of the five
+1) A-I, B-II, C-III, D-IV
+2) A-III, B-I, C-IV, D-II
+3) A-IV, B-II, C-I, D-III
+4) A-III, B-II, C-I, D-IV
+= 2 Kleshas in Yoga: avidya, asmita, raga, dvesha, abhinivesha: IV.
+
+Q25 | environment | M
+At which COP was a new finance goal agreed to help developing countries against climate change and towards cleaner energy?
+1) COP26, United Kingdom
+2) COP28, United Arab Emirates
+3) COP29, Azerbaijan
+4) COP30, Brazil
+= 3 COP26: Glasgow pact. COP28: loss and damage fund and moving away from fossil fuels.
+
+Q26 | logical-reasoning | M
+About hasty generalisation: (A) a general conclusion from too little evidence (B) also called converse accident (C) it rests on large, representative samples (D) it often leads to stereotypes (E) single stories are enough evidence. Correct are
+1) A, B and D only
+2) A, C and D only
+3) B, C and E only
+4) C, D and E only
+= 1 A, B and D remain.
+
+Q27 | logical-reasoning | H
+Which words go with the **denotation** of a term? (A) extension (B) intension (C) area (D) limit (E) aim
+1) A, C and D only
+2) B, C and E only
+3) A, D and E only
+4) B, D and E only
+= 1 Intension belongs to **connotation**, the qualities that the word means. So options with B fall. "Aim" has nothing to do with it.
+
+Q28 | maths-reasoning | H
+$a=\frac{\sqrt5-2}{\sqrt5+2}$. Match: (A) $a+\frac1a$ (B) $\frac1a-a$ (C) $\frac12(a^2+\frac1{a^2})$ (D) $\frac1{a^2}-a^2$ with (I) $8\sqrt5$ (II) 161 (III) 18 (IV) $144\sqrt5$
+1) A-IV, B-I, C-III, D-II
+2) A-III, B-I, C-II, D-IV
+3) A-I, B-II, C-III, D-IV
+4) A-I, B-III, C-II, D-IV
+= 2 $\frac1{a^2}-a^2=18\times8\sqrt5=144\sqrt5$.
+
+Q29 | communication-skills | E
+Selective **exposure** means that you are more likely to
+1) remember what supports your beliefs
+2) choose to see and hear what supports your beliefs
+3) notice and interpret things so that they support your beliefs
+4) select news as an editor
+= 2 Option 1 is selective retention, option 3 selective perception.
+
+Q30 | communication-skills | E
+A word from French that means type or class, used in literature and film for comedy, tragedy, action and so on:
+1) à la carte
+2) typecast
+3) guild
+4) genre
+= 4 Genre = kind. Typecast means giving an actor the same kind of role again and again.
+
+Q31 | higher-education | M
+Foreign universities can open campuses in India. The international agreement connected with this trade in education is
+1) the Dunkel project
+2) the General Agreement on Trade in Services (GATS)
+3) the Sustainable Development Goals
+4) the Incheon Declaration
+= 2 Incheon 2015 is about Education 2030 and SDG 4.
+
+Q32 | research-aptitude | M
+Match: (A) Auguste Comte (B) Karl Popper (C) Max Weber (D) Claire Wallace with (I) falsification (II) interpretivism (III) feminism (IV) positivism
+1) A-I, B-II, C-III, D-IV
+2) A-II, B-I, C-IV, D-III
+3) A-IV, B-III, C-I, D-II
+4) A-IV, B-I, C-II, D-III
+= 4 Weber: *Verstehen*, understanding meaning: II. Wallace: feminist sociology: III.
+
+Q33 | research-aptitude | E
+The hypothetico-deductive model in order: (A) data analysis (B) observation (C) framing a hypothesis (D) data collection (E) rejecting or accepting the hypothesis
+1) C, B, A, D, E
+2) B, C, D, A, E
+3) D, A, C, B, E
+4) A, B, C, D, E
+= 2 Observe (B) → guess (C) → collect (D) → analyse (A) → decide (E).
+
+Q34 | ict | E
+Input devices are: (A) touch pad (B) touch screen (C) MICR reader (D) OMR reader (E) monitor
+1) A and B only
+2) B, D and E only
+3) A, B, C and D only
+4) C, D and E only
+= 3 The other four bring data into the computer. (A touch screen is both.)
+
+Q35 | logical-reasoning | M
+Two circles S and P overlap. Shaded = empty, × = at least one member. Match: (A) A-proposition (B) E-proposition (C) I-proposition (D) O-proposition with (I) the part of S outside P is shaded (II) the common part is shaded (III) × in the common part (IV) × in S outside P
+1) A-IV, B-III, C-II, D-I
+2) A-II, B-III, C-I, D-IV
+3) A-III, B-II, C-IV, D-I
+4) A-I, B-II, C-III, D-IV
+= 4 Some S are P: III. Some S are not P: IV.
+
+Q36 | maths-reasoning | M
+Put in decreasing order: (A) LCM of 15, 20, 75 (B) LCM of 25/3, 40/9, 50/6 (C) HCF of 600, 150, 675 (D) LCM of 4, 6, 9 (E) HCF of 0.5, 1.5, 3.5
+1) A > C > B > D > E
+2) A > C > B > E > D
+3) A > B > C > D > E
+4) A > B > C > E > D
+= 1 300 > 75 > 66.7 > 36 > 0.5.
+
+Q37 | research-aptitude | H
+Well-known codes of ethics for social research were written by the: (A) British Sociological Association (B) German Sociological Society (C) Social Research Association (D) Austrian Psychological Association (E) political and psychological research council
+1) A and B only
+2) A and C only
+3) A and D only
+4) B and E only
+= 2 Textbooks of social research name the BSA and the SRA (besides the ESRC and the American Sociological Association).
+
+Q38 | environment | M
+Put in order of the fresh water needed to make them, highest first: (A) bread (B) car (C) jeans (D) house (E) T-shirt
+1) D, C, E, B, A
+2) D, B, E, C, A
+3) D, E, B, C, A
+4) D, B, C, E, A
+= 4 Jeans about 8,000 to 10,000 litres, T-shirt about 2,700, a loaf of bread some hundreds.
+
+Q39 | environment | E
+World environmental ethics need everyone: (A) parents teach respect for people and other species (B) educators bring it into teaching (C) artists have a role (D) technologists must stay out (E) lawyers have no role. Correct are
+1) A, B and C only
+2) A, C and D only
+3) A, D and E only
+4) B, C and E only
+= 1 A, B and C remain.
+
+Q40 | environment | H
+Match radionuclide and target tissue, as far as the options allow: (A) iodine-131 (B) strontium-90 (C) plutonium-239 (D) caesium-137 with (I) spleen (II) bones (III) soft tissue (IV) liver
+1) A-I, B-II, C-IV, D-III
+2) A-III, B-IV, C-II, D-I
+3) A-IV, B-III, C-I, D-II
+4) A-II, B-I, C-III, D-IV
+= 1 Remember for other exams: iodine-131 really collects in the **thyroid**, which is missing in this list.
+
+Q41 | teaching-aptitude | E
+For the maxim "from known to unknown", the teacher must first look at
+1) recapitulation
+2) the teacher's presentation
+3) the choice of content
+4) the learner's previous knowledge
+= 4 New knowledge is tied to it.
+
+Q42 | logical-reasoning | E
+Which drawing fits dogs (A), pets (B) and cats (C)?
+1) three circles that all overlap
+2) A and B as separate circles inside C
+3) B in the middle, overlapping A on one side and C on the other; A and C apart
+4) A and B overlapping inside C
+= 3 Some dogs and some cats are pets: B overlaps both.
+
+Q43 | maths-reasoning | M
+The average of m students is 60 and that of n students is 81; the average of all is 70. Which are correct? (A) (m + n)/(m − n) = 21 (B) m/(m − n) = 11 (C) n/(n + m) = 10 (D) m/(m + n) = 11 (E) n/(m − n) = 10
+1) A, B and C only
+2) A, B and E only
+3) C, D and E only
+4) B, C and D only
+= 2 A = 21, B = 11, E = 10 are right. C and D are fractions below 1.
+
+Q44 | maths-reasoning | M
+Match: (A) sin²30° + cos²30° + sin 90° (B) sin²45° + cos²45° + cos 90° (C) 2 sin²60° + 2 cos²30° + cos 0° (D) 4 cos 60° + 2 cos²30° + 5 sin²45° with (I) 4 (II) 2 (III) 1 (IV) 6
+1) A-III, B-IV, C-I, D-II
+2) A-II, B-III, C-I, D-IV
+3) A-IV, B-III, C-II, D-I
+4) A-III, B-II, C-IV, D-I
+= 2 C = 1.5 + 1.5 + 1 = 4. D = 2 + 1.5 + 2.5 = 6.
+
+Q45 | maths-reasoning | M
+Two numbers have the sum 20, and their LCM × HCF is 96. The sum of their squares is
+1) 208
+2) 582
+3) 2308
+4) 1033
+= 1 x² + y² = 20² − 2 × 96 = 400 − 192 = 208. (The numbers are 12 and 8.)
+
+Q46 | comprehension | E
+A passage begins by saying that the workforce has become more and more diverse, and that this movement will go on. According to this opening, the trend will
+1) stop
+2) persist
+3) transform
+4) diverge
+= 2 "Will continue" = persist.
+
+Q47 | comprehension | E
+The same passage says that firms should give women chances to develop, so that they are ready for senior posts. The purpose is to
+1) help them to move up the ladder
+2) help them to be recruited
+3) help with child care
+4) help them to be seen
+= 1 Recruitment, child care and visibility are not in the text.
+
+Q48 | comprehension | M
+The passage ends: diversity can help a company to perform better, though this is far from certain. The last line implies that
+1) diversity harms performance
+2) its role in better performance is not clear
+3) diversity changes nothing
+4) diversity is bad for employees
+= 2 Options 1, 3 and 4 are too strong.
+
+Q49 | comprehension | E
+The passage calls good management of diversity one of five marks of the firms in a list of the 100 best companies. A place on this list is connected with
+1) popular training needs
+2) corporate social responsibility
+3) managing diversity effectively
+4) respectful treatment of employees
+= 3 The passage names it directly: effectively managing diversity.
+
+Q50 | comprehension | E
+According to the passage, an ageing workforce means that training programmes must consider the needs of younger and older workers. The special need of an ageing workforce concerns
+1) removing prejudice
+2) learning
+3) culture
+4) racial equality
+= 2 Prejudice, culture and race belong to its first point.
+
+Q51 | thin-films | M
+Put in increasing order of temperature: (A) CVD (B) plasma-enhanced CVD (C) atomic layer deposition (D) metal-organic CVD
+1) D, B, C, A
+2) C, B, A, D
+3) C, A, B, D
+4) D, A, B, C
+= 2 C, B, A, D.
+
+Q52 | metallization | M
+Match: (A) bird's beak (B) inverse narrow width effect (C) lowest component density (D) protection against noise and latch-up with (I) STI (II) junction isolation (III) LOCOS (IV) guard ring
+1) A-I, B-III, C-II, D-IV
+2) A-I, B-IV, C-III, D-II
+3) A-III, B-I, C-II, D-IV
+4) A-III, B-II, C-IV, D-I
+= 3 Junction isolation needs much area: C-II. Guard rings collect stray carriers: D-IV.
+
+Q53 | combinational | E
+How many 2 : 1 multiplexers are needed for a 32 : 1 multiplexer?
+1) 31
+2) 32
+3) 16
+4) 15
+= 1 In general, n − 1.
+
+Q54 | multivibrators | M
+In an op-amp astable circuit, R feeds the output back to the capacitor C at the inverting input. $R_2$ goes from the output to the + input and $R_1$ from the + input to ground. The period is
+1) $2RC\ln(1+\frac{2R_2}{R_1})$
+2) $2RC\ln(1+\frac{R_2}{R_1})$
+3) $2RC\ln(1+\frac{2R_1}{R_2})$
+4) $2RC\ln(1+\frac{R_1}{R_2})$
+= 3 The ratio is $1+\frac{2R_1}{R_2}$.
+
+Q55 | memories | M
+Match: (A) cache (B) main memory (C) auxiliary memory (D) portable memory with (I) EPROM (II) DRAM (III) SRAM (IV) MRAM
+1) A-IV, B-II, C-III, D-I
+2) A-III, B-II, C-IV, D-I
+3) A-II, B-IV, C-III, D-I
+4) A-I, B-IV, C-II, D-III
+= 2 Only option 2 has both.
+
+Q56 | state-machines | M
+The smallest number of states of a Mealy machine that detects the sequence 110 is
+1) 5
+2) 4
+3) 3
+4) 6
+= 3 The output comes together with the last 0, so no extra state is needed: 3.
+
+Q57 | laplace | M
+Match: (A) $t^4e^{-at}u(t)$ (B) $u(t)-u(t-4)$ (C) initial value (D) final value with (I) $\lim_{s\to0}sF(s)$ (II) $\lim_{s\to\infty}sF(s)$ (III) $\frac1s(1-e^{-4s})$ (IV) $\frac{24}{(s+a)^5}$
+1) A-III, B-IV, C-I, D-II
+2) A-IV, B-III, C-I, D-II
+3) A-IV, B-II, C-III, D-I
+4) A-IV, B-III, C-II, D-I
+= 4 Initial value: $s\to\infty$ (II). Final value: $s\to0$ (I).
+
+Q58 | electrical-measurement | M
+Ten readings: 98, 101, 102, 97, 101, 100, 103, 98, 106, 99. The precision of the sixth reading is
+1) 0.901
+2) 0.995
+3) 0.899
+4) 0.896
+= 2 1 − 0.5/100.5 = 0.995.
+
+Q59 | energy-bands | E
+Put in increasing order of electron mobility: (A) GaAs (B) Si (C) Ge (D) graphene
+1) B, C, A, D
+2) B, A, C, D
+3) D, A, B, C
+4) C, B, D, A
+= 1 Si about 1400, Ge 3900, GaAs 8500, graphene more than 15,000 cm²/V·s.
+
+Q60 | op-amps | M
+An op-amp drives the gate of a PMOS transistor (source at 1.8 V). Its − input is at 1 V. Its + input is connected to the drain, from which 10 kΩ goes to ground. The drain current is
+1) 100 µA
+2) 160 µA
+3) 140 µA
+4) 180 µA
+= 1 The PMOS stage inverts, so feedback to the + input is negative feedback here. The 1.8 V does not matter.
+
+Q61 | mems-iot | M
+(A) The voltage of a piezoelectric transducer is proportional to the shunt capacitance (B) a sphygmomanometer works very well at very low blood pressure (C) IoT needs lightweight encryption (D) sacrificial layers are used in MEMS (E) the nickel-iron core of an LVDT is slotted lengthwise to reduce eddy currents. Correct are
+1) C, D and E only
+2) A, B and C only
+3) A, B and D only
+4) B, C and E only
+= 1 C, D and E are true.
+
+Q62 | basics-signals | E
+A delayed step $K\,u(t-a)$ is
+1) $Kt$ for $t>0$
+2) $K$ for $t>0$
+3) $K$ for $t>a$ and 0 for $t<a$
+4) $K$ for $t<a$ and 0 for $t>a$
+= 3 So it switches on at $t=a$.
+
+Q63 | am-fm | M
+Match: (A) AM (B) SSB-SC (C) narrowband FM (D) wideband FM with (I) infinitely many sidebands (II) two sidebands (III) one sideband (IV) two sidebands of opposite phase
+1) A-IV, B-I, C-III, D-II
+2) A-II, B-III, C-IV, D-I
+3) A-I, B-II, C-IV, D-III
+4) A-IV, B-III, C-II, D-I
+= 2 AM: two with the same sign: II. Narrowband FM looks like AM, but one sideband has the opposite sign: IV.
+
+Q64 | z-transform | M
+The system $h(n)=(\frac12)^nu(n+3)$ is: (A) unstable (B) stable (C) causal (D) non-causal (E) non-linear and time-varying
+1) A and D only
+2) B and C only
+3) B and D only
+4) B, D and E only
+= 3 It is LTI by definition, so E is wrong.
+
+Q65 | mems-iot | M
+The Casimir effect is connected with
+1) bridges
+2) digital multimeters
+3) transducers in general
+4) MEMS
+= 4 In MEMS and NEMS the gaps are so small that this force can make parts stick.
+
+Q66 | maxwell | M
+A parallel-plate capacitor (5 cm², 3 mm, ε = 2ε₀) has a voltage of 50 sin(10³t) V. The displacement current is
+1) 147.4 cos(10³t) nA
+2) 138.2 cos(10³t) nA
+3) 144.5 sin(10³t) nA
+4) 138.7 sin(10³t) nA
+= 1 Product ≈ 147.4 cos(10³t) nA.
+
+Q67 | emerging-materials | M
+(A) A MOSFET is a three-terminal device (B) a Zener diode is heavily doped (C) electrons in Ge are faster than in Si (D) carbon nanotubes can be semiconductors or conductors (E) the Fermi level of an intrinsic semiconductor lies exactly in the middle of the gap. Correct are
+1) B, C and D only
+2) A and E only
+3) A, B and C only
+4) B, C, D and E only
+= 1 B, C and D are true.
+
+Q68 | microwave-devices | M
+Crossed-field (M-type) tubes among these are: (A) reflex klystron (B) TWT (C) magnetron (D) gyrotron
+1) A, B and C only
+2) C and D only
+3) A and B only
+4) B and C only
+= 2 C and D remain. (Strictly, a gyrotron is a fast-wave tube in a strong magnetic field; some books group it with M-type tubes.)
+
+Q69 | optical | M
+Mercury vapour absorbs a photon of 1400 Å and gives out two photons. One has 1850 Å. The other has
+1) 5212 Å
+2) 5754 Å
+3) 5617 Å
+4) 5542 Å
+= 2 $\lambda=\frac{1400\times1850}{450}=5755$ Å.
+
+Q70 | oxidation-lithography | E
+Which process step decides the critical dimension (CD) of a chip?
+1) oxidation
+2) diffusion
+3) etching
+4) lithography
+= 4 $CD=k_1\frac\lambda{NA}$ is a law of lithography.
+
+Q71 | network-theorems | H
+(A) Superposition holds for any network (B) a reciprocal network has only linear, time-invariant, bilateral, passive elements (C) Tellegen's theorem holds for any lumped network, linear or not (D) Thevenin's theorem holds for any linear network, time-invariant or time-varying (E) Norton's theorem holds only for time-invariant linear networks. Correct are
+1) A, B and D only
+2) B, D and E only
+3) B, C and D only
+4) A, C and E only
+= 3 B, C and D are right.
+
+Q72 | solar-cell | E
+CIGS (copper indium gallium selenide) is used in which solar cells?
+1) thin film
+2) dye-sensitised
+3) perovskite
+4) PERL
+= 1 PERL is a crystalline silicon cell.
+
+Q73 | ac-bridges | E
+Match: (A) Maxwell (B) Schering (C) Wien (D) Kelvin with (I) capacitance (II) low resistance (III) inductance (IV) frequency
+1) A-IV, B-III, C-II, D-I
+2) A-I, B-III, C-IV, D-II
+3) A-III, B-I, C-IV, D-II
+4) A-I, B-IV, C-III, D-II
+= 3 Wien: IV. Kelvin: II.
+
+Q74 | 8051-instructions | M
+An 8051 runs at 11.0592 MHz. MUL AB takes
+1) 1.085 µs
+2) 2.17 µs
+3) 3.255 µs
+4) 4.34 µs
+= 4 4 × 1.085 = 4.34 µs.
+
+Q75 | 8051-timers-serial | E
+In the TMOD register: (A) C/T = 0: pulses come from the crystal (B) C/T = 1: pulses come from outside (C) C/T = 1: it works as a counter (D) C/T = 0: pulses come from outside (E) C/T = 0: it works as a counter. Correct are
+1) B, D and E only
+2) C, D and E only
+3) B, C and D only
+4) A, B and C only
+= 4 A, B and C are right.
+
+Q76 | 8051-architecture | E
+INT0 and INT1 of the 8051 are on the pins
+1) P3.4 and P3.5
+2) P3.3 and P3.4
+3) P3.2 and P3.3
+4) P3.1 and P3.2
+= 3 P3.0 RXD, P3.1 TXD, **P3.2 INT0, P3.3 INT1**, P3.4 T0, P3.5 T1, P3.6 WR, P3.7 RD.
+
+Q77 | 8051-timers-serial | M
+Put these bits of SCON in order from LSB to MSB: (A) REN (B) RB8 (C) TB8 (D) RI (E) TI
+1) A, B, C, D, E
+2) C, B, E, A, D
+3) D, E, B, C, A
+4) E, D, C, B, A
+= 3 From the LSB: RI, TI, RB8, TB8, REN.
+
+Q78 | electrostatics | E
+At the boundary between two dielectrics (no surface charge), which are true? (A) $E_{2t}=D_{1n}$ (B) $E_{1t}=E_{2t}$ (C) $D_{1n}=D_{2n}$ (D) $D_{1n}=E_{1t}$
+1) A, B and D only
+2) B and D only
+3) A, C and D only
+4) B and C only
+= 4 A and D compare E with D: impossible.
+
+Q79 | z-transform | E
+The steps of a convolution in order: (A) fold h[k] to h[−k] (B) shift it (C) multiply it with the input (D) add all products
+1) A, B, C, D
+2) A, C, B, D
+3) B, A, C, D
+4) C, B, A, D
+= 1 $y[n]=\sum x[k]\,h[n-k]$: fold, shift by n, multiply, add.
+
+Q80 | adc-dac | M
+In which ADCs does the conversion time not depend on the size of the input? (A) flash (B) digital ramp (C) successive approximation (D) dual slope
+1) A and D only
+2) C and D only
+3) B and D only
+4) A and C only
+= 4 Digital ramp and dual slope need longer for a larger input.
+
+Q81 | control-stability | E
+$F(s)=\frac{K(s+2)}{s^2(s^2+s+2)(s+1)}$ is a system of which order?
+1) first
+2) second
+3) fourth
+4) fifth
+= 4 Do not mix it with the **type**, which is 2 here (two poles at the origin).
+
+Q82 | transducers-bridges | M
+(A) Piezoelectric sensors are passive (B) the gauge factor is (ΔR/R)/(ΔL/L) (C) a photodiode gives a much larger current than a phototransistor (D) in a spectrum analyser the sawtooth goes only to the horizontal plates (E) the Hall effect can measure magnetic fields. Correct are
+1) A and B only
+2) C and D only
+3) B and C only
+4) B and E only
+= 4 B and E are true.
+
+Q83 | 8051-architecture | M
+Match register and address: (A) accumulator (B) SP (C) TMOD (D) SCON with (I) 98H (II) 81H (III) 89H (IV) E0H
+1) A-II, B-III, C-IV, D-I
+2) A-IV, B-I, C-III, D-II
+3) A-IV, B-II, C-III, D-I
+4) A-II, B-I, C-IV, D-III
+= 3 Addresses that end in 0 or 8 are bit-addressable.
+
+Q84 | mosfet-basics | M
+Put in increasing order of output conductance $g_{ds}$: (A) triode (B) deep triode (C) saturation (D) edge of saturation
+1) B, A, D, C
+2) C, D, A, B
+3) B, A, C, D
+4) A, B, C, D
+= 2 C, D, A, B.
+
+Q85 | laplace | E
+The Laplace transform of $e^{-at}\sin\omega t$ is
+1) $\frac\omega{(s+a)^2+\omega^2}$
+2) $\frac{s+a}{(s+a)^2+\omega^2}$
+3) $\frac s{(s+a)^2+\omega^2}$
+4) $\frac s{(s-a)^2+\omega^2}$
+= 1 Multiplying by $e^{-at}$ replaces s by s + a.
+
+Q86 | scr-triggering | M
+(A) Snubbers protect thyristors against overvoltage and overcurrent stress (B) when the mains fails, a UPS feeds the load from a second AC supply (C) the number of poles at the origin gives the type of a system (D) Mason's formula is $\frac{\sum F_i\Delta_i}{\sum F_i}$ (E) a fast rise of the anode voltage can turn a thyristor on. The best choice is
+1) A, C and D only
+2) A, B and C only
+3) A, C and E only
+4) A, B and E only
+= 3 (A is loosely worded: a snubber limits dv/dt and voltage peaks; a fuse protects against overcurrent.)
+
+Q87 | biomedical | M
+The blocks of an ECG machine from the electrodes to the pen motor: (A) power amplifier (B) bridge output circuit (C) lead selector (D) preamplifier
+1) A, B, C, D
+2) B, C, D, A
+3) C, D, A, B
+4) D, A, C, B
+= 3 Lead selector → preamplifier → power amplifier → bridge output circuit, which drives the pen motor.
+
+Q88 | 8051-timers-serial | E
+Put the 8051 interrupt vectors in rising order of address: (A) INT0 (B) INT1 (C) timer 0 (D) timer 1 (E) serial
+1) A, C, B, D, E
+2) C, A, D, B, E
+3) A, B, C, D, E
+4) E, C, D, A, B
+= 1 0003H INT0, 000BH timer 0, 0013H INT1, 001BH timer 1, 0023H serial.
+
+Q89 | emerging-materials | M
+Match: (A) ZnO (B) graphene (C) SiC (D) quantum well with (I) sp² hybridisation (II) isoelectronic centre in GaP and GaAsP LEDs (III) step-like density of states (IV) wide band gap material
+1) A-III, B-I, C-II, D-IV
+2) A-II, B-IV, C-I, D-III
+3) A-I, B-III, C-IV, D-II
+4) A-II, B-I, C-IV, D-III
+= 4 The Zn-O pair works as an isoelectronic centre for red light in GaP: II. SiC: about 3.3 eV: IV.
+
+Q90 | fermi-carriers | M
+Ge at 300 K has $N_d=2\times10^{14}$, $N_a=0$ and $n_i=2.4\times10^{13}$ cm⁻³. The electron concentration is
+1) 3.58 × 10¹³ cm⁻³
+2) 4.07 × 10¹⁴ cm⁻³
+3) 1.58 × 10¹³ cm⁻³
+4) 2.028 × 10¹⁴ cm⁻³
+= 4 $=10^{14}+1.028\times10^{14}=2.028\times10^{14}$ cm⁻³.
+
+Q91 | transmission-lines | E
+A true TEM mode is supported by a
+1) rectangular waveguide
+2) cylindrical waveguide
+3) coaxial line
+4) microstrip line
+= 3 The coaxial line has both.
+
+Q92 | radar | H
+A 3 GHz radar radiates 200 kW from an antenna with an effective area of 9 m². The power density at 100 nautical miles is
+1) 9.928 mW/m²
+2) 3.189 mW/m²
+3) 7.782 mW/m²
+4) 5.248 mW/m²
+= 4 $\frac{2\times10^5\times9}{0.01\times(1.852\times10^5)^2}=5.25\times10^{-3}$ W/m².
+
+Q93 | motion-force | E
+A potentiometer transducer has a stroke of 3 inches, 5 kΩ and a supply of 5 V. The wiper is 0.9 inch from the grounded end. The output is
+1) 2 V
+2) 1.5 V
+3) 3 V
+4) 3.5 V
+= 2 $V_o=5\times\frac{0.9}3=1.5$ V.
+
+Q94 | pid | E
+Match: (A) PI (B) PD (C) P (D) PID with (I) leaves an offset (II) reduces steady error and improves stability (III) reduces the steady error (IV) amplifies noise
+1) A-I, B-II, C-III, D-IV
+2) A-III, B-IV, C-I, D-II
+3) A-IV, B-III, C-I, D-II
+4) A-II, B-I, C-IV, D-III
+= 2 P: I. PI: III. PD: IV. PID has both advantages: II.
+
+Q95 | block-diagrams | M
+Four second-order systems: (A) poles on the jω axis (B) two equal real poles (C) two different real poles on the left (D) a complex pair on the left. Put them in decreasing order of ζ.
+1) A, B, C, D
+2) C, B, D, A
+3) B, A, D, C
+4) D, B, A, C
+= 2 C, B, D, A.
+
+Q96 | oxidation-lithography | M
+(A) Dry oxidation is faster than wet (B) wet oxidation is faster than dry (C) the gate oxide is made by oxide deposition (D) SiON has a higher dielectric constant than SiO₂ (E) thermal oxidation at high temperature increases fixed oxide charge. Correct are
+1) B and D only
+2) A and D only
+3) C and D only
+4) B, C and E only
+= 1 The gate SiO₂ is grown by dry thermal oxidation, not deposited. Higher temperature **lowers** the fixed charge.
+
+Q97 | logic-families | M
+Put in increasing order of propagation delay: (A) standard 74 (B) advanced Schottky 74AS (C) Schottky 74S (D) low power 74L
+1) A, D, C, B
+2) D, A, C, B
+3) B, C, A, D
+4) A, B, C, D
+= 3 B, C, A, D.
+
+Q98 | power-devices | E
+Which statement about a thyristor is correct?
+1) The latching current is smaller than the holding current
+2) The latching current is the smallest anode current that keeps it on just after turn-on, when the gate signal is removed
+3) The holding current keeps it in the off state
+4) At $V_{BO}$ junctions J1 and J3 break down but J2 does not
+= 2 At forward breakover it is **J2** that breaks down: 4 wrong.
+
+Q99 | mos-inverter | H
+A CMOS cascode amplifier can have these loads: (A) simple current source (B) simple cascode current source (C) low-voltage cascode current source (D) ideal current source. In increasing order of output swing:
+1) A, B, C, D
+2) C, A, B, D
+3) D, C, B, A
+4) B, C, A, D
+= 4 The more it needs, the smaller the swing: B, C, A, D.
+
+Q100 | pll | M
+(A) PLLs are used for frequency synthesis (B) astable multivibrators run freely (C) a second-order low-pass filter falls with 60 dB/decade (D) a voltage-to-frequency converter (VCO) is a part of a PLL (E) an XOR gate can work as a phase-**frequency** detector. Correct are
+1) A, C and E only
+2) A, B and D only
+3) A, D and E only
+4) B, C and D only
+= 2 A, B and D are right.
+
+Q101 | state-machines | M
+Match: (A) dynamic hazard (B) set-up time violation (C) semiconductor memory (D) demultiplexer with (I) synchronous sequential circuit (II) bistable circuit (III) combinational circuit (IV) asynchronous sequential circuit
+1) A-IV, B-I, C-II, D-III
+2) A-III, B-I, C-IV, D-II
+3) A-I, B-IV, C-III, D-II
+4) A-II, B-III, C-IV, D-I
+= 1 Hazards are dangerous above all in asynchronous circuits: IV.
+
+Q102 | combinational | E
+The smallest number of NAND gates for F = AB + CD is
+1) 6
+2) 5
+3) 4
+4) 3
+= 4 Two NAND gates in front, one behind: 3.
+
+Q103 | antennas | E
+Which belong to antennas? (A) gain (B) modulation index (C) cross-polarisation (D) balanced modulator (E) directivity
+1) B, C and D only
+2) C, D and E only
+3) A, C and E only
+4) B, D and E only
+= 3 Gain, cross-polarisation and directivity describe antennas.
+
+Q104 | optical | E
+The responsivity of an ideal photodiode (η = 1, λ in µm) is
+1) λ/2.14 A/W
+2) 2.14/λ A/W
+3) λ/1.24 A/W
+4) 1.24/λ A/W
+= 3 Longer wavelength means more photons in each watt, so more current.
+
+Q105 | digital-modulation | E
+To make PCM one needs: (A) low-pass filter (B) sampler (C) integrator (D) phase shifter (E) quantiser
+1) B, C and D only
+2) C, D and E only
+3) A, C and D only
+4) A, B and E only
+= 4 The low-pass filter stops aliasing, then sampler and quantiser (and encoder) follow.
+
+Q106 | flip-flops-counters | E
+A D flip-flop has $\bar Q$ connected to D and a clock of 1 kHz. The frequency at Q is
+1) 2 kHz
+2) 0.5 kHz
+3) 1.5 kHz
+4) 2.5 kHz
+= 2 1 kHz/2 = 0.5 kHz.
+
+Q107 | oxidation-lithography | E
+The usual lithography for making **masks** is
+1) EUV
+2) ion beam
+3) electron beam
+4) X-ray
+= 3 It is too slow for wafers but right for masks.
+
+Q108 | power-devices | H
+Match: (A) CoolMOS (B) $V_{BR1}=V_{BR2}\pm0.1V_{BR2}$ (C) $e_g=k_v\omega i_f$ (D) $V_P=\eta V_{BB}+V_D$ with (I) PUT (II) DIAC (III) power transistor (IV) DC motor
+1) A-III, B-II, C-IV, D-I
+2) A-III, B-IV, C-II, D-I
+3) A-II, B-I, C-III, D-IV
+4) A-I, B-II, C-IV, D-III
+= 1 CoolMOS is a power MOSFET with a very low on-resistance: III. The formula with η belongs to UJT and PUT: I.
+
+Q109 | two-port | E
+A two-port with transmission parameters A, B, C, D ends in $Z_L$. Its input impedance is
+1) $\frac{A+BZ_L}{C+DZ_L}$
+2) $\frac{AZ_L+C}{BZ_L+D}$
+3) $\frac{A+CZ_L}{B+DZ_L}$
+4) $\frac{AZ_L+B}{CZ_L+D}$
+= 4 Check: a plain wire (A = D = 1, B = C = 0) gives $Z_L$. Good.
+
+Q110 | instruments-cro | M
+To find an unknown frequency (on the vertical plates) from a Lissajous figure:
+1) horizontal loops ÷ vertical loops × known frequency
+2) vertical loops ÷ horizontal loops × known frequency
+3) horizontal loops ÷ vertical loops ÷ known frequency
+4) vertical loops ÷ horizontal loops ÷ known frequency
+= 1 Options 3 and 4 divide by the known frequency and do not even give hertz.
+
+Q111 | process-measurement | M
+Put these thermocouples in falling order of their highest temperature: (A) iron-constantan (B) chromel-alumel (C) copper-constantan (D) chromel-constantan
+1) D, B, C, A
+2) C, D, B, A
+3) A, B, C, D
+4) B, A, D, C
+= 4 Only option 4 fits. (Tables differ on iron-constantan and chromel-constantan, both below about 1000 °C.)
+
+Q112 | 8051-architecture | E
+The 8051 chip has
+1) 128 bytes RAM, 4 timers, 6 interrupts, 8K ROM
+2) 256 bytes RAM, 2 timers, 4 interrupts, 4K ROM
+3) 128 bytes RAM, 2 timers, 6 interrupts, 4K ROM
+4) 256 bytes RAM, 4 timers, 6 interrupts, 8K ROM
+= 3 The six interrupts include reset; without it there are five.
+
+Q113 | mosfet-basics | M
+$V_b$ and $V_{DD}$ are fixed, X is the output. Which can be a current source? (A) NMOS, gate $V_b$, drain $V_{DD}$, source X (B) PMOS, gate $V_b$, source $V_{DD}$, drain X (C) NMOS, gate $V_b$, source ground, drain X (D) NMOS with gate and drain joined at X, source ground
+1) A, B and C only
+2) C and D only
+3) B and C only
+4) A and D only
+= 3 In A the source moves with X (source follower). In D the gate moves (diode-connected).
+
+Q114 | basics-signals | E
+Match: (A) u[n] (B) δ[n] (C) even part (D) odd part with (I) ½(f[n] + f[−n]) (II) u[n] − u[n−1] (III) Σδ[m] from −∞ to n (IV) ½(f[n] − f[−n])
+1) A-III, B-II, C-I, D-IV
+2) A-II, B-III, C-I, D-IV
+3) A-III, B-II, C-IV, D-I
+4) A-IV, B-I, C-II, D-III
+= 1 Even: plus sign. Odd: minus sign.
+
+Q115 | optical | M
+A fibre has core index 1.55 and cladding index 1.5. The numerical aperture and acceptance angle are about
+1) 0.494, 46°
+2) 0.494, 23.2°
+3) 0.394, 23.2°
+4) 0.394, 46°
+= 3 $\sin^{-1}0.39\approx23^\circ$.
+
+Q116 | control-stability | H
+A root locus begins at poles $-1\pm j\sqrt3$, has one zero at −2 and meets the real axis at −4. (A) There are 3 loci (B) one locus goes to infinity (C) there is one asymptote (D) the angle of departure is 150° (E) the centroid is at −4. Correct are
+1) A, B and C only
+2) B, C and D only
+3) B, C and E only
+4) A, C and E only
+= 2 Centroid = (−2 + 2)/1 = 0; −4 is the break-in point: E wrong.
+
+Q117 | led-lcd | M
+The layers of a VCSEL (vertical cavity surface emitting laser) from bottom to top: (A) n⁺ substrate (B) p⁺ mirror (DBR) (C) active region with quantum wells (D) n⁺ mirror (DBR)
+1) A, D, C, B
+2) A, D, B, C
+3) C, A, D, B
+4) C, A, B, D
+= 1 Light leaves upwards through the surface.
+
+Q118 | combinational | M
+Which can be made with 2 : 1 multiplexers? (A) A ⊕ B (B) $A\bar B+CB$ (C) $\overline{A+B}$ (D) $A\bar B$ (E) $Q_{n+1}=Q_n\overline{En}+D\cdot En$
+1) B only
+2) B, C and D only
+3) A, B, C and D only
+4) A, B, C, D and E
+= 4 E is a D latch: a multiplexer with its output fed back to one input.
+
+Q119 | doping-etching | E
+Which process etches equally in all directions (isotropic)?
+1) chemical mechanical polishing
+2) wet chemical etching
+3) ion-enhanced chemical etching
+4) purely physical plasma etching
+= 2 Ions come straight down: anisotropic.
+
+Q120 | doping-etching | E
+(A) Limited source diffusion gives a Gaussian profile (B) constant source diffusion gives an error function profile (C) ion implantation gives an error function profile (D) ion implantation gives a Gaussian profile (E) limited source diffusion gives an error function profile. Correct are
+1) A, B and D only
+2) A and C only
+3) A and D only
+4) C and E only
+= 1 Implanted ions: Gaussian around the projected range.
+
+Q121 | 8051-instructions | E
+CLR C; MOV A, #3FH; MOV R3, #23H; SUBB A, R3. Then
+1) A = 2CH, CY = 0
+2) A = 1CH, CY = 1
+3) A = 2CH, CY = 1
+4) A = 1CH, CY = 0
+= 4 3F is larger than 23, so there is no borrow: CY = 0.
+
+Q122 | mesh-nodal | M
+A 10 V source with 1 Ω + 1 Ω feeds node P. From P, 1 Ω goes to ground and 1 Ω to node Q. At Q, a 5 V source with 2 Ω in series and the load $R_L=2$ Ω are connected to ground. The load current is
+1) 3.25 A
+2) 1.41 A
+3) 2.50 A
+4) 0.25 A
+= 2 $I_L=2.8125/2=1.41$ A.
+
+Q123 | waveguides | H
+A waveguide (a = 1.5 cm, b = 0.8 cm, filled with ε = 9ε₀) has $H_x=2\sin\frac{\pi x}a\cos\frac{3\pi y}b\sin(\pi10^{11}t-\beta z)$. The cut-off frequency is
+1) 37.25 GHz
+2) 28.57 GHz
+3) 19.05 GHz
+4) 12.85 GHz
+= 3 $0.5\times10^8\times380.9=19.05$ GHz.
+
+Q124 | zener-tunnel | E
+Match: (A) Schottky (B) tunnel (C) Zener (D) varactor with (I) voltage regulator (II) high-speed switch (III) tuning an LC circuit (IV) rectifier for low voltage and high current
+1) A-I, B-II, C-III, D-IV
+2) A-IV, B-II, C-III, D-I
+3) A-III, B-II, C-IV, D-I
+4) A-IV, B-II, C-I, D-III
+= 4 Zener: I. Varactor: III. Schottky: small forward drop: IV. Tunnel: II.
+
+Q125 | solar-cell | M
+(A) In an intrinsic semiconductor $n_0=N_C\,e^{-(E_C-E_{Fi})/kT}$ (B) a tunnel diode is degenerately doped (C) the fill factor is $\frac{I_{sc}V_{oc}}{I_mV_m}$ (D) metal on n-type rectifies if $\Phi_m<\Phi_s$ (E) the diffusion capacitance is $C(0)/(1+|V_R/V_K|)^n$. Correct are
+1) A and E only
+2) D and E only
+3) A and B only
+4) B and C only
+= 3 A and B are right.
+
+Q126 | am-fm | M
+The same tone $A_m\sin\omega_mt$ modulates a carrier in frequency ($k_f$) and in phase ($k_p$). The two modulation indices are equal if $k_f/k_p$ is
+1) $1/\omega_m^2$
+2) $\omega_m$
+3) $1/\omega_m$
+4) $2\omega_m$
+= 2 $\frac{k_f}{k_p}=\omega_m$.
+
+Q127 | 8051-timers-serial | E
+For the mode bits of TMOD: (A) mode 0 is a 13-bit timer (B) mode 1 is 8-bit auto-reload (C) mode 0 is a 16-bit timer (D) mode 2 is 8-bit auto-reload (E) mode 1 is a 16-bit timer. Correct are
+1) A, D and E only
+2) A, B and D only
+3) B and C only
+4) A and B only
+= 1 Mode 0: 13 bits (A). Mode 1: 16 bits (E). Mode 2: auto-reload (D).
+
+Q128 | plane-waves | E
+Match medium and property: (A) free space (B) lossless dielectric (C) lossy dielectric (D) good conductor with (I) σ ≈ 0, $\epsilon_r\epsilon_0$, $\mu_r\mu_0$ (II) σ ≈ ∞ or σ ≫ ωε (III) σ ≠ 0, $\epsilon_r\epsilon_0$, $\mu_r\mu_0$ (IV) σ = 0, ε₀, µ₀
+1) A-IV, B-I, C-III, D-II
+2) A-I, B-II, C-III, D-IV
+3) A-I, B-IV, C-III, D-II
+4) A-II, B-IV, C-I, D-III
+= 1 Lossless: σ ≈ 0: I. Lossy: σ not zero: III.
+
+Q129 | mos-scaling | M
+Put in the order of their introduction in chips: (A) gate-all-around FET (B) high-k metal gate (C) strained silicon (D) FinFET
+1) C, B, D, A
+2) D, A, C, B
+3) D, A, B, C
+4) B, C, D, A
+= 1 Strained Si about 2003, high-k metal gate 2007, FinFET 2011, gate-all-around about 2022.
+
+Q130 | antennas | E
+Match antenna and radiation resistance: (A) Hertzian dipole (B) half-wave dipole (C) quarter-wave monopole (D) small loop with (I) $\frac{320\pi^4S^2}{\lambda^4}$ (II) $80\pi^2(\frac{dl}\lambda)^2$ (III) 36.5 Ω (IV) 73 Ω
+1) A-IV, B-III, C-II, D-I
+2) A-II, B-IV, C-III, D-I
+3) A-I, B-II, C-III, D-IV
+4) A-II, B-I, C-III, D-IV
+= 2 Half-wave 73 Ω, monopole half of it, 36.5 Ω.
+
+Q131 | microwave-devices | E
+The parts of a two-cavity klystron in the direction of the beam: (A) catcher cavity (B) buncher cavity (C) cathode (D) anode (E) collector
+1) C, A, D, B, E
+2) C, D, B, A, E
+3) E, D, C, B, A
+4) A, B, C, D, E
+= 2 Cathode → anode (speeds up the beam) → buncher → catcher → collector.
+
+Q132 | mos-scaling | M
+Which one is not used (alone) as a gate dielectric in CMOS technology?
+1) SiO₂
+2) Si₃N₄
+3) SiON
+4) HfO₂
+= 2 It serves as mask, spacer and charge store in memories.
+
+Q133 | oscillators | E
+An RC phase shift oscillator with an op-amp and three equal RC sections has
+1) $f=\frac1{2\pi\sqrt{RC}}$, $R_f/R_1=9$
+2) $f=\frac1{2\pi\sqrt6RC}$, $R_f/R_1=29$
+3) $f=\frac1{2\pi\sqrt6RC}$, $R_f/R_1=9$
+4) $f=\frac1{2\pi\sqrt{6RC}}$, $R_f/R_1=29$
+= 2 $f=\frac1{2\pi\sqrt6\,RC}$: only the 6 is under the root. RC under a root would not give hertz.
+
+Q134 | control-stability | H
+A closed loop has the denominator $s(s^2+s+1)(s+4)+K$. It is stable for
+1) 0 < K < 84/5
+2) 0 < K < 84/25
+3) 1 < K < 84/5
+4) 1 < K < 84/25
+= 2 Last row: K > 0.
+
+Q135 | multivibrators | M
+A triangle generator has a comparator ($R_2$ from its output to its + input, $R_1$ from the integrator output to the + input) and an integrator with R and C. The frequency is
+1) $\frac{R_1R_2}{4RC}$
+2) $\frac{R_2}{4R_1RC}$
+3) $\frac{4R_1R_2}{RC}$
+4) $\frac{4RC}{R_1R_2}$
+= 2 $f=\frac{R_2}{4R_1RC}$. Only this option even has the unit hertz.
+
+Q136 | led-lcd | E
+Which LED material gives the shortest wavelength?
+1) AlGaAs
+2) InAlGaP
+3) InGaN
+4) GaAsP
+= 3 InGaN: blue and green. AlGaAs: red and infrared. InAlGaP: red to yellow-green. GaAsP: red to yellow.
+
+Q137 | am-fm | M
+$x(t)=1.5\cos(190\times10^3\pi t)+5\cos(200\times10^3\pi t)+1.5\cos(210\times10^3\pi t)$. The ratio of sideband power to carrier power is
+1) 0.66
+2) 0.50
+3) 0.18
+4) 0.70
+= 3 Check: m = 0.6 and $m^2/2=0.18$.
+
+Q138 | amplifiers | M
+Match: (A) common emitter (B) common collector (C) common base (D) common emitter with $R_E$ with (I) voltage gain below one (II) fairly high input resistance (III) low input resistance (IV) low distortion
+1) A-II, B-III, C-I, D-IV
+2) A-II, B-I, C-III, D-IV
+3) A-III, B-I, C-II, D-IV
+4) A-IV, B-III, C-I, D-II
+= 2 $R_E$ gives feedback, so less distortion: IV. CE takes what remains: II.
+
+Q139 | receivers | E
+The blocks of a superheterodyne receiver in order: (A) mixer (B) detector (C) IF amplifier (D) RF amplifier
+1) A, B, C, D
+2) D, C, B, A
+3) C, D, A, B
+4) D, A, C, B
+= 4 RF amplifier → mixer → IF amplifier → detector.
+
+Q140 | smps-ups | M
+The transformer becomes smaller in
+1) switched-mode AC supplies
+2) resonant AC supplies
+3) bidirectional AC supplies
+4) switched-mode and resonant AC supplies
+= 4 $E=4.44fN\phi$: high frequency needs less iron.
+
+Q141 | am-fm | E
+With carrier amplitude $A_c$ and message amplitude $A_m$, the AM modulation index is
+1) $A_c/A_m$
+2) $A_m/A_c$
+3) $A_c^2/A_m^2$
+4) $1/A_c$
+= 2 $m=A_m/A_c$. It should not go above 1.
+
+Q142 | mobile-satellite | E
+For hexagonal cells with cluster size N, D/R equals
+1) 5N
+2) 1/(3N)
+3) 3N
+4) $\sqrt{3N}$
+= 4 $D=R\sqrt{3N}$.
+
+Q143 | am-fm | E
+The picture signal of (analog) television is sent with
+1) PM
+2) FM
+3) AM
+4) VSB
+= 4 VSB keeps one sideband and a small rest of the other. The sound uses FM.
+
+Q144 | am-fm | E
+A 400 W carrier is modulated to a depth of 75%. The total power is
+1) 512.5 W
+2) 242 W
+3) 378 W
+4) 400 W
+= 1 $400(1+\frac{0.75^2}2)=400\times1.28125=512.5$ W.
+
+Q145 | am-fm | M
+A transmitter radiates 9 kW without and 10.125 kW with sine modulation. A second sine wave with index 0.4 is added. The total power is
+1) 7.45 kW
+2) 10.84 kW
+3) 9.90 kW
+4) 12.74 kW
+= 2 $9(1+0.205)=10.84$ kW.
+
+Q146 | logic-families | M
+In a DTL gate, inputs A, B and C go through diodes to a point pulled up by 5 kΩ; from there two diodes lead to the base of a transistor whose collector is Y. The function is
+1) $\overline{A+B+C}$
+2) $\overline{ABC}$
+3) A + B + C
+4) ABC
+= 2 NAND.
+
+Q147 | mos-inverter | M
+The NMOS part of a CMOS gate has A in parallel with the series connection of B and (C parallel D). The output is
+1) $A+B(C+D)$
+2) $\bar A\cdot(\bar B+\overline{C+D})$
+3) $\bar A\cdot(\bar B+CD)$
+4) $(A+B)(C+D)$
+= 2 De Morgan: $\bar A\cdot(\bar B+\overline{C+D})$.
+
+Q148 | logic-families | E
+A TTL gate has $V_{OH}=2.4$, $V_{OL}=0.4$, $V_{IH}=2$ and $V_{IL}=0.8$ V. The high-state noise margin is
+1) 1.6 V
+2) 1.2 V
+3) 0.4 V
+4) 2.2 V
+= 3 The low-state margin is $0.8-0.4=0.4$ V too.
+
+Q149 | mos-inverter | H
+Four NMOS pass transistors ($V_T=0.5$ V). The output of each drives the gate of the next. First: gate 3 V, input 3 V. Second: input 3 V. Third: input 2 V. Fourth: input 1 V. The final output is
+1) 1 V
+2) 1.5 V
+3) 2 V
+4) 2.5 V
+= 1 Fourth: min(1, 1.0) = 1 V.
+
+Q150 | logic-families | E
+A TTL gate has $I_{OH}=400$ µA, $I_{IH}=40$ µA, $I_{OL}=16$ mA and $I_{IL}=1.6$ mA. The fan-out is
+1) 5
+2) 40
+3) 4
+4) 10
+= 4 Fan-out 10.

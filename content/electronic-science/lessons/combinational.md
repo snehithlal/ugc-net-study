@@ -33,6 +33,10 @@ A half adder needs **5** NAND gates; a full adder **9**.
 
 **BCD adder:** add in binary. If the result is **above 9 or a carry appears, add 0110**. It skips the six unused codes.
 
+## Also asked in the exam
+
+**Counting:** an n : 1 multiplexer needs n − 1 multiplexers of 2 : 1 (32 : 1 needs 31). A 2 : 1 multiplexer can make every logic function, and even a latch.
+
 ::: example BCD addition
 **Question.** Add 7 and 8 in BCD.
 

@@ -99,6 +99,14 @@ About 1200 the university was destroyed. It is said that its library burned for 
 The **Kothari Commission** (1964-66).
 :::
 
+## Also asked in the exam
+
+**AICTE schemes:** PRAGATI (girls), SAKSHAM (specially-abled students), QIP (teachers' development), MODROB (modern laboratories).
+
+**GATS** (WTO, General Agreement on Trade in Services) treats higher education as a service; it stands behind the entry of foreign universities.
+
+**Philosophy words that are asked:** Charvaka is a *nastika* school. *Sharantrayi* (three refuges) is the first step of pabbajja. The five *kleshas* of Yoga are avidya, asmita, raga, dvesha and abhinivesha. Mandukya is an Upanishad.
+
 ::: exam
 Order of commissions, body and task, ancient centre and founder, NEP numbers, articles of the Constitution. **Look at the news once more in the last week.**
 :::

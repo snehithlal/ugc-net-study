@@ -83,6 +83,10 @@ Delay the gate pulse by the **firing angle α** and you choose how much of each 
 
 For $\alpha>90°$ the last one becomes negative: **inverter** mode, power goes back.
 
+## Also asked in the exam
+
+**CoolMOS:** a power MOSFET with a super-junction drift layer. It has a much lower on-resistance at high voltage. **PUT:** a programmable UJT; $V_P=\eta V_{BB}+V_D$, where outside resistors set η.
+
 ::: example half-wave control
 **Question.** $V_m=325$ V, α = 60°. Find the average output of a half-wave controlled rectifier.
 

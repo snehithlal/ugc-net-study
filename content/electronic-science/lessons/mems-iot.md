@@ -56,6 +56,10 @@ On that chip is a comb of silicon, thinner than a hair, hanging on silicon sprin
 
 An **IMU** = 3-axis accelerometer + 3-axis gyroscope (6 axes); + magnetometer = 9 axes.
 
+## Also asked in the exam
+
+**Casimir effect.** Two uncharged plates less than a micrometre apart in vacuum attract each other. It is a quantum effect. In MEMS and NEMS the gaps are so small that this force can make parts stick.
+
 ::: example capacitive sensor
 **Question.** Plates of $1$ mm², gap 2 µm. Find C, and the change if the gap shrinks by 0.1 µm.
 

@@ -49,6 +49,10 @@ Let the signal speed up some electrons and slow down others. After some distance
 
 **Gunn frequency:** $f=\dfrac{v}{L}$ with $v\approx10^7$ cm/s.
 
+## Also asked in the exam
+
+**Gyrotron:** electrons spiral in a strong magnetic field and give very high power at millimetre waves. Some books group it with the crossed-field (M-type) tubes.
+
 ::: example Gunn diode
 **Question.** The active length is 10 µm. Find the frequency.
 

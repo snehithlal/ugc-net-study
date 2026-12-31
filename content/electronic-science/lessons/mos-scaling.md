@@ -12,6 +12,10 @@ But there is a limit. If you shrink a door to one centimetre, the furniture no l
 
 In 1965 Gordon Moore, later a founder of Intel, noticed that the number of transistors on a chip **doubles about every two years** (he first said every year). It is an observation, not a law of physics.
 
+## Also asked in the exam
+
+**Order of introduction:** strained silicon (about 2003), high-k metal gate (2007), FinFET (2011), gate-all-around (about 2022).
+
 ::: example doubling
 **Question.** A chip has 1 billion transistors. By Moore's law, how many after 10 years?
 

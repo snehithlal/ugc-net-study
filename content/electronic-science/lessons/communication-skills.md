@@ -91,6 +91,12 @@ McLuhan: *"The medium is the message"*; **global village**. India: Akashvani (Al
 The **voice and face**. When words and body disagree, people trust the body.
 :::
 
+## Also asked in the exam
+
+**Three selective processes:** selective **exposure** (I choose what I see), selective **perception** (I understand it in my own way), selective **retention** (I remember what suits me).
+
+**Genre** = kind of film or book: comedy, tragedy, satire.
+
 ::: exam
 Match type and definition (kinesics, proxemics), models and names, barrier from a short story, media theories, the order of the parts.
 :::

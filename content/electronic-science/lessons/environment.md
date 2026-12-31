@@ -77,6 +77,16 @@ In November 2026, about **56%** of India's installed power capacity was non-foss
 No. Microbes use much oxygen to break down the dirt. Fish cannot breathe.
 :::
 
+## Also asked in the exam
+
+**Latest climate conferences:** COP26 Glasgow (2021), COP28 UAE (2023: move away from fossil fuels), **COP29 Baku, Azerbaijan** (2024: new finance goal, at least 300 billion dollars a year by 2035), COP30 Belém, Brazil (2025).
+
+**Green accounting:** natural resources and damage to them are counted in money beside GDP. **Carrying capacity** is different: the number of individuals that a place can support.
+
+**Hidden water (roughly):** house > car > jeans > T-shirt > bread.
+
+**Radioactive substances in the body:** iodine-131 → thyroid; strontium-90 → bones; caesium-137 → muscles and soft tissue; plutonium-239 → bones and liver.
+
 ::: exam
 Years and agreements in order, SDG number, pollutant and illness, PM2.5, primary or secondary pollutant, India's targets. Check the newest numbers a week before the exam.
 :::

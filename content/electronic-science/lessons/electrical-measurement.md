@@ -30,6 +30,10 @@ $$R_{sh}=\frac{R_m}{n-1}\ \text{(parallel, ammeter)}\qquad R_s=R_m(n-1)\ \text{(
 
 **Ayrton (universal) shunt:** several shunt resistors in series stay connected across the meter all the time, and a switch chooses the tap. The meter is never without a shunt, even while the range is being changed. In the lower ranges, a part of the shunt lies in series with the meter.
 
+## Also asked in the exam
+
+**Precision of one reading:** $1-\left\lvert\dfrac{x_n-\bar x}{\bar x}\right\rvert$, where $\bar x$ is the mean of all readings.
+
 ::: example shunt and multiplier
 **Question.** A meter: 1 mA, 100 Ω. Make it (a) 100 mA, (b) 10 V.
 

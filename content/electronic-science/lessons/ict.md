@@ -84,6 +84,10 @@ Kinds: **G2C** (citizens), **G2B** (business), **G2G**, **G2E** (employees). **D
 **Bcc.**
 :::
 
+## Also asked in the exam
+
+**Educational radio and TV of IGNOU:** Gyan Vani (FM radio), Gyan Darshan (TV). **RJ45** is the plug of a network cable. **MAC** is an address, not a device.
+
 ::: exam
 Full forms, unit order (KB to YB), RAM and ROM, which protocol sends mail, scheme and purpose, virus or worm.
 :::

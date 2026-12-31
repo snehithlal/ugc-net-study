@@ -1660,3 +1660,615 @@ Check: sum of $x_1$ (0) × sum of $x_2$ (1) = 0, and 3 + 0 − 3 − 2 + 2 = 0. 
 Feedback 0.9 → $1-0.9z^{-1}$.
 Feedback −0.3, −0.7 → $1+0.3z^{-1}+0.7z^{-2}$.
 Forward +0.75 → $1+0.75z^{-1}$ in the numerator.
+@2026-06-q1
+~ First find the number of women in each college.
+Women: B = 500 × 1/5 = 100, C = 700 × 3/7 = 300, D = 600 × 1/3 = 200. Total 600.
+Postgraduates: 60 + 150 + 60 = 270.
+270/600 = 45%. (Do not average 60, 50 and 30: the groups have different sizes.)
+@2026-06-q2
+~ Urban part of A is 7/10.
+A: 400 × 7/10 = 280. B: 500 × 4/5 = 400.
+680 out of 900.
+680/900 = 75.56%.
+@2026-06-q3
+~ "Less than the men": divide by the men.
+Men 400, women 300.
+Difference 100, divided by 400.
+25%. The ratio alone is enough: (4 − 3)/4.
+@2026-06-q4
+~ Multiply and add.
+48 + 60 + 150 + 60.
+= 318. (720 is the number of all women: a trap.)
+@2026-06-q5
+~ Take the urban part of each.
+280 + 400 + 400 + 300.
+= 1380.
+@2026-06-q6
+~ In which method does the researcher live with the group? In which is he absent?
+Highest: participant observation (D). Lowest: a questionnaire, which can come by post (C).
+Only option 2 begins with D and ends with C.
+@2026-06-q8
+~ MODROB: **mod**ernisation and **r**emoval of **ob**solescence.
+PRAGATI: girls. SAKSHAM: specially-abled students.
+QIP = Quality Improvement Programme for teachers. MODROB renews old laboratories.
+A-IV, B-II, C-I, D-III.
+@2026-06-q9
+~ Altruism: do it for another person.
+Threat: something bad will follow: III. Promise: a reward: II.
+Liking: friendly words first: I. Altruism: for my sake: IV.
+@2026-06-q10
+~ Norm = compared with others.
+Norm: rank among others: I. Criterion: a fixed standard: II.
+Self: compared with your own past: III. Competency: can you do the task: IV.
+@2026-06-q11
+~ It begins with the mouth of the baby.
+Oral (first year), anal (1 to 3), phallic (3 to 6), latency (6 to puberty), genital.
+B, C, A, E, D.
+@2026-06-q12
+~ Who speaks and who listens?
+In a lecture the teacher gives and the pupils receive.
+In the other methods the learners are active.
+@2026-06-q13
+~ Deduction: from general to particular.
+Theory first (C), then a hypothesis from it (B).
+Data (A), analysis (E), specific result (D).
+@2026-06-q14
+~ Statement A describes something else.
+A is the definition of carrying capacity, so options 1 and 2 fall.
+B, C and D together describe green accounting.
+E is also a true sentence, but it says nothing about what green accounting is. So 4 is the best choice (the official key may differ).
+@2026-06-q15
+~ Two of the five are theories of mass media.
+Innovation diffusion (Rogers) and agenda setting (McCombs, Shaw) belong to mass communication.
+Take out B and D: A, C and E remain.
+@2026-06-q16
+~ First nature, then the voices of the people, then learning and duty, then the goddess.
+The song (Bankim Chandra Chatterjee, in the novel Anandamath) begins with A and C, which praise the land.
+Then B, then E, and D follows after E.
+@2026-06-q17
+~ He gives the field a stimulus and watches the reaction.
+Example: people of different groups send the same job application, and the replies are compared.
+The researcher stimulates the field, so it is not a mere investigation.
+@2026-06-q18
+~ The open university also has Gyan Darshan on television.
+Gyan Vani (radio) and Gyan Darshan (TV) are run by IGNOU for distance learners.
+@2026-06-q20
+~ Pre-active = planning before the class.
+B is wrong: you must know your learners **before** or at the start, so options 2, 3 and 4 fall.
+A and C are planning: both true.
+(D is also usually called true, but no option has A, C and D.)
+@2026-06-q21
+~ Select before you delete, and confirm last.
+Open (A), tick (D), delete (B), empty the trash (E), confirm (C).
+@2026-06-q22
+~ One does not exist, and one is an address or a protocol layer.
+RJ45 is the plug of a network cable; gateway and modem are devices.
+DJ45 does not exist. MAC is a sublayer and an address, not a device.
+A and E.
+@2026-06-q23
+~ K, M, G, T: three zeros more each time.
+KB 10³, MB 10⁶, GB 10⁹, TB 10¹².
+@2026-06-q24
+~ Charvaka does not accept the Vedas.
+Charvaka: nastika, III. Mandukya: Upanishad, II.
+Sharantrayi: taking refuge in Buddha, Dhamma and Sangha, I.
+Kleshas in Yoga: avidya, asmita, raga, dvesha, abhinivesha: IV.
+@2026-06-q25
+~ It was called "the finance COP" (2024).
+COP29 in Baku agreed on a new goal: at least 300 billion dollars a year by 2035.
+COP26: Glasgow pact. COP28: loss and damage fund and moving away from fossil fuels.
+@2026-06-q26
+~ Hasty = too quick.
+C and E say the opposite of the truth.
+A, B and D remain.
+@2026-06-q27
+~ Denotation: all the things to which the word applies.
+Denotation = extension: how far the term reaches, its area and limit.
+Intension belongs to **connotation**, the qualities that the word means. So options with B fall. "Aim" has nothing to do with it.
+@2026-06-q28
+~ Multiply top and bottom by $\sqrt5-2$.
+$a=(\sqrt5-2)^2=9-4\sqrt5$ and $\frac1a=9+4\sqrt5$.
+Sum 18, difference $8\sqrt5$.
+$a^2+\frac1{a^2}=18^2-2=322$; half is 161.
+$\frac1{a^2}-a^2=18\times8\sqrt5=144\sqrt5$.
+@2026-06-q29
+~ Exposure, perception, retention: three steps.
+Exposure: what you let come to you: option 2.
+Option 1 is selective retention, option 3 selective perception.
+@2026-06-q30
+~ "What … of film do you like?"
+Genre = kind. Typecast means giving an actor the same kind of role again and again.
+@2026-06-q31
+~ Education is treated as a **service**.
+GATS (WTO, 1995) lists higher education among the services.
+Incheon 2015 is about Education 2030 and SDG 4.
+@2026-06-q32
+~ Begin with Popper.
+Popper: a theory must be open to being proved false: I. Comte: father of positivism: IV.
+Weber: *Verstehen*, understanding meaning: II. Wallace: feminist sociology: III.
+@2026-06-q33
+~ You notice something first.
+Observe (B) → guess (C) → collect (D) → analyse (A) → decide (E).
+@2026-06-q34
+~ Which one only shows?
+A monitor is an output device.
+The other four bring data into the computer. (A touch screen is both.)
+@2026-06-q35
+~ Universal statements shade, particular ones put a cross.
+All S are P: no S outside P, so that part is empty: I.
+No S is P: the common part is empty: II.
+Some S are P: III. Some S are not P: IV.
+@2026-06-q36
+~ LCM of fractions = LCM of the tops ÷ HCF of the bottoms.
+A = 300. C = 75. D = 36. E = 0.5.
+B = LCM(25, 40, 50)/HCF(3, 9, 6) = 200/3 = 66.7.
+300 > 75 > 66.7 > 36 > 0.5.
+@2026-06-q37
+~ BSA and SRA, both in the United Kingdom.
+Textbooks of social research name the BSA and the SRA (besides the ESRC and the American Sociological Association).
+@2026-06-q38
+~ Jeans need more cotton than a T-shirt.
+House: millions of litres. Car: some hundred thousand.
+Jeans about 8,000 to 10,000 litres, T-shirt about 2,700, a loaf of bread some hundreds.
+@2026-06-q39
+~ "All sections of the community."
+D and E exclude people, against the idea of the question.
+A, B and C remain.
+@2026-06-q40
+~ Strontium behaves like calcium.
+Strontium goes to bones: only option 1 has B-II.
+Caesium behaves like potassium: muscles and soft tissue. Plutonium: liver and bones.
+Remember for other exams: iodine-131 really collects in the **thyroid**, which is missing in this list.
+@2026-06-q41
+~ What is the "known"?
+The known is what the pupil already has in the head.
+New knowledge is tied to it.
+@2026-06-q42
+~ Can an animal be a dog and a cat?
+No dog is a cat: A and C are apart.
+Some dogs and some cats are pets: B overlaps both.
+@2026-06-q43
+~ Find m : n first.
+60m + 81n = 70m + 70n → 11n = 10m → m : n = 11 : 10.
+m − n = 1 part, m + n = 21 parts.
+A = 21, B = 11, E = 10 are right. C and D are fractions below 1.
+@2026-06-q44
+~ sin² + cos² = 1.
+A = 1 + 1 = 2. B = 1 + 0 = 1.
+C = 1.5 + 1.5 + 1 = 4. D = 2 + 1.5 + 2.5 = 6.
+@2026-06-q45
+~ LCM × HCF = product of the two numbers.
+xy = 96, x + y = 20.
+x² + y² = 20² − 2 × 96 = 400 − 192 = 208. (The numbers are 12 and 8.)
+@2026-06-q46
+~ Which word means "go on"?
+"Will continue" = persist.
+@2026-06-q47
+~ "Senior posts" = higher positions.
+Development prepares them for advancement: moving up.
+Recruitment, child care and visibility are not in the text.
+@2026-06-q48
+~ "Can … though far from certain."
+The writer sees a possibility, not a certainty: ambiguity.
+Options 1, 3 and 4 are too strong.
+@2026-06-q49
+~ Find the sentence with the list.
+The passage names it directly: effectively managing diversity.
+@2026-06-q50
+~ Training = learning.
+The passage connects age with learning-related needs.
+Prejudice, culture and race belong to its first point.
+@2026-06-q51
+~ What does the plasma replace?
+ALD about 100 to 350 °C. PECVD 200 to 400 °C, because the plasma gives the energy instead of heat.
+Ordinary CVD 400 to 900 °C, MOCVD of III-V and nitride layers 500 to above 1000 °C.
+C, B, A, D.
+@2026-06-q52
+~ The bird's beak belongs to LOCOS.
+Oxide creeps under the nitride in LOCOS: A-III.
+In STI the gate field is stronger at the trench edge, so narrow devices have a lower threshold: B-I.
+Junction isolation needs much area: C-II. Guard rings collect stray carriers: D-IV.
+@2026-06-q53
+~ Each one removes one input.
+16 + 8 + 4 + 2 + 1 = 31.
+In general, n − 1.
+@2026-06-q54
+~ $\beta=\frac{R_1}{R_1+R_2}$.
+$T=2RC\ln\frac{1+\beta}{1-\beta}$.
+$1+\beta=\frac{2R_1+R_2}{R_1+R_2}$ and $1-\beta=\frac{R_2}{R_1+R_2}$.
+The ratio is $1+\frac{2R_1}{R_2}$.
+@2026-06-q55
+~ You are sure of cache and main memory.
+Cache: fast SRAM (III). Main memory: dense DRAM (II).
+Only option 2 has both.
+@2026-06-q56
+~ Mealy: n states for n bits. Moore: n + 1.
+States: nothing seen, "1" seen, "11" seen.
+The output comes together with the last 0, so no extra state is needed: 3.
+@2026-06-q57
+~ Early time ↔ large s.
+$t^n\to\frac{n!}{s^{n+1}}$: 4! = 24, moved by a: IV.
+A pulse of 4 s: III.
+Initial value: $s\to\infty$ (II). Final value: $s\to0$ (I).
+@2026-06-q58
+~ Precision $=1-\left\lvert\frac{x_n-\bar x}{\bar x}\right\rvert$.
+The mean is 1005/10 = 100.5.
+The sixth reading is 100: difference 0.5.
+1 − 0.5/100.5 = 0.995.
+@2026-06-q59
+~ Silicon is the slowest of the four.
+Si about 1400, Ge 3900, GaAs 8500, graphene more than 15,000 cm²/V·s.
+@2026-06-q60
+~ With feedback both inputs are equal.
+The drain is held at 1 V.
+$I_D=1/10\text{ k}=100$ µA.
+The PMOS stage inverts, so feedback to the + input is negative feedback here. The 1.8 V does not matter.
+@2026-06-q61
+~ $V=Q/C$.
+$V=Q/C$: more capacitance gives **less** voltage, so A is wrong.
+At very low pressure the Korotkoff sounds are hardly heard: B wrong.
+C, D and E are true.
+@2026-06-q62
+~ When does $t-a$ become positive?
+$u(x)=1$ for $x>0$. Here $x=t-a$.
+So it switches on at $t=a$.
+@2026-06-q63
+~ SSB = single.
+SSB: III. Wideband FM: Bessel functions, infinitely many: I.
+AM: two with the same sign: II. Narrowband FM looks like AM, but one sideband has the opposite sign: IV.
+@2026-06-q64
+~ Is there something before n = 0?
+$u(n+3)$ starts at n = −3, before the input: non-causal.
+The sum 8 + 4 + 2 + 1 + ½ + … = 16 is finite: stable.
+It is LTI by definition, so E is wrong.
+@2026-06-q65
+~ It matters only at gaps below a micrometre.
+Two uncharged plates very close together in vacuum attract each other (a quantum effect).
+In MEMS and NEMS the gaps are so small that this force can make parts stick.
+@2026-06-q66
+~ $I=C\,dV/dt$: the sine becomes a cosine.
+$C=\frac{2\times8.84\times10^{-12}\times5\times10^{-4}}{3\times10^{-3}}=2.95$ pF.
+$dV/dt=50\times10^3\cos(10^3t)$.
+Product ≈ 147.4 cos(10³t) nA.
+@2026-06-q67
+~ Watch the word "exactly".
+A MOSFET has four terminals with the body: A wrong.
+$E_i$ is a little away from the middle because electrons and holes have different effective masses: E wrong.
+B, C and D are true.
+@2026-06-q68
+~ Klystron and TWT are O-type.
+Klystron and TWT have the field along the beam: O-type. So every option with A or B falls.
+C and D remain. (Strictly, a gyrotron is a fast-wave tube in a strong magnetic field; some books group it with M-type tubes.)
+@2026-06-q69
+~ Energy is conserved, and $E\propto1/\lambda$.
+$\frac1\lambda=\frac1{1400}-\frac1{1850}$.
+$\lambda=\frac{1400\times1850}{450}=5755$ Å.
+@2026-06-q70
+~ Which step draws the lines?
+The CD is the smallest line that can be printed.
+$CD=k_1\frac\lambda{NA}$ is a law of lithography.
+@2026-06-q71
+~ Tellegen needs only Kirchhoff's laws.
+Superposition needs linearity: A wrong.
+Norton holds wherever Thevenin holds: E contradicts D.
+B, C and D are right.
+@2026-06-q72
+~ It absorbs light so strongly that 2 µm are enough.
+CIGS and CdTe are the well-known thin film materials.
+PERL is a crystalline silicon cell.
+@2026-06-q73
+~ Kelvin: low resistance. Wien: frequency.
+Maxwell: inductance (III). Schering: capacitance (I).
+Wien: IV. Kelvin: II.
+@2026-06-q74
+~ MUL and DIV are the only instructions with 4 machine cycles.
+One machine cycle = 12/11.0592 = 1.085 µs.
+4 × 1.085 = 4.34 µs.
+@2026-06-q75
+~ 0 = timer, 1 = counter.
+Timer: counts the crystal ÷ 12. Counter: counts events at pin T0 or T1.
+A, B and C are right.
+@2026-06-q76
+~ RXD, TXD, INT0, INT1, T0, T1, WR, RD.
+P3.0 RXD, P3.1 TXD, **P3.2 INT0, P3.3 INT1**, P3.4 T0, P3.5 T1, P3.6 WR, P3.7 RD.
+@2026-06-q77
+~ RI is bit 0.
+SCON from bit 7: SM0, SM1, SM2, REN, TB8, RB8, TI, RI.
+From the LSB: RI, TI, RB8, TB8, REN.
+@2026-06-q78
+~ E and D have different units.
+Tangential E and normal D are continuous.
+A and D compare E with D: impossible.
+@2026-06-q79
+~ Fold, shift, multiply, add.
+$y[n]=\sum x[k]\,h[n-k]$: fold, shift by n, multiply, add.
+@2026-06-q80
+~ A ramp must climb to the input.
+Flash: one step. Successive approximation: always n clocks.
+Digital ramp and dual slope need longer for a larger input.
+@2026-06-q81
+~ The highest power of s in the denominator.
+2 + 2 + 1 = 5.
+Do not mix it with the **type**, which is 2 here (two poles at the origin).
+@2026-06-q82
+~ The sawtooth also sweeps the oscillator.
+A piezo makes its own voltage: active. A phototransistor amplifies, so C is reversed.
+In the spectrum analyser the sawtooth also moves the local oscillator: D wrong.
+B and E are true.
+@2026-06-q83
+~ A = E0H, B = F0H.
+P0 80H, SP 81H, TCON 88H, TMOD 89H, SCON 98H, A E0H.
+Addresses that end in 0 or 8 are bit-addressable.
+@2026-06-q84
+~ $g_{ds}$ is the slope of the output curve.
+In saturation the curve is almost flat: smallest slope.
+Towards $V_{DS}=0$ it becomes steeper: deep triode has the largest.
+C, D, A, B.
+@2026-06-q85
+~ sin has ω on top.
+$\sin\omega t\to\frac\omega{s^2+\omega^2}$.
+Multiplying by $e^{-at}$ replaces s by s + a.
+@2026-06-q86
+~ C and E are surely true.
+A UPS uses a battery and inverter: B wrong. Mason divides by Δ: D wrong.
+C and E are true, and only option 3 has both.
+(A is loosely worded: a snubber limits dv/dt and voltage peaks; a fuse protects against overcurrent.)
+@2026-06-q87
+~ First choose which electrodes.
+Lead selector → preamplifier → power amplifier → bridge output circuit, which drives the pen motor.
+@2026-06-q88
+~ External and timer take turns.
+0003H INT0, 000BH timer 0, 0013H INT1, 001BH timer 1, 0023H serial.
+@2026-06-q89
+~ Graphene is sp², a well gives steps.
+Graphene: I. Quantum well: III.
+The Zn-O pair works as an isoelectronic centre for red light in GaP: II. SiC: about 3.3 eV: IV.
+@2026-06-q90
+~ $n_i$ is not much smaller than $N_d$: use the full formula.
+$n=\frac{N_d}2+\sqrt{(\frac{N_d}2)^2+n_i^2}$.
+$=10^{14}+\sqrt{10^{28}+5.76\times10^{26}}$.
+$=10^{14}+1.028\times10^{14}=2.028\times10^{14}$ cm⁻³.
+@2026-06-q91
+~ It needs two conductors and one uniform medium.
+Hollow guides have only one conductor.
+Microstrip has air above and dielectric below: only quasi-TEM.
+The coaxial line has both.
+@2026-06-q92
+~ $G=\frac{4\pi A_e}{\lambda^2}$, then $S=\frac{PG}{4\pi R^2}$.
+Together: $S=\frac{PA_e}{\lambda^2R^2}$.
+λ = 0.1 m, R = 185.2 km.
+$\frac{2\times10^5\times9}{0.01\times(1.852\times10^5)^2}=5.25\times10^{-3}$ W/m².
+@2026-06-q93
+~ The resistance value is not needed.
+$V_o=5\times\frac{0.9}3=1.5$ V.
+@2026-06-q94
+~ D sees noise, P leaves an offset.
+P: I. PI: III. PD: IV. PID has both advantages: II.
+@2026-06-q95
+~ Equal real poles: ζ = 1.
+C: ζ > 1. B: ζ = 1. D: between 0 and 1. A: ζ = 0.
+C, B, D, A.
+@2026-06-q96
+~ Water molecules dissolve much better in oxide.
+Wet is faster: B. SiON lies between 3.9 and 7: D.
+The gate SiO₂ is grown by dry thermal oxidation, not deposited. Higher temperature **lowers** the fixed charge.
+@2026-06-q97
+~ The fastest first.
+AS about 1.5 ns, S 3 ns, standard 10 ns, L 33 ns.
+B, C, A, D.
+@2026-06-q98
+~ Latching = just after turning on.
+Latching current is larger than holding current: 1 wrong. Holding is about staying **on**: 3 wrong.
+At forward breakover it is **J2** that breaks down: 4 wrong.
+@2026-06-q99
+~ How much voltage does each load need for itself?
+Simple cascode needs $V_T+2V_{ov}$, low-voltage cascode $2V_{ov}$, a simple source $V_{ov}$, an ideal one nothing.
+The more it needs, the smaller the swing: B, C, A, D.
+@2026-06-q100
+~ 20 dB/decade for each order.
+Second order: 40 dB/decade: C wrong.
+XOR detects only phase, not frequency: E wrong.
+A, B and D are right.
+@2026-06-q101
+~ A demultiplexer has no memory.
+Demultiplexer: III. Set-up time needs a clock: I. A memory cell has two stable states: II.
+Hazards are dangerous above all in asynchronous circuits: IV.
+@2026-06-q102
+~ A sum of products becomes NAND-NAND.
+$F=\overline{\overline{AB}\cdot\overline{CD}}$.
+Two NAND gates in front, one behind: 3.
+@2026-06-q103
+~ Two of them belong to modulation.
+B and D belong to modulators.
+Gain, cross-polarisation and directivity describe antennas.
+@2026-06-q104
+~ $hc/q=1.24$ eV·µm.
+$R=\frac{\eta q}{h\nu}=\frac{\eta q\lambda}{hc}=\frac\lambda{1.24}$.
+Longer wavelength means more photons in each watt, so more current.
+@2026-06-q105
+~ Filter → sample → quantise → encode.
+The low-pass filter stops aliasing, then sampler and quantiser (and encoder) follow.
+@2026-06-q106
+~ It toggles at each clock edge.
+Two clock periods make one period of Q.
+1 kHz/2 = 0.5 kHz.
+@2026-06-q107
+~ Slow, but it needs no mask itself.
+An electron beam writes the pattern directly with a very fine spot.
+It is too slow for wafers but right for masks.
+@2026-06-q108
+~ Which device breaks over almost equally on both sides?
+A DIAC is symmetrical within 10%: II. Back EMF of a DC motor: IV.
+CoolMOS is a power MOSFET with a very low on-resistance: III. The formula with η belongs to UJT and PUT: I.
+@2026-06-q109
+~ $V_1=AV_2-BI_2$, $I_1=CV_2-DI_2$, $V_2=-I_2Z_L$.
+Put in $V_2=-I_2Z_L$.
+$\frac{V_1}{I_1}=\frac{AZ_L+B}{CZ_L+D}$.
+Check: a plain wire (A = D = 1, B = C = 0) gives $Z_L$. Good.
+@2026-06-q110
+~ $\frac{f_y}{f_x}=\frac{\text{loops touching a horizontal line}}{\text{loops touching a vertical line}}$.
+$f_y=f_x\times\frac{\text{horizontal}}{\text{vertical}}$.
+Options 3 and 4 divide by the known frequency and do not even give hertz.
+@2026-06-q111
+~ Type K is the highest here, copper the lowest.
+Chromel-alumel up to about 1260 °C: first. Copper-constantan about 370 °C: last.
+Only option 4 fits. (Tables differ on iron-constantan and chromel-constantan, both below about 1000 °C.)
+@2026-06-q112
+~ 4K ROM, 128 bytes RAM.
+Two timers, 4K ROM, 128 bytes RAM.
+The six interrupts include reset; without it there are five.
+@2026-06-q113
+~ $V_{GS}$ must stay constant when X moves.
+In B and C the source is at a fixed voltage, so $V_{GS}$ is constant: current source.
+In A the source moves with X (source follower). In D the gate moves (diode-connected).
+@2026-06-q114
+~ Step = running sum of impulses.
+The sum of impulses is a step: A-III. The difference of steps is an impulse: B-II.
+Even: plus sign. Odd: minus sign.
+@2026-06-q115
+~ $\sqrt{n_1^2-n_2^2}$.
+$\sqrt{2.4025-2.25}=\sqrt{0.1525}=0.39$.
+$\sin^{-1}0.39\approx23^\circ$.
+@2026-06-q116
+~ Number of loci = number of poles.
+Two poles: 2 loci, so A is wrong. Poles − zeros = 1: B and C right.
+Departure at the upper pole: 180° − 90° (other pole) + 60° (zero) = 150°: D right.
+Centroid = (−2 + 2)/1 = 0; −4 is the break-in point: E wrong.
+@2026-06-q117
+~ The active layer lies between two mirrors.
+On the n substrate comes the n mirror, then the active region, then the p mirror.
+Light leaves upwards through the surface.
+@2026-06-q118
+~ A 2 : 1 multiplexer is a universal element.
+With constants 0 and 1 it can make NOT, AND and OR, so every logic function.
+E is a D latch: a multiplexer with its output fed back to one input.
+@2026-06-q119
+~ A liquid goes everywhere.
+A liquid attacks also under the mask: undercut.
+Ions come straight down: anisotropic.
+@2026-06-q120
+~ Constant source → erfc.
+Constant source: complementary error function. Limited source: Gaussian.
+Implanted ions: Gaussian around the projected range.
+@2026-06-q121
+~ SUBB subtracts the carry too; it is 0.
+3FH − 23H − 0 = 1CH.
+3F is larger than 23, so there is no borrow: CY = 0.
+@2026-06-q122
+~ Two node equations.
+P: $\frac{10-P}2=P+(P-Q)$ → $5+Q=2.5P$.
+Q: $(P-Q)+\frac{5-Q}2=\frac Q2$ → $P=2Q-2.5$.
+$5+Q=5Q-6.25$ → $Q=2.8125$ V.
+$I_L=2.8125/2=1.41$ A.
+@2026-06-q123
+~ Read m = 1 and n = 3 from the field; the speed is c/3.
+$f_c=\frac{c}{2\sqrt9}\sqrt{(\frac1{0.015})^2+(\frac3{0.008})^2}$.
+The root is $\sqrt{4444+140625}=380.9$.
+$0.5\times10^8\times380.9=19.05$ GHz.
+@2026-06-q124
+~ Zener and varactor are certain.
+Zener: I. Varactor: III. Schottky: small forward drop: IV. Tunnel: II.
+@2026-06-q125
+~ A fill factor must be below 1.
+C is upside down. D: on n-type, $\Phi_m>\Phi_s$ rectifies. E is the formula of the **transition** capacitance.
+A and B are right.
+@2026-06-q126
+~ $\beta_f=\frac{k_fA_m}{\omega_m}$, $\beta_p=k_pA_m$.
+Set them equal: $\frac{k_f}{\omega_m}=k_p$.
+$\frac{k_f}{k_p}=\omega_m$.
+@2026-06-q127
+~ 13, 16, 8 with reload, split.
+Mode 0: 13 bits (A). Mode 1: 16 bits (E). Mode 2: auto-reload (D).
+@2026-06-q128
+~ Free space has only ε₀ and µ₀.
+Free space: IV. Good conductor: II.
+Lossless: σ ≈ 0: I. Lossy: σ not zero: III.
+@2026-06-q129
+~ 90 nm, 45 nm, 22 nm, 3 nm.
+Strained Si about 2003, high-k metal gate 2007, FinFET 2011, gate-all-around about 2022.
+@2026-06-q130
+~ S is an area: which antenna has one?
+Loop: contains its area S: I. Hertzian: contains its length: II.
+Half-wave 73 Ω, monopole half of it, 36.5 Ω.
+@2026-06-q131
+~ Bunch first, catch later.
+Cathode → anode (speeds up the beam) → buncher → catcher → collector.
+@2026-06-q132
+~ History: SiO₂ → SiON → HfO₂.
+Si₃N₄ directly on silicon has many traps at the surface.
+It serves as mask, spacer and charge store in memories.
+@2026-06-q133
+~ 29 and √6 belong together.
+At 180° shift the network weakens the signal 29 times.
+$f=\frac1{2\pi\sqrt6\,RC}$: only the 6 is under the root. RC under a root would not give hertz.
+@2026-06-q134
+~ Multiply out, then Routh.
+$s^4+5s^3+5s^2+4s+K$.
+$s^2$ row: $\frac{25-4}5=\frac{21}5$ and K.
+$s^1$ row: $\frac{4\times21/5-5K}{21/5}>0$ → $K<\frac{84}{25}$.
+Last row: K > 0.
+@2026-06-q135
+~ Check the units: it must be 1/(RC).
+The triangle goes between $\pm V_{sat}\frac{R_1}{R_2}$.
+Its slope is $\frac{V_{sat}}{RC}$, so half a period lasts $2RC\frac{R_1}{R_2}$.
+$f=\frac{R_2}{4R_1RC}$. Only this option even has the unit hertz.
+@2026-06-q136
+~ The largest band gap.
+InGaN: blue and green. AlGaAs: red and infrared. InAlGaP: red to yellow-green. GaAsP: red to yellow.
+@2026-06-q137
+~ Power goes as amplitude².
+Sidebands: $2\times1.5^2=4.5$. Carrier: 25.
+4.5/25 = 0.18.
+Check: m = 0.6 and $m^2/2=0.18$.
+@2026-06-q138
+~ Emitter follower: gain just below one.
+CC: I. CB: low input resistance: III.
+$R_E$ gives feedback, so less distortion: IV. CE takes what remains: II.
+@2026-06-q139
+~ RF comes first.
+RF amplifier → mixer → IF amplifier → detector.
+@2026-06-q140
+~ What do both have in common?
+Both contain a high-frequency link.
+$E=4.44fN\phi$: high frequency needs less iron.
+@2026-06-q141
+~ A stronger message gives deeper modulation.
+$m=A_m/A_c$. It should not go above 1.
+@2026-06-q142
+~ Areas grow with the square of distance.
+$D=R\sqrt{3N}$.
+@2026-06-q143
+~ It has parts near 0 Hz and a large bandwidth.
+SSB cannot be cut exactly at 0 Hz, and full AM would need twice the band.
+VSB keeps one sideband and a small rest of the other. The sound uses FM.
+@2026-06-q144
+~ It must be larger than 400 W.
+$400(1+\frac{0.75^2}2)=400\times1.28125=512.5$ W.
+@2026-06-q145
+~ Sideband powers add.
+First: $\frac{m^2}2=\frac{10.125}9-1=0.125$.
+Second: $\frac{0.16}2=0.08$.
+$9(1+0.205)=10.84$ kW.
+@2026-06-q146
+~ Diode AND, then a transistor inverter.
+One low input pulls the point down: the transistor is off and Y is high.
+Only if all are high does it conduct and Y goes low.
+NAND.
+@2026-06-q147
+~ Parallel = OR, series = AND, then invert.
+The path to ground: $A+B(C+D)$.
+$Y=\overline{A+B(C+D)}$.
+De Morgan: $\bar A\cdot(\bar B+\overline{C+D})$.
+@2026-06-q148
+~ $V_{OH}-V_{IH}$.
+$2.4-2=0.4$ V.
+The low-state margin is $0.8-0.4=0.4$ V too.
+@2026-06-q149
+~ Output = the smaller of the input and $V_G-V_T$.
+First: min(3, 2.5) = 2.5 V. Second: min(3, 2.0) = 2 V.
+Third: min(2, 1.5) = 1.5 V.
+Fourth: min(1, 1.0) = 1 V.
+@2026-06-q150
+~ The smaller of two ratios.
+High: 400/40 = 10. Low: 16/1.6 = 10.
+Fan-out 10.
