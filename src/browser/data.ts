@@ -1,0 +1,57 @@
+// The question files. They are large, so each one is loaded only when a page needs it.
+import type { CardQuestion } from '../lib/question-card.ts';
+import { base } from './dom.ts';
+
+export interface BankQuestion extends CardQuestion {
+  /** The title of the lesson. */
+  name: string;
+  unit?: string;
+  /** How results are grouped, for example "Unit 3: Network analysis". */
+  area: string;
+  paper: 1 | 2;
+  /** 1 for a question from a past paper. */
+  past?: 0 | 1;
+  full?: boolean;
+  /** Number questions of one kind. */
+  group?: string;
+}
+export interface MockData {
+  sets: { p1: string[]; p2: string[] }[];
+  q: BankQuestion[];
+}
+type Recaps = Record<string, [title: string, theory: string]>;
+
+/** Loads a file once. After an error the next call tries again. */
+function loadOnce<T>(file: string) {
+  let loading: Promise<T> | null = null;
+  return () =>
+    (loading ??= fetch(base + file)
+      .then((response) => {
+        if (!response.ok) throw new Error(`${file}: ${response.status}`);
+        return response.json() as Promise<T>;
+      })
+      .catch((error) => {
+        loading = null;
+        throw error;
+      }));
+}
+
+/** All questions of the lessons and past papers. */
+export const loadBank = loadOnce<BankQuestion[]>('bank.json');
+/** The mock exams, and the questions that only they have. */
+export const loadMocks = loadOnce<MockData>('mocks.json');
+/** The short theory of each lesson. */
+export const loadRecaps = loadOnce<Recaps>('recap.json');
+
+/** Questions by id. Those of the mock exams are loaded only when one of them is asked for. */
+export async function questionsById(ids: string[]): Promise<Map<string, BankQuestion>> {
+  const questions = [...(await loadBank())];
+  if (ids.some((id) => id.startsWith('mock-'))) questions.push(...(await loadMocks()).q);
+  return new Map(questions.map((question) => [question.id, question]));
+}
+
+/** The questions with these ids, in this order. An id that no longer exists is left out. */
+export async function questionsWithIds(ids: string[]): Promise<BankQuestion[]> {
+  const byId = await questionsById(ids);
+  return ids.flatMap((id) => byId.get(id) ?? []);
+}

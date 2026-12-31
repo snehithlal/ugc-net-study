@@ -1,32 +1,111 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { units, ready, papers } from '../lib/content.mjs';
-import { COUNT } from '../lib/mocks.mjs';
-import { url } from '../lib/url.mjs';
+import PageData from '../components/PageData.astro';
+import { papers, topicsWithLesson, units } from '../data/index.ts';
+import { MOCK_COUNT } from '../data/mocks/index.ts';
+import { url } from '../lib/url.ts';
+
+const paper2Units = units.filter((unit) => unit.paper === 2 && unit.no);
+const groups = units
+  .map((unit) => ({ unit, topics: topicsWithLesson.filter((topic) => topic.unit === unit.id) }))
+  .filter((group) => group.topics.length);
+const paperNames = Object.fromEntries(papers.map((paper) => [paper.id, paper.title]));
 ---
+
 <Layout title="Practice" page="practice">
   <div id="setup">
     <h1>Practice</h1>
     <div class="modes">
-      <a class="mode" href={url('mock/')}><b>{COUNT} full mock exams</b><small>Paper 1 and Paper 2 in the pattern of the real exam, with marks and every answer explained at the end.</small></a>
-      <button class="mode" type="button" data-mode="daily"><b>Five mixed questions</b><small>From the whole syllabus. About five minutes.</small></button>
-      <a class="mode" href={url('papers/')}><b>Past papers as a test</b><small>Open a paper and take it with the clock.</small></a>
+      <a class="mode" href={url('mock/')}>
+        <b>{MOCK_COUNT} full mock exams</b>
+        <small>
+          Paper 1 and Paper 2 in the pattern of the real exam, with marks and every answer explained at the
+          end.
+        </small>
+      </a>
+      <button class="mode" type="button" data-mode="daily">
+        <b>Five mixed questions</b>
+        <small>From the whole syllabus. About five minutes.</small>
+      </button>
+      <a class="mode" href={url('papers/')}>
+        <b>Past papers as a test</b>
+        <small>Open a paper and take it with the clock.</small>
+      </a>
     </div>
     <form id="custom" class="custom">
       <h2>Make your own quiz</h2>
       <div class="fields">
-      <label>What<select name="topic"><option value="2">All of Paper 2</option><option value="1">All of Paper 1</option><optgroup label="A whole unit">{units.filter((u) => u.paper === 2 && u.no).map((u) => <option value={u.id}>Unit {u.no}: {u.title}</option>)}</optgroup>{units.map((u) => { const r = ready.filter((t) => t.unit === u.id); return r.length > 0 && <optgroup label={u.title}>{r.map((t) => <option value={t.slug}>{t.title}</option>)}</optgroup>; })}</select></label>
-      <label>Questions from<select name="from"><option value="all">Lessons and past papers</option><option value="practice">Lesson practice only</option><option value="past">Past papers only</option></select></label>
-      <label>Which ones<select name="state"><option value="any">New ones first</option><option value="wrong">Only those I got wrong</option></select></label>
-      <label>Level<select name="level"><option value="any">All levels</option><option value="E">Easy</option><option value="M">Medium</option><option value="H">Hard</option></select></label>
-      <label>How many<select name="count"><option>10</option><option>20</option><option>30</option><option>50</option><option>100</option></select></label>
-      <label>Answers<select name="show"><option value="now">After each question</option><option value="end">At the end, with a clock</option></select></label>
+        <label>
+          What
+          <select name="topic">
+            <option value="2">All of Paper 2</option>
+            <option value="1">All of Paper 1</option>
+            <optgroup label="A whole unit">
+              {paper2Units.map((unit) => (
+                <option value={unit.id}>
+                  Unit {unit.no}: {unit.title}
+                </option>
+              ))}
+            </optgroup>
+            {groups.map(({ unit, topics }) => (
+              <optgroup label={unit.title}>
+                {topics.map((topic) => (
+                  <option value={topic.slug}>{topic.title}</option>
+                ))}
+              </optgroup>
+            ))}
+          </select>
+        </label>
+        <label>
+          Questions from
+          <select name="from">
+            <option value="all">Lessons and past papers</option>
+            <option value="practice">Lesson practice only</option>
+            <option value="past">Past papers only</option>
+          </select>
+        </label>
+        <label>
+          Which ones
+          <select name="state">
+            <option value="any">New ones first</option>
+            <option value="wrong">Only those I got wrong</option>
+          </select>
+        </label>
+        <label>
+          Level
+          <select name="level">
+            <option value="any">All levels</option>
+            <option value="E">Easy</option>
+            <option value="M">Medium</option>
+            <option value="H">Hard</option>
+          </select>
+        </label>
+        <label>
+          How many
+          <select name="count">
+            <option>10</option>
+            <option>20</option>
+            <option>30</option>
+            <option>50</option>
+            <option>100</option>
+          </select>
+        </label>
+        <label>
+          Answers
+          <select name="show">
+            <option value="now">After each question</option>
+            <option value="end">At the end, with a clock</option>
+          </select>
+        </label>
       </div>
       <p id="fits" class="fine" role="status"></p>
       <button class="btn">Start quiz</button>
     </form>
-    <section id="history" hidden><h2>Your last tests</h2><ul class="past-tests"></ul></section>
+    <section id="history" hidden>
+      <h2>Your last tests</h2>
+      <ul class="past-tests"></ul>
+    </section>
   </div>
-  <script type="application/json" id="papernames" set:html={JSON.stringify(Object.fromEntries(papers.map((p) => [p.id, p.title])))} />
+  <PageData id="papernames" data={paperNames} />
   <div id="quiz" hidden></div>
 </Layout>

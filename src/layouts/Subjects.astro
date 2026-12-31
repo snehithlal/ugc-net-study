@@ -1,9 +1,0 @@
----
-import { subjects, topics, ready, pastQuestions } from '../lib/content.mjs';
-import { base } from '../lib/url.mjs';
-const n = ready.reduce((a, t) => a + t.practice.length, 0);
----
-<ul class="subjects">
-  {subjects.map((s) => <li><a href={base + s.href} data-subject={s.id}><small>UGC NET code {s.code}</small><b>{s.title}</b><span>{s.text}</span><span class="fine">{topics.length} lessons, {n} practice and {pastQuestions.length} past questions</span></a></li>)}
-  <li class="later"><b>More subjects</b><span>They will appear here when they are ready.</span></li>
-</ul>

@@ -1,33 +1,108 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { url } from '../lib/url.mjs';
+import { url } from '../lib/url.ts';
 ---
+
 <Layout title="About the exam" page="learn">
   <h1>About the exam</h1>
-  <p class="lede">The rules in short, from the June 2026 notice. Read the new notice when the next form opens, because rules can change.</p>
+  <p class="lede">
+    The rules in short, from the June 2026 notice. Read the new notice when the next form opens, because rules
+    can change.
+  </p>
   <h2>The paper</h2>
-  <table class="facts"><tbody>
-    <tr><th>Paper 1</th><td>50 questions, 100 marks. Teaching, research and reasoning. The same for every subject.</td></tr>
-    <tr><th>Paper 2</th><td>100 questions, 200 marks. Electronic Science, code 88.</td></tr>
-    <tr><th>Time</th><td>3 hours for both, on a computer, with no break.</td></tr>
-    <tr><th>Marks</th><td>2 for each right answer. Nothing is cut for a wrong one.</td></tr>
-  </tbody></table>
-  <div class="note"><h3>Answer every question</h3><p>A wrong answer costs nothing. Also, when a question is cancelled later, only those who tried it get the 2 marks.</p></div>
+  <table class="facts">
+    <tbody>
+      <tr>
+        <th>Paper 1</th>
+        <td>50 questions, 100 marks. Teaching, research and reasoning. The same for every subject.</td>
+      </tr>
+      <tr>
+        <th>Paper 2</th>
+        <td>100 questions, 200 marks. Electronic Science, code 88.</td>
+      </tr>
+      <tr>
+        <th>Time</th>
+        <td>3 hours for both, on a computer, with no break.</td>
+      </tr>
+      <tr>
+        <th>Marks</th>
+        <td>2 for each right answer. Nothing is cut for a wrong one.</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="note">
+    <h3>Answer every question</h3>
+    <p>
+      A wrong answer costs nothing. Also, when a question is cancelled later, only those who tried it get the
+      2 marks.
+    </p>
+  </div>
   <h2>What you can get</h2>
-  <table class="facts"><tbody>
-    <tr><th>JRF</th><td>A fellowship for research. It also makes you eligible for Assistant Professor and PhD admission. The award letter is valid for 3 years.</td></tr>
-    <tr><th>Assistant Professor</th><td>You can apply for college teaching posts, and for PhD admission.</td></tr>
-    <tr><th>PhD admission only</th><td>For PhD admission, the marks are valid for 1 year from the result.</td></tr>
-  </tbody></table>
+  <table class="facts">
+    <tbody>
+      <tr>
+        <th>JRF</th>
+        <td>
+          A fellowship for research. It also makes you eligible for Assistant Professor and PhD admission. The
+          award letter is valid for 3 years.
+        </td>
+      </tr>
+      <tr>
+        <th>Assistant Professor</th>
+        <td>You can apply for college teaching posts, and for PhD admission.</td>
+      </tr>
+      <tr>
+        <th>PhD admission only</th>
+        <td>For PhD admission, the marks are valid for 1 year from the result.</td>
+      </tr>
+    </tbody>
+  </table>
   <h2>Who can apply</h2>
-  <table class="facts"><tbody>
-    <tr><th>Master's marks</th><td>55% for General and EWS. 50% for OBC (non-creamy layer), SC, ST, PwD and third gender.</td></tr>
-    <tr><th>Age for JRF</th><td>Up to 30 years on the date in the notice. Women, OBC (non-creamy layer), SC, ST, PwD and third gender get up to 5 years more.</td></tr>
-    <tr><th>Age for Assistant Professor and PhD</th><td>No upper limit.</td></tr>
-  </tbody></table>
-  <p class="fine">Always check the official notice on <a href="https://ugcnet.nta.nic.in">ugcnet.nta.nic.in</a>.</p>
+  <table class="facts">
+    <tbody>
+      <tr>
+        <th>Master's marks</th>
+        <td>55% for General and EWS. 50% for OBC (non-creamy layer), SC, ST, PwD and third gender.</td>
+      </tr>
+      <tr>
+        <th>Age for JRF</th>
+        <td>
+          Up to 30 years on the date in the notice. Women, OBC (non-creamy layer), SC, ST, PwD and third
+          gender get up to 5 years more.
+        </td>
+      </tr>
+      <tr>
+        <th>Age for Assistant Professor and PhD</th>
+        <td>No upper limit.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="fine">
+    Always check the official notice on <a href="https://ugcnet.nta.nic.in">ugcnet.nta.nic.in</a>.
+  </p>
   <h2>Official question papers and answer keys</h2>
-  <p>NTA puts them on <a href="https://ugcnet.nta.nic.in" target="_blank" rel="noopener">ugcnet.nta.nic.in</a> after every exam. First comes a provisional key, which candidates can question, then the final key. Papers up to July 2018 are on <a href="https://www.ugcnetonline.in/previous_question_papers.php" target="_blank" rel="noopener">ugcnetonline.in</a>.</p>
+  <p>
+    NTA puts them on{' '}
+    <a href="https://ugcnet.nta.nic.in" target="_blank" rel="noopener">
+      ugcnet.nta.nic.in
+    </a>{' '}
+    after every exam. First comes a provisional key, which candidates can question, then the final key. Papers
+    up to July 2018 are on{' '}
+    <a href="https://www.ugcnetonline.in/previous_question_papers.php" target="_blank" rel="noopener">
+      ugcnetonline.in
+    </a>
+    .
+  </p>
   <h2>Practise for the day</h2>
-  <ul><li><a href={url('learn/how-to-solve/')}>How to solve exam questions</a></li><li><a href={url('mock/')}>Take one of the 10 full mock exams</a></li><li><a href={url('papers/')}>See which topics are asked most often</a></li></ul>
+  <ul>
+    <li>
+      <a href={url('learn/how-to-solve/')}>How to solve exam questions</a>
+    </li>
+    <li>
+      <a href={url('mock/')}>Take one of the 10 full mock exams</a>
+    </li>
+    <li>
+      <a href={url('papers/')}>See which topics are asked most often</a>
+    </li>
+  </ul>
 </Layout>

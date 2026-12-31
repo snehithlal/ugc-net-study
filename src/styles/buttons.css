@@ -1,0 +1,47 @@
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.3rem;
+  min-height: 3rem;
+  border: 0;
+  border-radius: var(--r);
+  background: var(--btn);
+  color: var(--on-btn);
+  font-weight: 700;
+  line-height: 1.35;
+  text-decoration: none;
+  text-align: center;
+}
+.btn:hover {
+  background: var(--btn2);
+}
+.btn.quiet {
+  background: var(--bg);
+  color: var(--act);
+  box-shadow: inset 0 0 0 2px var(--line);
+}
+.btn.quiet:hover {
+  background: var(--wash);
+}
+.btn.danger {
+  background: var(--bg);
+  color: var(--no);
+  box-shadow: inset 0 0 0 2px var(--no);
+}
+.btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  align-items: center;
+}
+.link {
+  border: 0;
+  background: none;
+  color: var(--act);
+  text-decoration: underline;
+  padding: 0.5rem 0;
+}

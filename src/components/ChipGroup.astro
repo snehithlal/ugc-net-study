@@ -1,0 +1,19 @@
+---
+// A row of small buttons where one is chosen. The browser finds each button by data-<name>.
+interface Props {
+  label: string;
+  /** The data attribute, for example "show" for data-show. */
+  name: string;
+  /** Value and text of each button. The first one is chosen. */
+  options: [value: string, text: string][];
+}
+const { label, name, options } = Astro.props;
+---
+
+<div class="chips" role="group" aria-label={label}>
+  {options.map(([value, text], i) => (
+    <button type="button" {...{ [`data-${name}`]: value }} aria-pressed={i === 0 ? 'true' : 'false'}>
+      {text}
+    </button>
+  ))}
+</div>

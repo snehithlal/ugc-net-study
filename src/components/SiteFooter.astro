@@ -1,0 +1,24 @@
+---
+import { url } from '../lib/url.ts';
+
+const links = [
+  ['syllabus/', 'Syllabus'],
+  ['plan/', 'Study plan'],
+  ['formulas/', 'Formula sheets'],
+  ['words/', 'Word list'],
+  ['exam/', 'About the exam'],
+  ['notes/', 'My notes'],
+  ['progress/', 'My progress and backup'],
+  ['subjects/', 'Change subject'],
+];
+---
+
+<footer class="foot">
+  {links.map(([path, name]) => (
+    <a href={url(path)}>{name}</a>
+  ))}
+  <span>
+    Not linked with UGC or NTA. Check dates and rules on{' '}
+    <a href="https://ugcnet.nta.nic.in">ugcnet.nta.nic.in</a>.
+  </span>
+</footer>

@@ -1,0 +1,17 @@
+---
+// A link in a grid of cards: papers and formula sheets. Use it inside <ul class="papers">.
+interface Props {
+  href: string;
+  title: string;
+}
+const { href, title } = Astro.props;
+---
+
+<li>
+  <a href={href}>
+    <b>{title}</b>
+    <small>
+      <slot />
+    </small>
+  </a>
+</li>

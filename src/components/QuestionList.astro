@@ -1,0 +1,14 @@
+---
+// Question cards below each other. What the buttons do is in src/browser/question-cards.ts.
+import { questionCard, type CardQuestion } from '../lib/question-card.ts';
+
+interface Props {
+  questions: (CardQuestion & { no?: number })[];
+  /** Uses the numbers of the original paper in place of 1, 2, 3. */
+  originalNumbers?: boolean;
+}
+const { questions, originalNumbers = false } = Astro.props;
+const cards = questions.map((question, i) => questionCard(question, originalNumbers ? question.no! : i + 1));
+---
+
+<Fragment set:html={cards.join('')} />

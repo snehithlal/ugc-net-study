@@ -1,13 +1,42 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { units, bySlug, official, unitLabel } from '../lib/content.mjs';
-import { url } from '../lib/url.mjs';
+import { officialSyllabus, topicBySlug, unitLabel, units } from '../data/index.ts';
+import { url } from '../lib/url.ts';
+
+const sections = officialSyllabus.map(({ id, lines }) => ({
+  lines,
+  unit: units.find((unit) => unit.id === id)!,
+}));
 ---
+
 <Layout title="Syllabus" page="learn">
   <h1>Syllabus</h1>
-  <p class="lede">Every line of the UGC NET syllabus for Electronic Science (code 88) and Paper 1, with the lesson that covers it.</p>
-  <p class="fine">Lines are shortened a little. A tick means you finished that lesson. The official file is on <a href="https://www.ugcnetonline.in/syllabus-new.php">ugcnetonline.in</a>.</p>
-  {official.map((o) => { const u = units.find((x) => x.id === o.id); return (
-    <section class="unit" id={u.id}><h2><small>{unitLabel(u)}</small>{u.title}</h2>
-      <ul class="syl">{o.lines.map((l) => <li><p>{l.text}</p>{l.slugs.map((s) => <a href={url(`learn/${s}/`)} data-topic={s}>{bySlug[s].title}</a>)}</li>)}</ul></section>); })}
+  <p class="lede">
+    Every line of the UGC NET syllabus for Electronic Science (code 88) and Paper 1, with the lesson that
+    covers it.
+  </p>
+  <p class="fine">
+    Lines are shortened a little. A tick means you finished that lesson. The official file is on{' '}
+    <a href="https://www.ugcnetonline.in/syllabus-new.php">ugcnetonline.in</a>.
+  </p>
+  {sections.map(({ unit, lines }) => (
+    <section class="unit" id={unit.id}>
+      <h2>
+        <small>{unitLabel(unit)}</small>
+        {unit.title}
+      </h2>
+      <ul class="syl">
+        {lines.map((line) => (
+          <li>
+            <p>{line.text}</p>
+            {line.slugs.map((slug) => (
+              <a href={url(`learn/${slug}/`)} data-topic={slug}>
+                {topicBySlug[slug].title}
+              </a>
+            ))}
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
 </Layout>

@@ -1,0 +1,95 @@
+/* Diagrams in lessons. The classes are used by src/figures/kit.ts */
+.fig {
+  margin: 1.6rem 0;
+  padding: 0;
+}
+.fig svg {
+  display: block;
+  width: 100%;
+  max-width: 34rem;
+  margin: 0 auto;
+  overflow: visible;
+}
+.fig text {
+  fill: var(--ink);
+  stroke: none;
+  font: 12.5px var(--f);
+}
+.fig .sm {
+  font-size: 11px;
+}
+.fig .big {
+  font-size: 26px;
+}
+.fig figcaption {
+  font-size: 1rem;
+  line-height: 1.45;
+  text-align: center;
+  color: var(--soft);
+  max-width: 32rem;
+  margin: 0.8rem auto 0;
+}
+.fig .w {
+  stroke: var(--edge);
+  stroke-width: 1.7;
+}
+.fig .part {
+  fill: var(--wash);
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}
+.fig .dot {
+  fill: var(--ink);
+  stroke: none;
+}
+.fig .c1 {
+  stroke: #2b7bea;
+  stroke-width: 2.8;
+}
+.fig .c2 {
+  stroke: #ef7a1f;
+  stroke-width: 2.6;
+}
+.fig .dash {
+  stroke: var(--edge);
+  stroke-dasharray: 4 5;
+}
+.fig .arrow {
+  stroke: #ef7a1f;
+  stroke-width: 2.4;
+}
+.pside {
+  fill: #ffb3aa;
+  stroke: none;
+}
+.nside {
+  fill: #a9ccff;
+  stroke: none;
+}
+.dep1,
+.dep2 {
+  fill: var(--wash);
+  stroke: var(--edge);
+  stroke-width: 1;
+}
+.hole {
+  fill: #fff;
+  stroke: #b4281c;
+}
+.elec {
+  fill: #1748a8;
+  stroke: none;
+}
+[data-theme='night'] .pside {
+  fill: #8c4349;
+}
+[data-theme='night'] .nside {
+  fill: #35599f;
+}
+[data-theme='night'] .elec {
+  fill: #d5e5ff;
+}
+[data-theme='night'] .hole {
+  fill: none;
+  stroke: #ffd0ca;
+}

@@ -1,0 +1,91 @@
+/* Header, and the menu near the thumb on phones */
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.35rem 1.15rem;
+  background: var(--bg);
+  border-bottom: 2px solid var(--line);
+}
+.brand {
+  font-weight: 800;
+  font-size: 1.2rem;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+.tools {
+  margin-left: auto;
+  display: flex;
+  margin-right: -0.6rem;
+}
+.icon {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  background: none;
+  border-radius: 50%;
+  color: var(--soft);
+  text-decoration: none;
+  flex: none;
+}
+.icon:hover {
+  color: var(--ink);
+  background: var(--wash);
+}
+.sun,
+.leaf,
+.moon {
+  display: none;
+}
+[data-theme='day'] .sun,
+[data-theme='paper'] .leaf,
+[data-theme='night'] .moon {
+  display: block;
+}
+.top nav {
+  position: fixed;
+  inset: auto 0 0;
+  display: flex;
+  background: var(--bg);
+  border-top: 2px solid var(--line);
+  padding: 0.4rem 0.3rem calc(0.4rem + env(safe-area-inset-bottom));
+}
+.top nav a {
+  flex: 1;
+  display: grid;
+  justify-items: center;
+  gap: 0.1rem;
+  padding: 0.3rem 0;
+  font-size: 0.8rem;
+  line-height: 1.2;
+  color: var(--soft);
+  text-decoration: none;
+  border-radius: 10px;
+}
+.top nav a[aria-current] {
+  color: var(--act);
+  font-weight: 700;
+  background: var(--wash);
+}
+.playing .top nav {
+  display: none;
+}
+.foot {
+  max-width: 44rem;
+  margin: 2rem auto 0;
+  padding: 1.3rem 1.15rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.4rem;
+  font-size: 0.93rem;
+  color: var(--soft);
+  border-top: 2px solid var(--line);
+}
+.foot span {
+  flex-basis: 100%;
+}

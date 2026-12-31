@@ -1,14 +1,27 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { topics } from '../lib/content.mjs';
-import { url } from '../lib/url.mjs';
+import PageData from '../components/PageData.astro';
+import { topics } from '../data/index.ts';
 ---
+
 <Layout title="My notes" page="notes">
   <h1>My notes</h1>
-  <p class="lede">Everything you wrote beside the lessons, in the order of the syllabus. Notes are kept in this browser.</p>
-  <p id="nonotes" class="empty">No notes yet. Open a lesson and write in the "My notes" box, or tap "Write a note" under any solution.</p>
-  <p class="row" id="notetools" hidden><button class="btn quiet" type="button" onclick="print()">Print or save as PDF</button></p>
+  <p class="lede">
+    Everything you wrote beside the lessons, in the order of the syllabus. Notes are kept in this browser.
+  </p>
+  <p id="nonotes" class="empty">
+    No notes yet. Open a lesson and write in the "My notes" box, or tap "Write a note" under any solution.
+  </p>
+  <p class="row" id="notetools" hidden>
+    <button class="btn quiet" type="button" onclick="print()">
+      Print or save as PDF
+    </button>
+  </p>
   <div id="notelist"></div>
-  <section id="qnotes" hidden><h2>Notes on questions</h2><p class="fine">Tap a note to see its question again.</p><ul id="qnotelist"></ul></section>
-  <script type="application/json" id="titles" set:html={JSON.stringify(topics.map((t) => [t.slug, t.title, t.unitLabel]))} data-learn={url('learn/')} />
+  <section id="qnotes" hidden>
+    <h2>Notes on questions</h2>
+    <p class="fine">Tap a note to see its question again.</p>
+    <ul id="qnotelist"></ul>
+  </section>
+  <PageData id="titles" data={topics.map((topic) => [topic.slug, topic.title, topic.unitLabel])} />
 </Layout>

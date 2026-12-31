@@ -1,19 +1,50 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import Key from '../../layouts/Key.astro';
-import { papers, pastQuestions, bySlug } from '../../lib/content.mjs';
-import { questionCard } from '../../lib/question.mjs';
-import { url } from '../../lib/url.mjs';
-export const getStaticPaths = () => papers.filter((p) => pastQuestions.some((q) => q.paper === p.id)).map((p) => ({ params: { id: p.id }, props: { p, qs: pastQuestions.filter((q) => q.paper === p.id) } }));
-const { p, qs } = Astro.props;
+import AnswerKeyNote from '../../components/AnswerKeyNote.astro';
+import QuestionList from '../../components/QuestionList.astro';
+import { papers, questionsOfPaper, topicBySlug } from '../../data/index.ts';
+import { url } from '../../lib/url.ts';
+
+export const getStaticPaths = () =>
+  papers
+    .map((paper) => ({ params: { id: paper.id }, props: { paper, questions: questionsOfPaper(paper.id) } }))
+    .filter(({ props }) => props.questions.length);
+const { paper, questions } = Astro.props;
+const oldCount = questions.filter((question) => question.old).length;
+const examMinutes = Math.round(questions.length * 1.2);
+// The page is about one paper, so a card shows its lesson in place of the paper
+const cards = questions.map((question) => ({
+  ...question,
+  source: '',
+  tag: topicBySlug[question.topic].title,
+}));
 ---
-<Layout title={p.title} page="papers">
-  <p class="crumb"><a href={url('papers/')}>Past papers</a></p>
-  <h1>{p.title}</h1>
-  <p class="lede">{qs.length} questions with full solutions, restated briefly with the original numbers. A few that are unclear, need a figure or are outside the syllabus are left out.</p>
-  <p class="row"><a class="btn" href={url('practice/') + `#paper=${p.id}`}>Take it as a timed test</a></p>
-  <p class="fine">{Math.round(qs.length * 1.2)} minutes, at exam speed. Or solve the questions one by one below.</p>
-  <Key />
-  {qs.some((q) => q.old) && <div class="note"><h3>Some questions are out of date</h3><p>The syllabus changed in 2019. {qs.filter((q) => q.old).length} questions here are about things that are no longer in it, such as the 8085 processor or the C language. They are marked <b>Old syllabus</b>. You can skip them: they are not in your lessons, tests or practice.</p></div>}
-  {qs.map((q) => <><Fragment set:html={questionCard({ ...q, source: '', tag: bySlug[q.topic].title }, q.no)} /></>)}
+
+<Layout title={paper.title} page="papers">
+  <p class="crumb">
+    <a href={url('papers/')}>Past papers</a>
+  </p>
+  <h1>{paper.title}</h1>
+  <p class="lede">
+    {questions.length} questions with full solutions, restated briefly with the original numbers. A few that
+    are unclear, need a figure or are outside the syllabus are left out.
+  </p>
+  <p class="row">
+    <a class="btn" href={url('practice/') + `#paper=${paper.id}`}>
+      Take it as a timed test
+    </a>
+  </p>
+  <p class="fine">{examMinutes} minutes, at exam speed. Or solve the questions one by one below.</p>
+  <AnswerKeyNote />
+  {oldCount > 0 && (
+    <div class="note">
+      <h3>Some questions are out of date</h3>
+      <p>
+        The syllabus changed in 2019. {oldCount} questions here are about things that are no longer in it,
+        such as the 8085 processor or the C language. They are marked <b>Old syllabus</b>. You can skip them:
+        they are not in your lessons, tests or practice.
+      </p>
+    </div>
+  )}
+  <QuestionList questions={cards} originalNumbers />
 </Layout>

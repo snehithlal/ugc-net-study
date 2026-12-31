@@ -1,0 +1,67 @@
+/* Calm study pages. Every colour has one meaning everywhere:
+   blue = where you are and what to press, green = done or correct, red = wrong or careful, warm = a story or a hint.
+   Text is set in Atkinson Hyperlegible, made by the Braille Institute so that similar letters are easy to tell apart. */
+:root,
+[data-theme='day'] {
+  color-scheme: light;
+  --bg: #fff;
+  --wash: #eef4ff;
+  --line: #d5e0f3;
+  --ink: #13203a;
+  --soft: #50607f;
+  --act: #1553cf;
+  --btn: #1a5ce6;
+  --btn2: #0f3fa8;
+  --on-btn: #fff;
+  --ok: #0b7a4b;
+  --ok-bg: #dff7ea;
+  --no: #c0281f;
+  --no-bg: #ffe9e6;
+  --sun: #ffc531;
+  --sun-bg: #fff3cf;
+  --edge: #8296bb;
+}
+[data-theme='paper'] {
+  color-scheme: light;
+  --bg: #fff8e8;
+  --wash: #fdeecb;
+  --line: #ecd9ab;
+  --ink: #37260a;
+  --soft: #745d36;
+  --act: #0a6a62;
+  --btn: #0b7a70;
+  --btn2: #07544d;
+  --on-btn: #fff;
+  --ok: #3c6d10;
+  --ok-bg: #e8f2c8;
+  --no: #ad3316;
+  --no-bg: #fde0cd;
+  --sun: #f0a818;
+  --sun-bg: #fbe3a6;
+  --edge: #a88e58;
+}
+[data-theme='night'] {
+  color-scheme: dark;
+  --bg: #0d1630;
+  --wash: #182548;
+  --line: #2a3b69;
+  --ink: #e9effd;
+  --soft: #a9b8dc;
+  --act: #8db8ff;
+  --btn: #2f6df0;
+  --btn2: #1c479f;
+  --on-btn: #fff;
+  --ok: #63dba0;
+  --ok-bg: #123b36;
+  --no: #ff9d92;
+  --no-bg: #47223a;
+  --sun: #ffcf4d;
+  --sun-bg: #3b3520;
+  --edge: #6d82b8;
+}
+:root {
+  --fs: 1.1875rem;
+  --f: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
+  --r: 10px;
+  --u: var(--btn);
+}

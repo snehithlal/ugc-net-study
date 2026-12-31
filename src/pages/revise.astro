@@ -1,15 +1,70 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { topics, units, ready, unitLabel } from '../lib/content.mjs';
-import { url } from '../lib/url.mjs';
-const sheet = (t) => (t.lesson.html.match(/<section class="note summary">[\s\S]*?<\/section>/) || [''])[0].replace(/<h3>.*?<\/h3>/, '');
+import ChipGroup from '../components/ChipGroup.astro';
+import PageData from '../components/PageData.astro';
+import { summaryOf, topics, topicsWithLesson, unitLabel, units } from '../data/index.ts';
+import { url } from '../lib/url.ts';
+
+const groups = units
+  .map((unit) => ({ unit, topics: topicsWithLesson.filter((topic) => topic.unit === unit.id) }))
+  .filter((group) => group.topics.length);
+const titles = Object.fromEntries(topics.map((topic) => [topic.slug, topic.title]));
 ---
+
 <Layout title="Revise" page="revise">
   <h1>Revise</h1>
-  <p class="lede">We forget most things within a few days. So each finished lesson comes back here after 2, 7, 21 and 45 days.</p>
-  <section><h2>1. Lessons to look at again</h2><p>Read the short sheet, then press "Revised".</p><ul id="due" class="due"></ul><details id="laterbox" hidden><summary>Coming later</summary><ul id="later" class="due"></ul></details></section>
-  <section><h2>2. Questions to try again</h2><div class="chips" role="group" aria-label="Which questions"><button type="button" data-set="wrong" aria-pressed="true">Got wrong</button><button type="button" data-set="saved" aria-pressed="false">Saved</button></div><div id="again"></div></section>
-  <section><h2>3. Formula sheets</h2><p>All formulas of a unit on one page. <a href={url('formulas/')}>Open the formula sheets</a></p></section>
-  <section><h2>4. One-minute sheets</h2><p>The main points of every lesson, for the last weeks before the exam.</p>{units.map((u) => { const r = ready.filter((t) => t.unit === u.id); return r.length > 0 && <details class="sheet group"><summary>{unitLabel(u)}: {u.title}</summary>{r.map((t) => <details class="sheet" id={`sheet-${t.slug}`}><summary>{t.title}</summary><div class="prose" set:html={sheet(t)} /><p><a href={url(`learn/${t.slug}/`)}>Open the lesson</a></p></details>)}</details>; })}</section>
-  <script type="application/json" id="titles" set:html={JSON.stringify(Object.fromEntries(topics.map((t) => [t.slug, t.title])))} />
+  <p class="lede">
+    We forget most things within a few days. So each finished lesson comes back here after 2, 7, 21 and 45
+    days.
+  </p>
+  <section>
+    <h2>1. Lessons to look at again</h2>
+    <p>Read the short sheet, then press "Revised".</p>
+    <ul id="due" class="due"></ul>
+    <details id="laterbox" hidden>
+      <summary>Coming later</summary>
+      <ul id="later" class="due"></ul>
+    </details>
+  </section>
+  <section>
+    <h2>2. Questions to try again</h2>
+    <ChipGroup
+      label="Which questions"
+      name="set"
+      options={[
+        ['wrong', 'Got wrong'],
+        ['saved', 'Saved'],
+      ]}
+    />
+    <div id="again"></div>
+  </section>
+  <section>
+    <h2>3. Formula sheets</h2>
+    <p>
+      All formulas of a unit on one page. <a href={url('formulas/')}>Open the formula sheets</a>
+    </p>
+  </section>
+  <section>
+    <h2>4. One-minute sheets</h2>
+    <p>The main points of every lesson, for the last weeks before the exam.</p>
+    {groups.map(({ unit, topics }) => (
+      <details class="sheet group">
+        <summary>
+          {unitLabel(unit)}: {unit.title}
+        </summary>
+        {topics.map((topic) => (
+          <details class="sheet" id={`sheet-${topic.slug}`}>
+            <summary>{topic.title}</summary>
+            <div class="prose">
+              <section class="note summary" set:html={summaryOf(topic.lesson!)} />
+            </div>
+            <p>
+              <a href={url(`learn/${topic.slug}/`)}>Open the lesson</a>
+            </p>
+          </details>
+        ))}
+      </details>
+    ))}
+  </section>
+  <PageData id="titles" data={titles} />
 </Layout>

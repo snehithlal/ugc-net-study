@@ -1,0 +1,18 @@
+---
+// A bar that shows how many lessons of a unit are finished. The browser fills it in (finished-marks.ts).
+import type { Unit } from '../data/types.ts';
+
+interface Props {
+  unit: Unit;
+  label?: string;
+}
+const { unit, label } = Astro.props;
+---
+
+<meter
+  min="0"
+  max={unit.topics.length}
+  value="0"
+  data-topics={unit.topics.map((topic) => topic.slug).join(' ')}
+  aria-label={label}
+></meter>

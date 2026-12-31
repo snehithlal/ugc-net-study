@@ -1,9 +1,13 @@
 ---
 import Layout from '../layouts/Layout.astro';
 ---
+
 <Layout title="Search" page="search">
   <h1>Search</h1>
-  <label class="find">Search topics, lessons and questions<input id="q" type="search" autocomplete="off" placeholder="Try: Carson, virtual ground, 8086" /></label>
+  <label class="find">
+    Search topics, lessons and questions
+    <input id="q" type="search" autocomplete="off" placeholder="Try: Carson, virtual ground, 8086" />
+  </label>
   <p id="hits" class="fine" aria-live="polite"></p>
   <ul id="results" class="links"></ul>
 </Layout>

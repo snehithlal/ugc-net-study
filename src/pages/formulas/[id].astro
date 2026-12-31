@@ -1,16 +1,64 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { formulas, bySlug, unitLabel } from '../../lib/content.mjs';
-import { url } from '../../lib/url.mjs';
-export const getStaticPaths = () => formulas.map((f, i) => ({ params: { id: f.unit.id }, props: { f, prev: formulas[i - 1], next: formulas[i + 1] } }));
-const { f, prev, next } = Astro.props, name = (x) => (x.unit.id === 'u0' ? 'Basics' : unitLabel(x.unit));
+import { formulaSheets, topicBySlug } from '../../data/index.ts';
+import { sheetName } from '../../lib/names.ts';
+import { url } from '../../lib/url.ts';
+
+export const getStaticPaths = () =>
+  formulaSheets.map((sheet, i) => ({
+    params: { id: sheet.unit.id },
+    props: { sheet, previous: formulaSheets[i - 1], next: formulaSheets[i + 1] },
+  }));
+const { sheet, previous, next } = Astro.props;
 ---
-<Layout title={`Formulas, ${name(f)}`} page="formulas" tab="revise">
+
+<Layout title={`Formulas, ${sheetName(sheet)}`} page="formulas" menu="revise">
   <div class="fsheet">
-  <p class="crumb"><a href={url('formulas/')}>Formula sheets</a></p>
-  <h1>{name(f)}: {f.unit.title}</h1>
-  <p class="row"><button class="btn quiet" type="button" onclick="print()">Print or save as PDF</button><button class="btn quiet" type="button" id="cover" aria-pressed="false">Hide the formulas and test me</button></p>
-  <div class="fgroups">{f.groups.map((g) => <section><h2><a href={url(`learn/${g.slug}/`)}>{bySlug[g.slug].title}</a></h2><dl>{g.rows.map((r) => <div class="frow"><dt set:html={r.name} /><dd><span class="fx" set:html={r.f} />{r.note && <small set:html={r.note} />}</dd></div>)}</dl></section>)}</div>
-  <p class="row">{prev && <a class="btn quiet" href={url(`formulas/${prev.unit.id}/`)}>{name(prev)}</a>}{next && <a class="btn quiet" href={url(`formulas/${next.unit.id}/`)}>{name(next)}</a>}</p>
+    <p class="crumb">
+      <a href={url('formulas/')}>Formula sheets</a>
+    </p>
+    <h1>
+      {sheetName(sheet)}: {sheet.unit.title}
+    </h1>
+    <p class="row">
+      <button class="btn quiet" type="button" onclick="print()">
+        Print or save as PDF
+      </button>
+      <button class="btn quiet" type="button" id="cover" aria-pressed="false">
+        Hide the formulas and test me
+      </button>
+    </p>
+    <div class="fgroups">
+      {sheet.groups.map((group) => (
+        <section>
+          <h2>
+            <a href={url(`learn/${group.slug}/`)}>{topicBySlug[group.slug].title}</a>
+          </h2>
+          <dl>
+            {group.rows.map((row) => (
+              <div class="frow">
+                <dt set:html={row.name} />
+                <dd>
+                  <span class="fx" set:html={row.formula} />
+                  {row.note && <small set:html={row.note} />}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      ))}
+    </div>
+    <p class="row">
+      {previous && (
+        <a class="btn quiet" href={url(`formulas/${previous.unit.id}/`)}>
+          {sheetName(previous)}
+        </a>
+      )}
+      {next && (
+        <a class="btn quiet" href={url(`formulas/${next.unit.id}/`)}>
+          {sheetName(next)}
+        </a>
+      )}
+    </p>
   </div>
 </Layout>

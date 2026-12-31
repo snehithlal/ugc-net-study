@@ -1,0 +1,81 @@
+/* Statements, matching lists and tables inside questions */
+.st {
+  list-style: none;
+  padding: 0;
+  margin: 0.7rem 0;
+}
+.st li {
+  display: grid;
+  grid-template-columns: 1.6rem 1fr;
+  padding: 0.28rem 0;
+}
+.st b {
+  color: var(--soft);
+}
+.pair {
+  margin: 0.7rem 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.3rem 0.9rem;
+}
+.pair .st {
+  margin: 0.4rem 0;
+}
+.pair .st + .st {
+  border-top: 1px solid var(--line);
+  padding-top: 0.4rem;
+}
+.pair .st + .st li {
+  grid-template-columns: 2.1rem 1fr;
+}
+@media (min-width: 40rem) {
+  .pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.4rem;
+  }
+  .pair .st + .st {
+    border: 0;
+    padding: 0;
+  }
+}
+.asked {
+  padding-left: 0;
+  list-style: none;
+}
+.asked li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  border-top: 1px solid var(--line);
+  padding: 0.7rem 0;
+}
+.asked small {
+  white-space: nowrap;
+  color: var(--soft);
+}
+.facts {
+  width: 100%;
+  border-collapse: collapse;
+}
+main .facts th,
+main .facts td {
+  background: none;
+  text-align: left;
+  vertical-align: top;
+  padding: 0.7rem 0.6rem 0.7rem 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+.facts th {
+  width: 38%;
+}
+.ask,
+.sol,
+.opts span {
+  overflow-wrap: break-word;
+}
+.ask code {
+  overflow-wrap: anywhere;
+  white-space: normal;
+}

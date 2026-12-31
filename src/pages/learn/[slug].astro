@@ -1,46 +1,171 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { topics, units, formulas, asked } from '../../lib/content.mjs';
-import { questionCard } from '../../lib/question.mjs';
-import { url } from '../../lib/url.mjs';
-export const getStaticPaths = () => topics.map((t, i) => ({ params: { slug: t.slug }, props: { t, step: i + 1, next: topics[i + 1] } }));
-const { t, step, next } = Astro.props;
-const unit = units.find((u) => u.id === t.unit);
-const a = asked(t.slug);
-const kind = { video: 'Video', article: 'Article', course: 'Lecture course' };
-const search = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(t.title + (t.paper === 1 ? ' UGC NET paper 1' : ' electronics lecture'));
+import ChipGroup from '../../components/ChipGroup.astro';
+import QuestionList from '../../components/QuestionList.astro';
+import { frequency, hasFormulas, topics } from '../../data/index.ts';
+import { url } from '../../lib/url.ts';
+
+// How the page moves between its parts is in src/browser/lesson.
+export const getStaticPaths = () =>
+  topics.map((topic, i) => ({
+    params: { slug: topic.slug },
+    props: { topic, step: i + 1, next: topics[i + 1] },
+  }));
+const { topic, step, next } = Astro.props;
+const { slug, title, lesson, past, practice, links } = topic;
+
+const asked = frequency(slug);
+const LINK_TYPES = { video: 'Video', article: 'Article', course: 'Lecture course' };
+const searchWords = title + (topic.paper === 1 ? ' UGC NET paper 1' : ' electronics lecture');
+const videoSearch = `https://www.youtube.com/results?search_query=${encodeURIComponent(searchWords)}`;
+const description = `${title}: simple theory, examples and solved questions for UGC NET Electronic Science.`;
+const filters: [string, string][] = [
+  ['all', 'All'],
+  ['E', 'Easy'],
+  ['M', 'Medium'],
+  ['H', 'Hard'],
+  ['wrong', 'Got wrong'],
+  ['new', 'Not tried'],
+];
 ---
-<Layout title={t.title} page="learn" desc={`${t.title}: simple theory, examples and solved questions for UGC NET Electronic Science.`}>
-  <article class="topic" data-slug={t.slug} data-title={t.title}>
-    <p class="crumb"><a href={url('learn/#' + unit.id)}>{t.unitLabel}: {unit.title}</a></p>
-    <h1>{t.title}</h1>
-    <p class="meta">Lesson {step} of {topics.length}{t.lesson ? `, ${t.minutes} minutes to read` : ''}</p>
-    {t.unit !== 'u0' && <p class={`freq ${a.level}`}><b>{a.label}</b>{a.n > 0 && <span>{a.n} question{a.n > 1 && 's'} in {a.papers} of the {a.of} papers since 2020</span>}</p>}
+
+<Layout title={title} page="learn" description={description}>
+  <article class="topic" data-slug={slug} data-title={title}>
+    <p class="crumb">
+      <a href={url(`learn/#${topic.unit}`)}>
+        {topic.unitLabel}: {topic.unitTitle}
+      </a>
+    </p>
+    <h1>{title}</h1>
+    <p class="meta">
+      Lesson {step} of {topics.length}
+      {lesson && `, ${topic.minutes} minutes to read`}
+    </p>
+    {topic.unit !== 'u0' && (
+      <p class={`freq ${asked.level}`}>
+        <b>{asked.label}</b>
+        {asked.questions > 0 && (
+          <span>
+            {asked.questions} question{asked.questions > 1 && 's'} in {asked.papers} of the {asked.of} papers
+            since 2020
+          </span>
+        )}
+      </p>
+    )}
+
     <nav class="tabs" aria-label="Parts of this topic">
-      <a href="#lesson" data-tab="lesson">Learn<small>{t.lesson ? `${t.lesson.parts.length} parts` : 'Short notes'}</small></a>
-      {t.past.length > 0 && <a href="#past" data-tab="past">Past papers<small>{t.past.length}</small></a>}
-      {t.practice.length > 0 && <a href="#practice" data-tab="practice">Practice<small>{t.practice.length}</small></a>}
-      <a href="#more-info" data-tab="more-info">Notes<small>and links</small></a>
+      <a href="#lesson" data-tab="lesson">
+        Learn<small>{lesson ? `${lesson.parts.length} parts` : 'Short notes'}</small>
+      </a>
+      {past.length > 0 && (
+        <a href="#past" data-tab="past">
+          Past papers<small>{past.length}</small>
+        </a>
+      )}
+      {practice.length > 0 && (
+        <a href="#practice" data-tab="practice">
+          Practice<small>{practice.length}</small>
+        </a>
+      )}
+      <a href="#more-info" data-tab="more-info">
+        Notes<small>and links</small>
+      </a>
     </nav>
+
     <section id="lesson" class="prose" data-panel>
-      {t.lesson ? t.lesson.parts.map((p) => <div class="part" data-id={p.id} data-name={p.name} set:html={p.html} />)
-        : <><p class="soon">The full lesson for this topic is not written yet. These notes cover the points asked most often.</p><ul class="notes">{t.notes.map((n) => <li set:html={n} />)}</ul></>}
+      {lesson ? (
+        lesson.parts.map((part) => (
+          <div class="part" data-id={part.id} data-name={part.name} set:html={part.html} />
+        ))
+      ) : (
+        <>
+          <p class="soon">
+            The full lesson for this topic is not written yet. These notes cover the points asked most often.
+          </p>
+          <ul class="notes">
+            {topic.notes.map((note) => (
+              <li set:html={note} />
+            ))}
+          </ul>
+        </>
+      )}
     </section>
-    {t.past.length > 0 && <section id="past" data-panel><h2>Asked in past papers</h2><p>Try each one first. If you are stuck, open the hint. The solution shows every step.</p><Fragment set:html={t.past.map((q, i) => questionCard(q, i + 1)).join('')} /></section>}
-    {t.practice.length > 0 && <section id="practice" data-panel><h2>Practice questions</h2>
-      <div class="chips" role="group" aria-label="Show questions">{[['all', 'All'], ['E', 'Easy'], ['M', 'Medium'], ['H', 'Hard'], ['wrong', 'Got wrong'], ['new', 'Not tried']].map(([v, n]) => <button type="button" data-show={v} aria-pressed={v === 'all' ? 'true' : 'false'}>{n}</button>)}</div>
-      <p id="score" class="fine" aria-live="polite"></p>
-      <div id="pset"><Fragment set:html={t.practice.map((q, i) => questionCard(q, i + 1)).join('')} /></div>
-      <p id="nomatch" class="empty" hidden>No question matches this choice.</p>
-      <button class="btn quiet" id="more" type="button">Show 10 more</button></section>}
+
+    {past.length > 0 && (
+      <section id="past" data-panel>
+        <h2>Asked in past papers</h2>
+        <p>Try each one first. If you are stuck, open the hint. The solution shows every step.</p>
+        <QuestionList questions={past} />
+      </section>
+    )}
+
+    {practice.length > 0 && (
+      <section id="practice" data-panel>
+        <h2>Practice questions</h2>
+        <ChipGroup label="Show questions" name="show" options={filters} />
+        <p id="score" class="fine" aria-live="polite"></p>
+        <div id="pset">
+          <QuestionList questions={practice} />
+        </div>
+        <p id="nomatch" class="empty" hidden>
+          No question matches this choice.
+        </p>
+        <button class="btn quiet" id="more" type="button">
+          Show 10 more
+        </button>
+      </section>
+    )}
+
     <section id="more-info" data-panel>
-      <div id="mynotes"><h2>My notes</h2><label>Saved in this browser as you type<textarea id="note" rows="6" placeholder="Write a formula or a point to remember"></textarea></label><p class="fine"><a href={url('notes/')}>See all my notes</a></p></div>
-      {formulas.some((f) => f.unit.id === t.unit) && <p class="quick"><a href={url(`formulas/${t.unit}/`)}>All formulas of this unit</a><a href={url('words/')}>Word list</a></p>}
+      <div id="mynotes">
+        <h2>My notes</h2>
+        <label>
+          Saved in this browser as you type
+          <textarea id="note" rows="6" placeholder="Write a formula or a point to remember"></textarea>
+        </label>
+        <p class="fine">
+          <a href={url('notes/')}>See all my notes</a>
+        </p>
+      </div>
+      {hasFormulas(topic.unit) && (
+        <p class="quick">
+          <a href={url(`formulas/${topic.unit}/`)}>All formulas of this unit</a>
+          <a href={url('words/')}>Word list</a>
+        </p>
+      )}
       <h2>Watch and read</h2>
-      <ul class="links">{t.links.map((l) => <li><a href={l.url} target="_blank" rel="noopener"><b>{l.title}</b><small>{kind[l.type]}</small></a></li>)}
-        <li><a href={search} target="_blank" rel="noopener"><b>Find videos on YouTube</b><small>Opens a search for this topic</small></a></li></ul></section>
-    <section id="finish" data-panel><h2 id="finishhead">Ready to finish this lesson?</h2><p id="finishtext">Mark it finished when the recap makes sense and most practice questions feel easy. It comes back for a short revision in 2 days.</p>
-      <button class="btn" id="done" type="button">I have finished this lesson</button>
-      {next && <a class="btn quiet" id="nextstep" href={url(`learn/${next.slug}/`)}>Next lesson: {next.title}</a>}</section>
+      <ul class="links">
+        {links.map((link) => (
+          <li>
+            <a href={link.url} target="_blank" rel="noopener">
+              <b>{link.title}</b>
+              <small>{LINK_TYPES[link.type]}</small>
+            </a>
+          </li>
+        ))}
+        <li>
+          <a href={videoSearch} target="_blank" rel="noopener">
+            <b>Find videos on YouTube</b>
+            <small>Opens a search for this topic</small>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="finish" data-panel>
+      <h2 id="finishhead">Ready to finish this lesson?</h2>
+      <p id="finishtext">
+        Mark it finished when the recap makes sense and most practice questions feel easy. It comes back for a
+        short revision in 2 days.
+      </p>
+      <button class="btn" id="done" type="button">
+        I have finished this lesson
+      </button>
+      {next && (
+        <a class="btn quiet" id="nextstep" href={url(`learn/${next.slug}/`)}>
+          Next lesson: {next.title}
+        </a>
+      )}
+    </section>
   </article>
 </Layout>

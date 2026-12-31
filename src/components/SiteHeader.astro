@@ -1,0 +1,44 @@
+---
+// The top bar. On a phone the menu stands at the bottom, near the thumb.
+import { icon } from '../lib/icons.ts';
+import { url } from '../lib/url.ts';
+
+interface Props {
+  /** The menu entry that is marked. */
+  current: string;
+}
+const { current } = Astro.props;
+const menu = [
+  { id: 'home', path: '', name: 'Today', icon: 'house' },
+  { id: 'learn', path: 'learn/', name: 'Lessons', icon: 'route' },
+  { id: 'practice', path: 'practice/', name: 'Practice', icon: 'pencil-line' },
+  { id: 'papers', path: 'papers/', name: 'Papers', icon: 'file-text' },
+  { id: 'revise', path: 'revise/', name: 'Revise', icon: 'rotate-ccw' },
+];
+const themeIcons = icon('sun', 'sun') + icon('coffee', 'leaf') + icon('moon', 'moon');
+---
+
+<header class="top">
+  <a class="brand" href={url()}>
+    Electronic Science
+  </a>
+  <nav aria-label="Main">
+    {menu.map((entry) => (
+      <a href={url(entry.path)} aria-current={current === entry.id ? 'page' : undefined}>
+        <Fragment set:html={icon(entry.icon)} />
+        {entry.name}
+      </a>
+    ))}
+  </nav>
+  <div class="tools">
+    <a class="icon" href={url('search/')} aria-label="Search topics" set:html={icon('search')} />
+    <button
+      class="icon"
+      id="size"
+      type="button"
+      aria-label="Change text size"
+      set:html={icon('a-large-small')}
+    />
+    <button class="icon" id="theme" type="button" aria-label="Change reading colours" set:html={themeIcons} />
+  </div>
+</header>

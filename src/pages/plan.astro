@@ -1,23 +1,76 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { units } from '../lib/content.mjs';
-import { url } from '../lib/url.mjs';
-// Three speeds. The last 4 weeks are always revision and mock exams. Paper 1 lessons and three mocks are spread over the weeks before.
-const p2 = units.filter((u) => u.paper === 2).flatMap((u) => u.topics), p1 = units.find((u) => u.paper === 1).topics;
-const last = ['Revise units 1 to 5 from the one-minute sheets and the formula sheets. Mock exams 4 and 5.', 'Revise units 6 to 10. Mock exams 6 and 7.', 'Mock exams 8 and 9. Redo every question you got wrong.', 'Mock exam 10 at the start of the week. Then light revision, formulas and rest.'];
-const plans = [['quick', 24, 'Quick', 'about 90 minutes a day, 5 days a week'], ['steady', 36, 'Steady', 'about 60 minutes a day, 5 days a week'], ['calm', 52, 'Calm', 'about 40 minutes a day, 5 days a week']].map(([id, all, name, time]) => {
-  const n = all - 4, at = (k, i) => Math.round((i + 1) * n / k) - 1;
-  return { id, all, name, time, weeks: Array.from({ length: n }, (_, i) => ({ t: [...p2.slice(Math.round(i * p2.length / n), Math.round((i + 1) * p2.length / n)), ...p1.filter((_, k) => at(p1.length, k) === i)], mock: [.5, .7, .9].findIndex((x) => Math.round(x * n) - 1 === i) + 1 })) };
-});
+import { LAST_WEEKS, makePlan, speeds } from '../lib/study-plan.ts';
+import { url } from '../lib/url.ts';
+
+const plans = speeds.map(makePlan);
 ---
+
 <Layout title="Study plan" page="plan">
   <h1>Study plan</h1>
-  <p class="lede">Choose a speed that fits your life. There is no race. The exam comes twice a year, usually in June and December, so if you are not ready for one, take the next.</p>
-  <div class="speeds" role="group" aria-label="Speed">{plans.map((p) => <button type="button" data-pace={p.id} aria-pressed="false"><b>{p.name}: {p.all} weeks</b><small>{p.time}</small></button>)}</div>
-  <label class="find">Start date<input id="start" type="date" /></label>
+  <p class="lede">
+    Choose a speed that fits your life. There is no race. The exam comes twice a year, usually in June and
+    December, so if you are not ready for one, take the next.
+  </p>
+  <div class="speeds" role="group" aria-label="Speed">
+    {speeds.map((p) => (
+      <button type="button" data-pace={p.id} aria-pressed="false">
+        <b>
+          {p.name}: {p.weeks} weeks
+        </b>
+        <small>{p.time}</small>
+      </button>
+    ))}
+  </div>
+  <label class="find">
+    Start date
+    <input id="start" type="date" />
+  </label>
   <p id="ends" class="fine" role="status"></p>
-  <p class="fine">Missed a week? Do not try to catch up in one night. Change the start date, and the weeks move with it.</p>
-  <p class="fine">Short of time? <a href={url('papers/#priority')}>See which topics are asked most often</a> and do those first in each unit.</p>
-  {plans.map((p) => <ol class="weeks" data-plan={p.id} hidden>{p.weeks.map((w, i) => <li data-week={i}><h2>Week {i + 1}<small></small></h2><ul>{w.t.map((t) => <li><a href={url(`learn/${t.slug}/`)} data-topic={t.slug}>{t.title}</a></li>)}{w.mock > 0 && <li><a href={url('mock/')}><b>Mock exam {w.mock}</b></a></li>}</ul></li>)}
-    {last.map((s, i) => <li data-week={p.weeks.length + i}><h2>Week {p.weeks.length + i + 1}<small></small></h2><p>{s} <a href={url('mock/')}>Open the mock exams</a></p></li>)}</ol>)}
+  <p class="fine">
+    Missed a week? Do not try to catch up in one night. Change the start date, and the weeks move with it.
+  </p>
+  <p class="fine">
+    Short of time? <a href={url('papers/#priority')}>See which topics are asked most often</a> and do those
+    first in each unit.
+  </p>
+  {plans.map((plan) => (
+    <ol class="weeks" data-plan={plan.id} hidden>
+      {plan.lessonWeeks.map((week, i) => (
+        <li data-week={i}>
+          <h2>
+            Week {i + 1}
+            <small></small>
+          </h2>
+          <ul>
+            {week.topics.map((topic) => (
+              <li>
+                <a href={url(`learn/${topic.slug}/`)} data-topic={topic.slug}>
+                  {topic.title}
+                </a>
+              </li>
+            ))}
+            {week.mock > 0 && (
+              <li>
+                <a href={url('mock/')}>
+                  <b>Mock exam {week.mock}</b>
+                </a>
+              </li>
+            )}
+          </ul>
+        </li>
+      ))}
+      {LAST_WEEKS.map((text, i) => (
+        <li data-week={plan.lessonWeeks.length + i}>
+          <h2>
+            Week {plan.lessonWeeks.length + i + 1}
+            <small></small>
+          </h2>
+          <p>
+            {text} <a href={url('mock/')}>Open the mock exams</a>
+          </p>
+        </li>
+      ))}
+    </ol>
+  ))}
 </Layout>

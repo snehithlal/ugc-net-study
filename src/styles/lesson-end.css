@@ -1,0 +1,26 @@
+/* The end of a lesson and the notes box */
+#finish {
+  text-align: center;
+  padding: 1.5rem 0;
+}
+#finish .btn {
+  width: 100%;
+  margin-top: 0.9rem;
+}
+#finish p {
+  max-width: 30rem;
+  margin-inline: auto;
+}
+#mynotes label {
+  color: var(--soft);
+}
+textarea {
+  width: 100%;
+  margin-top: 0.4rem;
+  padding: 0.8rem;
+  border: 2px solid var(--edge);
+  border-radius: var(--r);
+  background: var(--bg);
+  font-size: var(--fs);
+  color: var(--ink);
+}

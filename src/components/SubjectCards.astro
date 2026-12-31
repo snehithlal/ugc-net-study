@@ -1,0 +1,25 @@
+---
+import { pastQuestions, subjects, topics, topicsWithLesson } from '../data/index.ts';
+import { base } from '../lib/url.ts';
+
+const practiceCount = topicsWithLesson.reduce((total, topic) => total + topic.practice.length, 0);
+---
+
+<ul class="subjects">
+  {subjects.map((subject) => (
+    <li>
+      <a href={base + subject.href} data-subject={subject.id}>
+        <small>UGC NET code {subject.code}</small>
+        <b>{subject.title}</b>
+        <span>{subject.text}</span>
+        <span class="fine">
+          {topics.length} lessons, {practiceCount} practice and {pastQuestions.length} past questions
+        </span>
+      </a>
+    </li>
+  ))}
+  <li class="later">
+    <b>More subjects</b>
+    <span>They will appear here when they are ready.</span>
+  </li>
+</ul>

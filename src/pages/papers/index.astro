@@ -1,21 +1,75 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import Key from '../../layouts/Key.astro';
-import { papers, pastQuestions, topics, asked } from '../../lib/content.mjs';
-import { url } from '../../lib/url.mjs';
-const count = (id) => pastQuestions.filter((q) => q.paper === id).length;
-const list = topics.filter((t) => t.unit !== 'u0').map((t) => ({ t, a: asked(t.slug) })).sort((x, y) => y.a.n - x.a.n), group = (l, p) => list.filter((x) => x.a.level === l && x.t.paper === p);
-const groups = [['Paper 2, asked very often', group('high', 2), true], ['Paper 2, asked often', group('mid', 2)], ['Paper 2, asked sometimes', group('low', 2)], ['Paper 1', list.filter((x) => x.t.paper === 1), true]];
+import AnswerKeyNote from '../../components/AnswerKeyNote.astro';
+import Card from '../../components/Card.astro';
+import { frequency, papers, questionsOfPaper, topics } from '../../data/index.ts';
+import { url } from '../../lib/url.ts';
+
+const solved = papers.filter((paper) => questionsOfPaper(paper.id).length);
+const missing = papers.filter((paper) => !questionsOfPaper(paper.id).length);
+
+const byFrequency = topics
+  .filter((topic) => topic.unit !== 'u0')
+  .map((topic) => ({ topic, asked: frequency(topic.slug) }))
+  .sort((a, b) => b.asked.questions - a.asked.questions);
+const paper2 = (level: string) =>
+  byFrequency.filter(({ topic, asked }) => topic.paper === 2 && asked.level === level);
+const groups = [
+  { name: 'Paper 2, asked very often', topics: paper2('high'), open: true },
+  { name: 'Paper 2, asked often', topics: paper2('mid'), open: false },
+  { name: 'Paper 2, asked sometimes', topics: paper2('low'), open: false },
+  { name: 'Paper 1', topics: byFrequency.filter(({ topic }) => topic.paper === 1), open: true },
+];
 ---
+
 <Layout title="Past papers" page="papers">
   <h1>Past papers</h1>
-  <p class="lede">Read and solve everything here. Tap an option to try. The hint gives the idea, and the solution shows every step.</p>
-  <ul class="papers">{papers.filter((p) => count(p.id)).map((p) => <li><a href={url(`papers/${p.id}/`)}><b>{p.title}</b><small>{count(p.id)} questions with solutions</small></a></li>)}</ul>
-  <p class="soon">Still to add: {papers.filter((p) => !count(p.id)).map((p) => p.title).join(', ')}.</p>
+  <p class="lede">
+    Read and solve everything here. Tap an option to try. The hint gives the idea, and the solution shows
+    every step.
+  </p>
+  <ul class="papers">
+    {solved.map((paper) => (
+      <Card href={url(`papers/${paper.id}/`)} title={paper.title}>
+        {questionsOfPaper(paper.id).length} questions with solutions
+      </Card>
+    ))}
+  </ul>
+  <p class="soon">Still to add: {missing.map((paper) => paper.title).join(', ')}.</p>
   <h2 id="priority">What is asked most often</h2>
-  <p>Counted from all papers since December 2020. If your time is short, do the first group well before anything else. But do not skip a unit: each of the ten units brings about 10 questions.</p>
-  {groups.map(([name, l, open]) => <details class="sheet" open={open}><summary>{name} ({l.length} topics)</summary><ul class="asked">{l.map(({ t, a }) => <li><a href={url(`learn/${t.slug}/`)} data-topic={t.slug}>{t.title}</a><small>{a.n} question{a.n !== 1 && 's'}, {a.papers} of {a.of} papers</small></li>)}</ul></details>)}
-  <p class="fine">In Paper 1 every topic brings about 5 questions each time, so all ten are equally important.</p>
-  <Key />
-  <div class="note"><h3>Older papers</h3><p>The syllabus changed in June 2019. Older papers also ask about the 8085, C and FORTRAN. Questions about these are left out or marked <b>Old syllabus</b>, and you can skip them. The papers of 2007 and 2008 are much older and easier: 50 short questions each. Use them as a warm-up.</p></div>
+  <p>
+    Counted from all papers since December 2020. If your time is short, do the first group well before
+    anything else. But do not skip a unit: each of the ten units brings about 10 questions.
+  </p>
+  {groups.map((group) => (
+    <details class="sheet" open={group.open}>
+      <summary>
+        {group.name} ({group.topics.length} topics)
+      </summary>
+      <ul class="asked">
+        {group.topics.map(({ topic, asked }) => (
+          <li>
+            <a href={url(`learn/${topic.slug}/`)} data-topic={topic.slug}>
+              {topic.title}
+            </a>
+            <small>
+              {asked.questions} question{asked.questions !== 1 && 's'}, {asked.papers} of {asked.of} papers
+            </small>
+          </li>
+        ))}
+      </ul>
+    </details>
+  ))}
+  <p class="fine">
+    In Paper 1 every topic brings about 5 questions each time, so all ten are equally important.
+  </p>
+  <AnswerKeyNote />
+  <div class="note">
+    <h3>Older papers</h3>
+    <p>
+      The syllabus changed in June 2019. Older papers also ask about the 8085, C and FORTRAN. Questions about
+      these are left out or marked <b>Old syllabus</b>, and you can skip them. The papers of 2007 and 2008 are
+      much older and easier: 50 short questions each. Use them as a warm-up.
+    </p>
+  </div>
 </Layout>

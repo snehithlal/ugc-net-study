@@ -1,0 +1,120 @@
+/* Tablets, upright and lying down */
+@media (min-width: 40rem) {
+  .fields {
+    grid-template-columns: 1fr 1fr;
+  }
+  .mocks .row {
+    grid-template-columns: 1.2fr 1fr 1fr;
+  }
+  .mocks .btn:first-child {
+    grid-column: auto;
+  }
+}
+@media (min-width: 48rem) and (max-width: 69.99rem) {
+  main {
+    max-width: 50rem;
+  }
+  .foot {
+    max-width: 50rem;
+  }
+  .bar > div {
+    max-width: 47.7rem;
+  }
+}
+@media (min-width: 56.25rem) {
+  .testing main {
+    max-width: 74rem;
+  }
+  .exam .sheet {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 19rem;
+    gap: 1.8rem;
+    align-items: start;
+  }
+  .exam .pal {
+    position: sticky;
+    top: 4.5rem;
+    max-height: calc(100vh - 6rem);
+    overflow-y: auto;
+    margin: 0;
+    padding: 0.4rem 0.3rem 1rem;
+  }
+  .pal > div {
+    grid-template-columns: repeat(auto-fill, minmax(2.4rem, 1fr));
+  }
+}
+@media (pointer: coarse) {
+  .link,
+  .see a,
+  .flag,
+  .read {
+    min-height: 2.75rem;
+  }
+}
+.exam .q .lv {
+  display: none;
+}
+.ask tbody th,
+.ask tbody td {
+  border-bottom: 1px solid var(--line);
+}
+@media (min-width: 48rem) {
+  .opts {
+    grid-template-columns: 1fr 1fr;
+  }
+  .modes {
+    grid-template-columns: 1fr 1fr;
+  }
+  a.mode:first-child {
+    grid-column: 1 / -1;
+  }
+  .papers {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (min-width: 48rem) {
+  .mocks {
+    grid-template-columns: 1fr;
+  }
+}
+@media (min-width: 60rem) and (max-width: 69.99rem) {
+  main {
+    max-width: 56rem;
+  }
+  .foot {
+    max-width: 56rem;
+  }
+  .bar > div {
+    max-width: 53.7rem;
+  }
+}
+@media (min-width: 48rem) and (max-width: 69.99rem) {
+  main {
+    padding-inline: 2rem;
+  }
+  .foot {
+    padding-inline: 2rem;
+  }
+  body:not(.playing) .top,
+  .playing .top {
+    padding-inline: 2rem;
+  }
+  .bar {
+    padding-inline: 2rem;
+  }
+}
+@media (max-width: 30rem) {
+  .q .ask table {
+    font-size: 0.86rem;
+  }
+  .q .ask td,
+  .q .ask th {
+    padding: 0.45rem 0.2rem 0.45rem 0;
+  }
+  .q .ask caption {
+    white-space: normal;
+  }
+  .prose .katex-mathml {
+    left: 0;
+  }
+}
