@@ -84,6 +84,60 @@ A family spends ₹30,000: food 120°, rent 90°, school 60°, others 90°.
 No: $20/100=\mathbf{20\%}$. The base has changed.
 :::
 
+## What the papers keep asking
+
+Paper 1 opens with **one table and five questions**. That is 10 marks, every time. The papers of the last years mix three things in one table: a **total**, a **percentage** of it, and a **ratio**. So always work in this order:
+
+1. **Make your own small table** of real numbers first (not percentages). It costs two minutes and serves all five questions.
+2. **Ratio a : b** of a total T: first part $=T\dfrac a{a+b}$.
+3. **"Failed 40%"** means passed 60%. Underline words such as *not*, *failed*, *invalid*.
+4. "How much per cent **more than B**": divide by **B**. The word after *than* goes to the bottom.
+5. Look at the options. If they are far apart, round the numbers.
+
+## A full set, solved slowly
+
+Three colleges:
+
+| College | Students | Boys : girls | Girls who passed |
+|---|---|---|---|
+| A | 600 | 3 : 2 | 75% |
+| B | 800 | 5 : 3 | 60% |
+| C | 500 | 2 : 3 | 80% |
+
+**My own table first.** A: girls $600\times\frac25=240$, boys 360. B: girls $800\times\frac38=300$, boys 500. C: girls $500\times\frac35=300$, boys 200. Girls passed: A 180, B 180, C 240.
+
+::: try question 1
+How many girls passed in all three colleges?
+---
+$180+180+240=\mathbf{600}$. One line, because the table is ready.
+:::
+
+::: try question 2
+What per cent of all girls passed?
+---
+All girls: $240+300+300=840$. $\dfrac{600}{840}=\mathbf{71.4\%}$.
+
+**Trap.** The average of 75, 60 and 80 is 71.7%. That is wrong, because the groups have different sizes.
+:::
+
+::: try question 3
+The boys of B are how many per cent more than the boys of A?
+---
+"Than A": divide by A. $\dfrac{500-360}{360}=\dfrac{140}{360}=\mathbf{38.9\%}$.
+:::
+
+::: try question 4
+What is the ratio of girls who failed in B to girls who failed in C?
+---
+B: $300-180=120$. C: $300-240=60$. Ratio $\mathbf{2:1}$.
+:::
+
+::: try question 5
+The girls of C are what part of all students?
+---
+All: 1900. $\dfrac{300}{1900}=\mathbf{15.8\%}$.
+:::
+
 ::: exam
 A table over years with five questions: growth, average, ratio, share, highest or lowest. Do it when your mind is fresh; do not begin the paper with it.
 :::

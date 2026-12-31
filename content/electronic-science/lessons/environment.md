@@ -111,6 +111,69 @@ In November 2026, about **56%** of India's installed power capacity was non-foss
 No. Microbes use much oxygen to break down the dirt. Fish cannot breathe.
 :::
 
+## What the papers keep asking
+
+1. **Put agreements in time order.** Stockholm 1972 → Montreal 1987 → Rio 1992 → Kyoto 1997 → MDGs 2000 → SDGs and Paris 2015.
+2. **Match an SDG number.**
+3. **Two statements:** are they correct? Small words decide: *larger* or *smaller*, *primary* or *secondary*.
+4. **Pollutant and harm.**
+5. **Small numbers:** noise limits, pH of rain, CO₂ in ppm, how long gases stay.
+6. **Rankings:** water on earth, footprint of products.
+
+**SDGs in small groups are easier:** 1 to 6 for **people** (poverty, hunger, health, education, gender, water), 7 to 12 for **work and cities** (energy, jobs, industry, equality, cities, consumption), 13 to 15 for **nature** (climate, sea, land), 16 peace, 17 partnership.
+
+## More solved examples
+
+::: try order in time
+Kyoto Protocol, Brundtland Report, Paris Agreement, Stockholm Conference, Rio Earth Summit.
+---
+**Two anchors:** Stockholm was the **first** (1972), Paris the **last** (2015).
+
+**Between them:** Brundtland gave the *idea* of sustainability (1987), Rio made the *framework* (1992), Kyoto gave the first *numbers* (1997).
+
+**Answer.** Stockholm → Brundtland → Rio → Kyoto → Paris.
+:::
+
+::: try two statements
+I: PM2.5 particles are larger than PM10 particles. II: PM2.5 goes deeper into the lungs. Which is correct?
+---
+**I: wrong.** The number is the size in micrometres: 2.5 is smaller than 10.
+
+**II: correct.** Because they are so small, they pass the nose and reach the small air sacs.
+
+**Answer.** Only II.
+:::
+
+::: try primary or secondary?
+CO, ozone near the ground, SO₂, PAN, dust, acid rain.
+---
+**Primary** (come straight from the source): CO, SO₂, dust.
+
+**Secondary** (made in the air): ozone, PAN, acid rain.
+:::
+
+::: try is the water clean?
+River A: BOD 2 mg/L, DO 8 mg/L. River B: BOD 30 mg/L, DO 2 mg/L. Which one is clean, and what probably happened to the other?
+---
+**A is clean:** few germs at work (low BOD), much oxygen (high DO).
+
+**B** probably gets sewage: microbes eat the dirt and use up the oxygen. Fish need about 4 to 5 mg/L.
+:::
+
+::: try noise with dB
+One machine makes 80 dB. How loud are two of them together? And ten?
+---
+**Two:** double power = +3 dB: $\mathbf{83\ dB}$. Not 160!
+
+**Ten:** ten times = +10 dB: $\mathbf{90\ dB}$.
+:::
+
+::: try SDG numbers
+Which goal: (a) every girl goes to school, (b) solar pumps for farmers, (c) less plastic in the sea, (d) less food thrown away, (e) clean toilets?
+---
+**(a)** 4 (education; also 5, gender). **(b)** 7 (clean energy). **(c)** 14 (life below water). **(d)** 12 (responsible consumption). **(e)** 6 (water and sanitation).
+:::
+
 ## Also asked in the exam
 
 **Latest climate conferences:** COP26 Glasgow (2021), COP28 UAE (2023: move away from fossil fuels), **COP29 Baku, Azerbaijan** (2024: new finance goal, at least 300 billion dollars a year by 2035), COP30 Belém, Brazil (2025).

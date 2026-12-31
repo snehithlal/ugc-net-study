@@ -116,6 +116,60 @@ $$P_{dyn}=\alpha C_LV_{DD}^2f$$
 
 $\alpha$ is the fraction of clock cycles in which the output charges (1 for a clock-like signal). Because of the **square**, lowering $V_{DD}$ saves the most power.
 
+## What the papers keep asking
+
+1. **Regions along the curve** of the CMOS inverter, from $V_{in}=0$ upwards:
+
+| Region | nMOS | pMOS |
+|---|---|---|
+| A | off | linear |
+| B | **saturated** | linear |
+| C (middle) | **saturated** | **saturated** |
+| D | linear | saturated |
+| E | linear | off |
+
+2. **Pass transistors:** an nMOS passes at most $V_G-V_T$. If its output drives another **gate**, the loss adds up. If it passes through another **drain**, it does not.
+3. **Threshold voltage** from its parts, and the depletion charge $Q_d=qN_AW$.
+4. **Read the function** of an nMOS network (series = AND, parallel = OR, bar over all).
+
+## More solved examples
+
+::: try pass transistors in a row
+$V_{DD}=3$ V, $V_T=0.6$ V. (a) Three nMOS in series, all gates at 3 V, 3 V at the input. What comes out? (b) The output of the first drives the gate of a second one, whose drain is at 3 V.
+---
+**(a)** Each one can pass up to $3-0.6=2.4$ V. The second gets 2.4 V and passes it on unchanged. Output $\mathbf{2.4\ V}$: one loss only.
+
+**(b)** The second has only 2.4 V at its gate: $2.4-0.6=\mathbf{1.8\ V}$: two losses.
+:::
+
+::: try threshold voltage from its parts
+Oxide 10 nm, flat-band −0.9 V, surface potential 0.7 V, depletion charge $5\times10^{-8}$ C/cm². Find $V_T$.
+---
+**Step 1.** $C_{ox}=\dfrac{3.45\times10^{-13}}{10^{-6}}=3.45\times10^{-7}$ F/cm².
+
+**Step 2.** Charge ÷ capacitance: $\dfrac{5\times10^{-8}}{3.45\times10^{-7}}=0.145$ V.
+
+**Step 3.** $V_T=-0.9+0.7+0.145=\mathbf{-0.055\ V}$. Nearly zero. A small boron implant is needed to raise it.
+:::
+
+::: try switching point
+A CMOS inverter has $V_{DD}=5$ V, thresholds 1 V and −1 V. Where does it switch if both transistors are equally strong? And if the nMOS is four times stronger?
+---
+**Step 1.** Both saturated: $\sqrt{k_n}(V-1)=\sqrt{k_p}(5-V-1)$.
+
+**Step 2.** Equal: $V-1=4-V$, so $V=\mathbf{2.5\ V}$.
+
+**Step 3.** Four times: $2(V-1)=4-V$, so $3V=6$ and $V=\mathbf{2\ V}$. The stronger nMOS pulls the point down.
+:::
+
+::: try power of a chip
+A chip switches 2 nF in all at 500 MHz with 1 V. How much power is it? What does 0.8 V save?
+---
+**Step 1.** $P=CV^2f=2\times10^{-9}\times1\times5\times10^8=\mathbf{1\ W}$.
+
+**Step 2.** $0.8^2=0.64$: only 0.64 W, **36% less**. Voltage is the best place to save.
+:::
+
 ## Also asked in the exam
 
 **Loads of a CMOS cascode amplifier, from small to large output swing:** simple cascode current source (needs $V_T+2V_{ov}$), low-voltage cascode ($2V_{ov}$), simple current source ($V_{ov}$), ideal current source.

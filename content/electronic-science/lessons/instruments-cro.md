@@ -91,6 +91,59 @@ A CRO shows **amplitude against time**; a spectrum analyser shows **amplitude ag
 **DSO:** set the trigger; it stores the event.
 :::
 
+## What the papers keep asking
+
+1. **Rise time and bandwidth:** $t_r\times BW=0.35$, and $t_{shown}^2=t_{signal}^2+t_{CRO}^2$.
+2. **Digits of a meter:** 3½ → 1999, 4½ → 19999. Resolution $1/10^n$.
+3. **Lissajous figures:** frequency by counting the touching points.
+4. **Order of blocks** in a CRO, a DSO and a spectrum analyser.
+
+**Lissajous counting:** $\dfrac{f_y}{f_x}=\dfrac{n_h}{n_v}$. Here $n_h$ is the number of points where the figure touches a **horizontal** line, and $n_v$ the number where it touches a **vertical** line.
+
+**Orders to know**
+
+- **CRO, vertical:** input → attenuator → amplifier → **delay line** → plates. **Horizontal:** trigger → sawtooth → amplifier → plates.
+- **DSO:** attenuator → amplifier → sample and hold → **ADC → memory** → DAC or display.
+- **Spectrum analyser:** attenuator → **mixer with a swept oscillator** → fixed IF filter → detector → screen.
+
+## More solved examples
+
+::: try true rise time
+A 100 MHz oscilloscope shows a rise time of 6 ns. What is the real one?
+---
+**Step 1.** Own rise time of the scope: $0.35/100\text{ MHz}=3.5$ ns.
+
+**Step 2.** $t=\sqrt{6^2-3.5^2}=\sqrt{36-12.25}=\mathbf{4.87\ ns}$.
+:::
+
+::: try frequency from a figure
+The horizontal plates get 1 kHz. The figure touches a horizontal line at 3 points and a vertical line at 2 points. What is the vertical frequency?
+---
+$\dfrac{f_y}{f_x}=\dfrac32$, so $f_y=\mathbf{1.5\ kHz}$.
+
+**To remember:** a quicker vertical movement makes more tops, and tops touch the horizontal line.
+:::
+
+::: try digits
+What is the resolution of a 4½ digit meter on its 10 V range? How does it show 12.345 V on this range?
+---
+**Step 1.** 4 full digits: $1/10^4=0.0001$ of the range, that is $\mathbf{1\ mV}$.
+
+**Step 2.** With the ½ digit it can go up to 19.999, so it shows **12.345**.
+
+On the 1 V range the same meter shows 0.6789 as 0.6789 (four places after the point).
+:::
+
+::: try accuracy at a small reading
+A 0 to 300 V voltmeter has 1% accuracy at full scale. It shows 60 V. What is the possible error in per cent?
+---
+**Step 1.** 1% of 300 V = 3 V, everywhere on the scale.
+
+**Step 2.** $3/60=\mathbf{5\%}$.
+
+**Lesson.** Choose the range so that the pointer stands in the upper part.
+:::
+
 ## Also asked in the exam
 
 **Match:** mixer → spectrum analyser. **Gating error** (±1 count) → frequency counter. QRS wave → ECG. **Storage CRT:** the phosphor (bistable) type has the shorter life; the mesh type lasts longer.

@@ -111,6 +111,64 @@ About 1200 the university was destroyed. It is said that its library burned for 
 The **Kothari Commission** (1964-66).
 :::
 
+## What the papers keep asking
+
+1. **Commissions and laws in time order,** or with the name of the chairman.
+2. **Match the body with its task or its year.**
+3. **NEP 2020** in numbers.
+4. **Ancient learning:** place, founder, words of philosophy.
+5. **Which one is NOT...?**
+
+**A line to walk along** (learn one name for each step):
+
+1813 Charter Act → 1835 **Macaulay** → 1854 **Wood** → 1857 three universities → 1882 **Hunter** → 1902 **Raleigh** → 1917 **Sadler** → 1948 **Radhakrishnan** → 1952 **Mudaliar** → 1964 **Kothari** → 1986 NPE → 1990 **Ramamurti** → 1993 **Yashpal** → 2020 NEP.
+
+**Which level?** Universities: Radhakrishnan. Secondary schools: Mudaliar. Everything: Kothari.
+
+## More solved examples
+
+::: try time order with two anchors
+Kothari Commission, Wood's Despatch, Radhakrishnan Commission, Sadler Commission.
+---
+**Step 1.** Which are British? Wood and Sadler. They come first.
+
+**Step 2.** Wood wrote before the first universities (1854), Sadler looked at an existing one, Calcutta (1917).
+
+**Step 3.** After 1947: Radhakrishnan was the very first (1948), Kothari later (1964).
+
+**Answer.** Wood → Sadler → Radhakrishnan → Kothari.
+:::
+
+::: try who does it?
+(a) gives grades to a college, (b) ranks universities every year, (c) approves an engineering college, (d) looks after teacher training, (e) holds the UGC NET.
+---
+**(a)** NAAC. **(b)** NIRF. **(c)** AICTE. **(d)** NCTE. **(e)** NTA.
+:::
+
+::: try NEP in a student's life
+Meera leaves college after 2 years. What does she get? May she come back? What does the Academic Bank of Credits do for her?
+---
+**Step 1.** After 1 year: certificate. After **2: diploma**. After 3: degree. After 4: degree with honours or research.
+
+**Step 2.** Yes: **multiple entry and exit**.
+
+**Step 3.** The bank keeps her credits, so she continues where she stopped, even in another college.
+:::
+
+::: try which kind of university?
+(a) made by an Act of Parliament, (b) made by a state law, the Governor is usually chancellor, (c) gets its status under Section 3 of the UGC Act, (d) IIT Bombay.
+---
+**(a)** Central. **(b)** State. **(c)** Deemed to be university. **(d)** Institute of national importance.
+:::
+
+::: try match the old centres
+Takshashila, Nalanda, Vikramashila, Vallabhi with: Gujarat; Kumaragupta; Dharmapala; Panini and Chanakya.
+---
+**Takshashila:** Panini and Chanakya. **Nalanda:** Kumaragupta. **Vikramashila:** Dharmapala. **Vallabhi:** Gujarat.
+
+**Trick.** The king *Dharma*pala built the one with the great Buddhist (dharma) gate scholars.
+:::
+
 ## Also asked in the exam
 
 **AICTE schemes:** PRAGATI (girls), SAKSHAM (specially-abled students), QIP (teachers' development), MODROB (modern laboratories).

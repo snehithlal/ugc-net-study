@@ -73,6 +73,48 @@ $f=\dfrac{10^7}{10\times10^{-4}}=10^{10}$ Hz $=\mathbf{10\ GHz}$.
 A **Gunn diode** (or reflex klystron) and a **magnetron** (or klystron amplifier).
 :::
 
+## What the papers keep asking
+
+1. **Which family?** *O-type* (linear beam, electric field along the beam): klystron, reflex klystron, TWT. *M-type* (crossed fields): **magnetron**.
+2. **Order in a two-cavity klystron:** cathode → anode → **buncher** → drift space → **catcher** → collector.
+3. **Reflex klystron:** one cavity, small power, efficiency about 20 to 30%, works as an **oscillator**.
+4. **TWT:** the wave and the beam work together **all along** the helix, so it has a wide band. Klystron: only at the gaps, so narrow.
+5. **Gunn diode:** no junction, only bulk n-GaAs, transferred electrons. **IMPATT:** avalanche + transit time, more power, more noise.
+6. **Match:** varactor: capacitance changes with voltage. PIN: switch and attenuator. Tunnel: tunnelling.
+7. **Small numbers:** Gunn frequency, cyclotron frequency.
+
+## More solved examples
+
+::: try Gunn diode
+Active length 10 µm, drift speed $10^5$ m/s. Find the frequency. Which length gives 20 GHz?
+---
+**Step 1.** A domain travels the length once in every cycle: $f=\dfrac vL=\dfrac{10^5}{10^{-5}}=\mathbf{10\ GHz}$.
+
+**Step 2.** Twice the frequency: half the length, $\mathbf{5\ \mu m}$.
+:::
+
+::: try current in the Gunn diode
+$n=10^{15}$ cm⁻³, $v=10^7$ cm/s, E = 3000 V/cm. Find the current density $J$ and the ratio $v/E$.
+---
+**Step 1.** $J=qnv=1.6\times10^{-19}\times10^{15}\times10^7=\mathbf{1600\ A/cm^2}$.
+
+**Step 2.** $\dfrac vE=\dfrac{10^7}{3000}=\mathbf{3333\ cm^2/Vs}$.
+:::
+
+::: try cyclotron frequency of a magnetron
+B = 0.2 T. Find $\omega_c$ and $f_c$ of the electrons.
+---
+**Step 1.** $\omega_c=\dfrac{eB}m=1.76\times10^{11}\times0.2=\mathbf{3.52\times10^{10}\ rad/s}$.
+
+**Step 2.** $f_c=\omega_c/2\pi=\mathbf{5.6\ GHz}$.
+:::
+
+::: try choose the device
+Which one for: (a) a microwave oven, (b) a satellite amplifier with a wide band, (c) a small radar for car speed, (d) a very quick microwave switch?
+---
+**(a)** magnetron: cheap and strong. **(b)** TWT: wide band and gain. **(c)** Gunn diode: small, low power, low noise. **(d)** PIN diode.
+:::
+
 ## Also asked in the exam
 
 **Gyrotron:** electrons spiral in a strong magnetic field and give very high power at millimetre waves. Some books group it with the crossed-field (M-type) tubes.

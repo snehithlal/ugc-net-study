@@ -74,6 +74,43 @@ The best gap for sunlight with a single junction is about **1.1 to 1.5 eV**. Sil
 
 Cells in **series** add voltage. Cells in **parallel** add current. If one cell of a series is shaded it can overheat (a hot spot), so **bypass diodes** are added.
 
+## What the papers keep asking
+
+1. **Power:** $P_m=V_{oc}I_{sc}FF$. **Fill factor** is $\dfrac{V_mI_m}{V_{oc}I_{sc}}$, not upside down.
+2. **Open-circuit voltage:** $V_{oc}=V_T\ln\left(\dfrac{I_L}{I_0}+1\right)$.
+3. **More light:** $I_{sc}$ rises **in proportion**, $V_{oc}$ only with the **logarithm**.
+4. **Best gap:** 1 to 1.7 eV (about 1.4 is ideal).
+5. **Several junctions, top to bottom:** largest gap on top: GaInP → GaInAs (GaAs) → Ge.
+6. **CIGS, CdTe, a-Si:** thin-film cells.
+
+## More solved examples
+
+::: try fill factor and efficiency
+$V_{oc}=0.6$ V, $I_{sc}=3.5$ A, best point 0.5 V and 3.2 A. The cell has 100 cm², the light 1000 W/m². Find FF and the efficiency.
+---
+**Step 1.** $P_m=0.5\times3.2=1.6$ W.
+
+**Step 2.** $FF=\dfrac{1.6}{0.6\times3.5}=\mathbf{0.76}$.
+
+**Step 3.** Light: $1000\times0.01=10$ W. $\eta=\mathbf{16\%}$.
+:::
+
+::: try open-circuit voltage
+$I_L=50$ mA, $I_0=0.5$ nA, 300 K. Find $V_{oc}$. What happens with ten times more light?
+---
+**Step 1.** $V_{oc}=0.026\ln10^8=0.026\times18.4=\mathbf{0.48\ V}$.
+
+**Step 2.** Ten times the light: only $0.026\ln10=0.06$ V more: 0.54 V. But the current is ten times larger.
+:::
+
+::: try cells for a battery
+A 12 V battery needs about 18 V to charge. One cell gives 0.5 V and 3 A at its best point. How many cells, and which power?
+---
+**Step 1.** In series the voltages add: $18/0.5=\mathbf{36}$ cells.
+
+**Step 2.** The current stays 3 A: $18\times3=\mathbf{54\ W}$. This is why old panels had 36 cells.
+:::
+
 ## Also asked in the exam
 
 **Multijunction cell, top to bottom:** the largest band gap is on top. GaInP (1.9 eV) → AlGaAs or GaAs → GaInAs → Ge (0.67 eV).

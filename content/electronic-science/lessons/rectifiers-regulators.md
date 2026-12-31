@@ -107,6 +107,50 @@ $(12-5)\times1=$ **7 W**. That is more than it gives to the load (5 W). A switch
 - **Voltage doubler:** output about $2V_m$. An $n$-stage multiplier gives $nV_m$.
 - **Clipper** cuts a part of the wave. **Clamper** moves its DC level.
 
+## What the papers keep asking
+
+1. **Frequency at the output:** half wave: the same. Full wave and bridge: **twice**.
+2. **PIV:** half wave and bridge $V_m$, centre tap $2V_m$.
+3. **Peak output:** centre tap $V_m-0.7$, bridge $V_m-1.4$.
+4. **RMS current:** half wave $I_m/2$, full wave $I_m/\sqrt2$.
+5. **Precision rectifiers** with an op-amp, and ripple rejection.
+
+## More solved examples
+
+::: try a bridge with real diodes
+The transformer gives 12 V RMS to a bridge with silicon diodes and 100 Ω. Find the peak and the average output, and the PIV.
+---
+**Step 1.** $V_m=12\sqrt2=17$ V.
+
+**Step 2.** Two diodes conduct: peak $17-1.4=\mathbf{15.6\ V}$.
+
+**Step 3.** Average: $\dfrac{2\times15.6}\pi=\mathbf{9.9\ V}$, so 99 mA.
+
+**Step 4.** PIV: about $17-0.7=\mathbf{16.3\ V}$.
+:::
+
+::: try choose the capacitor
+A full-wave supply at 50 Hz gives 1 A. The ripple may be 2 V from peak to peak. Which C?
+---
+**Step 1.** Ripple frequency 100 Hz.
+
+**Step 2.** $C=\dfrac I{fV_r}=\dfrac1{100\times2}=\mathbf{5000\ \mu F}$. (Take 4700 µF.)
+:::
+
+::: try heat in a regulator
+A 7805 gets 12 V and gives 5 V at 0.8 A. How much heat? How large is the efficiency?
+---
+**Step 1.** $(12-5)\times0.8=\mathbf{5.6\ W}$. It needs a heat sink.
+
+**Step 2.** $\eta\approx5/12=\mathbf{42\%}$. A switching supply would reach about 85%.
+:::
+
+::: try ripple rejection
+A regulator has 60 dB ripple rejection and gets 1 V ripple. What is left?
+---
+60 dB = 1000 times. $\mathbf{1\ mV}$.
+:::
+
 ## Also asked in the exam
 
 **Ripple rejection** = input ripple/output ripple. **Choke-input filter:** $X_L\gg X_C$. **Precision rectifier:** an op-amp with diodes, works for millivolts. An absolute-value circuit has the gain 1.

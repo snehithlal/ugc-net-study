@@ -1,11 +1,12 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { topics, units, formulas } from '../../lib/content.mjs';
+import { topics, units, formulas, asked } from '../../lib/content.mjs';
 import { questionCard } from '../../lib/question.mjs';
 import { url } from '../../lib/url.mjs';
 export const getStaticPaths = () => topics.map((t, i) => ({ params: { slug: t.slug }, props: { t, step: i + 1, next: topics[i + 1] } }));
 const { t, step, next } = Astro.props;
 const unit = units.find((u) => u.id === t.unit);
+const a = asked(t.slug);
 const kind = { video: 'Video', article: 'Article', course: 'Lecture course' };
 const search = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(t.title + (t.paper === 1 ? ' UGC NET paper 1' : ' electronics lecture'));
 ---
@@ -14,6 +15,7 @@ const search = 'https://www.youtube.com/results?search_query=' + encodeURICompon
     <p class="crumb"><a href={url('learn/#' + unit.id)}>{t.unitLabel}: {unit.title}</a></p>
     <h1>{t.title}</h1>
     <p class="meta">Lesson {step} of {topics.length}{t.lesson ? `, ${t.minutes} minutes to read` : ''}</p>
+    {t.unit !== 'u0' && <p class={`freq ${a.level}`}><b>{a.label}</b>{a.n > 0 && <span>{a.n} question{a.n > 1 && 's'} in {a.papers} of the {a.of} papers since 2020</span>}</p>}
     <nav class="tabs" aria-label="Parts of this topic">
       <a href="#lesson" data-tab="lesson">Learn<small>{t.lesson ? `${t.lesson.parts.length} parts` : 'Short notes'}</small></a>
       {t.past.length > 0 && <a href="#past" data-tab="past">Past papers<small>{t.past.length}</small></a>}

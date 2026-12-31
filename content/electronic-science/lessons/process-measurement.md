@@ -83,6 +83,53 @@ $$RH=\frac{\text{vapour present}}{\text{the most possible at that temperature}}\
 Blood conducts, and nothing stands in its way.
 :::
 
+## What the papers keep asking
+
+1. **Thermocouples by highest temperature:** S (platinum) 1500 °C or more > K (chromel-alumel) 1200 > E 900 to 1000 ≈ J (iron-constantan) 750 to 1000 > T (copper-constantan) 350.
+2. **RTD:** $R=R_0[1+\alpha(T-T_0)]$. Look at which temperature $R_0$ belongs.
+3. **NOT-questions:** electromagnetic flow meter: the liquid must **conduct**. Manometer liquid: should **not** evaporate or stick. Glass electrode: it is the **measuring** electrode, calomel is the reference.
+4. **Low pressure:** Pirani and ionisation gauge. **High pressure:** Bourdon, bellows.
+5. **pH:** 59 mV for one unit at 25 °C.
+
+| | Thermocouple | RTD | Thermistor |
+|---|---|---|---|
+| Range | widest | middle | small |
+| Linear | fairly | **best** | poor |
+| Sensitivity | low | middle | **highest** |
+| Price | low | high | lowest |
+
+## More solved examples
+
+::: try RTD
+A platinum sensor has 100 Ω at 0 °C, α = 0.0039. What is R at 80 °C? At which temperature is it 150 Ω?
+---
+**Step 1.** $R=100(1+0.0039\times80)=\mathbf{131.2\ \Omega}$.
+
+**Step 2.** $1+0.0039T=1.5$, so $T=\mathbf{128\ °C}$.
+
+**Trap.** If 100 Ω is given at 20 °C, you must write $T-20$.
+:::
+
+::: try thermocouple with a warm end
+A type K thermocouple gives 40 µV for each °C. The meter shows 8 mV, and the cold end is at 30 °C. What is the hot temperature?
+---
+**Step 1.** 8 mV ÷ 40 µV = 200 °C **difference**.
+
+**Step 2.** Add the cold end: $200+30=\mathbf{230\ °C}$. This is cold junction compensation.
+:::
+
+::: try flow with an orifice
+The pressure drop is 4 kPa at 10 litres a minute. What is the flow at 9 kPa?
+---
+Flow goes with the **root**: $10\times\sqrt{9/4}=10\times1.5=\mathbf{15}$ litres a minute.
+:::
+
+::: try electromagnetic flow meter
+Pipe 10 cm, field 0.05 T, the meter shows 5 mV. Find the speed.
+---
+$e=Blv$, with $l$ = the diameter. $v=\dfrac{0.005}{0.05\times0.1}=\mathbf{1\ m/s}$.
+:::
+
 ## Also asked in the exam
 
 **Instruments by name:** hygrometer (hair, humister): humidity. pH meter: acidity. Chromatograph: separates a mixture. Air bubbler: liquid level.

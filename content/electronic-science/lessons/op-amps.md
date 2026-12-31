@@ -104,6 +104,63 @@ $f_{max}=\dfrac{0.5\times10^6}{2\pi\times10}=\mathbf{7.96\ kHz}$.
 Note $0.5$ V/µs $=0.5\times10^6$ V/s. Halve the output and the limit doubles.
 :::
 
+## What the papers keep asking
+
+1. **Several inputs or strange feedback:** use the two golden rules, one node, one equation.
+2. **Finite gain:** $A_f=\dfrac{A}{1+A\beta}$.
+3. **Gain-bandwidth product:** gain × bandwidth stays the same.
+4. **Slew rate:** $2\pi fV_m$.
+5. **Blocks in order:** differential amplifier → second (gain) stage → level shifter → push-pull output.
+6. **Statements:** ideal CMRR and gain are **infinite**, ideal output resistance is 0.
+
+## More solved examples
+
+::: try an adder
+Inputs 1 V through 10 kΩ and −2 V through 20 kΩ, feedback 30 kΩ, plus input at ground. Find the output.
+---
+**Step 1.** The minus input is a virtual ground. Currents into it: $\dfrac1{10}=0.1$ mA and $\dfrac{-2}{20}=-0.1$ mA.
+
+**Step 2.** Sum: 0. So nothing flows through the feedback resistor.
+
+**Answer.** $V_o=\mathbf{0\ V}$. As a formula: $-30\left(\dfrac1{10}-\dfrac2{20}\right)=0$.
+:::
+
+::: try an op-amp with small gain
+Non-inverting circuit, $R_f=9$ kΩ, $R_1=1$ kΩ, but the op-amp has a gain of only 90. Find the real gain.
+---
+**Step 1.** $\beta=1/10$. Ideal gain 10.
+
+**Step 2.** $A_f=\dfrac{90}{1+90/10}=\dfrac{90}{10}=\mathbf9$. That is 10% less than ideal.
+:::
+
+::: try bandwidth
+An op-amp has a gain-bandwidth product of 1 MHz. Which bandwidth is left for a gain of 50? What is its open-loop bandwidth if the DC gain is 100 dB?
+---
+**Step 1.** $1\text{ MHz}/50=\mathbf{20\ kHz}$.
+
+**Step 2.** 100 dB = 100,000. $1\text{ MHz}/10^5=\mathbf{10\ Hz}$.
+:::
+
+::: try slew rate or bandwidth?
+The 741 has 0.5 V/µs. Up to which frequency can it give 10 V peak? And 1 V peak?
+---
+**Step 1.** $f=\dfrac{SR}{2\pi V_m}=\dfrac{0.5\times10^6}{2\pi\times10}=\mathbf{7.96\ kHz}$.
+
+**Step 2.** For 1 V: ten times more, 79.6 kHz.
+
+**Lesson.** Large signals are limited by the slew rate, small ones by the bandwidth.
+:::
+
+::: try offset at the output
+Input offset voltage 2 mV, gain (non-inverting) 101, bias current difference 20 nA, feedback resistor 1 MΩ. What is the largest DC error at the output?
+---
+**Step 1.** From the voltage: $2\text{ mV}\times101=202$ mV.
+
+**Step 2.** From the current: $20\text{ nA}\times1\text{ M}\Omega=20$ mV.
+
+**Answer.** Up to $\mathbf{222\ mV}$.
+:::
+
 ## Also asked in the exam
 
 **Total output offset:** $\left(1+\frac{R_F}{R_1}\right)V_{io}+R_FI_B$. **Stages:** differential (balanced output), differential (one output), level shifter, push-pull. **Log amplifier** = current-to-voltage converter with a transistor. **Voltage-to-current converter:** testing LEDs and Zeners.

@@ -105,6 +105,47 @@ Photoresist reacts to blue and UV light. Yellow light does not affect it, so peo
 
 Clean rooms are graded by dust: class 100 means at most 100 particles (0.5 µm or larger) in a cubic foot of air.
 
+## What the papers keep asking
+
+1. **Dry or wet?** Wet is **faster**, dry is **denser** (gate oxide).
+2. **Silicon used up:** 0.44 of the oxide thickness.
+3. **Linear or parabolic:** thin oxide grows with $t$ (the reaction at the surface limits), thick oxide with $\sqrt t$ (diffusion through the oxide limits).
+4. **Resist:** *positive*: light makes it **soluble**. *Negative*: light makes it **insoluble**.
+5. **Resolution** $\dfrac{k_1\lambda}{NA}$ and **depth of focus** $\dfrac{k_2\lambda}{NA^2}$: a larger lens gives finer lines, but less depth.
+6. **Masks** are written with an **electron beam**. Lithography decides the smallest size (CD).
+
+## More solved examples
+
+::: try how much silicon?
+We grow 0.5 µm of oxide. How much silicon is used, and how far does the surface rise?
+---
+**Step 1.** Used: $0.44\times0.5=\mathbf{0.22\ \mu m}$.
+
+**Step 2.** The surface rises by the rest: $0.5-0.22=\mathbf{0.28\ \mu m}$.
+:::
+
+::: try Deal-Grove
+A = 0.2 µm, B = 0.3 µm²/h, no oxide at the start. How long for 0.4 µm?
+---
+**Step 1.** $x^2+Ax=Bt$.
+
+**Step 2.** $0.16+0.08=0.24$.
+
+**Step 3.** $t=0.24/0.3=\mathbf{0.8\ h}=48$ min.
+
+**For 0.8 µm:** $0.64+0.16=0.8$, so 2.67 h. Twice as thick needs more than three times as long.
+:::
+
+::: try resolution
+λ = 193 nm, NA = 0.93, $k_1=0.4$, $k_2=0.5$. Find the smallest line and the depth of focus. What does water between lens and wafer (NA = 1.35) give?
+---
+**Step 1.** $R=\dfrac{0.4\times193}{0.93}=\mathbf{83\ nm}$.
+
+**Step 2.** $DOF=\dfrac{0.5\times193}{0.865}=\mathbf{112\ nm}$. (In air.)
+
+**Step 3.** With water: $R=\dfrac{77.2}{1.35}=\mathbf{57\ nm}$. This is immersion lithography.
+:::
+
 ## Also asked in the exam
 
 **Resist names:** the HPR series (such as HPR-206) are photoresists. **Match the step:** ion implantation → nuclear stopping; lithography → resist; metallisation → ohmic contact; packaging → TAB.

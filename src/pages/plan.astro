@@ -17,6 +17,7 @@ const plans = [['quick', 24, 'Quick', 'about 90 minutes a day, 5 days a week'], 
   <label class="find">Start date<input id="start" type="date" /></label>
   <p id="ends" class="fine" role="status"></p>
   <p class="fine">Missed a week? Do not try to catch up in one night. Change the start date, and the weeks move with it.</p>
+  <p class="fine">Short of time? <a href={url('papers/#priority')}>See which topics are asked most often</a> and do those first in each unit.</p>
   {plans.map((p) => <ol class="weeks" data-plan={p.id} hidden>{p.weeks.map((w, i) => <li data-week={i}><h2>Week {i + 1}<small></small></h2><ul>{w.t.map((t) => <li><a href={url(`learn/${t.slug}/`)} data-topic={t.slug}>{t.title}</a></li>)}{w.mock > 0 && <li><a href={url('mock/')}><b>Mock exam {w.mock}</b></a></li>}</ul></li>)}
     {last.map((s, i) => <li data-week={p.weeks.length + i}><h2>Week {p.weeks.length + i + 1}<small></small></h2><p>{s} <a href={url('mock/')}>Open the mock exams</a></p></li>)}</ol>)}
 </Layout>

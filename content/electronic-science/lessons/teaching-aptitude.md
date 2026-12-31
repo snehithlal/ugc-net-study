@@ -151,6 +151,50 @@ Course A: 4 credits, grade point 8. Course B: 2 credits, grade point 9. Course C
 SGPA $=(4\times8+2\times9+4\times7)/10=78/10=\mathbf{7.8}$.
 :::
 
+## What the papers keep asking
+
+1. **Kinds of assessment:** norm, criterion, self, competency; formative and summative.
+2. **Phases of teaching** and the order of a lesson plan.
+3. **Names and models:** Bloom, Bandura, Skinner, Freud, Vygotsky, Dale.
+4. **A situation in class:** what should the teacher do?
+5. **Memory words:** sensory, semantic, interference, automaticity, metacognition.
+
+**For situation questions** there is nearly always one answer that is calm, respectful and makes the learner **active**. Cross out first: punish, shame, ignore, send to the principal.
+
+## More solved examples
+
+::: try which assessment?
+(a) A driving test. (b) Your percentile in UGC NET. (c) A short quiz in the middle of a chapter. (d) The final examination. (e) A test to find **why** a child cannot subtract.
+---
+**(a)** Criterion-referenced: against a fixed standard. **(b)** Norm-referenced: against other people. **(c)** Formative. **(d)** Summative. **(e)** Diagnostic.
+:::
+
+::: try which level?
+A teacher gives three tasks: (a) "Write down the formula of power." (b) "Explain why a 100 W lamp is brighter than a 40 W lamp." (c) "Our school wants to cut its electricity bill. Make a plan and defend it." Name the level of teaching and of Bloom.
+---
+**(a)** Memory level, *remember*. **(b)** Understanding level, *understand*. **(c)** Reflective level, *evaluate* and *create*.
+:::
+
+::: try which interference?
+(a) You learned Hindi typing first, and now you make mistakes in English typing. (b) After learning the new phone number you cannot remember the old one.
+---
+**(a)** Old disturbs new: **proactive**. **(b)** New disturbs old: **retroactive**.
+
+**To remember:** *pro* = forward: the old thing reaches forward.
+:::
+
+::: try what should the teacher do?
+A good student has stopped answering in class for two weeks. (1) Ask her in front of all what is wrong. (2) Ignore it. (3) Talk with her alone in a friendly way and listen. (4) Lower her marks.
+---
+**(3)**. First understand, then help. (1) shames her, (2) leaves her alone, (4) punishes something we do not know yet.
+:::
+
+::: try order of a lesson
+Put in order: practice, warm-up question, planning, new content, feedback and closing.
+---
+Planning (before class) → warm-up question → new content → practice → feedback and closing.
+:::
+
 ## Also asked in the exam
 
 **Freud's stages of development:** oral, anal, phallic, latency, genital.

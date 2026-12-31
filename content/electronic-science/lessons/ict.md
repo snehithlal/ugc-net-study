@@ -90,6 +90,87 @@ Kinds: **G2C** (citizens), **G2B** (business), **G2G**, **G2E** (employees). **D
 **Bcc.**
 :::
 
+## What the papers keep asking
+
+ICT brought **43 questions since 2020**, the most of all topics. They fall into six groups:
+
+1. **Sizes and units:** KB, MB, GB; ms, µs, ns. A small calculation.
+2. **Number systems:** binary, hexadecimal.
+3. **Input or output? Volatile or not? System or application software?**
+4. **Dangers:** worm, Trojan, phishing, pharming, bot.
+5. **Indian schemes:** SWAYAM, SWAYAM PRABHA, DIKSHA, NDLI: who made it, for whom?
+6. **How the web works:** parts of an address, order of the steps.
+
+**Sorting table**
+
+| | |
+|---|---|
+| **Only input** | keyboard, mouse, scanner, microphone, joystick, MICR, OMR |
+| **Only output** | printer, projector, speaker, plotter |
+| **Both** | touch screen, modem, network card |
+| **Volatile** | RAM, cache, registers |
+| **Not volatile** | ROM, SSD, hard disk, pen drive |
+| **System software** | operating system, device driver, compiler |
+| **Application** | word processor, browser, spreadsheet |
+
+## More solved examples
+
+::: try storage
+A camera makes 5 MB of video every minute. How much is it in 24 hours, in GB? How many days fit on a 1 TB disk?
+---
+**Step 1.** Minutes in a day: $24\times60=1440$.
+
+**Step 2.** $1440\times5=7200$ MB ≈ $\mathbf{7.2\ GB}$ (7.03 GB if 1 GB = 1024 MB).
+
+**Step 3.** $1000/7.2\approx\mathbf{139}$ days.
+
+**Exam tip.** Look at the options: they tell you whether 1000 or 1024 is meant. Often it does not matter.
+:::
+
+::: try number systems
+(a) Write 2DH in binary and in decimal. (b) Write 1101 0110 in hexadecimal.
+---
+**(a)** Each hexadecimal digit = 4 bits: 2 = 0010, D = 1101. Binary **0010 1101**. Decimal: $2\times16+13=\mathbf{45}$.
+
+**(b)** 1101 = D, 0110 = 6: **D6H**.
+:::
+
+::: try parts of a web address
+`https://www.example.ac.in/library/books.html`: name the protocol, the domain, the folder and the file. What does "ac" tell?
+---
+**Protocol:** https (secure). **Domain name:** www.example.ac.in. **Folder (path):** library. **File:** books.html.
+
+**ac** = academic institution, **in** = India. Others: gov or nic = government, edu = education, org = organisation.
+:::
+
+::: try opening a page, step by step
+Put in order: the server sends the page; DNS finds the IP address; you type the address; the browser draws the page; TCP makes a connection; the browser asks with HTTP.
+---
+You type → **DNS** → **TCP** connection → **HTTP** request → the server sends → the browser draws.
+
+**Think of a phone call:** find the number, dial, ask, get the answer.
+:::
+
+::: try which danger?
+(a) An e-mail "from your bank" asks for your PIN. (b) You type the right address but land on a false page. (c) A free game secretly opens a door for others. (d) A program copies itself from computer to computer without any help. (e) Your files are locked and money is asked for.
+---
+**(a)** Phishing. **(b)** Pharming. **(c)** Trojan horse. **(d)** Worm. **(e)** Ransomware.
+:::
+
+::: try which programme?
+(a) An online course with a certificate and credits. (b) A TV channel with lectures for a village without internet. (c) Theses of Indian universities. (d) Material for school teachers. (e) A digital library run by IIT Kharagpur.
+---
+**(a)** SWAYAM. **(b)** SWAYAM PRABHA. **(c)** Shodhganga. **(d)** DIKSHA. **(e)** NDLI.
+:::
+
+::: try a spreadsheet
+A1 = 4, A2 = 9, A3 = 6 and B1 = 10, B2 = 20, B3 = 30. What does `=SUMIF(A1:A3,">5",B1:B3)` give?
+---
+**Step 1.** Where is A larger than 5? In rows 2 and 3.
+
+**Step 2.** Add B of these rows: $20+30=\mathbf{50}$.
+:::
+
 ## Also asked in the exam
 
 **Educational radio and TV of IGNOU:** Gyan Vani (FM radio), Gyan Darshan (TV). **RJ45** is the plug of a network cable. **MAC** is an address, not a device.

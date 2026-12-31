@@ -106,6 +106,67 @@ A 1 MHz clock into a mod-10 counter gives $\mathbf{100\ kHz}$. Two counters in a
 
 The data must be steady for a short time **before** the clock edge (**setup**) and **after** it (**hold**). Break this rule and the output may hover between 0 and 1. That is **metastability**.
 
+## What the papers keep asking
+
+1. **What does this small circuit do?** D joined to $\bar Q$, or XOR in front of D: the output **toggles** and halves the frequency.
+2. **Number of flip-flops, frequency of the last bit, highest clock.**
+3. **Number of states:** 4 flip-flops: ring 4, Johnson 8, decade 10, ripple 16.
+4. **Tables of RS, JK, D, T.**
+5. **Follow a train of pulses.**
+
+**Four tables in one:** set, reset, hold, toggle.
+
+| | hold | reset | set | toggle |
+|---|---|---|---|---|
+| **RS** | 0 0 | R = 1 | S = 1 | (1 1 forbidden) |
+| **JK** | 0 0 | 0 1 | 1 0 | 1 1 |
+| **D** | | 0 | 1 | $D=\bar Q$ |
+| **T** | 0 | | | 1 |
+
+**Delay:** ripple counter: the delays **add up**, $f\le\dfrac1{n\,t_{pd}}$. Synchronous counter: only **one** flip-flop delay (+ gates), whatever the number of bits.
+
+## More solved examples
+
+::: try how many flip-flops, which frequency?
+A ripple counter counts up to 1023. The clock is 2.048 MHz. How many flip-flops? What is the frequency of the last bit?
+---
+**Step 1.** 0 to 1023 are $1024=2^{10}$ states: $\mathbf{10}$ flip-flops.
+
+**Step 2.** Each one halves: $\dfrac{2.048\text{ MHz}}{1024}=\mathbf{2\ kHz}$.
+:::
+
+::: try the highest clock
+Four flip-flops with 25 ns each. Highest clock as a ripple counter? And as a synchronous counter with one gate of 10 ns?
+---
+**Ripple:** $4\times25=100$ ns → $\mathbf{10\ MHz}$.
+
+**Synchronous:** $25+10=35$ ns → $\mathbf{28.6\ MHz}$.
+:::
+
+::: try follow the pulses
+A JK flip-flop starts with Q = 0. In five clock pulses JK is 10, 00, 11, 11, 01. Find Q after each pulse.
+---
+10: set → **1**. 00: hold → **1**. 11: toggle → **0**. 11: toggle → **1**. 01: reset → **0**.
+
+**Answer.** 1, 1, 0, 1, 0.
+:::
+
+::: try J = Q̄, K = 1
+What does a JK flip-flop do when J is joined to $\bar Q$ and K = 1?
+---
+**Q = 0:** J = 1, K = 1: toggle → 1.
+
+**Q = 1:** J = 0, K = 1: reset → 0.
+
+So it goes 0, 1, 0, 1...: it **divides by 2**. Use this way of thinking for every strange connection: try Q = 0, then Q = 1.
+:::
+
+::: try a chain of counters
+A 10 MHz clock goes through a mod-10, a mod-16 and a mod-5 counter. What comes out?
+---
+Counters in a chain multiply: $10\times16\times5=800$. $10\text{ MHz}/800=\mathbf{12.5\ kHz}$.
+:::
+
 ::: mistake
 - **Mod number and maximum count are different.** Mod-16 counts up to 15.
 - **"D flip-flop toggles."** Only if you wire $D=\bar Q$.

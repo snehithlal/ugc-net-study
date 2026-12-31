@@ -64,6 +64,60 @@ An inference is **one** small step from the text, never a jump.
 No. "Some" is not "most". Small words decide.
 :::
 
+## What the papers keep asking
+
+One passage and **five questions**: 10 marks in every paper, and nothing to learn by heart. The questions are always of these kinds:
+
+| Question | How to find the answer |
+|---|---|
+| "According to the passage..." | find the line, compare **word by word** |
+| "The main idea / best title" | it must cover **all** paragraphs, not only one |
+| "It can be inferred that..." | a small, safe step from the text |
+| "The word X means..." | put each option into the sentence |
+| "Which is NOT said?" | tick the three that you find |
+
+**Method in seven minutes:** read the questions first (1), read the passage and mark names, numbers, *but* and *therefore* (3), answer (3).
+
+**Wrong options have four faces:** too strong (*always, only, never*), true but **not in the passage**, half right, or turned round.
+
+## A full passage, solved slowly
+
+*Many people think that a good memory means keeping everything. Doctors who study memory see it differently. Forgetting is not a fault but a kind of cleaning. Each night the brain weakens thousands of small connections that were not used. What we have used often stays. A student who reads a chapter once is telling her brain that it is not important. A student who tries to recall it three times, with some days between, is telling the opposite. The effort of recalling, even when it fails, does more than another easy reading. So the feeling of difficulty is often a sign that learning is going well.*
+
+::: try the main idea
+(1) Doctors can improve memory at night. (2) Forgetting is useful, and recalling with effort makes learning stay. (3) Students should read each chapter three times. (4) A good memory keeps everything.
+---
+**(2)**. It covers both halves of the text.
+
+(1) mixes two sentences into something new. (3) is turned round: the text says **recall**, not read. (4) is the opinion which the text corrects.
+:::
+
+::: try according to the passage
+What happens to connections that are not used? (1) They stay for ever. (2) They are weakened during sleep. (3) They move to another place. (4) They become stronger by reading.
+---
+**(2)**: "Each night the brain weakens..." The word *night* became *sleep*. Good options say the same in **other words**.
+:::
+
+::: try what can be inferred?
+(1) A student should stop when recalling becomes hard. (2) Easy re-reading may give a false feeling of knowing. (3) Sleep is bad for learning. (4) Nobody can remember more than three things.
+---
+**(2)**. The text says that effort helps more than *easy reading*, and that difficulty is a good sign. So ease may deceive us. This is one small step from the text.
+
+(1) says the opposite. (3) and (4) are not there.
+:::
+
+::: try the meaning of a word
+"Forgetting is not a **fault** but a kind of cleaning." Fault means: (1) crack in the earth, (2) weakness, (3) guilt, (4) question.
+---
+Put them in: "Forgetting is not a **weakness** but a kind of cleaning." It fits: **(2)**. A word may have many meanings. Only the sentence decides.
+:::
+
+::: try the attitude of the writer
+How does the writer see forgetting? (1) angry, (2) positive, (3) without interest, (4) afraid.
+---
+**(2)**. Words such as *cleaning* and *going well* are friendly words.
+:::
+
 ::: exam
 One passage with five questions in Paper 1. Usually detail (2 to 3), main idea (1), inference (1).
 :::

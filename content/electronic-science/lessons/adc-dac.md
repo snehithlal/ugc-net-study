@@ -80,6 +80,46 @@ False frequency $=|f_m-kf_s|$. A 7 kHz tone sampled at 10 kHz appears as 3 kHz.
 **Dual slope.**
 :::
 
+## What the papers keep asking
+
+1. **Conversion time:** flash 1 clock, SAR n clocks (both fixed). Counter and dual slope: depends on the input.
+2. **Match:** flash fastest ($2^n-1$ comparators), dual slope most exact (kills 50 Hz), sigma-delta 1-bit quantiser, SAR the usual one.
+3. **DAC numbers:** step, full scale, resolution.
+4. **Weighted resistors:** the **smallest** resistor has the **largest** weight.
+5. **Dynamic range:** about 6 dB for each bit.
+
+## More solved examples
+
+::: try DAC numbers
+An 8-bit DAC has steps of 20 mV. Find the full-scale output, the output for 1001 0110 and the resolution in per cent.
+---
+**Step 1.** Largest number: 255. $255\times20\text{ mV}=\mathbf{5.1\ V}$.
+
+**Step 2.** 1001 0110 = 128 + 16 + 4 + 2 = 150. $150\times20=\mathbf{3\ V}$.
+
+**Step 3.** $\dfrac1{255}=\mathbf{0.39\%}$.
+:::
+
+::: try SAR step by step
+A 4-bit SAR ADC with 0 to 16 V measures 10.4 V. Show its work.
+---
+**8 V?** 10.4 is more: keep → 1. **8 + 4 = 12 V?** Too much → 0. **8 + 2 = 10 V?** Keep → 1. **10 + 1 = 11 V?** Too much → 0.
+
+**Answer.** **1010** = 10. Four clocks, for every input.
+:::
+
+::: try times compared
+10 bits, clock 1 MHz. How long do a counter ADC (longest case), a SAR and a flash ADC need?
+---
+**Counter:** $2^{10}=1024$ clocks = $\mathbf{1.02\ ms}$. **SAR:** 10 clocks = $\mathbf{10\ \mu s}$. **Flash:** 1 clock = $\mathbf{1\ \mu s}$, but it needs 1023 comparators.
+:::
+
+::: try how many bits?
+A temperature from 0 to 100 °C must be measured in steps of 0.1 °C. How many bits?
+---
+1000 steps. $2^9=512$ is too small, $2^{10}=1024$ is enough: $\mathbf{10}$ bits.
+:::
+
 ## Also asked in the exam
 
 **Tracking ADC:** up/down counter. **Dual slope:** integrator, comparator, control, counter. Integrating for a whole mains period removes the hum. **Dynamic range:** 6 dB for each bit.

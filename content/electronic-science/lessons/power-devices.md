@@ -93,6 +93,86 @@ $\dfrac{325}{2\pi}(1+0.5)=\mathbf{77.6\ V}$.
 Nothing. It stays on until the current falls below $I_H$.
 :::
 
+## What the papers keep asking
+
+Power devices came in **every** paper since 2020. The same things return:
+
+| Asked | Remember |
+|---|---|
+| Structure | SCR: 4 layers, 3 junctions, one way. TRIAC: both ways, with gate. DIAC: both ways, **no** gate |
+| Which junction blocks? | Forward (anode +): **J2** blocks. Reverse: **J1 and J3** block |
+| Speed, slow to fast | SCR/TRIAC < BJT (Darlington) < IGBT < MOSFET < Schottky |
+| Control | BJT: current. MOSFET, IGBT: **voltage** |
+| Two-transistor model | switches on when $\alpha_1+\alpha_2\to1$ |
+| Converters | average voltage with the firing angle α |
+| Ratings | surge current, $I^2t$, dv/dt, di/dt |
+
+**IGBT in one sentence:** the input of a MOSFET with the low on-voltage of a BJT.
+
+## More solved examples
+
+::: try the two-transistor model
+$\alpha_1=0.35$, $\alpha_2=0.45$, gate current 10 mA, leakage nearly zero. Find the anode current. What happens if the alphas grow to 0.5 and 0.5?
+---
+**Step 1.** $I_A=\dfrac{\alpha_2I_G+I_{CO}}{1-(\alpha_1+\alpha_2)}$.
+
+**Step 2.** $I_A=\dfrac{0.45\times10}{1-0.8}=\dfrac{4.5}{0.2}=\mathbf{22.5\ mA}$.
+
+**Step 3.** With a sum of 1 the bottom is zero: the current grows without limit. The SCR **has switched on**, and only the outer circuit limits the current.
+:::
+
+::: try average output for three circuits
+Mains: 230 V RMS. Firing angle 60°, resistive load. Find the average output of the half-wave circuit and of the full-wave circuit. And find it for a full converter with a large coil.
+---
+**Step 1.** $V_m=230\sqrt2=325$ V. $\cos60°=0.5$.
+
+**Step 2. Half wave:** $\dfrac{325}{2\pi}(1+0.5)=\mathbf{77.6\ V}$.
+
+**Step 3. Full wave, R load:** twice as much: $\mathbf{155\ V}$.
+
+**Step 4. Full converter, continuous current:** $\dfrac{2\times325}\pi\times0.5=\mathbf{103.5\ V}$. It is less than in step 3, because the coil pulls the voltage negative for a while.
+:::
+
+::: try half power with a triac
+A 2 kW heater for 230 V is connected through a triac. Which power does it take with α = 90°?
+---
+**Step 1.** At 90° exactly half of every half wave is cut off.
+
+**Step 2.** The power is the average of $v^2$, and by symmetry the second quarter holds as much as the first. So half is left: $\mathbf{1\ kW}$.
+
+**Trap.** The RMS voltage is not half: it is $230/\sqrt2=163$ V.
+:::
+
+::: try surge rating
+An SCR has a surge rating of 2000 A for half a cycle at 50 Hz. Find $I^2t$ and the rating for a full cycle.
+---
+**Step 1.** Half a cycle is 10 ms. For half a sine: $I^2t=\dfrac{I_m^2}2\,t=\dfrac{2000^2}2\times0.01=\mathbf{20{,}000\ A^2s}$.
+
+**Step 2.** The heat $I^2t$ must stay the same. Double the time means the current is divided by $\sqrt2$: $\mathbf{1414\ A}$.
+
+**Use.** The fuse must have a **smaller** $I^2t$ than the SCR.
+:::
+
+::: try the highest switching frequency
+An SCR needs 4 µs to turn on and 96 µs to turn off. How often can it switch in one second?
+---
+One full cycle needs at least $4+96=100$ µs. $f=1/100\ \mu s=\mathbf{10\ kHz}$.
+:::
+
+::: try true or false?
+(A) A TRIAC can be triggered with a positive or a negative gate pulse. (B) A power MOSFET has a second breakdown problem like a BJT. (C) An SCR in reverse bias has J2 blocking. (D) A DIAC is used to trigger a TRIAC.
+---
+**A: true.** It works in all four quadrants, though not equally well.
+
+**B: false.** When it gets hot, its resistance rises, so the current spreads by itself.
+
+**C: false.** In reverse J1 and J3 block. J2 is forward biased.
+
+**D: true.** It gives a sharp pulse at about 30 V.
+
+**Answer.** A and D.
+:::
+
 ## Also asked in the exam
 
 **CoolMOS:** a power MOSFET with a super-junction drift layer. It has a much lower on-resistance at high voltage. **PUT:** a programmable UJT; $V_P=\eta V_{BB}+V_D$, where outside resistors set η.

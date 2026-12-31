@@ -99,6 +99,44 @@ $A_f=0$ is isotropic and 1 is perfectly anisotropic.
 Implantation is done near room temperature. Diffusion needs about 1000 °C, where the resist would burn.
 :::
 
+## What the papers keep asking
+
+1. **Which profile?** Constant source: **error function (erfc)**, the surface stays full. Fixed dose (drive-in): **Gaussian**, the surface falls. Ion implantation: a hill with its top **below** the surface.
+2. **Statements** about wet and dry etching. Wet: usually **isotropic**, high selectivity. Dry (RIE): **anisotropic**.
+3. **Order of the self-aligned gate:** gate oxide → polysilicon → mask and light → etch → implant source and drain → anneal. The gate itself is the mask.
+4. **Formulas:** $D=D_0e^{-E_a/kT}$, junction depth $\propto\sqrt{Dt}$, surface of a Gaussian $\dfrac Q{\sqrt{\pi Dt}}$, sheet resistance $R_s=\dfrac1{q\bar\mu N\,x_j}$.
+5. **Quick or slow in silicon:** phosphorus and boron are quick, arsenic and antimony slow.
+
+## More solved examples
+
+::: try longer drive-in
+A drive-in of 1 hour gives a junction at 1 µm. How deep is it after 4 hours at the same temperature? What happens to the surface concentration?
+---
+**Step 1.** Depth goes with $\sqrt t$: $\sqrt4=2$. So about $\mathbf{2\ \mu m}$. (Not 4!)
+
+**Step 2.** Surface: $\dfrac Q{\sqrt{\pi Dt}}$, divided by 2. The same dose is spread more thinly.
+:::
+
+::: try surface concentration
+A dose of $10^{15}$ cm⁻² is driven in with $Dt=10^{-9}$ cm². Find the surface concentration.
+---
+$C_s=\dfrac{10^{15}}{\sqrt{\pi\times10^{-9}}}=\dfrac{10^{15}}{5.6\times10^{-5}}=\mathbf{1.8\times10^{19}\ cm^{-3}}$.
+:::
+
+::: try sheet resistance
+A layer of 0.5 µm has an average resistivity of 0.01 Ω·cm. Find the sheet resistance and the resistance of a strip of 200 µm × 10 µm.
+---
+**Step 1.** $R_s=\dfrac\rho t=\dfrac{0.01}{0.5\times10^{-4}}=\mathbf{200\ \Omega/\square}$.
+
+**Step 2.** Squares: $200/10=20$. $R=20\times200=\mathbf{4\ k\Omega}$.
+:::
+
+::: try how far does the etch go sideways?
+A film of 1 µm is etched with an anisotropy of 0.8. How much is removed under the mask on each side?
+---
+$A=1-\dfrac{\text{side}}{\text{down}}$, so side $=0.2\times1=\mathbf{0.2\ \mu m}$. A line of 2 µm becomes 1.6 µm. With A = 1 it stays 2 µm.
+:::
+
 ## Also asked in the exam
 
 **Fixed dose:** surface concentration $\dfrac{Q_T}{\sqrt{\pi Dt}}$, it falls with time. **Diffusivity:** $D=D_0e^{-E_a/kT}$. **Slow to fast:** arsenic, antimony, phosphorus, boron.

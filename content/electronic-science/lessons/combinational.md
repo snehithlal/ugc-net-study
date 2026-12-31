@@ -78,6 +78,81 @@ Write the pairs: (0,1): only 1, so $I_0=C$. (2,3): only 2, so $I_1=\bar C$. (4,5
 $2^5=32$: **5**.
 :::
 
+## What the papers keep asking
+
+1. **How many small MUX for a large one?** With 2:1 MUX for $2^n$ inputs: always $2^n-1$.
+2. **A function with a MUX:** which signals go to $I_0,I_1,I_2,I_3$?
+3. **A MUX as a gate, or even as a latch.**
+4. **How many NAND gates?**
+5. Full adder, decoder, comparator: outputs for given inputs.
+
+**A function of three variables with a 4:1 MUX.** Let A and B be the select lines. For each pair AB look at the **two** rows C = 0 and C = 1:
+
+| F for C = 0, C = 1 | Connect |
+|---|---|
+| 0, 0 | 0 |
+| 1, 1 | 1 |
+| 0, 1 | C |
+| 1, 0 | $\bar C$ |
+
+## More solved examples
+
+::: try a function with a 4:1 MUX
+$F(A,B,C)=\Sigma m(0,3,4,5)$, A and B are the select lines.
+---
+**Step 1.** Pairs: AB = 00: rows 0, 1. AB = 01: rows 2, 3. AB = 10: rows 4, 5. AB = 11: rows 6, 7.
+
+**Step 2.** Rows 0, 1: values 1, 0 → $I_0=\bar C$.
+
+**Step 3.** Rows 2, 3: values 0, 1 → $I_1=C$.
+
+**Step 4.** Rows 4, 5: values 1, 1 → $I_2=1$. Rows 6, 7: 0, 0 → $I_3=0$.
+
+**Answer.** $\mathbf{(\bar C,\ C,\ 1,\ 0)}$.
+:::
+
+::: try build a large MUX
+How many 4:1 MUX do we need for a 64:1 MUX? And how many 2:1 MUX?
+---
+**Step 1.** First level: $64/4=16$. Second: $16/4=4$. Third: $4/4=1$. Together $\mathbf{21}$.
+
+**Step 2.** With 2:1: $32+16+8+4+2+1=\mathbf{63}$, that is $64-1$.
+
+**The same works for demultiplexers,** only from one to many.
+:::
+
+::: try gates from a 2:1 MUX
+Output $Y=\bar SI_0+SI_1$. Make an AND, an OR and an XOR of A and B.
+---
+Let A be the select line S.
+
+**AND:** $I_0=0$, $I_1=B$. Then $Y=AB$.
+
+**OR:** $I_0=B$, $I_1=1$. Then $Y=\bar AB+A=A+B$.
+
+**XOR:** $I_0=B$, $I_1=\bar B$. Then $Y=\bar AB+A\bar B$.
+
+**Latch:** connect Y back to $I_0$. With S = 0 it keeps its old value.
+:::
+
+::: try full adder and overflow
+Add the 4-bit signed numbers 0110 and 0011. Find the sum, the carry and the overflow.
+---
+**Step 1.** $6+3=9$: 0110 + 0011 = 1001. No carry out.
+
+**Step 2.** As a signed number 1001 is −7. Two positive numbers gave a negative one: **overflow**.
+
+**Step 3.** The rule: carry **into** the sign bit is 1, carry **out** of it is 0. They are different, so there is overflow.
+:::
+
+::: try fewest NAND gates
+How many 2-input NAND gates for (a) $A\oplus B$, (b) $AB+C$, (c) a full adder?
+---
+**(a)** 4. **(b)** $AB+C=\overline{\overline{AB}\cdot\bar C}$: one for $\overline{AB}$, one as inverter for C, one at the end: **3**. **(c)** 9.
+
+**Remember also:** AND 2, OR 3, NOR 4, XNOR 5, half adder 5.
+:::
+
 ## Also asked in the exam
 
 **Counting:** an n : 1 multiplexer needs n − 1 multiplexers of 2 : 1 (32 : 1 needs 31). A 2 : 1 multiplexer can make every logic function, and even a latch.

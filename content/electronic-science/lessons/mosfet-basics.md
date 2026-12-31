@@ -93,6 +93,73 @@ $g_m=2I_D/V_{ov}=8/2=\mathbf{4\ mS}$.
 The oxide is only a few nanometres thick. **Static charge** from your finger can reach hundreds of volts and punch through it. Chips have protection diodes at their pins for this reason.
 :::
 
+## What the papers keep asking
+
+Four papers in one year asked 23 questions about this device. They are mostly **formulas**. So learn the family as one story:
+
+1. **Charge in the channel** at the place y: $Q_n=C_{ox}(V_{GS}-V_T-V(y))$ (its sign is negative for electrons).
+2. **Resistance of a thin slice** dy: $dR=\dfrac{dy}{W\mu Q_n}$. Current × dR = dV. Add up from source to drain and you have
+3. **the current:** $I_D=\mu C_{ox}\dfrac WL\left[(V_{GS}-V_T)V_{DS}-\dfrac{V_{DS}^2}2\right]$.
+4. **Saturation** begins when the channel charge at the drain is zero: $V_{DS}=V_{GS}-V_T$. Put it in: $I_D=\dfrac12\mu C_{ox}\dfrac WL(V_{GS}-V_T)^2$.
+5. **Derivatives:** $g_m=\partial I_D/\partial V_{GS}$ and $g_{ds}=\partial I_D/\partial V_{DS}$.
+
+| | Linear region | Saturation |
+|---|---|---|
+| $g_m$ | $\mu C_{ox}\frac WLV_{DS}$ | $\mu C_{ox}\frac WL(V_{GS}-V_T)$ |
+| $g_{ds}$ | large | nearly 0 |
+| $C_{gd}$ | half of the gate capacitance | nearly 0 (only overlap) |
+| $C_{gs}$ | half of the gate capacitance | $\frac23WLC_{ox}$ |
+
+**Highest frequency:** $f_T=\dfrac{g_m}{2\pi C_G}=\dfrac{\mu(V_{GS}-V_T)}{2\pi L^2}$. A shorter channel helps with the **square**.
+
+**Threshold of an ideal MOS:** $V_T=2\phi_F+\dfrac{\sqrt{2\varepsilon_sqN_A(2\phi_F)}}{C_{ox}}$. In a real one add the flat-band voltage $V_{FB}=\phi_{ms}-Q_{ox}/C_{ox}$.
+
+## More solved examples
+
+::: try which region, which current?
+$\mu C_{ox}W/L=2$ mA/V², $V_T=1$ V, $V_{GS}=3$ V. Find $I_D$ for $V_{DS}=1$ V and for 5 V.
+---
+**Step 1.** Overdrive: $V_{GS}-V_T=2$ V. The border is $V_{DS}=2$ V.
+
+**Step 2.** 1 V is below it: linear. $I_D=2[2\times1-0.5]=\mathbf{3\ mA}$.
+
+**Step 3.** 5 V is above it: saturation. $I_D=\frac12\times2\times2^2=\mathbf{4\ mA}$.
+:::
+
+::: try find the constant from the sizes
+μ = 500 cm²/Vs, $C_{ox}=10^{-7}$ F/cm², W = 20 µm, L = 2 µm. Find $k=\mu C_{ox}W/L$, and $g_m$ for 1 V overdrive in saturation.
+---
+**Step 1.** $\mu C_{ox}=500\times10^{-7}=5\times10^{-5}$ A/V² = 50 µA/V².
+
+**Step 2.** $W/L=10$, so $k=\mathbf{0.5\ mA/V^2}$.
+
+**Step 3.** $g_m=k(V_{GS}-V_T)=\mathbf{0.5\ mS}$.
+:::
+
+::: try sort by output conductance
+Put in rising order of $g_{ds}$: triode, saturation, deep triode, edge of saturation.
+---
+**Think.** $g_{ds}$ is the **slope** of the output curve. At the start the curve is steep, later it becomes flat.
+
+**Answer.** saturation < edge of saturation < triode < deep triode.
+:::
+
+::: try symbols
+How do you see from the symbol whether a MOSFET is enhancement or depletion, and n or p?
+---
+**Step 1.** Look at the channel line. **Broken**: there is no channel yet: enhancement. **Full**: a channel is there from the start: depletion.
+
+**Step 2.** Look at the arrow of the body. It points from p to n. **In** = the channel is n. **Out** = the channel is p.
+:::
+
+::: try how fast?
+μ = 500 cm²/Vs, overdrive 1 V, L = 1 µm. Find $f_T$. What does L = 0.5 µm give?
+---
+**Step 1.** $L=10^{-4}$ cm. $f_T=\dfrac{500\times1}{2\pi\times10^{-8}}=\mathbf{8\ GHz}$.
+
+**Step 2.** Half the length: four times: **32 GHz** (as long as the carriers do not reach their top speed).
+:::
+
 ## Also asked in the exam
 
 **Threshold voltage in three parts:** $V_T=V_{FB}+\phi_s+\dfrac{|Q_d|}{C_{ox}}$. $V_{FB}$ is the **flat-band voltage**: the gate voltage at which the bands are flat. $\phi_s=2\phi_F$ at strong inversion.

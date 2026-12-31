@@ -98,6 +98,52 @@ The step is so small that at room temperature nearly all dopants give up their c
 $\lambda=\dfrac{1.24}{E_g}=\dfrac{1.24}{1.12}=\mathbf{1.11\ \mu m}$, which is infrared. Shorter waves (visible light) are absorbed, which is why silicon looks dark and works as a solar cell.
 :::
 
+## What the papers keep asking
+
+Mostly **"put in order"**. So learn the lines, not single numbers:
+
+| Order | |
+|---|---|
+| **Band gap**, small to large | InSb 0.17 < Ge 0.66 < Si 1.12 < GaAs 1.42 < CdSe 1.74 < AlAs 2.16 < GaP 2.26 < AlP 2.45 < SiC 3.26 < ZnO 3.37 ≈ GaN 3.4 < diamond 5.5 |
+| **Electron mobility**, small to large | GaP < Si 1400 < Ge 3900 < GaAs 8500 < InAs 33,000 < InSb 77,000 < graphene |
+| **Electron mass**, small to large | InSb < GaAs < AlAs < GaP |
+
+**See the pattern:** heavier atoms (lower in the periodic table) → **smaller** gap → **lighter** electrons → **higher** mobility.
+
+**Atomic numbers:** Ga 31, Ge 32, As 33, In 49, Sb 51. (Si 14, P 15.)
+
+**Points in the Brillouin zone:** Γ centre (1), X (6), L (8), K (12). Conduction band minimum: Si near X, Ge at L, GaAs at **Γ** (so it is direct).
+
+## More solved examples
+
+::: try which light?
+Which wavelength belongs to GaAs, and which to GaN? Can GaAs give visible light?
+---
+**Step 1.** $\lambda=\dfrac{1.24}{E_g}$ µm.
+
+**Step 2.** GaAs: $1.24/1.42=\mathbf{0.87\ \mu m}$: infrared, **not** visible.
+
+**Step 3.** GaN: $1.24/3.4=\mathbf{0.365\ \mu m}$: near ultraviolet. With some indium it becomes blue.
+:::
+
+::: try mass from the band
+$E=\dfrac{\hbar^2k^2}{2m^*}$. Band A is curved twice as strongly as band B. In which one is the electron lighter?
+---
+$m^*=\dfrac{\hbar^2}{d^2E/dk^2}$: a stronger curve means a **smaller** mass. So the electron in A has **half** the mass, and it is quicker in an electric field.
+
+**At the top of a band** the curve bends downwards: the mass is **negative**. We call the empty place there a hole, with a positive mass.
+:::
+
+::: try put in order without numbers
+Arrange by rising band gap: GaP, Ge, diamond, GaAs.
+---
+**Step 1.** Find the ends: Ge is an old "small gap" friend, diamond is nearly an insulator.
+
+**Step 2.** GaAs is infrared (1.42), GaP makes green light (2.26), so GaP is larger.
+
+**Answer.** Ge < GaAs < GaP < diamond.
+:::
+
 ## Also asked in the exam
 
 **Atomic numbers:** Ga 31, Ge 32, As 33, In 49, Sn 50, Sb 51.

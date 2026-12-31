@@ -143,6 +143,96 @@ There are $4\times4\times4=64$ moods and 4 figures, so 256 forms. Only a few are
 **Ad hominem.** The plan may still be good.
 :::
 
+## What the papers keep asking
+
+This topic has brought about 36 questions since 2020. Six kinds come again and again:
+
+1. **Square of opposition:** one statement is true or false, what follows?
+2. **Same meaning:** contrapositive, obverse, converse.
+3. **Name the fallacy** from a small talk.
+4. **Family puzzle** ("His wife is the only daughter of my father").
+5. **Indian logic:** which pramana? which hetvabhasa? which kind of absence?
+6. **Venn diagrams:** shaded = empty, × = somebody is there.
+
+**Changing a sentence without changing its meaning**
+
+| Statement | Converse (turn round) | Obverse | Contrapositive |
+|---|---|---|---|
+| **A** All S are P | only "Some P are S" | No S are non-P | **All non-P are non-S** |
+| **E** No S are P | **No P are S** | All S are non-P | (only limited) |
+| **I** Some S are P | **Some P are S** | Some S are not non-P | not valid |
+| **O** Some S are not P | not valid | Some S are non-P | **Some non-P are not non-S** |
+
+**Obverse in two moves:** change the quality (all ↔ no, are ↔ are not), and put *non-* before the last word.
+
+## More solved examples
+
+::: try the square of opposition
+"Some teachers are poets" is **false**. What can you say about the other three?
+---
+**Step 1.** I is false. Its contradictory E, "No teachers are poets", is **true**.
+
+**Step 2.** If E is true, then O, "Some teachers are not poets", is also **true**.
+
+**Step 3.** E is true, so A, "All teachers are poets", is **false**.
+
+**Compare:** if I were **true**, only E would be certain (false). A and O would stay open.
+:::
+
+::: try same meaning
+Which sentence means the same as "All metals are conductors"? (1) All conductors are metals. (2) All non-conductors are non-metals. (3) No metals are conductors. (4) Some non-metals are conductors.
+---
+**Step 1.** Contrapositive: turn round **and** put *non-* before both.
+
+**Answer.** **(2)**. If a thing does not conduct, it cannot be a metal. (1) is the usual trap: water with salt conducts and is no metal.
+:::
+
+::: try family
+A man shows a photo and says: "Her brother's father is the only son of my grandfather." How is the woman related to him? (He has no uncles.)
+---
+**Step 1.** The only son of my grandfather = **my father**.
+
+**Step 2.** Her brother's father is my father. So her father is my father.
+
+**Answer.** She is his **sister**.
+
+**Method.** Start at the end of the sentence and replace each piece with one simple word.
+:::
+
+::: try name the fallacy
+(a) "Don't believe his report on pollution. He was once fined for parking." (b) "Nobody has shown that ghosts do not exist, so they exist." (c) "This cricketer drinks it, so it must be healthy." (d) "I met two rude shopkeepers there. That town is rude."
+---
+**(a)** Ad hominem: against the person.
+
+**(b)** Appeal to ignorance.
+
+**(c)** Appeal to a wrong authority.
+
+**(d)** Hasty generalisation (converse accident).
+:::
+
+::: try which source of knowledge?
+(a) You see a wet road in the morning and say: it rained at night. (b) A friend tells you the way to the station. (c) You look on the table: the key is not there. (d) You were told a zebra looks like a horse with stripes, and in the zoo you know it. (e) He is healthy but never eats by day, so he eats at night.
+---
+**(a)** Anumana (inference; from effect to cause: *sheshavat*). **(b)** Shabda. **(c)** Anupalabdhi. **(d)** Upamana. **(e)** Arthapatti.
+:::
+
+::: try absence, four kinds
+Name the kind of absence: (a) the cup before the potter makes it, (b) the cup after it is broken, (c) colour in the air, (d) a cup is not a cloth.
+---
+**(a)** Pragabhava (before). **(b)** Pradhvamsabhava (after destruction). **(c)** Atyantabhava (never). **(d)** Anyonyabhava (one is not the other).
+:::
+
+::: try two circles
+Circles S and P overlap. The part of S **outside** P is shaded. Which statement is it? And if there is an × in that part instead?
+---
+**Shaded = empty.** Nobody is in S without being in P: **All S are P** (A).
+
+**× = somebody is there:** **Some S are not P** (O).
+
+In the middle part: shaded means **No S are P** (E), × means **Some S are P** (I).
+:::
+
 ## Also asked in the exam
 
 **Denotation (extension)** of a word: all the things it applies to. **Connotation (intension):** the qualities it means. More qualities, fewer things.

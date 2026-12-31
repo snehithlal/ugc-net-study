@@ -127,6 +127,72 @@ A true $H_0$ was rejected: **Type I**.
 No. **Summer** causes both. Correlation is not cause.
 :::
 
+## What the papers keep asking
+
+1. **Order of the steps** of research.
+2. **Type I or type II error**, null and alternative hypothesis.
+3. **Match:** basic, applied, action, evaluation research; names and ideas.
+4. **Which method** for this question? Which test?
+5. **Statements** about questionnaires, case studies, field experiments, content analysis.
+6. **A small calculation:** coefficient of variation.
+
+**Choose the test in ten seconds**
+
+| Question | Test |
+|---|---|
+| Two groups, compare averages | **t-test** |
+| Three or more groups | **ANOVA (F)** |
+| Counts in boxes (yes/no by city) | **chi-square** |
+| Do two numbers move together? | **correlation (r)** |
+| Foretell one number from another | **regression** |
+| Ranks | Spearman, Mann-Whitney |
+
+## More solved examples
+
+::: try which error?
+$H_0$: "The new medicine does not help." (a) It does not help, but the study says it helps. (b) It helps, but the study says it does not. Name the errors.
+---
+**(a)** $H_0$ is true and was rejected: **type I** (false alarm).
+
+**(b)** $H_0$ is false and was kept: **type II** (missed).
+
+**To remember:** type **I** = I cried "wolf" and there was no wolf.
+:::
+
+::: try which sampling?
+(a) A list of 1000 students, every 20th is taken. (b) From each class 5 pupils are drawn by lot. (c) Five villages are drawn by lot, and all families there are asked. (d) One drug user brings the next.
+---
+**(a)** Systematic. **(b)** Stratified: some from **each** group. **(c)** Cluster: **all** from some groups. **(d)** Snowball (chain referral), not a probability method.
+:::
+
+::: try coefficient of variation
+Class A: mean 50, standard deviation 10. Class B: mean 80, standard deviation 12. Which class is more even?
+---
+**Step 1.** A: $10/50=20\%$. B: $12/80=15\%$.
+
+**Answer.** **B** is more even, although its standard deviation is larger.
+:::
+
+::: try which kind of research?
+(a) A teacher tries group work because her own class is quiet, and improves it step by step. (b) A scientist studies how light bends, without any use in mind. (c) A ministry wants to know if its scholarship worked. (d) A company looks for a better battery.
+---
+**(a)** Action research. **(b)** Basic research. **(c)** Evaluation research. **(d)** Applied research.
+:::
+
+::: try put in order
+Collect data, review of literature, conclusion, state the problem, analysis, hypothesis, choose the design.
+---
+Problem → review → hypothesis → design → data → analysis → conclusion.
+
+**Two anchors** solve most options: the **problem** comes first, and the **design** comes before the data.
+:::
+
+::: try true or false?
+(A) A case study is easy to generalise. (B) Closed questions are quick to analyse. (C) A test can be reliable but not valid. (D) Two things that rise together prove a cause.
+---
+**A: false.** One case is only one case. **B: true.** **C: true.** A wrong scale shows the same wrong weight every day. **D: false.** A third thing may cause both.
+:::
+
 ## Also asked in the exam
 
 **Names to match:** Comte: positivism. Popper: **falsification** (a theory must be open to being proved false). Weber: interpretivism, *Verstehen*. **Hypothetico-deductive method:** observe → hypothesis → collect → analyse → accept or reject.

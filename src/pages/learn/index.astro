@@ -1,6 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { units, bySlug, topics, unitLabel, formulas } from '../../lib/content.mjs';
+import { units, bySlug, topics, unitLabel, formulas, asked } from '../../lib/content.mjs';
 import { url } from '../../lib/url.mjs';
 const step = Object.fromEntries(topics.map((t, i) => [t.slug, i + 1]));
 ---
@@ -14,7 +14,7 @@ const step = Object.fromEntries(topics.map((t, i) => [t.slug, i + 1]));
     <details class="unit" id={u.id}>
       <summary><h2><small>{unitLabel(u)}</small>{u.title}</h2><small class="n"></small><meter min="0" max={u.topics.length} value="0" data-topics={u.topics.map((t) => t.slug).join(' ')}></meter></summary>
       <ol class="topics">{u.topics.map((x) => { const t = bySlug[x.slug]; return (
-        <li data-find={`${t.title} ${x.notes.join(' ')}`.toLowerCase()}><a href={url(`learn/${t.slug}/`)} data-topic={t.slug}><i class="no">{step[t.slug]}</i><span>{t.title}</span><small>{t.lesson ? <b>{t.minutes} min read</b> : 'Short notes'}{t.past.length > 0 && <span>{t.past.length} past question{t.past.length > 1 ? 's' : ''}</span>}</small></a></li>); })}</ol>
+        <li data-find={`${t.title} ${x.notes.join(' ')}`.toLowerCase()}><a href={url(`learn/${t.slug}/`)} data-topic={t.slug}><i class="no">{step[t.slug]}</i><span>{t.title}</span><small>{t.lesson ? <b>{t.minutes} min read</b> : 'Short notes'}{t.unit !== 'u0' && asked(t.slug).level === 'high' && <span class="hot">Asked very often</span>}{t.past.length > 0 && <span>{t.past.length} past question{t.past.length > 1 ? 's' : ''}</span>}</small></a></li>); })}</ol>
       {formulas.some((f) => f.unit.id === u.id) && <p class="quick"><a href={url(`formulas/${u.id}/`)}>All formulas of this unit</a></p>}
     </details>))}
 </Layout>

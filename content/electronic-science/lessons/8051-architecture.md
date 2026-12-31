@@ -108,6 +108,71 @@ In **idle** mode (IDL = 1) the CPU sleeps, but timers and serial port work. In *
 P0 pins are **open drain**. They can pull down but cannot give a high level. Add about 10 kΩ to +5 V.
 :::
 
+## What the papers keep asking
+
+Small facts, but in nearly every paper. Learn this card by heart:
+
+| Fact | Value |
+|---|---|
+| ROM, RAM | 4 KB, 128 bytes |
+| Outside | 64 KB program + 64 KB data |
+| Ports | 4 × 8 = 32 lines |
+| Timers, interrupts | 2 (16 bits), 5 sources |
+| PC, DPTR | 16 bits |
+| SP | 8 bits, **07H** after reset |
+| Register banks | 00H to 1FH (4 × 8) |
+| Bit-addressable | 20H to 2FH (16 bytes = 128 bits) |
+| Free RAM | 30H to 7FH |
+| Special registers | 80H to FFH |
+
+**Addresses asked:** P0 80H, SP 81H, TCON 88H, TMOD 89H, P1 90H, SCON 98H, SBUF 99H, P2 A0H, IE A8H, P3 B0H, IP B8H, PSW D0H, A E0H, B F0H. (Those that end in 0 or 8 can be used bit by bit.)
+
+**Port 3:** P3.0 RXD, P3.1 TXD, P3.2 INT0, P3.3 INT1, P3.4 T0, P3.5 T1, P3.6 WR, P3.7 RD.
+
+**PSW:** CY, AC, F0, RS1, RS0, OV, (free), P. Four of them are flags that arithmetic sets: CY, AC, OV, P.
+
+## More solved examples
+
+::: try choose a register bank
+RS1 = 1 and RS0 = 0. Which bank is in use, and which address has R5?
+---
+**Step 1.** 10 in binary = bank **2**.
+
+**Step 2.** Each bank has 8 bytes, so bank 2 begins at $2\times8=16=10H$.
+
+**Step 3.** R5: $10H+5=\mathbf{15H}$.
+:::
+
+::: try from bit address to byte
+Which byte holds the bit with the address 4BH?
+---
+**Step 1.** Divide by 8: $4BH=75$. $75=9\times8+3$.
+
+**Step 2.** Byte: $20H+9=\mathbf{29H}$, bit number **3**. So 4BH is 29H.3.
+:::
+
+::: try stack after reset
+After reset the program does `PUSH 0E0H` twice. Where are the bytes, and what is SP?
+---
+**Step 1.** The 8051 **first** adds 1 to SP, then stores. (The 8086 goes down, the 8051 goes up.)
+
+**Step 2.** First byte at **08H**, second at **09H**. SP = **09H**.
+
+**Watch out.** 08H is R0 of bank 1. That is why programs begin with `MOV SP,#2FH` or higher.
+:::
+
+::: try flags after an addition
+A = 9CH, then `ADD A,#64H`. Find A and CY, AC, OV, P.
+---
+**Step 1.** $9CH+64H=100H$. A = **00H**, **CY = 1**.
+
+**Step 2.** Low digits: C + 4 = 10H, so **AC = 1**.
+
+**Step 3.** Signed: $-100+100=0$. Correct, so **OV = 0**.
+
+**Step 4.** A has no 1s, an even number: **P = 0**. (P = 1 for an odd number of 1s.)
+:::
+
 ::: exam
 "128 bytes and 4 KB", which port needs pull-ups, PC has 16 bits, SP after reset, register bank addresses.
 :::

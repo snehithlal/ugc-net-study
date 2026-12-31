@@ -97,6 +97,49 @@ McLuhan: *"The medium is the message"*; **global village**. India: Akashvani (Al
 The **voice and face**. When words and body disagree, people trust the body.
 :::
 
+## What the papers keep asking
+
+1. **Match a kind** of communication with its audience.
+2. **Barriers** from a short story: is it physical, semantic, psychological or cultural?
+3. **Theories of mass media** and the persons behind them.
+4. **Selective** exposure, perception, retention.
+5. **Order of the stages:** idea → encode → send → receive → decode → feedback.
+6. **General knowledge of the media:** years, awards, famous reports.
+
+**Audience, small to large:** intrapersonal (1) → interpersonal (2) → group → public → mass (large, mixed, unknown, late feedback).
+
+## More solved examples
+
+::: try which barrier?
+(a) A drill outside the window. (b) The doctor says "myocardial infarction" to a farmer. (c) The student is afraid and does not hear the instructions. (d) A guest from another country is hurt by a harmless joke.
+---
+**(a)** Physical. **(b)** Semantic: jargon. **(c)** Psychological. **(d)** Cultural.
+:::
+
+::: try which non-verbal sign?
+(a) He stands very close. (b) She speaks slowly and softly. (c) He comes 30 minutes late. (d) She puts a hand on his shoulder. (e) He folds his arms.
+---
+**(a)** Proxemics (space). **(b)** Paralanguage (voice). **(c)** Chronemics (time). **(d)** Haptics (touch). **(e)** Kinesics (movement).
+:::
+
+::: try which theory?
+(a) All channels speak about one topic for a week, and people think it is the most important one. (b) A village believes the news only after the teacher has explained it. (c) I watch quiz shows because I want to learn. (d) She does not say her opinion, because she thinks most people are against it.
+---
+**(a)** Agenda setting (McCombs and Shaw). **(b)** Two-step flow (Katz and Lazarsfeld). **(c)** Uses and gratifications. **(d)** Spiral of silence (Noelle-Neumann).
+:::
+
+::: try selective what?
+(a) A smoker switches the channel when a film about cancer begins. (b) Two fans see the same match, and each says the referee was against his team. (c) A month later he remembers only the good things.
+---
+**(a)** Selective **exposure**. **(b)** Selective **perception**. **(c)** Selective **retention**. They come in this order: see, understand, remember.
+:::
+
+::: try true or false?
+(A) Feedback in mass communication is quick. (B) Decoding is done by the receiver. (C) The grapevine is formal communication. (D) A class with a teacher is group communication.
+---
+**A: false,** it is late and weak. **B: true.** **C: false,** informal. **D: true.**
+:::
+
 ## Also asked in the exam
 
 **Three selective processes:** selective **exposure** (I choose what I see), selective **perception** (I understand it in my own way), selective **retention** (I remember what suits me).

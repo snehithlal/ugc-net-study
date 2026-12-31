@@ -111,9 +111,12 @@ export function statements(t) {
   return t;
 }
 export const pastQuestions = papers.flatMap(parsePaper).map(html).map((q) => ({ ...q, q: statements(q.q) }));
-// How often each topic came in the three latest papers
-const latest = papers.map((p) => p.id).filter((id) => pastQuestions.some((q) => q.paper === id)).slice(0, 3);
-export const askedLately = (slug) => pastQuestions.filter((q) => q.topic === slug && latest.includes(q.paper)).length;
+// How often a topic is asked: only papers since December 2020 (the syllabus of 2019), and only papers whose Paper 1 or Paper 2 we have
+const recent = papers.map((p) => p.id).filter((id) => +id.slice(0, 4) >= 2020 && pastQuestions.some((q) => q.paper === id)), kindOf = Object.fromEntries(units.flatMap((u) => u.topics.map((t) => [t.slug, u.paper])));
+export function asked(slug) {
+  const of = recent.filter((id) => pastQuestions.some((q) => q.paper === id && kindOf[q.topic] === kindOf[slug])).length, l = pastQuestions.filter((q) => q.topic === slug && recent.includes(q.paper)), n = l.length, papers = new Set(l.map((q) => q.paper)).size;
+  return { n, papers, of, level: n >= 12 ? 'high' : n >= 6 ? 'mid' : 'low', label: n >= 12 ? 'Asked very often' : n >= 6 ? 'Asked often' : n ? 'Asked sometimes' : 'Rarely asked' };
+}
 export const stepIds = Object.keys(steps);
 
 // One screen for each heading, and one last screen for exam notes, mistakes and the recap

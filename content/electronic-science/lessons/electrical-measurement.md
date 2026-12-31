@@ -91,6 +91,67 @@ Energy $=5/600$ kWh in $30/3600$ h. $P=\dfrac{5/600}{1/120}=\mathbf{1\ kW}$.
 **Zero** (the pointer shivers): the average of a sine wave is zero.
 :::
 
+## What the papers keep asking
+
+1. **Shunt and multiplier.** $R_{sh}=\dfrac{I_mR_m}{I-I_m}$, $R_s=\dfrac V{I_m}-R_m$.
+2. **Ayrton shunt** (universal shunt).
+3. **Two wattmeters.** Both equal: power factor 1. One zero: 0.5. One negative: below 0.5.
+4. **Words:** accuracy, precision, resolution, correction (= true − measured).
+5. **Precision of one reading:** $1-\left|\dfrac{x-\bar x}{\bar x}\right|$.
+6. **Q meter:** $Q=\dfrac{V_C}V$ at resonance.
+
+## More solved examples
+
+::: try make an ammeter and a voltmeter
+A meter has 50 Ω and 2 mA full scale. Make (a) an ammeter for 1 A, (b) a voltmeter for 10 V.
+---
+**(a)** Voltage at full scale: $2\times50=100$ mV. The shunt takes $1-0.002=0.998$ A. $R_{sh}=0.1/0.998=\mathbf{0.1002\ \Omega}$.
+
+**(b)** Total: $10/0.002=5000$ Ω. Minus the meter: $\mathbf{4950\ \Omega}$.
+
+**Check the size:** a shunt is always very small, a multiplier large.
+:::
+
+::: try Ayrton shunt
+A meter with 1 mA and 90 Ω has a universal shunt of 10 Ω in all, across it. Which current gives full scale if the input is across all 10 Ω? And if it is across only 1 Ω of it?
+---
+**Step 1.** Across all: the meter has $1\times90=90$ mV. The shunt takes $90/10=9$ mA. Total $\mathbf{10\ mA}$.
+
+**Step 2.** Across 1 Ω: now 9 Ω are in series with the meter: 99 Ω. Voltage 99 mV, the 1 Ω takes 99 mA. Total $\mathbf{100\ mA}$.
+
+**Good to see:** ten times smaller tap, ten times larger range.
+:::
+
+::: try two wattmeters
+$W_1=5$ kW, $W_2=2$ kW. Find the power and the power factor.
+---
+**Step 1.** $P=\mathbf{7\ kW}$.
+
+**Step 2.** $\tan\phi=\sqrt3\,\dfrac{5-2}{7}=0.742$, so $\phi=36.6°$.
+
+**Step 3.** $\cos\phi=\mathbf{0.80}$.
+:::
+
+::: try precision of a reading
+Five readings: 49, 51, 50, 52, 48. What is the precision of the fourth?
+---
+**Step 1.** Average: 50.
+
+**Step 2.** Distance: 2. $2/50=0.04$.
+
+**Step 3.** $1-0.04=\mathbf{0.96}$.
+:::
+
+::: try loading by a voltmeter
+Two 100 kΩ resistors are in series on 100 V. A voltmeter of 1 kΩ/V on its 50 V range is put across one of them. What does it show?
+---
+**Step 1.** The meter has $1\times50=50$ kΩ.
+
+**Step 2.** 100 kΩ ∥ 50 kΩ = 33.3 kΩ.
+
+**Step 3.** $100\times\dfrac{33.3}{133.3}=\mathbf{25\ V}$ in place of the true 50 V. The meter has disturbed the circuit.
+:::
+
 ## Also asked in the exam
 
 **Precision of one reading:** $1-\left\lvert\dfrac{x_n-\bar x}{\bar x}\right\rvert$, where $\bar x$ is the mean of all readings.

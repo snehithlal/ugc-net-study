@@ -113,6 +113,82 @@ If $f_m$ doubles with the same loudness: in FM $\beta$ **halves**; in PM the ind
 - **Pre-emphasis** boosts high notes before sending. **De-emphasis** cuts them back at the receiver, along with the noise.
 - **Capture effect:** an FM receiver locks on to the stronger of two stations.
 
+## What the papers keep asking
+
+This is the most asked topic of Unit 8. Nearly all questions are one of these five:
+
+1. **Power of an AM wave.** $P_t=P_c(1+m^2/2)$. Two tones: $m^2=m_1^2+m_2^2$.
+2. **Read the numbers out of a formula** such as $A\cos[\omega_ct+\beta\sin\omega_mt]$.
+3. **Bandwidth.** AM and DSB: $2f_m$. SSB: $f_m$. VSB: a little more than $f_m$. FM: $2(\Delta f+f_m)$.
+4. **Match** the kind of modulation with its formula, its sidebands or its receiver.
+5. **Order of the blocks** in an FM transmitter.
+
+**Reading an FM or PM formula**, slowly: the number in front of $\sin$ is the **largest phase deviation** β in radians. Multiply it by $f_m$ and you have the **frequency deviation** Δf. In frequency, FM and PM look the same for one tone; only the message tells which one it is.
+
+## More solved examples
+
+::: try power with two tones
+A carrier of 5 kW is modulated by two tones with m = 0.6 and m = 0.8. Find the total power and the efficiency.
+---
+**Step 1.** Add the squares: $m^2=0.36+0.64=1$. So m = 1.
+
+**Step 2.** $P_t=5(1+\frac12)=\mathbf{7.5\ kW}$.
+
+**Step 3.** Sidebands: 2.5 kW. Efficiency $=2.5/7.5=\mathbf{33.3\%}$. This is the best that normal AM can do.
+
+**Trap.** Do not add 0.6 + 0.8 = 1.4. Always add the **squares**.
+:::
+
+::: try find m from two powers
+A transmitter gives 8 kW without modulation and 9 kW with it. Find m.
+---
+**Step 1.** $1+\dfrac{m^2}2=\dfrac98=1.125$.
+
+**Step 2.** $m^2=0.25$, so $m=\mathbf{0.5}$.
+:::
+
+::: try read an FM wave
+$x(t)=20\cos[2\pi10^8t+4\sin(2\pi\,5000t)]$ V across 50 Ω. Find the carrier, β, Δf, the bandwidth and the power.
+---
+**Step 1.** Carrier: $\mathbf{100\ MHz}$. Message: 5 kHz.
+
+**Step 2.** Number before the sine: $\beta=\mathbf{4}$ rad.
+
+**Step 3.** $\Delta f=\beta f_m=4\times5=\mathbf{20\ kHz}$.
+
+**Step 4.** Carson: $2(20+5)=\mathbf{50\ kHz}$.
+
+**Step 5.** The size of an FM wave never changes, so the power is that of the carrier alone: $\dfrac{20^2}{2\times50}=\mathbf{4\ W}$.
+:::
+
+::: try sidebands from three cosines
+$x(t)=2\cos(2\pi\,990\,t)+10\cos(2\pi\,1000\,t)+2\cos(2\pi\,1010\,t)$, with $t$ in ms. Find the message frequency, m, and the ratio of sideband power to carrier power.
+---
+**Step 1.** Frequencies are 990, 1000 and 1010 kHz. The distance is $f_m=\mathbf{10\ kHz}$.
+
+**Step 2.** Each sideband has the size $\dfrac{mA_c}2$. So $\dfrac{m\times10}2=2$ and $m=\mathbf{0.4}$.
+
+**Step 3.** Power goes with the square: $\dfrac{2^2+2^2}{10^2}=\mathbf{0.08}$. Check: $m^2/2=0.08$.
+:::
+
+::: try the time constant of a diode detector
+AM with a carrier of 1 MHz, a message of 2 kHz and m = 0.6. Between which limits must RC lie?
+---
+**Step 1.** RC must be much longer than one carrier cycle: 1 µs.
+
+**Step 2.** It must be short enough to follow the message: $RC\le\dfrac{\sqrt{1-m^2}}{m\,\omega_m}=\dfrac{0.8}{0.6\times2\pi\times2000}=\mathbf{106\ \mu s}$.
+
+**Answer.** Between about 1 µs and 106 µs, for example 50 µs. Too long gives **diagonal clipping**.
+:::
+
+::: try the order of blocks
+Put in order for the indirect (Armstrong) method: frequency multiplier, integrator, message, power amplifier and antenna, phase modulator with a crystal oscillator.
+---
+**Think.** We want FM but have only a phase modulator. If we **integrate** the message first, PM becomes FM. The deviation is still small, so we **multiply** the frequency. The power comes last.
+
+**Answer.** Message → integrator → phase modulator → frequency multiplier → power amplifier → antenna.
+:::
+
 ## Also asked in the exam
 
 **Costas loop:** gets the carrier back from a DSB-SC signal with two product detectors, 90° apart.

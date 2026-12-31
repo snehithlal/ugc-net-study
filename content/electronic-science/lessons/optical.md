@@ -97,6 +97,70 @@ $0.8\times1.55/1.24=\mathbf{1\ A/W}$.
 The loss is lowest there, and the EDFA works there.
 :::
 
+## What the papers keep asking
+
+1. **Numerical aperture** from the two indices, or the core index from NA. $NA^2=n_1^2-n_2^2$.
+2. **Loss in dB:** $\text{dB}=\alpha\times L$. Then 10 dB = one tenth.
+3. **Photodiode:** responsivity $R=\dfrac{\eta\lambda(\mu m)}{1.24}$ A/W, and what limits its speed.
+4. **PIN or APD?** APD: inner gain, high voltage, more sensitive, but **more** noise.
+5. **Windows:** 850, 1310 and 1550 nm. Zero dispersion of normal fibre: about **1300 nm**. Lowest loss: **1550 nm**.
+6. **Number of modes:** $V=\dfrac{2\pi a}\lambda NA$. Step index: $V^2/2$. Graded index: $V^2/4$.
+7. **Amplifiers:** erbium: C band (1550 nm). Thulium: S band. Praseodymium: O band (1300 nm).
+
+## More solved examples
+
+::: try NA and angle
+Core 1.48, cladding 1.46. Find NA, the acceptance angle and the critical angle.
+---
+**Step 1.** $NA=\sqrt{1.48^2-1.46^2}=\sqrt{2.1904-2.1316}=\sqrt{0.0588}=\mathbf{0.242}$.
+
+**Step 2.** $\theta_a=\sin^{-1}0.242=\mathbf{14°}$. Light inside this cone is caught.
+
+**Step 3.** $\sin\theta_c=1.46/1.48=0.9865$, so $\theta_c=\mathbf{80.6°}$, measured from the line at a right angle to the wall.
+
+**Quick way.** $NA^2=(n_1-n_2)(n_1+n_2)=0.02\times2.94$.
+:::
+
+::: try how many modes?
+Core radius 25 µm, NA = 0.2, wavelength 1.55 µm. How many modes in a step index and in a graded index fibre? Which radius would leave only one mode?
+---
+**Step 1.** $V=\dfrac{2\pi\times25}{1.55}\times0.2=20.3$.
+
+**Step 2.** Step index: $V^2/2=\mathbf{205}$. Graded: half of that, $\mathbf{103}$.
+
+**Step 3.** One mode needs $V<2.405$: $a<\dfrac{2.405\times1.55}{2\pi\times0.2}=\mathbf{2.97\ \mu m}$. That is why a single mode fibre is so thin.
+:::
+
+::: try power at the end of the fibre
+2 mW enter a fibre with 0.2 dB/km. What arrives after 50 km?
+---
+**Step 1.** Loss: $0.2\times50=10$ dB.
+
+**Step 2.** 10 dB is one tenth: $\mathbf{0.2\ mW}$.
+
+**In dBm:** 2 mW = +3 dBm. $3-10=-7$ dBm = 0.2 mW. The same.
+:::
+
+::: try responsivity
+A photodiode has a quantum efficiency of 0.8 at 1.55 µm. Which current do 5 µW give?
+---
+**Step 1.** $R=\dfrac{0.8\times1.55}{1.24}=\mathbf{1\ A/W}$.
+
+**Step 2.** $I=1\times5\ \mu W=\mathbf{5\ \mu A}$.
+
+An APD with a gain of 20 would give 100 µA.
+:::
+
+::: try energy of photons
+A material takes in one photon of 150 nm and gives out two photons. One has 250 nm. Find the other.
+---
+**Step 1.** Energy stays. Energy goes with $1/\lambda$: $\dfrac1{150}=\dfrac1{250}+\dfrac1\lambda$.
+
+**Step 2.** $\dfrac1\lambda=0.006667-0.004=0.002667$.
+
+**Answer.** $\lambda=\mathbf{375\ nm}$. Longer waves carry less energy.
+:::
+
 ## Also asked in the exam
 
 **Matching facts:** Mach-Zehnder → external (indirect) modulator. On-off keying → direct modulation of the laser. Stimulated Raman scattering → stimulated emission. Dispersion → **pulse broadening**.

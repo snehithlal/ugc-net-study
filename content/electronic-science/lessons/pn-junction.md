@@ -144,6 +144,70 @@ $m = 1/2$ for an abrupt junction and $1/3$ for a linearly graded one. More rever
 
 **2. Diffusion capacitance**, important in **forward** bias. It comes from carriers stored on their way across, and it rises with current: $C_D = \tau I/(\eta V_T)$.
 
+## What the papers keep asking
+
+The papers like **chains**: one junction, and then three questions about it. So practise the whole chain:
+
+$$V_{bi}\to W\to x_n,x_p\to E_{max}\to C_j$$
+
+- $V_{bi}=\dfrac{kT}q\ln\dfrac{N_AN_D}{n_i^2}$
+- $N_Ax_p=N_Dx_n$: the region reaches **further into the weakly doped side**
+- $E_{max}=\dfrac{2V_{bi}}W=\dfrac{qN_Dx_n}\varepsilon$ (the triangle: area = voltage)
+- $C_j=\dfrac{\varepsilon A}W$
+- $\dfrac1{C^2}$ against V straight: abrupt junction. $\dfrac1{C^3}$ straight: **linearly graded**.
+- $I_0$ doubles for every 10 °C.
+- Debye length $\propto\dfrac1{\sqrt N}$.
+
+## More solved examples
+
+::: try the whole chain
+Silicon, $N_A=10^{17}$, $N_D=10^{15}$ cm⁻³, $n_i=1.5\times10^{10}$, area 10⁻³ cm², $\varepsilon=1.04\times10^{-12}$ F/cm. Find $V_{bi}$, W, $x_n$, $x_p$, $E_{max}$ and $C_j$ without bias.
+---
+**Step 1.** $V_{bi}=0.026\ln\dfrac{10^{32}}{2.25\times10^{20}}=0.026\times26.8=\mathbf{0.70\ V}$.
+
+**Step 2.** One side is much weaker, so $W\approx\sqrt{\dfrac{2\varepsilon V_{bi}}{qN_D}}=\sqrt{\dfrac{2\times1.04\times10^{-12}\times0.70}{1.6\times10^{-19}\times10^{15}}}=9.5\times10^{-5}$ cm = $\mathbf{0.95\ \mu m}$.
+
+**Step 3.** $x_p=x_n\dfrac{N_D}{N_A}=\dfrac{x_n}{100}$. So $x_n\approx0.94$ µm and $x_p\approx0.0094$ µm. Almost everything is on the n side.
+
+**Step 4.** $E_{max}=\dfrac{2\times0.70}{0.95\times10^{-4}}=\mathbf{1.5\times10^4\ V/cm}$.
+
+**Step 5.** $C_j=\dfrac{1.04\times10^{-12}\times10^{-3}}{0.95\times10^{-4}}=\mathbf{10.9\ pF}$.
+:::
+
+::: try reverse voltage and capacitance
+A junction has 20 pF at zero bias and $V_{bi}=0.8$ V (abrupt). What is C at 7.2 V reverse?
+---
+**Step 1.** $C\propto\dfrac1{\sqrt{V_{bi}+V_R}}$.
+
+**Step 2.** $V_{bi}+V_R=8$ V, ten times 0.8 V.
+
+**Step 3.** $C=20/\sqrt{10}=\mathbf{6.3\ pF}$. This is how a varactor tunes a radio.
+:::
+
+::: try heat
+$I_0=2$ nA at 27 °C. What is it at 77 °C?
+---
+50 °C more = 5 doublings: $2\times2^5=\mathbf{64\ nA}$.
+:::
+
+::: try a diode in a circuit
+10 V feeds 470 Ω and a silicon diode. Use the model 0.7 V + 10 Ω. Find the current and the diode voltage.
+---
+**Step 1.** $I=\dfrac{10-0.7}{470+10}=\dfrac{9.3}{480}=\mathbf{19.4\ mA}$.
+
+**Step 2.** $V_D=0.7+0.0194\times10=\mathbf{0.89\ V}$.
+:::
+
+::: try two diodes
+20 V feeds D1 and 2.2 kΩ in series. Then come D2 and 1 kΩ in parallel, to ground. Both are silicon. Find the current in D2.
+---
+**Step 1.** If D2 conducts, there are 0.7 V across it and across the 1 kΩ. That resistor takes 0.7 mA.
+
+**Step 2.** Current from the source: $\dfrac{20-0.7-0.7}{2.2}=8.45$ mA.
+
+**Step 3.** D2: $8.45-0.7=\mathbf{7.75\ mA}$. Positive, so the guess was right.
+:::
+
 ## Also asked in the exam
 
 **Which plot is straight?** Abrupt junction: $1/C^2$ against V. Linearly graded junction: $1/C^3$ against V.

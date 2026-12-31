@@ -114,6 +114,60 @@ They are 8 bytes apart. Reset is at 0000H.
 **TF0.** The order is INT0, TF0, INT1, TF1, serial.
 :::
 
+## What the papers keep asking
+
+1. **TMOD:** GATE, C/T, M1, M0, twice (timer 1 on the left, timer 0 on the right). C/T = 0: timer, clock from the crystal. C/T = 1: counter, pulses from the pin.
+2. **Modes:** 0: 13 bits. 1: 16 bits. 2: 8 bits, reloads itself. 3: timer 0 is split in two.
+3. **Vectors, in steps of 8:** 03H INT0, 0BH T0, 13H INT1, 1BH T1, 23H serial.
+4. **Priority after reset = the same order:** INT0 > T0 > INT1 > T1 > serial.
+5. **SCON** from bit 7 to bit 0: SM0, SM1, SM2, REN, TB8, RB8, TI, RI.
+6. **Serial modes:** 0: shift register, fixed $f/12$. 1: 10 bits, rate from timer 1. 2: 11 bits, $f/32$ or $f/64$. 3: 11 bits, rate from timer 1.
+7. **Who clears the flag?** TF0, TF1 and edge-triggered IE0, IE1: the hardware, when the interrupt routine starts. **TI and RI: your program.**
+
+## More solved examples
+
+::: try a delay with mode 1
+12 MHz crystal. Make 50 ms with timer 0. Which value goes into TH0 and TL0?
+---
+**Step 1.** One count = 1 µs. We need 50,000 counts.
+
+**Step 2.** The timer counts up to 65536. Start value: $65536-50000=15536$.
+
+**Step 3.** In hexadecimal: $15536=3CB0H$. **TH0 = 3CH, TL0 = B0H**.
+
+**Longest delay** in mode 1: 65.5 ms.
+:::
+
+::: try the baud rate
+11.0592 MHz, serial mode 1, timer 1 in mode 2, SMOD = 0. Which TH1 gives 4800 baud?
+---
+**Step 1.** Machine cycles: $11.0592/12=921.6$ kHz. Divided by 32: $28800$.
+
+**Step 2.** $28800/4800=6$.
+
+**Step 3.** $TH1=256-6=250=\mathbf{FAH}$ (−6).
+
+**Learn:** 9600 → FDH (−3), 4800 → FAH, 2400 → F4H, 1200 → E8H. SMOD = 1 doubles the rate.
+:::
+
+::: try read TMOD
+TMOD = 26H. What do the timers do?
+---
+**Step 1.** 26H = 0010 0110.
+
+**Step 2.** Left half 0010: GATE 0, C/T 0, mode 10: timer 1 is an **8-bit auto-reload timer** (baud rate).
+
+**Step 3.** Right half 0110: GATE 0, C/T **1**, mode 10: timer 0 is an **8-bit auto-reload counter** for pulses at pin T0.
+:::
+
+::: try who is first?
+Timer 1, INT1 and the serial port ask at the same moment, all with the same priority. In which order are they served? What if IP = 10H?
+---
+**Step 1.** Natural order: INT1 (13H), then timer 1 (1BH), then serial (23H).
+
+**Step 2.** IP = 0001 0000: bit 4 is PS, the serial port. It is now in the **high** group and goes first: serial, INT1, timer 1.
+:::
+
 ## Also asked in the exam
 
 **Order of priority:** INT0, T0, INT1, T1, serial (vectors 03, 0B, 13, 1B, 23H). After reset nothing is enabled. INT pins are normally high. The program must clear RI and TI.

@@ -80,6 +80,38 @@ Integration scale: SSI (≤ about 10 gates), MSI (to 100), LSI (to 10,000), VLSI
 Yield falls exponentially with area. One dust particle kills the whole large chip, but only one of the two small ones.
 :::
 
+## What the papers keep asking
+
+1. **Isolation, match:** junction isolation: simple, large area, extra capacitance. LOCOS: **bird's beak**. STI (shallow trench): modern, dense, no bird's beak. Trench or SOI: best against latch-up.
+2. **Order of the nMOS steps:** clean wafer → thick field oxide → open the active area → thin gate oxide → polysilicon gate → n⁺ source and drain → oxide with contact holes → metal → protection layer.
+3. **Which metal?** Low resistance, sticks to SiO₂, good contact. **Aluminium** sticks well. **Gold** does not stick to SiO₂ (it needs titanium or chromium below). **Copper** needs a barrier (Ta/TaN), because it moves into silicon.
+4. **Size of an IC by gates:** SSI up to 10 (or 12), MSI to 100, LSI 100 to 10,000, VLSI above.
+5. **Heat conduction:** gold > copper alloys > silicon > alumina > epoxy.
+
+## More solved examples
+
+::: try delay of a wire
+An aluminium line (ρ = 2.7 µΩ·cm) is 1 mm long, 0.5 µm wide and 0.5 µm thick. Find its resistance. What does copper (1.7) give?
+---
+**Step 1.** $R=\dfrac{\rho L}{Wt}=\dfrac{2.7\times10^{-6}\times0.1}{0.5\times10^{-4}\times0.5\times10^{-4}}=\mathbf{108\ \Omega}$.
+
+**Step 2.** Copper: $108\times\dfrac{1.7}{2.7}=\mathbf{68\ \Omega}$. So the RC delay is 37% smaller.
+:::
+
+::: try electromigration
+A 1 µm × 0.5 µm aluminium line carries 5 mA. The limit is $10^6$ A/cm². Is it safe?
+---
+**Step 1.** Area: $10^{-4}\times0.5\times10^{-4}=5\times10^{-9}$ cm².
+
+**Step 2.** $J=\dfrac{0.005}{5\times10^{-9}}=\mathbf{10^6\ A/cm^2}$. Exactly at the limit: **not safe**. Make it wider, or add some copper to the aluminium.
+:::
+
+::: try which isolation?
+Choose for: (a) an old bipolar IC, (b) a 1 µm CMOS chip, (c) a 65 nm CMOS chip, (d) a chip for radiation in space.
+---
+**(a)** junction isolation. **(b)** LOCOS. **(c)** STI. **(d)** SOI: each transistor sits on an insulator, so there is no path for latch-up.
+:::
+
 ## Also asked in the exam
 
 **Isolation facts to match:** LOCOS → **bird's beak**. STI → **inverse narrow width effect** (narrow transistors get a lower threshold). Junction isolation → lowest density of parts. Guard ring → against noise and latch-up.

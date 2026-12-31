@@ -96,6 +96,60 @@ $EOT=5\times3.9/19.5=\mathbf{1\ nm}$. It works like 1 nm of SiO₂ but leaks far
 
 India's SCL in Mohali makes chips mainly on a **180 nm** CMOS line, for space and strategic use.
 
+## What the papers keep asking
+
+Two kinds of questions: **scaling with a factor**, and **facts about modern chips**.
+
+**Careful with S.** Some books use S > 1 and divide by it. The papers often use **S = 0.7** and multiply by it. Read first which one is meant. With S = 0.7:
+
+| | Constant field | Constant voltage |
+|---|---|---|
+| L, W, $t_{ox}$ | × 0.7 | × 0.7 |
+| voltage | × 0.7 | × 1 |
+| $C_{ox}$ for each area | × 1.43 | × 1.43 |
+| current | × 0.7 | × 1.43 |
+| delay $CV/I$ | × 0.7 | × 0.49 |
+| power of one gate | × 0.49 | × 1.43 |
+| power for each area | × 1 | × 2.9 |
+
+So constant voltage is quicker, but the chip becomes very hot.
+
+**Short channel words:** *DIBL*: the drain helps to lower the barrier at the source, so $V_T$ falls. *Punch-through*: the two depletion regions meet. *Velocity saturation*: carriers cannot go faster. *Hot electrons*: they get into the oxide.
+
+**Order of new ideas:** strained silicon (90 nm) → high-k metal gate (45 nm) → FinFET (22 nm) → gate-all-around (3 nm and 2 nm).
+
+**Moore's law:** the number of transistors doubles about every two years. **SCL Mohali** makes chips at 180 nm.
+
+## More solved examples
+
+::: try derive the power, do not learn it
+Constant field scaling with S = 0.7. How do current, power of one gate and power density change?
+---
+**Step 1. Current:** $I\propto C_{ox}\dfrac WLV^2$. $\dfrac1{0.7}\times1\times0.49=\mathbf{0.7}$.
+
+**Step 2. Power:** $VI=0.7\times0.7=\mathbf{0.49}$.
+
+**Step 3. Area:** $0.7\times0.7=0.49$. Power density $=0.49/0.49=\mathbf1$: unchanged.
+
+**Lesson.** This is the beauty of constant field scaling.
+:::
+
+::: try constant voltage
+The same with a constant voltage.
+---
+**Step 1. Current:** $\dfrac1{0.7}\times1\times1=\mathbf{1.43}$.
+
+**Step 2. Power:** $1\times1.43=\mathbf{1.43}$: about 43% more.
+
+**Step 3. Speed:** the delay is $\dfrac{CV}I$. Gate capacitance $C\propto\dfrac{WL}{t_{ox}}=0.7$. So $\dfrac{0.7\times1}{1.43}=0.49$: about **twice as fast**.
+:::
+
+::: try count the transistors
+A chip has 2 billion transistors. How many has its follower after 6 years by Moore's law?
+---
+6 years = 3 doublings. $2\times2^3=\mathbf{16\ billion}$.
+:::
+
 ## Also asked in the exam
 
 **Order of introduction:** strained silicon (about 2003), high-k metal gate (2007), FinFET (2011), gate-all-around (about 2022).

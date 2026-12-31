@@ -85,6 +85,48 @@ $32.45+20\log36000+20\log6000=32.45+91.1+75.6=\mathbf{199\ dB}$.
 It is above the equator. Seen from the pole, it is below the horizon.
 :::
 
+## What the papers keep asking
+
+1. **Cluster size:** $N=i^2+ij+j^2$: 1, 3, 4, 7, 9, 12, 13, 19...
+2. **Distance of reuse:** $\dfrac DR=\sqrt{3N}$.
+3. **Capacity:** clusters × channels for each cluster.
+4. **Bands (uplink, GHz):** C 6, X 8, Ku 14, Ka 30. The downlink is lower: 4, 7, 11, 20.
+5. **Match:** FDMA: guard **band**. TDMA: guard **time**. CDMA: codes. SDMA: beams in different directions.
+6. **Traffic** is measured in **erlang**.
+7. **Geostationary height:** about 36,000 km.
+
+## More solved examples
+
+::: try cluster and distance
+i = 2, j = 1, cell radius 2 km. Find N and the reuse distance.
+---
+**Step 1.** $N=4+2+1=\mathbf7$.
+
+**Step 2.** $D=R\sqrt{3N}=2\times\sqrt{21}=\mathbf{9.2\ km}$.
+:::
+
+::: try channels
+A system has 420 channels and a cluster size of 7. How many channels has a cell? How many calls can 12 clusters carry?
+---
+**Step 1.** $420/7=\mathbf{60}$ for each cell.
+
+**Step 2.** Each cluster uses all 420: $12\times420=\mathbf{5040}$ calls.
+
+**Smaller N** (for example 4) gives 105 channels for each cell, but the neighbours disturb more.
+:::
+
+::: try erlang
+100 people each make 2 calls an hour of 3 minutes. How much traffic is it?
+---
+Calls in an hour: 200. Time: $200\times3=600$ minutes = 10 hours of talking in one hour: $\mathbf{10\ erlang}$.
+:::
+
+::: try signal delay
+How long does a signal need to a geostationary satellite and back to the earth?
+---
+$\dfrac{2\times36000}{300000}=\mathbf{0.24\ s}$. For question and answer in a phone call: about half a second.
+:::
+
 ## Also asked in the exam
 
 **Cell splitting:** smaller cells use the same channels more often. If the radius is halved, four times as many cells fit, so there are four times as many channels in the area.

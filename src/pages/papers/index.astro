@@ -1,19 +1,21 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import Key from '../../layouts/Key.astro';
-import { papers, pastQuestions, topics, askedLately } from '../../lib/content.mjs';
+import { papers, pastQuestions, topics, asked } from '../../lib/content.mjs';
 import { url } from '../../lib/url.mjs';
 const count = (id) => pastQuestions.filter((q) => q.paper === id).length;
-const top = topics.map((t) => ({ t, n: askedLately(t.slug) })).filter((x) => x.n > 3 && x.t.unit !== 'p1').sort((a, b) => b.n - a.n).slice(0, 15);
+const list = topics.filter((t) => t.unit !== 'u0').map((t) => ({ t, a: asked(t.slug) })).sort((x, y) => y.a.n - x.a.n), group = (l, p) => list.filter((x) => x.a.level === l && x.t.paper === p);
+const groups = [['Paper 2, asked very often', group('high', 2), true], ['Paper 2, asked often', group('mid', 2)], ['Paper 2, asked sometimes', group('low', 2)], ['Paper 1', list.filter((x) => x.t.paper === 1), true]];
 ---
 <Layout title="Past papers" page="papers">
   <h1>Past papers</h1>
   <p class="lede">Read and solve everything here. Tap an option to try. The hint gives the idea, and the solution shows every step.</p>
   <ul class="papers">{papers.filter((p) => count(p.id)).map((p) => <li><a href={url(`papers/${p.id}/`)}><b>{p.title}</b><small>{count(p.id)} questions with solutions</small></a></li>)}</ul>
   <p class="soon">Still to add: {papers.filter((p) => !count(p.id)).map((p) => p.title).join(', ')}.</p>
-  <h2>Asked most often</h2>
-  <p>Paper 2 topics in the three latest papers. Every unit brings about 10 questions, so study all ten, and know these very well.</p>
-  <ul class="asked">{top.map(({ t, n }) => <li><a href={url(`learn/${t.slug}/`)}>{t.title}</a><small>{n} questions</small></li>)}</ul>
+  <h2 id="priority">What is asked most often</h2>
+  <p>Counted from all papers since December 2020. If your time is short, do the first group well before anything else. But do not skip a unit: each of the ten units brings about 10 questions.</p>
+  {groups.map(([name, l, open]) => <details class="sheet" open={open}><summary>{name} ({l.length} topics)</summary><ul class="asked">{l.map(({ t, a }) => <li><a href={url(`learn/${t.slug}/`)} data-topic={t.slug}>{t.title}</a><small>{a.n} question{a.n !== 1 && 's'}, {a.papers} of {a.of} papers</small></li>)}</ul></details>)}
+  <p class="fine">In Paper 1 every topic brings about 5 questions each time, so all ten are equally important.</p>
   <Key />
   <div class="note"><h3>Older papers</h3><p>The syllabus changed in June 2019. Older papers also ask about the 8085, C and FORTRAN. We left out C and FORTRAN questions.</p></div>
 </Layout>

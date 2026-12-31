@@ -90,6 +90,57 @@ So BPSK needs **3 dB** less than FSK for the same error rate. **DPSK** needs no 
 The points are very close together. A little noise moves one into its neighbour.
 :::
 
+## What the papers keep asking
+
+1. **PCM chain:** low-pass filter → sampler → quantiser → encoder → line → decoder → hold → low-pass filter.
+2. **PCM or delta modulation?** DM: 1 bit, much faster sampling, simple. Errors: **slope overload** and **granular noise**.
+3. **Bits, symbols, bandwidth:** $M=2^n$. Symbol rate = bit rate ÷ n. Smallest bandwidth (Nyquist, with carrier) = symbol rate. Null to null = 2 × symbol rate.
+4. **Bandwidth efficiency** (null to null): $\dfrac{\log_2M}2$ bit/s/Hz: BPSK 0.5, QPSK 1, 8-PSK 1.5, 16-PSK 2.
+5. **Error probability:** BPSK is best. Coherent FSK needs **3 dB** more, ASK also 3 dB (average power).
+6. **Orthogonal FSK:** smallest spacing $\dfrac1{2T_b}$ (coherent), $\dfrac1{T_b}$ (non-coherent).
+
+## More solved examples
+
+::: try PCM numbers
+Speech up to 4 kHz is sampled at the Nyquist rate with 256 levels. Find the bit rate, the smallest bandwidth and the quantisation SNR.
+---
+**Step 1.** 256 levels = 8 bits. $f_s=8$ kHz.
+
+**Step 2.** Bit rate: $8\times8=\mathbf{64\ kbit/s}$.
+
+**Step 3.** Baseband bandwidth: half of it, $\mathbf{32\ kHz}$.
+
+**Step 4.** $6.02\times8+1.76=\mathbf{49.9\ dB}$.
+:::
+
+::: try QPSK or 16-QAM?
+20 Mbit/s must be sent. Find the symbol rate and the smallest bandwidth for BPSK, QPSK and 16-QAM.
+---
+Bits for each symbol: 1, 2, 4.
+
+**BPSK:** 20 Mbaud, 20 MHz. **QPSK:** 10 Mbaud, 10 MHz. **16-QAM:** 5 Mbaud, 5 MHz.
+
+**Price:** 16-QAM has its points close together, so it needs a better signal.
+:::
+
+::: try slope overload
+A delta modulator has steps of 0.1 V and 64,000 samples a second. The input is a sine of 1 kHz. How large may it be?
+---
+**Step 1.** The staircase can climb at most $0.1\times64000=6400$ V/s.
+
+**Step 2.** The steepest part of a sine: $2\pi fA=6283\,A$.
+
+**Step 3.** $A\le6400/6283=\mathbf{1.02\ V}$.
+:::
+
+::: try the bit time of FSK
+A coherent FSK system uses 100 kHz and 105 kHz. If this is the smallest spacing for orthogonal signals, find the bit time and the bit rate.
+---
+**Step 1.** $\Delta f=\dfrac1{2T_b}=5$ kHz.
+
+**Step 2.** $T_b=\mathbf{0.1\ ms}$, bit rate $\mathbf{10\ kbit/s}$.
+:::
+
 ## Also asked in the exam
 
 **Bandwidth:** M-ary schemes need less bandwidth than BPSK by the factor $\log_2M$, but more power. When I and Q are independent, M-ary PSK becomes **M-ary QAM**.

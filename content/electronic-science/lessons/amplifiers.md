@@ -96,6 +96,64 @@ $P_o=20^2/(2\times8)=\mathbf{25\ W}$. Each transistor: $0.2\times25=\mathbf{5\ W
 **No.** It takes full current even in silence. Class D or AB is used.
 :::
 
+## What the papers keep asking
+
+1. **CE, CB, CC compared** (gain, resistance, phase).
+2. **Classes in order.** Conduction angle: A 360° > AB > B 180° > C. Efficiency goes the other way: A < AB < B < C < D.
+3. **Gain of a FET stage:** $A_v=-g_m(r_d\parallel R_D)$, output resistance $r_d\parallel R_D$.
+4. **dB:** several stages: multiply the gains, or add the dB.
+
+| | CE | CB | CC |
+|---|---|---|---|
+| Voltage gain | high | high | **below 1** |
+| Current gain | high | **below 1** | high |
+| Input resistance | medium | **low** | **high** |
+| Output resistance | medium to high | high | **low** |
+| Phase | **180°** | 0° | 0° |
+| Used for | normal amplifier | high frequency | buffer |
+
+CS, CG and CD of the FET behave in the same way.
+
+## More solved examples
+
+::: try a FET stage
+$g_m=4$ mA/V, $r_d=20$ kΩ, $R_D=5$ kΩ. Find the gain and the output resistance.
+---
+**Step 1.** Parallel: $\dfrac{20\times5}{25}=4$ kΩ.
+
+**Step 2.** $A_v=-4\times4=\mathbf{-16}$.
+
+**Step 3.** $R_o=\mathbf{4\ k\Omega}$.
+
+**If $g_{os}$ is given:** $r_d=1/g_{os}$. 50 µS means 20 kΩ.
+:::
+
+::: try gains in a chain
+Three stages have 20 dB, a gain of 50, and a gain of 0.5. Find the total gain and the dB.
+---
+**Step 1.** 20 dB = 10 times.
+
+**Step 2.** $10\times50\times0.5=\mathbf{250}$.
+
+**Step 3.** $20\log250=\mathbf{48\ dB}$. Check: $20+34-6=48$.
+:::
+
+::: try efficiency
+A class B amplifier gives 10 W to the load at full output (ideal). What does it take from the supply? How much heat do the transistors make?
+---
+**Step 1.** 78.5%: $10/0.785=\mathbf{12.7\ W}$.
+
+**Step 2.** Heat: $\mathbf{2.7\ W}$, shared by two transistors.
+
+A class A stage with 25% would need 40 W and make 30 W of heat.
+:::
+
+::: try the parts of class D
+Put in order: low pass filter, comparator with a sawtooth, switching stage, audio input.
+---
+Audio → **comparator** (compares it with a sawtooth and makes pulses of different width, PWM) → **switching stage** (only on or off, so little heat) → **low pass filter** (takes the average, the music comes back) → loudspeaker.
+:::
+
 ## Also asked in the exam
 
 **Class D:** saw-tooth generator, comparator, switching amplifier, low pass filter. **Hybrid-π model** = Giacoletto model.

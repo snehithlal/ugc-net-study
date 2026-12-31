@@ -124,6 +124,52 @@ Ways: **burst**, **cycle stealing**, transparent.
 **HOLD** (DMA). The processor gives the buses at the end of the present bus cycle, not even waiting for the end of the instruction.
 :::
 
+## What the papers keep asking
+
+1. **Types:** 0 divide error, 1 single step, 2 NMI, 3 breakpoint (one byte), 4 overflow (INTO).
+2. **Vector address:** type × 4. First IP, then CS.
+3. **Order of an interrupt:** push flags → clear IF and TF → push CS → push IP → load the new IP and CS.
+4. **Priority:** internal (divide, INT n, INTO) > NMI > INTR > single step.
+5. **Match the helper chips:** 8255 ports, 8251 serial (USART), 8253/8254 timer, 8257/8237 DMA, 8259 interrupts, 8279 keyboard and display.
+
+## More solved examples
+
+::: try the vector table
+Interrupt type 21H is called. Where is its address stored? These bytes stand there: 34H, 12H, 00H, F0H. Where does the program go on?
+---
+**Step 1.** $21H\times4=84H$. So places **00084H to 00087H**.
+
+**Step 2.** First two bytes = IP, low byte first: 1234H. Next two = CS: F000H.
+
+**Step 3.** Physical address: $F0000H+1234H=\mathbf{F1234H}$.
+:::
+
+::: try the stack during an interrupt
+SP = 0100H when an interrupt comes. What is SP in the interrupt routine? What does IRET do?
+---
+**Step 1.** Three words are pushed: flags, CS, IP = 6 bytes. $SP=0100H-6=\mathbf{00FAH}$.
+
+**Step 2.** IRET takes back IP, CS and flags. SP is 0100H again. (A far RET would forget the flags.)
+:::
+
+::: try chips for a memory
+How many 8K × 8 chips do we need for 64 KB? How many address lines go to each chip?
+---
+**Step 1.** $64/8=\mathbf8$ chips: 4 for the even bank, 4 for the odd bank.
+
+**Step 2.** $8K=2^{13}$: $\mathbf{13}$ lines. A0 and BHE choose the bank, so A1 to A13 go to the chips.
+:::
+
+::: try 8255 control word
+Port A output, port B input, port C upper output, port C lower input, all in mode 0. Which control word?
+---
+**Step 1.** Bits: D7 = 1 (mode set). D6 D5 = 00 (A in mode 0). D4 = 0 (A output). D3 = 0 (C upper output). D2 = 0 (B in mode 0). D1 = 1 (B input). D0 = 1 (C lower input).
+
+**Step 2.** 1000 0011 = **83H**.
+
+**Remember:** 1 = **I**nput, 0 = **O**utput.
+:::
+
 ## Also asked in the exam
 
 **After an interrupt:** push flags, clear TF and IF, push CS and IP, get the new CS and IP. **Priority:** INT n and divide error, NMI, INTR, single step (lowest).

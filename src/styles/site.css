@@ -166,3 +166,6 @@ a.mode { display: block; color: var(--ink); text-decoration: none; } a.mode:firs
 @media (min-width: 70rem) { main:has(.fsheet) { max-width: 72rem; } .fgroups { columns: 3 20rem; } }
 @media print { .top, .foot, .crumb, .fsheet .row, #wordbox { display: none !important; } main:has(.fsheet) { max-width: none; padding: 0; } .fgroups { columns: 2; } .fsheet { font-size: .8rem; } }
 .try summary span:last-child, .try [open] summary span:first-child { display: none; } .try [open] summary span:last-child { display: inline; } .fx .katex { white-space: nowrap; display: inline-block; margin: .2rem 1.4rem .2rem 0; }
+.freq { display: flex; flex-wrap: wrap; gap: .1rem .7rem; margin: -.5rem 0 1rem; color: var(--soft); font-size: .97rem; } .freq b { color: var(--ink); } .freq.high b { color: var(--act); } .topics small .hot { color: var(--act); font-weight: 650; }
+.asked a.finished::before { content: '✓ '; color: var(--ok); }
+.topics small { flex-wrap: wrap; } .prose thead:not(:has(th:not(:empty))) { display: none; }

@@ -102,6 +102,42 @@ A wider or more heavily doped channel is harder to close.
 
 A JFET has no thermal runaway because its current **falls** when it gets hot (mobility falls).
 
+## What the papers keep asking
+
+1. **Pinch-off:** $V_P=\dfrac{qN_Da^2}{2\varepsilon}$, where $a$ is **half** of the channel height.
+2. **n or p channel?** n: electrons, higher mobility, larger $g_m$, **less** noise.
+3. **Ohmic region:** $r_{DS}=\dfrac{V_P^2}{2I_{DSS}(V_{GS}-V_P)}$. At $V_{GS}=0$: $\dfrac{|V_P|}{2I_{DSS}}$.
+4. **Kinds of bias** and their equations.
+5. **Compare:** input resistance MOSFET > JFET > BJT.
+
+## More solved examples
+
+::: try current and transconductance
+$I_{DSS}=12$ mA, $V_P=-4$ V, $V_{GS}=-2$ V. Find $I_D$ and $g_m$.
+---
+**Step 1.** $1-\dfrac24=0.5$.
+
+**Step 2.** $I_D=12\times0.25=\mathbf{3\ mA}$.
+
+**Step 3.** $g_{m0}=\dfrac{2\times12}4=6$ mS. $g_m=6\times0.5=\mathbf{3\ mS}$.
+:::
+
+::: try as a resistor
+The same JFET with small $V_{DS}$ and $V_{GS}=0$. What is its resistance? And at $V_{GS}=-2$ V?
+---
+**Step 1.** $\dfrac4{2\times12\text{ mA}}=\mathbf{167\ \Omega}$.
+
+**Step 2.** At half of the pinch-off the conductance is half: $\mathbf{333\ \Omega}$. So a JFET is a resistor that a voltage controls.
+:::
+
+::: try pinch-off from the size
+$N_D=10^{16}$ cm⁻³, half channel height 0.5 µm, silicon ($\varepsilon=1.04\times10^{-12}$ F/cm).
+---
+$V_P=\dfrac{1.6\times10^{-19}\times10^{16}\times(0.5\times10^{-4})^2}{2\times1.04\times10^{-12}}=\dfrac{4\times10^{-12}}{2.08\times10^{-12}}=\mathbf{1.9\ V}$.
+
+Twice the height would need **four** times the voltage.
+:::
+
 ## Also asked in the exam
 
 **Resistance in the ohmic region** (quick estimate): $R_{DS}=\dfrac{V_P}{I_{DSS}}$. Example: 4 V and 10 mA give 400 Ω.

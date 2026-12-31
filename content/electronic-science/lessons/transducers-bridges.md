@@ -118,6 +118,63 @@ RTD: $R_T=R_0(1+\alpha T)$. **Pt100** is 100 Ω at 0 °C with $\alpha\approx0.00
 At 50 °C: $R=100(1+0.00385\times50)=\mathbf{119.25\ \Omega}$.
 :::
 
+## What the papers keep asking
+
+1. **Active or passive?** *Active* (makes its own voltage): thermocouple, piezoelectric crystal, photovoltaic cell, moving coil. *Passive* (needs a supply): strain gauge, RTD, thermistor, LVDT, LDR, potentiometer.
+2. **Inverse transducer:** electrical in, mechanical out. A **piezoelectric crystal** works both ways.
+3. **Gauge factor:** $G=\dfrac{\Delta R/R}{\Delta l/l}=1+2\nu$, where $\nu=\dfrac{\Delta D/D}{\Delta l/l}$.
+4. **Piezoelectric numbers:** voltage, force, g and d.
+5. **Match** a gauge with what it measures.
+
+**Piezo in four lines**
+
+- Pressure $P=F/A$.
+- Voltage sensitivity $g=\dfrac{E}{P}=\dfrac{V/t}{F/A}$ (Vm/N).
+- Charge sensitivity $d=\varepsilon_0\varepsilon_r\,g$ (C/N).
+- Charge $Q=dF$, capacitance $C=\varepsilon_0\varepsilon_rA/t$, $V=Q/C$.
+
+## More solved examples
+
+::: try strain gauge and bridge
+A 120 Ω gauge with G = 2 is stretched by 500 microstrain. Find ΔR, and the output of a bridge with 5 V and one active gauge.
+---
+**Step 1.** $\dfrac{\Delta R}R=2\times500\times10^{-6}=10^{-3}$. $\Delta R=\mathbf{0.12\ \Omega}$.
+
+**Step 2.** $V_o=\dfrac54\times10^{-3}=\mathbf{1.25\ mV}$. With four active gauges: 5 mV.
+:::
+
+::: try Poisson and gauge factor
+A wire of 20 mm length and 2 mm diameter becomes 0.5 mm longer and 0.015 mm thinner. Find ν and G.
+---
+**Step 1.** Length: $0.5/20=0.025$. Diameter: $0.015/2=0.0075$.
+
+**Step 2.** $\nu=0.0075/0.025=\mathbf{0.3}$.
+
+**Step 3.** $G=1+2\times0.3=\mathbf{1.6}$.
+:::
+
+::: try a piezoelectric crystal
+A crystal of 10 mm × 10 mm and 2 mm thickness has g = 0.05 Vm/N and $\varepsilon_r=1000$. A force of 20 N presses on it. Find the voltage, d and the charge.
+---
+**Step 1.** $P=\dfrac{20}{10^{-4}}=2\times10^5$ N/m².
+
+**Step 2.** $V=g\,t\,P=0.05\times0.002\times2\times10^5=\mathbf{20\ V}$.
+
+**Step 3.** $d=\varepsilon_0\varepsilon_rg=8.85\times10^{-12}\times1000\times0.05=\mathbf{443\ pC/N}$.
+
+**Step 4.** $Q=dF=443\times20=\mathbf{8.9\ nC}$.
+:::
+
+::: try sort them
+Thermocouple, LVDT, photovoltaic cell, strain gauge, moving coil generator, RTD: which are active?
+---
+Ask: "Does it give a voltage with no battery?"
+
+**Active:** thermocouple, photovoltaic cell, moving coil generator.
+
+**Passive:** LVDT, strain gauge, RTD.
+:::
+
 ## Also asked in the exam
 
 **Hall coefficient:** $K_H=\dfrac{1}{nq}$. Few carriers give a large value. So: silicon, then tellurium, then iron, then arsenic.

@@ -92,6 +92,71 @@ TTL output high may be only 2.4 V, but 5 V CMOS wants 3.5 V. Add a **pull-up res
 $P\propto V^2f$: $\frac14\times2=$ **half**.
 :::
 
+## What the papers keep asking
+
+1. **Noise margins:** $NM_H=V_{OH}-V_{IH}$, $NM_L=V_{IL}-V_{OL}$.
+2. **Fan-out:** divide for the high state and for the low state, take the **smaller**.
+3. **Orders.** Learn these four lines:
+
+| Order | |
+|---|---|
+| Speed, fast to slow | ECL > 74AS > 74S > 74ALS > 74LS > 74 > 74L > old CMOS |
+| Static power, small to large | CMOS < 74L < 74LS < 74 < ECL |
+| Noise margin, large to small | CMOS > TTL > ECL |
+| Fan-out, large to small | CMOS > ECL > TTL > DTL > RTL |
+
+4. **Voltages, high to low:** $V_{OH}>V_{IH}>V_{IL}>V_{OL}$.
+5. **Match:** TTL: multiple-emitter transistor. ECL: emitter-coupled pair, never saturates. CMOS: least static power. NMOS and I²L: dense.
+6. **Read a circuit:** transistors in series and in parallel.
+
+**Reading the pull-down part of a CMOS or NMOS gate:** in **series** = AND, in **parallel** = OR, and at the end put a bar over everything.
+
+## More solved examples
+
+::: try noise margins
+$V_{OH}=4.4$, $V_{OL}=0.1$, $V_{IH}=3.15$, $V_{IL}=1.35$ V. Find both margins and the noise margin of the family.
+---
+**Step 1.** High: $4.4-3.15=\mathbf{1.25\ V}$.
+
+**Step 2.** Low: $1.35-0.1=\mathbf{1.25\ V}$.
+
+**Step 3.** The family is as good as its weaker side: 1.25 V. TTL has only 0.4 V.
+:::
+
+::: try fan-out
+$I_{OH}=0.4$ mA, $I_{OL}=8$ mA. Each input takes $I_{IH}=20$ µA and $I_{IL}=0.4$ mA.
+---
+**Step 1.** High: $400/20=20$.
+
+**Step 2.** Low: $8/0.4=20$.
+
+**Answer.** $\mathbf{20}$. If the two are different, always the smaller one.
+:::
+
+::: try read a pull-down network
+In the NMOS part of a CMOS gate A is in series with the parallel pair B and C. Find the output. How many transistors has the gate? How is the PMOS part built?
+---
+**Step 1.** Parallel pair: $B+C$. In series with A: $A(B+C)$.
+
+**Step 2.** Bar over it: $Y=\overline{A(B+C)}$.
+
+**Step 3.** Three inputs, each one needs an NMOS and a PMOS: $\mathbf6$ transistors.
+
+**Step 4.** The PMOS part is the mirror: B and C in **series**, and A in parallel with them.
+:::
+
+::: try pass transistors
+Two NMOS switches share the output Y. The first passes A when B = 1. The second passes $\bar A$ when B = 0. What is Y?
+---
+$Y=AB+\bar A\bar B$. This is **XNOR**: 1 when both are equal. Only two switches for it, that is why pass transistor logic is liked for XOR and XNOR.
+:::
+
+::: try speed-power product
+A gate needs 2 mW and has a delay of 9 ns. Another needs 10 mW and 3 ns. Which one is better by the speed-power product?
+---
+$2\times9=18$ pJ. $10\times3=30$ pJ. The **first** one is better: less energy for each switching.
+:::
+
 ## Also asked in the exam
 
 **Pseudo-NMOS:** a full NMOS network and only **one PMOS** that is always on. Few transistors, so a high packing density, but it uses static power when the output is low. **TTL** is known by its multiple-emitter transistor.
