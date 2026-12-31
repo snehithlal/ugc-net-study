@@ -17,6 +17,11 @@ const nav = [
 <!doctype html>
 <html lang="en">
 <head>
+  <script is:inline>
+    // Just after an update a page can arrive before its style or script file: hide it, wait and load again (up to 5 times)
+    addEventListener('error', (e) => { const t = e.target; if (!t || (t.tagName !== 'LINK' && t.tagName !== 'SCRIPT') || !navigator.onLine) return; try { const n = +(sessionStorage.retry || 0); if (n > 4) return; sessionStorage.retry = n + 1; document.documentElement.style.visibility = 'hidden'; setTimeout(() => location.reload(), 1500); } catch {} }, true);
+    addEventListener('load', () => { if (document.documentElement.style.visibility !== 'hidden') try { sessionStorage.removeItem('retry'); } catch {} });
+  </script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{title} | Electronic Science Guide</title>
