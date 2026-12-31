@@ -94,6 +94,18 @@ $\Gamma=\dfrac{1-1.5}{1+1.5}=-0.2$. $|\Gamma|^2=\mathbf{4\%}$.
 **+y**, because $\hat x\times\hat y=\hat z$.
 :::
 
+## Also asked in the exam
+
+**Loss tangent:** $\tan\delta=\dfrac{\sigma}{\omega\varepsilon}$, so $\sigma=\omega\varepsilon\tan\delta$.
+
+**Impedance of any medium:** $\eta=\sqrt{\dfrac{j\omega\mu}{\sigma+j\omega\varepsilon}}$.
+
+**Power of an elliptically polarised wave:** $P=\dfrac{E_1^2+E_2^2}{2\eta}$. The phase between the two parts does not matter. For 1 and 2 V/m in air: 6.63 mW/m².
+
+**Brewster angle:** $\sin\theta_B=\sqrt{\dfrac{\varepsilon_2/\varepsilon_1}{1+\varepsilon_2/\varepsilon_1}}$, the same as $\tan\theta_B=\sqrt{\varepsilon_2/\varepsilon_1}$.
+
+A **perfect dielectric** is lossless, isotropic and homogeneous.
+
 ::: exam
 Free-space impedance, skin depth and its $1/\sqrt f$ rule, matching $\beta$ for each medium, conductor or dielectric test.
 :::

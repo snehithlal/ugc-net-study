@@ -106,6 +106,18 @@ Its metal body is a closed conductor. The charge stays on the outside, and the f
 
 **Relative permittivity:** air 1, glass 4 to 7, ethyl alcohol about 25, fresh water about 80.
 
+**Dielectric constants:** dehydrated water 1, SiO₂ 3.9, nylon 4, diamond 5.7, Si₃N₄ 7.5, CdS 9, Si 11.9, GaAs 13, Ge 16, alcohol 25, fresh water 80, TiO₂ about 100.
+
+**Dielectric strength (kV/mm), small to large:** air 3, Bakelite 16, impregnated paper 52, Teflon 60, mica 200.
+
+**Materials:** porcelain: insulators. Steatite: high frequency. Mica: capacitors with small loss.
+
+**Curl of curl:** $\nabla\times\nabla\times\vec A=\nabla(\nabla\cdot\vec A)-\nabla^2\vec A$.
+
+**Laplace in cylindrical coordinates:** $\dfrac1\rho\dfrac{\partial}{\partial\rho}\left(\rho\dfrac{\partial V}{\partial\rho}\right)+\dfrac{1}{\rho^2}\dfrac{\partial^2V}{\partial\phi^2}+\dfrac{\partial^2V}{\partial z^2}=0$.
+
+**Line charge:** $E=\dfrac{\rho_L}{2\pi\varepsilon_0\rho}$. **Sphere with** $\rho=\rho_0r/r_1$: $Q=\pi\rho_0r_1^3$.
+
 ::: exam
 Gradient or divergence of a given function, unit of D, how fields fall with distance, Poisson and Laplace, force between plates.
 :::

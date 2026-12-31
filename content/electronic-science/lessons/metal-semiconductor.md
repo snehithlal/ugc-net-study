@@ -97,6 +97,14 @@ An ohmic contact must pass current both ways with very little drop.
 
 Aluminium is a good example. On p-type or n⁺ silicon it makes an ohmic contact. On lightly doped n-type it makes a Schottky contact. So chips always put an n⁺ region under the metal.
 
+## Also asked in the exam
+
+**Surface states:** with very many of them the Fermi level at the surface is **pinned** about $E_g/3$ above the valence band. Then the barrier does not depend on the metal.
+
+**Image force (Schottky effect):** $F=\dfrac{-q^2}{16\pi\varepsilon_0x^2}$, because the image charge is 2x away. It makes the barrier a little lower.
+
+**Cut-off frequency of a Schottky diode:** $f_{co}=\dfrac{1}{2\pi R_FC_F}$.
+
 ::: exam
 Asked again and again: the $1/C^2$ plot, which contact forms for a given work function, and why Schottky diodes are fast.
 :::

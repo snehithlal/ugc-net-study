@@ -75,6 +75,17 @@ A **k-input LUT** is a small memory of $2^k$ bits that holds a truth table. So i
 **FPGA.** The mask cost of an ASIC could never be recovered, and it cannot be changed.
 :::
 
+## Also asked in the exam
+
+| Device | AND | OR |
+|---|---|---|
+| PROM, EPROM | fixed | programmable |
+| PLA | programmable | programmable |
+| PAL | programmable | fixed |
+| GAL | programmable | fixed, output cell programmable |
+
+**Steps for a PLA:** program table, AND matrix, OR matrix, invert or non-invert.
+
 ::: exam
 "Which array is fixed", LUT size, FPGA against CPLD, and volatile or not.
 :::

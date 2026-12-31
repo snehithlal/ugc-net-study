@@ -98,6 +98,18 @@ The step is so small that at room temperature nearly all dopants give up their c
 $\lambda=\dfrac{1.24}{E_g}=\dfrac{1.24}{1.12}=\mathbf{1.11\ \mu m}$, which is infrared. Shorter waves (visible light) are absorbed, which is why silicon looks dark and works as a solar cell.
 :::
 
+## Also asked in the exam
+
+**Atomic numbers:** Ga 31, Ge 32, As 33, In 49, Sn 50, Sb 51.
+
+**Band gaps (eV):** PbTe about 0.3, Ge 0.67, Si 1.12, GaAs 1.42, CdSe 1.7 to 1.8, GaP 2.26, GaN 3.4. GaAlAs 1.4 to 1.55, InGaAsP 0.73 to 1.35 (tuned for 1300 and 1550 nm).
+
+**Hole mobility (cm²/V·s):** InP 150, GaAs 400, Si 450, diamond 1200.
+
+**Points of the Brillouin zone:** Γ is the centre (1), X the middle of a square face (6), L the middle of a hexagon face (8), K the middle of an edge (12).
+
+**The E-k curve** is found by solving the **Schrödinger equation** in the periodic potential of the crystal.
+
 ::: exam
 - "Arrange by increasing band gap" comes again and again. Learn the table.
 - Direct or indirect, and which materials suit LEDs.

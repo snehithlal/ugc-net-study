@@ -12,6 +12,6 @@ export function questionCard(q, n, { eye = true } = {}) {
 ${eye ? `<div class="acts"><button class="hint" type="button" aria-expanded="false">${BULB}<span>Hint</span></button><button class="eye" type="button" aria-expanded="false">${EYE}<span>Show solution</span></button></div>` : ''}
 <p class="verdict" role="status"></p>
 <div class="theory" hidden>${q.hint ? `<p class="idea"><b>Idea to use.</b> ${q.hint}</p>` : ''}<div class="recap"></div></div>
-<div class="sol" hidden><b class="how">How to solve it</b>${q.sol.length > 1 ? `<ol>${q.sol.map((s) => `<li>${s}</li>`).join('')}</ol>` : `<p>${q.sol[0]}</p>`}<p class="ans"><b>Answer: option ${q.answer + 1}</b><span>${q.options[q.answer]}</span></p><a class="read" href="#">Read the lesson</a><button class="flag" type="button">Report a mistake</button>${q.source || q.tag ? '<p class="fine">Worked out by us. This is not the official answer key.</p>' : ''}</div>
+<div class="sol" hidden><b class="how">How to solve it</b>${q.sol.length > 1 ? `<ol>${q.sol.map((s) => `<li>${s}</li>`).join('')}</ol>` : `<p>${q.sol[0]}</p>`}<p class="ans"><b>Answer: option ${q.answer + 1}</b><span>${q.options[q.answer].replace(/\b([A-E])-(?=[IV])/g, "$1-\u2060")}</span></p><a class="read" href="#">Read the lesson</a><button class="flag" type="button">Report a mistake</button>${q.source || q.tag ? '<p class="fine">Worked out by us. This is not the official answer key.</p>' : ''}</div>
 </article>`;
 }

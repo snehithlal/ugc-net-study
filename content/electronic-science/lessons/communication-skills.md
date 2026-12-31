@@ -109,6 +109,28 @@ The **voice and face**. When words and body disagree, people trust the body.
 
 **Films:** Orson Welles: *Citizen Kane*. John Ford: *Stagecoach*. Chaplin: *City Lights*. Hitchcock: *Rear Window*.
 
+**Mediated communication** goes through a medium (telephone, internet). Analog media are linear, digital media are non-linear and interactive.
+
+**Western models** see one line from sender to receiver, with the message in the centre. The Indian idea (**sadharanikaran**) wants a shared feeling.
+
+**Stages:** send, receive, understand, accept, react. The sender encodes, the receiver decodes.
+
+**Barriers:** jargon, pre-judgement, a different culture, **stereotypes** (one fixed picture for a whole group).
+
+**Kinds:** mass communication: a large, mixed (heterogeneous), unknown audience. Public communication: formal and planned. Small group: makes its own identity. Network: people depend on each other.
+
+**Convergence:** telephone, computer and media in one device. It drives the modern revolution of communication.
+
+**Barthes:** denotation is the first order of meaning, connotation the second, then myth.
+
+**Walter Lippmann:** the "pictures in our heads" (stereotypes, public opinion). **TRP** (Television Rating Point) shows how many people watch a programme.
+
+**Years:** Facebook 2004, Twitter 2006, WhatsApp 2009, Instagram 2010.
+
+**Famous investigations by journalists:** Watergate (Washington Post), Bofors (The Hindu, Chitra Subramaniam), Tehelka (hidden cameras), WikiLeaks (Julian Assange).
+
+**Dadasaheb Phalke Award:** B. N. Reddy (for 1974), L. V. Prasad (for 1982).
+
 ::: exam
 Match type and definition (kinesics, proxemics), models and names, barrier from a short story, media theories, the order of the parts.
 :::

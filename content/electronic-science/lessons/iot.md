@@ -82,6 +82,14 @@ A car must brake by **edge** computing; it cannot wait for the cloud.
 **LoRaWAN**: long range, tiny data, years on one battery.
 :::
 
+## Also asked in the exam
+
+**Range, small to large:** NFC (some cm), Bluetooth Low Energy, Wi-Fi, cellular. **Data rate:** 4G is far above MiWi, LoRa and Weightless.
+
+**Layers:** IEEE 802.15.4 (link), 6LoWPAN and RPL (network), XMPP, MQTT, CoAP (application). **Standards:** 802.11ah: long-range Wi-Fi. IEEE 2413: architecture. IEEE 11073: health devices.
+
+**Chain:** sensor, network, standards, augmented intelligence, action.
+
 ::: exam
 Layers in order, MQTT = publish/subscribe, CoAP = UDP, Zigbee = 802.15.4, edge against cloud.
 :::

@@ -90,6 +90,8 @@ What an IoT sensor must be: **small, cheap, very low power, digital output (I²C
 
 **LVDT core:** nickel-iron, slotted lengthwise to reduce eddy currents. **IoT devices** are small, so they need lightweight encryption.
 
+**Security:** integrity and authenticity of the data are a large problem at the sensor node, because it is small, weak and easy to reach.
+
 ::: exam
 Bulk or surface micromachining, sacrificial layer, gyroscope = Coriolis, pull-in at one third, device-application matching.
 :::

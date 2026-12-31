@@ -137,6 +137,16 @@ $G=\dfrac{25}{s(s+5)}$. $K_v=25/5=5$. Error $=1/5=\mathbf{0.2}$.
 
 *Example:* poles at $-1\pm j\sqrt3$ and a zero at $-2$. There are 2 loci and 1 asymptote. The centroid is $(-2+2)/1=0$. At the upper pole, the other pole is at 90° and the zero at 60°, so the angle of departure is $180-90+60=150°$.
 
+**Practical damping:** ζ between about 0.28 and 0.7.
+
+**Row of zeros in the Routh table:** use the auxiliary equation. $s^6+2s^5+8s^4+12s^3+20s^2+16s+16$ gives $s^4+6s^2+8=0$: roots ±j√2 and ±j2, so *limitedly (marginally) stable*.
+
+**Routh works** only for polynomials with a finite number of terms. Dead time $e^{-sT}$ is not such a polynomial.
+
+**Nyquist plot on the real axis:** far from −1: well damped. Near −1: oscillatory. On −1: marginal. Left of −1: unstable.
+
+**Sensitivity to G:** closed loop $S=\dfrac{1}{1+GH}$, open loop S = 1.
+
 ::: mistake
 - **"All positive means stable."** True only up to second order.
 - **Testing $G(s)$ instead of $1+G(s)H(s)$.**

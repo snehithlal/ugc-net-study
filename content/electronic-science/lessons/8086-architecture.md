@@ -134,6 +134,8 @@ The lower 16 address lines share pins with data (AD0 to AD15). **ALE** goes high
 
 **Flag positions:** CF 0, PF 2, AF 4, ZF 6, SF 7, TF 8, IF 9, DF 10, OF 11.
 
+**Queue:** the 8086 fetches again when *two* bytes are empty, the 8088 when one is. **Pins:** AD₀ 16, INTR 18, LOCK 29, MN/MX 33.
+
 ::: mistake
 - **"The queue is 8 bytes."** It is 6 in the 8086 and 4 in the 8088.
 - **Multiplying the segment by 10 decimal.** It is 10H, which is 16.

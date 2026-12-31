@@ -79,6 +79,20 @@ A **Gunn diode** (or reflex klystron) and a **magnetron** (or klystron amplifier
 
 **Magnetron types:** split-anode (negative resistance), cyclotron-frequency, and travelling-wave (cavity). **Gunn diode:** a stable amplification mode needs $n_0L<10^{12}$ /cm².
 
+**Reflex klystron:** one cavity, small power (10 to 500 mW), efficiency 20 to 30%. It oscillates when the loop gain is 1 and the phase a multiple of 2π.
+
+**TWT amplifier:** an octave of bandwidth, 40 dB and more, low noise types for satellites.
+
+**TRAPATT:** avalanche zone velocity $v_z=J/qN_A$, quicker than the carriers.
+
+**Magnetron:** cyclotron frequency $\omega_c=\dfrac emB_0$.
+
+**Varactor:** its capacitance changes with voltage. Being non-linear, it makes harmonics: frequency multipliers.
+
+**New US military bands (GHz):** E 2-3, F 3-4, G 4-6, H 6-8, I 8-10, J 10-20, K 20-40.
+
+**Planar inductors:** wire: $5.08l[\ln(l/d)+0.386]$. Circular spiral: $31.25N^2D$. Square spiral: $8.5\sqrt AN^{5/3}$.
+
 ::: exam
 Match each device with its principle or job: magnetron (M-type, high power oscillator), TWT (wide band), Gunn (no junction), IMPATT (noisy), PIN (switch).
 :::

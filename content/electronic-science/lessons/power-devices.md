@@ -99,6 +99,20 @@ Nothing. It stays on until the current falls below $I_H$.
 
 **Current ratings of an SCR:** average and RMS ratings are for normal repeated work. The **surge** rating is the largest **non-repetitive** half-sine current, allowed only a few times in a fault.
 
+**Surge current:** $I^2t$ stays the same. Half cycle 3000 A gives one cycle $3000/\sqrt2=2121$ A. $I^2t=45000$ A²s at 50 Hz.
+
+**Triac with 90°:** half power. $P=P_0\left(1-\dfrac\alpha\pi+\dfrac{\sin2\alpha}{2\pi}\right)$.
+
+**Three phases:** half wave: $\dfrac{3\sqrt3V_m}{2\pi}\cos\alpha$, full bridge: twice this. Full bridge without freewheeling: displacement factor cos α, power factor $\dfrac3\pi\cos\alpha$.
+
+**One-quadrant converter** (half-controlled or with a freewheeling diode): the voltage is never negative, no regeneration.
+
+**Diac:** two terminals, both directions, conducts *above* the breakover voltage, fires triacs. **ASCR:** asymmetrical. **LASCR:** fired by light.
+
+**Speed, slow to fast:** triac, Darlington, IGBT, Schottky diode. **Highest frequency of an SCR:** $\dfrac{1}{t_{on}+t_{off}}$.
+
+**Dual converter, circulating current:** $\dfrac{2V_m}{\omega L}(1-\cos\alpha_1)$ at its peak.
+
 ::: exam
 Layers and junctions, latching or holding, which device is bidirectional, IGBT = MOSFET + BJT, which junction blocks.
 :::

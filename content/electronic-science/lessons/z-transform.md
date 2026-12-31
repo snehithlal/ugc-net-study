@@ -117,6 +117,23 @@ In a DFT, lists behave as if written round a circle. $x((n-2))_4$ of {1,2,3,4} i
 **FIR**, because the list ends. It is **always stable**, because a finite sum is finite. It is symmetric, so it also has linear phase.
 :::
 
+## Also asked in the exam
+
+**Region of convergence:**
+
+| Signal | ROC |
+|---|---|
+| right-sided $a^nu[n]$ | outside: $\lvert z\rvert>\lvert a\rvert$ |
+| left-sided $-a^nu[-n-1]$ | inside: $\lvert z\rvert<\lvert a\rvert$ |
+| two-sided | a ring |
+| finite length | everywhere, except perhaps 0 or ∞ |
+
+**Linear-phase FIR filters:** type I: symmetric, odd length. II: symmetric, even length (no high pass). III: antisymmetric, odd length (no low pass, no high pass). IV: antisymmetric, even length (no low pass).
+
+**Sampling an exponential:** $e^{-at}$ gives $\dfrac{z}{z-e^{-aT}}$. For $e^{-t}$ at 10 Hz the pole is at 0.905.
+
+**A difference equation:** x(k+2) + 3x(k+1) + 2x(k) = 0 has the roots −1 and −2, so $x(k)=A(-1)^k+B(-2)^k$.
+
 ::: exam
 ROC and stability by assertion-reason, s to z mapping, FIR or IIR methods, circular shift.
 :::

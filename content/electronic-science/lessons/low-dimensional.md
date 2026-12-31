@@ -67,6 +67,10 @@ The result is very high mobility, especially when cold. The **High Electron Mobi
 Impurity scattering is already removed by the design. Only lattice scattering is left, and that becomes weak when cold. So mobility keeps rising as it cools.
 :::
 
+## Also asked in the exam
+
+**HEMT (MODFET):** the pinch-off voltage of the doped barrier is $V_P=\dfrac{qN_Dd^2}{2\varepsilon}$. The electrons run as a **two-dimensional electron gas**, away from the donors, so their mobility is high.
+
 ::: exam
 Match-the-following on well, wire and dot with 2D, 1D, 0D and the shape of the density of states. For HEMT: "low noise and high gain" is true; statements that reverse this are the trap.
 :::

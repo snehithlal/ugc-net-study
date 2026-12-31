@@ -127,6 +127,16 @@ In **AX**: 000FH.
 
 **Searching a table:** `CLD` first (move forward), then `REPNE SCASB`. **JCXZ** jumps when CX is 0. `STC` and `CLC` set and clear the carry flag to carry the result.
 
+**Jumps:** `JMP 023AH`: near, only IP changes. `JMP [BX]`: near, indirect, IP comes from memory. `JMP DWORD PTR [BX]`: far (**intersegment**), IP and CS come from memory.
+
+**PUSH BX:** SP goes down by 2. BL is stored at the lower address, BH at the higher one. The stack is last in, first out.
+
+**After AAD** SF, ZF and PF follow AL. CF, AF and OF have no defined value. **DAA** adds 6 when a digit is more than 9.
+
+**Which group?** STC, CMC, NOP: processor control. JNO: branch. CWD: word to double word (arithmetic). SAHF, POPF: change the flags.
+
+**Passing values to a procedure:** in registers, in named memory places, on the stack.
+
 ::: exam
 Follow short programs, results of MUL and DIV, `DAA`, what CALL and RET do, and flags after an ADD.
 :::

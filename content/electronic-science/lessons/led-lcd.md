@@ -103,6 +103,10 @@ The picture stays without any power. Energy is needed only to turn the page, and
 
 **LED colours by material:** AlGaAs: red and infrared. GaAsP: red to yellow. InAlGaP: red to yellow-green. **InGaN: blue and green** (shortest). The Zn-O pair is an **isoelectronic centre** that helps GaP to give red light.
 
+**Speed of an LED:** $f_{3dB}=\dfrac{1}{2\pi\tau}$ with the carrier lifetime τ.
+
+**Recombination coefficient, small to large:** Si, GaP, InAs, GaAs. Indirect materials (Si) give almost no light.
+
 ::: exam
 Wavelength from the band gap, ordering by wavelength, external efficiency, "LCD needs AC", and which one emits light.
 :::

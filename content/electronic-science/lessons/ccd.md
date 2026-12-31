@@ -83,6 +83,10 @@ At the end, the charge falls on a small capacitor (**floating diffusion**), and 
 $500/10^6=$ **0.5 ms**.
 :::
 
+## Also asked in the exam
+
+A CCD works in a line: shift register and image sensor. It is a linear scanning system.
+
 ::: exam
 "Charge is stored in potential wells", deep depletion, the $\eta^n$ calculation, and why a buried channel is better.
 :::

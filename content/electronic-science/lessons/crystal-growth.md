@@ -94,6 +94,8 @@ During hot epitaxy, dopants may move from the substrate into the new layer. This
 
 **Number of defects at temperature T:** $N_d=A\,e^{-E_a/kT}$. More heat, more defects.
 
+**Stacking fault:** the most common area defect in silicon. It lies on {111} planes. **Segregation coefficient:** $k_0=C_S/C_l$. **Why Czochralski?** Large diameter, low cost.
+
 ::: exam
 Asked before: the definition $K=C_S/C_L$ in zone refining. Other favourites: CZ against FZ (oxygen, purity), Miller indices, and which epitaxy gives atomic control.
 :::

@@ -122,6 +122,8 @@ $\alpha$ is the fraction of clock cycles in which the output charges (1 for a cl
 
 **NMOS as a pass switch:** the output is the smaller of the input and $V_G-V_T$. So a weak "1" passes.
 
+**nMOS inverter with depletion load:** $V_{inv}=V_t-\dfrac{V_{td}}{\sqrt{Z_{pu}/Z_{pd}}}$. Usual ratio 4 : 1. **Resistive load:** $V_{OH}=V_{DD}$.
+
 ::: mistake
 - **Mixing the two conditions.** Saturation needs $V_{DS}\ge V_{GS}-V_T$, not $V_{DS}\ge V_{GS}$.
 - **Forgetting the 1/2** in the saturation formula.

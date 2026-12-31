@@ -97,6 +97,16 @@ The oxide is only a few nanometres thick. **Static charge** from your finger can
 
 **Threshold voltage in three parts:** $V_T=V_{FB}+\phi_s+\dfrac{|Q_d|}{C_{ox}}$. $V_{FB}$ is the **flat-band voltage**: the gate voltage at which the bands are flat. $\phi_s=2\phi_F$ at strong inversion.
 
+**Capacitance $C_{gd}$:** linear region $\frac12C_{ox}WL+C_{ox}WL_D$, saturation only the overlap $C_{ox}WL_D$.
+
+**Signs:** NMOS: $\phi_F$ of the p-substrate is negative, $V_{SB}$ positive. PMOS: the opposite.
+
+**Physics form:** inversion charge $Q_n=-[V_G-\psi_s]C_i-Q_B$, resistance of a piece $\dfrac{dy}{Z\mu_n\lvert Q_n\rvert}$, highest frequency $\dfrac{\mu V_D}{2\pi L^2}$.
+
+**Velocity:** $v=\dfrac{\mu E}{[1+(\mu E/v_s)^n]^{1/n}}$: small field μE, large field $v_s$. **Debye length:** $\sqrt{\dfrac{kT\varepsilon_s}{q^2p}}$.
+
+**MESFET:** a metal such as tungsten on an *n-type* channel. Its transfer curve is like that of a depletion MOSFET.
+
 ::: exam
 Choosing the region is half of the marks. Other favourites: enhancement or depletion type, the body effect, and why input resistance is so high. The physics of $V_T$ and the CMOS inverter are in Unit 2.
 :::

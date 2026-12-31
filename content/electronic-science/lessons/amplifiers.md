@@ -96,6 +96,10 @@ $P_o=20^2/(2\times8)=\mathbf{25\ W}$. Each transistor: $0.2\times25=\mathbf{5\ W
 **No.** It takes full current even in silence. Class D or AB is used.
 :::
 
+## Also asked in the exam
+
+**Class D:** saw-tooth generator, comparator, switching amplifier, low pass filter. **Hybrid-π model** = Giacoletto model.
+
 ::: exam
 Which configuration has which property, order of gains, the efficiency of each class, and crossover distortion.
 :::

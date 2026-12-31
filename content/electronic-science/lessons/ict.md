@@ -98,6 +98,34 @@ Kinds: **G2C** (citizens), **G2B** (business), **G2G**, **G2E** (employees). **D
 
 **OCR** reads printed characters, such as a number plate. A wireless mouse uses radio waves.
 
+**Mind map tools:** MindMeister, Mindomo, Coggle, Miro, Popplet. **Edpuzzle:** questions inside videos. **Nearpod:** interactive lessons. **Hot Potatoes:** quizzes. **Moodle:** open source LMS. **Blackboard:** an LMS that is sold. **Google Classroom:** cloud based.
+
+**Four quadrants of a SWAYAM course:** e-tutorial (video), e-content (text), web resources and discussion, self-assessment.
+
+**National coordinators of SWAYAM:** AICTE and NPTEL (technical), UGC (non-technical post-graduate), CEC (under-graduate), NCERT and NIOS (school), IGNOU (out-of-school), IIMB (management), NITTTR (teacher training). **DIKSHA** (for schools) is built on an open source platform.
+
+**Opening a web page:** DNS finds the address, TCP makes the connection, HTTP asks for the page.
+
+**Volatile memory:** RAM and cache. Static RAM: quick, expensive, for the cache. Dynamic RAM: for the main memory. **BIOS** is firmware.
+
+**Files:** WAV is not compressed, MP3 is. Compression saves space and time.
+
+**Dangers:** a *worm* spreads alone. A *Trojan horse* looks useful but does damage. A *bot* is a computer controlled by somebody else. *DoS* floods a server. *Pharming* sends you to a false site. *Spyware* watches you.
+
+**Input devices only:** microphone, scanner, joystick, track-ball. **MICR** reads the magnetic numbers on cheques.
+
+**Web 3.0:** decentralised, block-chain, the user owns the data. The WWW was invented by Tim Berners-Lee (1989). IPv4: 32 bits, IPv6: 128 bits.
+
+**Ubiquitous computing:** computers everywhere around us, almost unseen. **MySQL** is an open source database.
+
+**Excel:** `=SUMIF(B1:B3,">"&3,C1:C3)` tests column B and adds column C. A **linked** object is updated when its source changes.
+
+**Fair use of video in teaching:** up to 10% or 3 minutes, whichever is less.
+
+**Guided media** (cable, fibre): quicker, safer, less interference than **unguided** media (radio).
+
+**Order of Intel processors:** 8085, 80486, Pentium III, Dual Core. **Founders:** Apple: Steve Jobs. Microsoft: Bill Gates. Infosys: N. R. Narayana Murthy. Airtel: Sunil Bharti Mittal.
+
 ::: exam
 Full forms, unit order (KB to YB), RAM and ROM, which protocol sends mail, scheme and purpose, virus or worm.
 :::

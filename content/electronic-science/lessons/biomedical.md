@@ -91,6 +91,8 @@ With 400 repetitions, noise falls $\sqrt{400}=20$ times, to 0.5 µV. The respons
 
 **ECG machine in order:** electrodes → lead selector → preamplifier → power amplifier → bridge output circuit → pen motor.
 
+**EOG** (electro-oculogram): the small voltage of the eyes when they move, 0.05 to 3.5 mV.
+
 ::: exam
 Sizes and frequencies of signals, meaning of the waves, II = I + III, alpha to delta, CMRR.
 :::

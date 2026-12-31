@@ -111,6 +111,8 @@ India's SCL in Mohali makes chips mainly on a **180 nm** CMOS line, for space an
 
 **DIBL:** drain-induced barrier lowering. The threshold falls when $V_{DS}$ rises.
 
+**Punch-through:** the barrier near the source becomes lower and lets extra carriers in. In a long channel this barrier stays fixed.
+
 ::: exam
 Tables of scaling ("what happens to delay, power, power density"), Moore's law, DIBL, and the reason for high-k. Recent papers also asked about process nodes.
 :::

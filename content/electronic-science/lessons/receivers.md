@@ -73,6 +73,12 @@ A compromise is needed. **Double conversion** uses two IFs: a high first (image)
 $910=2\times455$: the second one is the **image**.
 :::
 
+## Also asked in the exam
+
+**An RF stage gives** more gain, better image rejection, better coupling to the antenna, and stops the oscillator from radiating.
+
+**IF too high:** poor selectivity, tracking is difficult. **IF too low:** the image comes nearer, the selectivity can be too sharp and cut the sidebands.
+
 ::: exam
 Image frequency numericals, which stage gives which quality, order of the blocks, IF values.
 :::

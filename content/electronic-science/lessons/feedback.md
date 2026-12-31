@@ -87,6 +87,17 @@ At high frequency an amplifier adds phase lag. If the extra lag reaches **180°*
 
 Negative feedback **cannot** reduce noise that enters together with the input signal. It improves only noise and distortion made inside the amplifier.
 
+## Also asked in the exam
+
+**All four kinds:**
+
+| Kind | $Z_i$ | $Z_o$ |
+|---|---|---|
+| voltage series | × (1 + βA) | ÷ (1 + βA) |
+| voltage shunt | ÷ (1 + βA) | ÷ (1 + βA) |
+| current series | × (1 + βA) | × (1 + βA) |
+| current shunt | ÷ (1 + βA) | × (1 + βA) |
+
 ::: exam
 $A_f$ numbers, "which quantity increases or decreases", matching types with input and output resistance, and gain-bandwidth being constant.
 :::

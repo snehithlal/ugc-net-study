@@ -73,6 +73,10 @@ A Schmitt trigger is a **bistable** circuit: two stable states.
 It **stays** where it was. The sine never reaches +2 V or −2 V, so nothing switches.
 :::
 
+## Also asked in the exam
+
+**Hysteresis:** $\dfrac{R_1}{R_1+R_2}[V_{sat}-(-V_{sat})]$. **Zero crossing detector:** a comparator with $V_{ref}=0$.
+
 ::: exam
 Threshold numbers, "Schmitt uses positive feedback", its noise immunity, and square output from a sine.
 :::

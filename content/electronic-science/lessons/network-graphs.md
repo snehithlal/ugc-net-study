@@ -106,6 +106,10 @@ Only **planar** networks have a dual. To draw it: put a dot inside every mesh an
 A **parallel GCL** circuit driven by a **current source**.
 :::
 
+## Also asked in the exam
+
+For a graph with s separate parts: loops = b − n + s.
+
 ::: exam
 Twigs, links, number of trees, and "which of these is a tree or a cut-set". Also simple duality pairs.
 :::

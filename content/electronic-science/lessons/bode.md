@@ -102,6 +102,8 @@ The system has **three more poles than zeros**.
 
 **Octaves between two frequencies:** $\log_2\dfrac{\omega_2}{\omega_1}=\dfrac{1}{0.301}\log_{10}\dfrac{\omega_2}{\omega_1}$. **Decades:** $\log_{10}\dfrac{\omega_2}{\omega_1}$.
 
+**First line of the plot, type n:** it cuts 0 dB at $\omega=K^{1/n}$. **Dead time** changes only the phase (−ωT), not the magnitude.
+
 ::: exam
 Slopes, the phase at a corner, "what is a Bode plot not used for", margins, and the definition of the transfer function (Laplace, zero initial conditions).
 :::

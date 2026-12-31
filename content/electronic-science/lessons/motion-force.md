@@ -88,6 +88,14 @@ $2\pi\times1500\times50/60=\mathbf{7.85\ kW}$.
 No. A steady force gives a charge that leaks away. Strain gauges are used.
 :::
 
+## Also asked in the exam
+
+**Force-summing devices:** diaphragm, bellows, Bourdon tube. They turn a pressure into one movement.
+
+**Gear dynamometer:** $\tau_i=\dfrac{mgR}{\eta\frac{N_i}{N_o}-1}$. **Accelerometers:** the LVDT type is better than the potentiometer type, it has no friction and a finer resolution.
+
+**Seismic instruments** need a damping ratio near 0.7. An **interferometer** measures extremely small motions.
+
 ::: exam
 Match quantity and sensor, LVDT null and phase, piezo is only dynamic, accelerometer against vibrometer natural frequency.
 :::

@@ -97,6 +97,10 @@ The dominant mode is TE₁₀₁ (for $b<a<d$). Your microwave oven is a large c
 $a$ must be more than $c/2f=1.5$ m. The pipe would be wider than a door.
 :::
 
+## Also asked in the exam
+
+**Attenuation comes from** reflections at bad joints and obstacles, currents in the walls, and loss in the dielectric. **TEM waves** have no cut-off (zero), but a hollow guide cannot carry them.
+
 ::: exam
 $f_c$ and the dominant mode, $v_pv_g=c^2$, the circular TE₁₁ numbers, "TEM cannot exist".
 :::

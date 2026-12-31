@@ -96,6 +96,10 @@ The indirect mode lets one line reach five places.
 **C3H.** The two halves change places.
 :::
 
+## Also asked in the exam
+
+**ACALL:** 2 bytes, 11 address bits, 2 KB. **LCALL:** 3 bytes, 64 KB. **MUL AB:** low byte in A, high byte in B, CY = 0, OV = 1 when the result is more than FFH.
+
 ::: exam
 Match each mode with its example, results of MUL and DIV, which memory MOVX and MOVC use, bytes of DB, and small programs.
 :::

@@ -89,6 +89,16 @@ Blood conducts, and nothing stands in its way.
 
 **Highest temperature of thermocouples (about):** chromel-alumel 1260 °C, then chromel-constantan and iron-constantan (below 1000 °C, tables differ), then copper-constantan 370 °C.
 
+**Manometer liquid:** low viscosity, not corrosive, no capillary effect. **Specific gravity:** transformer oil 0.86, water 1.00, dibutyl phthalate 1.05, carbon tetrachloride 1.60, mercury 13.6.
+
+**Electromagnetic flow meter:** the fluid must conduct. Good for liquids with solid particles, not for gases.
+
+**pH** = −log h. The glass electrode measures, the calomel electrode is the reference. The colour method is only approximate.
+
+**Cost of temperature sensors, low to high:** thermistor, thermocouple, RTD, IR sensor. IR needs no contact, good for moving and dangerous objects. A **thermostat** uses a bimetal: metals expand differently.
+
+**Korotkoff sounds** are heard between systolic and diastolic pressure. A **chromatograph** finds the parts of a gas.
+
 ::: exam
 Matching sensor with quantity and range; $Q\propto\sqrt{\Delta P}$; vacuum gauges; 59 mV per pH; which temperature sensor is active.
 :::

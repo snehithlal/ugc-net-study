@@ -84,6 +84,10 @@ Full count $=100{,}000\times0.1=10{,}000$. Resolution is **1 part in 10,000**, a
 Noise changes the **height** of the pulses, but not their **number**. A comparator at the far end cleans them, so the count is still right.
 :::
 
+## Also asked in the exam
+
+**9400 as frequency-to-voltage converter:** $V_o=V_{ref}C_{ref}R_{int}F_{in}$.
+
 ::: exam
 "555 can do V/F because it can work as a VCO", matching F/V with speed measurement, and the blocks (integrator, comparator, one-shot).
 :::

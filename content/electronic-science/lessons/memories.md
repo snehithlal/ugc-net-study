@@ -89,6 +89,10 @@ Average time: $t=h\,t_c+(1-h)\,t_m$, with hit ratio $h$ (if the miss goes direct
 $2^{13}=8192$: **8 KB**.
 :::
 
+## Also asked in the exam
+
+**EPROM:** UV light erases everything. **E²PROM:** single bytes can be changed. **DRAM:** must be refreshed, and during the refresh it is busy.
+
 ::: exam
 Address and data lines, number of chips, "which needs refresh", how EPROM and EEPROM are erased, and squares with a ROM.
 :::

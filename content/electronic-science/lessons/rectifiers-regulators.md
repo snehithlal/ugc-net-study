@@ -107,6 +107,10 @@ $(12-5)\times1=$ **7 W**. That is more than it gives to the load (5 W). A switch
 - **Voltage doubler:** output about $2V_m$. An $n$-stage multiplier gives $nV_m$.
 - **Clipper** cuts a part of the wave. **Clamper** moves its DC level.
 
+## Also asked in the exam
+
+**Ripple rejection** = input ripple/output ripple. **Choke-input filter:** $X_L\gg X_C$. **Precision rectifier:** an op-amp with diodes, works for millivolts. An absolute-value circuit has the gain 1.
+
 ::: exam
 The big table: ripple factor, efficiency, PIV and ripple frequency. Also 78/79 numbers, and which diode conducts for how long (each conducts for half a cycle).
 :::

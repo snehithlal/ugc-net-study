@@ -111,6 +111,14 @@ For more than about 5 variables use the **Quine-McCluskey** (tabular) method; a 
 **Three.** Two of them invert A and B; the third gives $\overline{\bar A\bar B}=A+B$.
 :::
 
+## Also asked in the exam
+
+**Entered variable map:** a small Karnaugh map with variables inside its cells. **Watch out:** a big group is not needed when smaller necessary groups already cover it, for example Σm(3, 4, 5, 7, 9, 13, 14, 15).
+
+**Negative OR** ($\bar A+\bar B$) = NAND. **Negative AND** ($\bar A\bar B$) = NOR. **Sign-magnitude:** the first bit is the sign, −56 = 1 0111000.
+
+**(r−1)'s complement subtraction:** add, then add the end carry. No carry: complement the result and write a minus.
+
 ::: exam
 Base conversion, Gray code gates ($n-1$ XORs), K-map order, and simplification.
 :::

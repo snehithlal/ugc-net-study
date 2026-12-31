@@ -93,6 +93,12 @@ Squares $=200/10=20$. $R=50\times20=\mathbf{1\ k\Omega}$.
 
 Thickness is measured with a quartz crystal monitor (its frequency falls as mass is added), ellipsometer, stylus profiler or interference.
 
+## Also asked in the exam
+
+**Time for one monolayer:** it is proportional to $N_s/P$ (places on the surface divided by pressure). At 10⁻⁶ torr it is about 1 second.
+
+**Evaporation rate:** $4.43\times10^{-4}\sqrt{M/T}\;P_e$ g/cm²·s, with the pressure in pascal ($5.83\times10^{-2}$ for torr).
+
 ::: exam
 Evaporation against sputtering, RF for insulators, squares and sheet resistance, trimming of resistors.
 :::

@@ -112,6 +112,12 @@ Check: $Z_{in}=100^2/200=50$ Ω. It matches, but only near one frequency.
 
 **Frequency capability from low to high:** open parallel wire, flexible coax, rigid coax, waveguide.
 
+**Coaxial line:** $Z_0=\dfrac{138}{\sqrt{\varepsilon_r}}\log\dfrac ba$. **Two wires:** 276 in place of 138.
+
+**Parallel plates (width b, distance d):** $L=\mu\dfrac db$, $C=\varepsilon\dfrac bd$, $G=\sigma\dfrac bd$, $Z_0=\sqrt{\dfrac\mu\varepsilon}\dfrac db$.
+
+**Open end:** Γ = +1. A pulse from a gate gives overshoot and ringing. A matching resistor stops it.
+
 ::: mistake
 - **Swapping the terms in $\Gamma$.** The load comes first: $Z_L-Z_0$.
 - **Using $\Gamma$ for power.** Power needs $|\Gamma|^2$.

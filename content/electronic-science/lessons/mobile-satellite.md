@@ -85,6 +85,12 @@ $32.45+20\log36000+20\log6000=32.45+91.1+75.6=\mathbf{199\ dB}$.
 It is above the equator. Seen from the pole, it is below the horizon.
 :::
 
+## Also asked in the exam
+
+**Cell splitting:** smaller cells use the same channels more often. If the radius is halved, four times as many cells fit, so there are four times as many channels in the area.
+
+**Guards:** FDMA needs guard **bands**, TDMA guard **times**, CDMA uses spread spectrum (also frequency hopping), SDMA uses many beams and on-board switching.
+
 ::: exam
 Possible cluster sizes (5 is not possible), $D/R=\sqrt{3N}$, uplink higher than downlink, orbit heights, access method of each generation.
 :::

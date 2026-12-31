@@ -103,6 +103,18 @@ The loss is lowest there, and the EDFA works there.
 
 **From broadening to bandwidth:** if pulses widen by $\tau$ and must not overlap, $B_{max}=\dfrac{1}{2\tau}$. A widening of 0.1 µs gives 5 MHz. Over 15 km it is $100/15=6.67$ ns/km.
 
+**Optical amplifiers:** PDFFA (praseodymium): O band, 1310 nm. TDFA (thulium): S band. EDFA (erbium): C band, 1550 nm. Gain-shifted EDFA: L band.
+
+**Modes of a graded index fibre (α = 2):** $M=V^2/4$. Step index: $M=V^2/2$.
+
+**Dispersion:** $\dfrac{1}{v_g}=-\dfrac{\lambda^2}{2\pi c}\dfrac{d\beta}{d\lambda}$ and $D=-\dfrac{2\pi c}{\lambda^2}\beta_2$.
+
+**Response time of a photodiode:** transit time $t_d=W/v_d$, diffusion time and RC time.
+
+**In the dark** a photodiode carries only the reverse saturation current. The **photovoltaic voltage** is the voltage at which the total current is zero.
+
+**Source:** narrow line, linear, able to follow the signal. **Single mode fibre:** core 8 to 10 µm, cladding 125 µm.
+
 ::: exam
 NA and V, the two windows, LED versus laser, PIN versus APD, scattering $1/\lambda^4$, type of dispersion in each fibre.
 :::

@@ -74,6 +74,10 @@ Reference: $10/100=0.1$ MHz. Output: $947\times0.1=\mathbf{94.7\ MHz}$. Step: **
 **No.** The frequencies are exactly equal. Only a constant phase difference remains.
 :::
 
+## Also asked in the exam
+
+The **lock range** is always larger than the **capture range**. A log amplifier compresses a signal, an antilog amplifier expands it.
+
 ::: exam
 Blocks of a PLL, lock range not smaller than capture range, uses, and $f_{out}=Nf_{in}$.
 :::

@@ -96,6 +96,12 @@ $P\propto V^2f$: $\frac14\times2=$ **half**.
 
 **Pseudo-NMOS:** a full NMOS network and only **one PMOS** that is always on. Few transistors, so a high packing density, but it uses static power when the output is low. **TTL** is known by its multiple-emitter transistor.
 
+**Speed-power product** = delay × power, in picojoules. A small value is good.
+
+**Fan-out:** RTL 5, DTL 8, TTL 10, ECL 25, CMOS about 50. **Speed, fast to slow:** PECL and MECL, LS-TTL, old CMOS.
+
+**Levels, high to low:** $V_{OH}>V_{IH}>V_{IL}>V_{OL}$. For TTL: 2.4, 2.0, 0.8, 0.4 V.
+
 ::: exam
 "Fastest, slowest, lowest power", the reason why ECL and Schottky TTL are fast, order by power, matching special features, and gate numbers: 7400 NAND, 7402 NOR, 7404 NOT, 7408 AND, 7432 OR, 7486 XOR.
 :::

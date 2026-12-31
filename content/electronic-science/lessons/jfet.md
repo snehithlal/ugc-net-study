@@ -108,6 +108,10 @@ A JFET has no thermal runaway because its current **falls** when it gets hot (mo
 
 **N-channel against P-channel:** N-channel uses electrons, so it has a higher mobility, a larger $g_m$ and less noise.
 
+**Physics form:** depletion width $\sqrt{2\varepsilon_s[V(x)+V_G+V_{bi}]/qN_D}$, pinch-off $V_P=\dfrac{qN_Da^2}{2\varepsilon_s}$, saturation $g_m=g_{max}\left(1-\sqrt{\dfrac{V_G+V_{bi}}{V_P}}\right)$.
+
+**Bias:** self: $V_{GS}=-I_DR_S$. Divider: $I_D=\frac{V_G-V_{GS}}{R_S}$. Source bias: $I_D=\frac{V_{SS}-V_{GS}}{R_S}$. Current source: $I_D=\frac{V_{EE}-V_{BE}}{R_E}$.
+
 ::: exam
 $\mu=g_mr_d$, $g_{m0}=2I_{DSS}/|V_P|$ and the difference quotient for $g_m$ have all appeared. Watch the units: 1 mA/V = 1 mS = 1000 µmho.
 :::

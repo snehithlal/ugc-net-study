@@ -80,6 +80,10 @@ False frequency $=|f_m-kf_s|$. A 7 kHz tone sampled at 10 kHz appears as 3 kHz.
 **Dual slope.**
 :::
 
+## Also asked in the exam
+
+**Tracking ADC:** up/down counter. **Dual slope:** integrator, comparator, control, counter. Integrating for a whole mains period removes the hum. **Dynamic range:** 6 dB for each bit.
+
 ::: exam
 Number of comparators ($2^n-1$), which is fastest or most accurate, resolution, blocks of the dual slope type (integrator, comparator, counter; no differentiator).
 :::

@@ -1,0 +1,1143 @@
+Q1 | fermi-carriers | E
+The resistivity of a semiconductor with electrons and holes is
+1) $q(\mu_nn+\mu_pp)$
+2) $q(\mu_nn-\mu_pp)$
+3) $\frac{q}{\mu_nn+\mu_pp}$
+4) $\frac{1}{q(\mu_nn+\mu_pp)}$
+= 4 Resistivity is 1/σ: option 4.
+
+Q2 | energy-bands | E
+The E-k relation (band structure) of a crystal is found by solving the
+1) Laplace equation
+2) Poisson equation
+3) Schrödinger equation
+4) Maxwell equations
+= 3 Its solutions are Bloch waves.
+
+Q3 | metal-semiconductor | M
+In the Schottky effect the image force on a carrier at the distance x from the metal goes as
+1) $\frac{-q}{16\pi x^2}$
+2) $\frac{-q}{16\pi\varepsilon_0x}$
+3) $\frac{-q}{16\pi\varepsilon_0x^2}$
+4) $\frac{q}{8\pi\varepsilon_0x^2}$
+= 3 Option 3 has this form. (The paper printed q in place of q².)
+
+Q4 | jfet | E
+The pinch-off voltage of a JFET with half channel width a is
+1) $\frac{qN_Da^2}{\varepsilon_s}$
+2) $\frac{qN_Da}{2\varepsilon_s}$
+3) $\frac{qN_Da^2}{2\varepsilon_s}$
+4) $\frac{qN_D}{2\varepsilon_sa}$
+= 3 $V_P=\frac{qN_Da^2}{2\varepsilon_s}$.
+
+Q5 | metallization | E
+The metal for gates and interconnections should have
+1) high resistivity
+2) low resistivity
+3) low conductivity
+4) large stress
+= 2 Also: good adhesion, low stress, no electromigration.
+
+Q6 | oxidation-lithography | M
+For a thin oxide the linear law, with the shift τ for the first oxide, is $d$ =
+1) $\frac BA(t-\tau)$
+2) $\frac AB(t-\tau)$
+3) $\frac BA(t+\tau)$
+4) $\frac BA\cdot\frac t\tau$
+= 3 Thin: d² is small, so $d=\frac BA(t+\tau)$. Thick: $d^2=B(t+\tau)$.
+
+Q7 | oxidation-lithography | E
+In the oxidation model the flux in the gas, from concentration $C_G$ in the gas to $C_S$ at the surface, is
+1) $\frac{h_G}{C_G-C_S}$
+2) $\frac{h_G}{C_G+C_S}$
+3) $h_G(C_G-C_S)$
+4) $h_G(C_G+C_S)$
+= 3 Option 3 (Deal-Grove model, first of three equal fluxes).
+
+Q8 | crystal-growth | E
+The equilibrium segregation coefficient (S solid, l liquid) is
+1) $\frac{C_S}{C_l}$
+2) $\frac{C_l}{C_S}$
+3) $C_S-C_l$
+4) $\frac{C_S-C_l}{C_l}$
+= 1 Less than 1: the impurities stay in the melt.
+
+Q9 | transient | M
+20 V feeds $R_1$ = 10 Ω and L in the steady state. At t = 0 the switch takes the source away and closes the circuit over $R_2$ = 10 Ω. L is 4 H (from the options). The current is
+1) $2e^{-5t}$ A
+2) $1-2e^{-5t}$ A
+3) $1+2e^{-5t}$ A
+4) $2e^{5t}$ A
+= 1 After: R = 20 Ω, R/L = 5, so $2e^{-5t}$.
+
+Q10 | z-transform | M
+x(k+2) + 3x(k+1) + 2x(k) = 0 with x(0) = 0 and x(1) = 1. The solution is
+1) $(-1)^k+2^k$
+2) $(-1)^k-2^k$
+3) $(-1)^k+(-2)^k$
+4) $(-1)^k-(-2)^k$
+= 4 x(0) = 1 − 1 = 0, x(1) = −1 + 2 = 1. Option 4.
+
+Q11 | state-variables | M
+A current source i feeds C (voltage $v_C$) in parallel with L and R in series (current $i_L$). The state equation is
+1) $\frac{d}{dt}\begin{bmatrix}v_C\\i_L\end{bmatrix}=\begin{bmatrix}0&-1/C\\1/L&-R/L\end{bmatrix}\begin{bmatrix}v_C\\i_L\end{bmatrix}+\begin{bmatrix}1/C\\0\end{bmatrix}i$
+2) $\begin{bmatrix}0&-R/L\\1/L&-1/C\end{bmatrix}$ with the same input
+3) $\begin{bmatrix}1/L&-R/L\\0&-1/C\end{bmatrix}$ with the same input
+4) $\begin{bmatrix}1/L&R/L\\0&-1/C\end{bmatrix}$ with the same input
+= 1 Loop: $L\frac{di_L}{dt}=v_C-Ri_L$. Both together: option 1.
+
+Q12 | control-stability | E
+The roots (poles) of $G(s)=\frac{4(s+2)}{(s+3)(s+4)}$ are
+1) −3 and −4
+2) −3 and 4
+3) 3 and −4
+4) 3 and 4
+= 1 −3 and −4: both on the left, so stable. The zero is −2.
+
+Q13 | amplifiers | E
+A power gain of 800 is
+1) 19 dB
+2) 30 dB
+3) 28 dB
+4) 29 dB
+= 4 = 29 dB.
+
+Q14 | bjt-biasing | E
+Which is NOT correct for BJTs?
+1) The output of an emitter follower is a little less than its input
+2) The common base circuit has a very low input impedance
+3) An unbypassed emitter resistor makes the input resistance larger
+4) The voltage divider bias is much less stable than the fixed bias
+= 4 Option 4 is wrong.
+
+Q15 | active-filters | M
+The gain of a wide band pass filter (total pass-band gain $A_{FT}$) is
+1) $\frac{A_{FT}}{\sqrt{[1+(f/f_L)^2][1+(f/f_H)^2]}}$
+2) $\frac{A_{FT}(f/f_H)}{\sqrt{[1+(f/f_L)^2][1+(f/f_H)^2]}}$
+3) $\frac{A_{FT}(f/f_L)}{\sqrt{[1+(f/f_L)^2][1+(f/f_H)^2]}}$
+4) $\frac{A_{FT}(f/f_L)(f/f_H)}{\sqrt{[1+(f/f_L)^2][1+(f/f_H)^2]}}$
+= 3 The product is option 3.
+
+Q16 | noise | M
+Which is WRONG about noise in op-amps?
+1) Thermal noise comes from the random motion of the carriers in a resistor
+2) Shot noise comes from the single charges of the current
+3) Popcorn noise comes from an imperfect surface of the semiconductor
+4) Flicker noise occurs at very high frequency
+= 4 Option 4 is wrong.
+
+Q17 | boolean-kmap | M
+An entered variable map is
+1) a map for sequential circuits
+2) a map where the variable is the output
+3) a changed Karnaugh map with a variable written inside the cells
+4) a tabular method
+= 3 So a small map can hold more variables. The tabular method is Quine-McCluskey.
+
+Q18 | boolean-kmap | M
+F(A,B,C,D) = Σm(3, 4, 5, 7, 9, 13, 14, 15). The simplest SOP is
+1) $BD+\bar AB\bar D+\bar ACD+AC\bar D+ABD$
+2) $BD+\bar AB\bar D+\bar A\bar CD+AC\bar D$
+3) $\bar AB\bar D+\bar A\bar CD+AC\bar D+ABD$
+4) $\bar AB\bar C+\bar ACD+A\bar CD+ABC$
+= 4 These four pairs cover everything, so the big group BD is not needed: option 4.
+
+Q19 | pld-fpga | E
+In a programmable array the lines with $A\bar B$ and $\bar AB$ are connected to the OR gate, and the lines with AB and $\bar A\bar B$ are not. The output is
+1) $A\bar B+\bar AB$
+2) 1
+3) 0
+4) $AB+\bar A\bar B$
+= 1 This is the XOR of A and B.
+
+Q21 | 8086-instructions | M
+CS = 2000H. The instruction JMP 023AH puts
+1) 023AH into IP, and goes to 2023BH
+2) 023AH into IP, and goes to 2023AH
+3) 023AH into IP, and goes to 20239H
+4) 023AH into IP, and goes to 2023CH
+= 2 = 2023AH.
+
+Q22 | 8086-architecture | E
+DS = 4000H. MOV AL,[234BH] reads the physical address
+1) 634B0H
+2) 1BA50H
+3) 4235BH
+4) 4234BH
+= 4 = 4234BH.
+
+Q23 | hdl | E
+Algorithms are written with sequence, selection and repetition. Which is NOT an advantage of using only these three?
+1) Easy to debug
+2) Easy to understand
+3) Very little memory is needed
+4) Easy to implement
+= 3 It does not save memory.
+
+Q24 | 8086-interfacing | M
+The lowest priority among the interrupts of the 8086 has
+1) INTR
+2) NMI
+3) INT n
+4) single step
+= 4 Single step is the last.
+
+Q25 | plane-waves | M
+The Brewster angle for parallel polarisation, from medium 1 to medium 2, is
+1) $\sin^{-1}\sqrt{\frac{\varepsilon_1/\varepsilon_2}{1+\sqrt{\varepsilon_1/\varepsilon_2}}}$
+2) $\sin^{-1}\sqrt{\frac{\varepsilon_2/\varepsilon_1}{1+\varepsilon_2/\varepsilon_1}}$
+3) $\sin^{-1}\sqrt{\frac{\varepsilon_2}{\varepsilon_1}}$
+4) $\cos^{-1}\sqrt{\frac{\varepsilon_1}{\varepsilon_2}}$
+= 2 Option 2. (Option 3 is the critical angle.)
+
+Q26 | electrostatics | E
+$\vec A=3\hat y+2\hat z$ and $\vec B=5\hat x+8\hat y$. $\vec A\cdot\vec B$ is
+1) 15
+2) 16
+3) 24
+4) 6
+= 3 24.
+
+Q27 | electrostatics | M
+Water flows in the x direction with 3yz litres/minute/m². The flow through the rectangle y = 0 to 3, z = 0 to 2 (m) is
+1) 18 l/min
+2) 27 l/min
+3) 3 l/min
+4) 36 l/min
+= 2 = 3 × 4.5 × 2 = 27.
+
+Q28 | transmission-lines | E
+The impedance of a coaxial line (inner diameter a, outer diameter b) is
+1) $118\sqrt{\varepsilon_r}\log\frac ab$
+2) $\frac{138}{\sqrt{\varepsilon_r}}\log\frac ab$
+3) $\frac{138}{\sqrt{\varepsilon_r}}\log\frac ba$
+4) $\frac{276}{\sqrt{\varepsilon_r}}\log\frac ab$
+= 3 Coaxial: 138. Two-wire line: 276.
+
+Q30 | optical | E
+Rayleigh scattering in a fibre is proportional to
+1) 1/λ
+2) 1/λ²
+3) 1/λ³
+4) 1/λ⁴
+= 4 So fibres use long wavelengths.
+
+Q31 | power-devices | E
+An SCR has a turn-on time of 3 µs and a turn-off time of 200 µs. Its highest frequency is
+1) 9.4 kHz
+2) 5.2 kHz
+3) 4.9 kHz
+4) 300 kHz
+= 3 = 4.93 kHz.
+
+Q32 | power-devices | M
+A 1 kW, 220 V heater is connected to 220 V through a triac. For a firing angle of 90° its power is
+1) 49.985 W
+2) 2500 W
+3) 398.9 W
+4) 500 W
+= 4 $P=P_0(1-\frac{\alpha}{\pi}+\frac{\sin2\alpha}{2\pi})=500$ W.
+
+Q33 | am-fm | E
+By Carson's rule the bandwidth of FM is
+1) $2f_m(m_f+1)$
+2) $2f_m(m_f-1)$
+3) $f_m(2m_f+1)$
+4) $f_m(2m_f-1)$
+= 1 $BW=2f_m(m_f+1)$.
+
+Q34 | am-fm | M
+A 10 kW carrier is modulated by two signals with m = 0.4 and m = 0.3. The total power is
+1) 10 kW
+2) 12.5 kW
+3) 11.25 kW
+4) 10.25 kW
+= 3 10 × (1 + 0.25/2) = 11.25 kW.
+
+Q35 | am-fm | H
+$10[1+0.6\cos2\pi10^3t]\cos2\pi10^6t$ goes to a diode detector. A good time constant is
+1) 1.7 ms
+2) 0.17 ms
+3) 17 ms
+4) 0.17 s
+= 2 Only 0.17 ms lies between. A longer one cannot follow the envelope.
+
+Q36 | digital-modulation | E
+When the in-phase and quadrature parts of M-ary PSK may be independent, we get
+1) QAM with 2 levels only
+2) DPSK
+3) M-ary QAM
+4) FSK
+= 3 Without this rule they fill a square: M-ary QAM.
+
+Q37 | process-measurement | M
+Which is correct?
+1) Compensation of a second-order instrument makes its damping ratio smaller
+2) A larger time constant improves the frequency response of a thermometer
+3) The mean square of a random signal cannot be found from its spectral density
+4) Compensation improves the dynamic behaviour of an instrument
+= 4 A larger time constant is slower. The area under the spectral density gives the mean square.
+
+Q38 | electrical-measurement | H
+With a Q-meter an unknown is connected in series ($Q_1,C_1$ before, $Q_2,C_2$ after). Its Q is
+1) $\frac{C_1-C_2}{C_1Q_1-C_2Q_2}$
+2) $\frac{(C_1-C_2)Q_1Q_2}{C_1Q_1-C_2Q_2}$
+3) $\frac{C_1Q_1-C_2Q_2}{C_1-C_2}$
+4) $\frac{C_1Q_1-C_2Q_2}{(C_1-C_2)Q_1Q_2}$
+= 2 $X_s/R_s$ = option 2.
+
+Q39 | adc-dac | E
+A 10-bit converter has a dynamic range of about
+1) 60 dB
+2) 120 dB
+3) 30 dB
+4) 15 dB
+= 1 The time of 4 s and the 20 kHz do not matter.
+
+Q40 | motion-force | H
+In a gear dynamometer ($N_i$, $N_o$ input and output speed, η efficiency) a mass at the distance R balances the housing. The input torque is
+1) $\frac{mgR}{\eta\frac{N_o}{N_i}-1}$
+2) $\frac{mgR}{\eta\frac{N_i}{N_o}-1}$
+3) $\frac{mgR}{1-\eta\frac{N_o}{N_i}}$
+4) $\frac{mgR}{1-\eta\frac{N_i}{N_o}}$
+= 2 The housing feels $\tau_o-\tau_i=mgR$. Solve for $\tau_i$: option 2.
+
+Q41 | mosfet-basics | E
+An enhancement MOSFET at zero gate voltage has (A) very low channel conductance (B) very high channel conductance (C) very low channel resistance (D) very high channel resistance
+1) A and B only
+2) A and C only
+3) B and D only
+4) A and D only
+= 4 Low conductance = high resistance: A and D.
+
+Q42 | mosfet-basics | M
+The highest frequency of a MOSFET is (A) $\frac{\omega_m}{2\pi}$ (B) $\frac{\mu_nV_D}{2\pi L^2}$ (C) $\frac{\mu_nL^2}{2\pi}$ (D) $\frac{\mu_nV_D}{2\pi L}$
+1) A and C only
+2) A and D only
+3) A and B only
+4) B and D only
+= 3 A is the same in other words. A short channel is fast.
+
+Q43 | fermi-carriers | M
+Which are the continuity equations (G generation, U recombination)? (A) $\frac{\partial n}{\partial t}=G_n+U_n+\frac1q\nabla\cdot J_n$ (B) $\frac{\partial p}{\partial t}=G_p+U_p+\frac1q\nabla\cdot J_p$ (C) $\frac{\partial p}{\partial t}=G_p-U_p+\frac1q\nabla\cdot J_p$ (D) $\frac{\partial n}{\partial t}=G_n-U_n+\frac1q\nabla\cdot J_n$
+1) A and B only
+2) B and C only
+3) C and D only
+4) A and D only
+= 3 Note: for holes the correct sign of the last part is minus, $-\frac1q\nabla\cdot J_p$. The paper printed plus.
+
+Q44 | jfet | M
+The current density in the channel of a JFET is (A) $\sigma(x)E_x$ (B) $qN_D\mu E_x$ (C) $\frac{q}{2\varepsilon_s}N_D\mu$ (D) $\frac{N_D\mu}{2\varepsilon_s}$
+1) B and C only
+2) C and D only
+3) A and D only
+4) A and B only
+= 4 A and B.
+
+Q45 | jfet | M
+The transconductance of a JFET in saturation is (A) $\sqrt{\frac{V_G+V_{bi}}{V_P}}$ (B) $g_{max}\left(1-\sqrt{\frac{V_G+V_{bi}}{V_P}}\right)$ (C) $qN_Da\mu\frac ZL\left(1-\sqrt{\frac{V_G+V_{bi}}{V_P}}\right)$ (D) $g_{max}-\sqrt{\frac{V_G+V_{bi}}{V_P}}$
+1) A and B only
+2) B and C only
+3) C and D only
+4) A and D only
+= 2 $g_{max}$ is the open channel conductance $qN_Da\mu Z/L$: B and C (up to a factor 2 for two gates).
+
+Q46 | basics-signals | M
+y[n] = 2x[n] + 3: (A) linear (B) non-linear (C) has no homogeneity (D) is additive
+1) A and D only
+2) A and C only
+3) B and C only
+4) C and D only
+= 3 Twice the input does not give twice the output: B and C.
+
+Q47 | fourier | E
+Fourier series: (A) even symmetry: only sines (B) even symmetry: only cosines (C) odd symmetry: only cosines (D) odd symmetry: only sines. Correct are
+1) A and C only
+2) B and D only
+3) C and D only
+4) A and D only
+= 2 B and D.
+
+Q48 | laplace | M
+(A) For a Laplace transform $\int|f|e^{-\alpha t}dt$ must be more than infinity (B) it must be less than infinity (C) for a Fourier transform $\int|f|dt$ must be more than infinity (D) this integral must be less than infinity. Correct are
+1) A and C only
+2) B and C only
+3) B and D only
+4) A and D only
+= 3 B and D. The factor $e^{-\alpha t}$ lets more functions have a Laplace transform.
+
+Q49 | mosfet-basics | M
+(A) A MESFET has a metal such as tungsten on a p-type channel (B) the transfer curve of a depletion MESFET is like that of a depletion MOSFET (C) the maximum power is $V_{DS}I_D$ (D) a CMOS has a very small input impedance. Correct are
+1) A and C only
+2) A and D only
+3) B and C only
+4) B and D only
+= 3 B and C.
+
+Q50 | pll | M
+(A) A multiplier can be a balanced demodulator (B) dynamic range compression makes the peak-to-peak variation of a signal smaller (C) an antilog amplifier compresses (D) the capture range of a PLL is always larger than its lock range. Correct are
+1) A and B only
+2) A and C only
+3) B and C only
+4) B and D only
+= 1 The lock range is the larger one: D is wrong. A and B.
+
+Q51 | combinational | M
+A 1-bit comparator has $Y_1$ (A = B), $Y_2$ (A > B), $Y_3$ (A < B): (A) $A\odot B,\ A\bar B,\ \bar AB$ (B) $A\oplus B,\ AB,\ \bar A\bar B$ (C) $A+B,\ A\oplus B,\ A\odot B$ (D) $\bar A\bar B+AB,\ A\bar B,\ \bar AB$. Correct are
+1) A and B only
+2) A, B and C only
+3) A, C and D only
+4) A and D only
+= 4 A and D are the same.
+
+Q52 | flip-flops-counters | E
+A JK flip-flop: (A) J = 0, K = 1: Q = 0 (B) J = 1, K = 1: Q = 1 (C) J = 1, K = 1: Q changes (D) J = 1, K = 0: Q = 1 (E) J = 1, K = 0: Q = 0. Correct are
+1) A, C and E only
+2) B and D only
+3) C and E only
+4) A, C and D only
+= 4 A, C and D.
+
+Q53 | 8086-instructions | M
+Which are NOT processor control instructions? (A) STC (B) CMC (C) JNO (D) NOP (E) CWD
+1) A, B and E only
+2) C and E only
+3) C and D only
+4) D and E only
+= 2 STC, CMC and NOP are control instructions.
+
+Q54 | 8086-interfacing | E
+Main steps to find a fault in a microcomputer: (A) look carefully and touch (B) check the power supply (C) switch off and on (D) check signals such as RD, WR, ALE, READY, RESET
+1) A and C only
+2) A, B and D only
+3) A, B and C only
+4) C and D only
+= 2 A, B and D.
+
+Q55 | antennas | H
+Far fields of a small loop of area A: (A) $E_\phi=\frac{120\pi^2\sin\theta}{r^2}\frac{A}{\lambda^2}$ (B) $E_\phi=\frac{120\pi^2[I]\sin\theta}{r}\frac{A}{\lambda^2}$ (C) $H_\theta=\frac{\pi[I]\sin\theta}{r}\frac{A}{\lambda^2}$ (D) $H_\theta=\frac{\pi}{r^2}\sin\theta\frac{A}{\lambda^2}$ (E) $H_\theta=\frac{120\pi^2}{r}[I]\sin\theta\frac{A}{\lambda^2}$. Correct are
+1) A and D only
+2) B and D only
+3) B and C only
+4) B and E only
+= 3 E/H = 120π fits B with C.
+
+Q56 | smps-ups | H
+60-degree PWM inverter: (A) the devices are on for one third of the cycle (B) the devices are off for one third (C) phase voltage = 0.57735 $V_s$ (D) line voltage = $V_s$ (E) line voltage is less than $V_s$. Correct are
+1) B, C and E only
+2) C and D only
+3) B, C and D only
+4) A, C and D only
+= 4 The devices are held on for one third, so they switch less and lose less: A.
+
+Q57 | antennas | M
+A broadside array has (A) dipoles of different size (B) equally spaced dipoles (C) dipoles along one line (D) dipoles in phase (E) dipoles 90° out of phase
+1) A and B only
+2) A, C and E only
+3) B, C and E only
+4) B, C and D only
+= 4 B, C and D. With a phase shift like the distance we get end-fire.
+
+Q59 | am-fm | M
+(A) DSB-SC is good for a connection of one transmitter and one receiver (B) VSB is a linear modulation (C) SSB is non-linear (D) FM is linear. Correct are
+1) A and B only
+2) A and C only
+3) B and C only
+4) B and D only
+= 1 A and B. For many cheap receivers (radio) the carrier is sent too.
+
+Q60 | digital-modulation | M
+(A) M-ary modulation is good where bandwidth is important (B) M-ary PSK has M phases inside the range π/2 (C) M-ary schemes are detected coherently (D) M-ary QAM uses carriers M² in number. The best option is
+1) A and B only
+2) A and C only
+3) B and C only
+4) C and D only
+= 2 A and C. (Strictly, differential PSK can also work without a coherent carrier.)
+
+Q61 | receivers | H
+(A) A too high IF gives poor selectivity, even with sharp filters (B) a high IF makes tracking more difficult (C) a lower IF makes the image rejection better (D) a very low IF can make the selectivity too sharp. Correct are
+1) A and B only
+2) B and C only
+3) C and D only
+4) B and D only
+= 4 B and D. Too sharp means that the sidebands are cut.
+
+Q62 | power-devices | E
+A diac (A) is a two-electrode, bidirectional avalanche diode (B) conducts below the breakover voltage (C) is unidirectional (D) can give a large gate current (E) supplies motors. Correct are
+1) A, B and C only
+2) A, C and D only
+3) A and D only
+4) A, B and E only
+= 3 A and D.
+
+Q63 | optical | M
+The response time of a photodiode depends on (A) the transit time (B) the diffusion time (C) the RC time constant (D) $t_d=W/v_d$ (E) $t_d=v_d/W$. Correct are
+1) A, B, C and D only
+2) B, C and E only
+3) A and B only
+4) A, C and E only
+= 1 A, B, C and D.
+
+Q64 | transducers-bridges | H
+(A) Strain gauges for dynamic measurement need no temperature compensation (B) an eddy current transducer gives an output proportional to velocity (C) a variable capacitance transducer gives an output proportional to acceleration (D) a piezoelectric transducer cannot measure static quantities. Correct are
+1) A and B only
+2) B and D only
+3) B and C only
+4) A and D only
+= 4 Eddy current and capacitance gauges measure distance.
+
+Q65 | process-measurement | M
+(A) The ultrasonic method is not used for liquid level in industry (B) in a pH meter the glass electrode is the reference (C) a chromatograph finds the parts of a gas (D) Korotkoff sounds come from the pressure pulses between systolic and diastolic pressure. Correct are
+1) A and C only
+2) B and C only
+3) B and D only
+4) C and D only
+= 4 C and D.
+
+Q66 | mosfet-basics | M
+Match: (A) ideal MIS diode, n-type (B) Debye length (C) field-dependent mobility (D) transit time at velocity saturation with (I) $L/v_s$ (II) $\frac{\mu E_x}{1+\mu E_x/v_s}$ (III) $\sqrt{\frac{kT\varepsilon_s}{p_{p0}q^2}}$ (IV) $\phi_{ms}=\phi_m-(\chi+\frac{E_g}{2q}-\psi_B)$
+1) A-IV, B-III, C-II, D-I
+2) A-I, B-IV, C-III, D-II
+3) A-II, B-I, C-IV, D-III
+4) A-III, B-II, C-I, D-IV
+= 1 In the n-type the Fermi level is above the middle, so $-\psi_B$.
+
+Q67 | oxidation-lithography | M
+Match: (A) diffusion (B) oxidation (C) UV resist (D) X-ray lithography with (I) PMMA (II) proximity printing (III) $\frac{\partial C}{\partial t}=-\frac{\partial J}{\partial x}$ (IV) Deal-Grove model
+1) A-II, B-III, C-IV, D-I
+2) A-III, B-IV, C-I, D-II
+3) A-IV, B-I, C-II, D-III
+4) A-I, B-II, C-III, D-IV
+= 2 X-rays cannot be focused with lenses, so the mask is held very near.
+
+Q68 | active-filters | E
+Match the filter and its gain curve: (A) low pass (B) high pass (C) band pass (D) band reject with (I) falls to 0 at f₀ and rises again (II) highest in the middle (III) 1 at low frequency, then it falls (IV) rises to 1 at high frequency
+1) A-II, B-III, C-IV, D-I
+2) A-II, B-I, C-IV, D-III
+3) A-III, B-IV, C-I, D-II
+4) A-III, B-IV, C-II, D-I
+= 4 Option 4.
+
+Q69 | jfet | M
+Match the bias of a JFET: (A) self bias (B) voltage divider (C) source bias (D) current source bias with (I) $I_D=\frac{V_{SS}-V_{GS}}{R_S}$ (II) $I_D=\frac{V_{EE}-V_{BE}}{R_E}$ (III) $V_{GS}=-I_DR_S$ (IV) $I_D=\frac{V_G-V_{GS}}{R_S}$
+1) A-III, B-IV, C-II, D-I
+2) A-I, B-III, C-II, D-IV
+3) A-II, B-IV, C-I, D-III
+4) A-III, B-IV, C-I, D-II
+= 4 Only option 4 has D-II.
+
+Q70 | boolean-kmap | M
+Match the gate with its outputs for AB = 00, 01, 10, 11: (A) negative OR (B) XNOR (C) XOR (D) negative AND with (I) 1, 0, 0, 0 (II) 1, 1, 1, 0 (III) 1, 0, 0, 1 (IV) 0, 1, 1, 0
+1) A-I, B-II, C-IV, D-III
+2) A-IV, B-I, C-II, D-III
+3) A-I, B-IV, C-III, D-II
+4) A-II, B-III, C-IV, D-I
+= 4 Negative AND = $\bar A\bar B$ = NOR: 1000.
+
+Q71 | 8051-instructions | M
+A = 37H. Match: (A) CPL A (B) ANL A,#0CAH (C) ORL A,#0CAH (D) XRL A,#0CAH with (I) 02H (II) FFH (III) FDH (IV) C8H
+1) A-IV, B-III, C-I, D-II
+2) A-I, B-II, C-III, D-IV
+3) A-IV, B-I, C-III, D-II
+4) A-IV, B-I, C-II, D-III
+= 4 OR: all 1 = FFH. XOR: 1111 1101 = FDH. (The paper printed F0H for the last one.)
+
+Q72 | microwave-devices | H
+Match the new US military band and its range in GHz: (A) H (B) J (C) G (D) E with (I) 2 to 3 (II) 4 to 6 (III) 6 to 8 (IV) 10 to 20
+1) A-I, B-III, C-II, D-IV
+2) A-III, B-IV, C-II, D-I
+3) A-I, B-II, C-III, D-IV
+4) A-III, B-II, C-IV, D-I
+= 2 Option 2.
+
+Q73 | mobile-satellite | E
+Match: (A) FDMA (B) TDMA (C) CDMA (D) SDMA with (I) frequency hopping (II) guard band (III) on-board switching (IV) guard time
+1) A-II, B-IV, C-I, D-III
+2) A-IV, B-II, C-III, D-I
+3) A-IV, B-II, C-I, D-III
+4) A-II, B-I, C-III, D-IV
+= 1 CDMA is spread spectrum. SDMA: many beams from one satellite.
+
+Q74 | laplace | E
+Match: (A) $e^{-at}$ (B) $te^{at}$ (C) sin ωt (D) cos ωt with (I) $\frac{s}{s^2+\omega^2}$ (II) $\frac{\omega}{s^2+\omega^2}$ (III) $\frac{1}{(s-a)^2}$ (IV) $\frac{1}{s+a}$
+1) A-I, B-II, C-IV, D-III
+2) A-III, B-II, C-I, D-IV
+3) A-IV, B-III, C-I, D-II
+4) A-IV, B-III, C-II, D-I
+= 4 sin has ω on top.
+
+Q75 | electrical-measurement | E
+Match: (A) correction (B) precision (C) accuracy (D) reproducibility with (I) nearness to the true value (II) opposite of the error (III) same value again under different conditions (IV) how finely the value is stated
+1) A-IV, B-I, C-II, D-III
+2) A-II, B-I, C-IV, D-III
+3) A-II, B-IV, C-I, D-III
+4) A-III, B-II, C-IV, D-I
+= 3 Error = measured − true.
+
+Q76 | energy-bands | E
+By rising conductivity: (A) SiO₂ (B) intrinsic silicon (C) extrinsic silicon (D) aluminium
+1) A, B, C, D
+2) B, C, D, A
+3) C, D, A, B
+4) D, A, B, C
+= 1 A, B, C, D.
+
+Q77 | energy-bands | E
+By rising band gap: (A) GaN (B) GaP (C) GaAs (D) Si
+1) D, C, B, A
+2) C, D, A, B
+3) B, A, C, D
+4) A, B, D, C
+= 1 D, C, B, A.
+
+Q78 | active-filters | E
+By rising complexity: (A) first-order low pass (B) Sallen-Key filter (C) fourth-order Butterworth (D) non-inverting amplifier
+1) D, A, C, B
+2) D, A, B, C
+3) C, B, A, D
+4) B, C, D, A
+= 2 The fourth order needs two Sallen-Key stages.
+
+Q79 | adc-dac | M
+The blocks of a dual slope converter from input to output: (A) comparator (B) control (C) integrator (D) counter
+1) C, A, D, B
+2) C, A, B, D
+3) C, B, A, D
+4) C, D, A, B
+= 2 C, A, B, D.
+
+Q80 | boolean-kmap | E
+By rising number of digits for the same number: (A) binary (B) decimal (C) hexadecimal (D) octal
+1) D, A, B, C
+2) B, C, A, D
+3) C, B, D, A
+4) A, B, C, D
+= 3 C, B, D, A.
+
+Q81 | 8086-architecture | E
+The order of work for an instruction: (A) decode (B) fetch the instruction (C) fetch the operand (D) execute
+1) A, B, C, D
+2) B, A, C, D
+3) C, D, A, B
+4) D, B, C, A
+= 2 B, A, C, D.
+
+Q82 | antennas | H
+By rising radiation resistance: (A) dipole of λ/10 with uniform current (B) dipole of λ/10 with average current $I_0/2$ (C) λ/2 dipole (D) square loop with sides of λ/10
+1) B, D, A, C
+2) C, B, A, D
+3) D, B, A, C
+4) B, D, C, A
+= 1 D: 3.1 Ω. C: 73 Ω. So B, D, A, C.
+
+Q83 | am-fm | E
+By falling bandwidth: (A) SSB (B) DSB (C) VSB (D) FM
+1) A, C, D, B
+2) C, A, B, D
+3) D, B, A, C
+4) D, B, C, A
+= 4 D, B, C, A.
+
+Q84 | bode | H
+The first line of a Bode plot of a type n system cuts the 0 dB axis at $\omega=K^{1/n}$ (K > 1). By rising frequency: (A) type N, N > 4 (B) type 3 (C) type 2 (D) type 4
+1) A, D, B, C
+2) C, B, D, A
+3) C, B, A, D
+4) D, C, B, A
+= 1 A, D, B, C.
+
+Q85 | process-measurement | M
+Manometer liquids by rising specific gravity: (A) water (B) carbon tetrachloride (C) transformer oil (D) mercury (E) dibutyl phthalate
+1) A, C, B, E, D
+2) A, D, B, C, E
+3) C, A, E, B, D
+4) B, C, A, E, D
+= 3 C, A, E, B, D.
+
+Q86 | mosfet-basics | M
+Assertion: In a conducting MOSFET a saturation current still flows after the channel is pinched off. Reason: The substrate bias changes the threshold voltage.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 2 Both true, but R is another effect.
+
+Q87 | fourier | M
+I: The scaling theorem connects a change of scale in frequency with a change of scale in time. II: It cannot be used for an impulse.
+1) Both are correct
+2) Both are wrong
+3) I is correct, II is wrong
+4) I is wrong, II is correct
+= 3 The formula in the hint is the theorem for the impulse: II is wrong.
+
+Q88 | microwave-devices | M
+Assertion: A reflex klystron is a single cavity, high-power generator with 90% efficiency. Reason: It oscillates when the loop gain is 1 and the phase a multiple of 2π.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 4 R is the usual condition of oscillation.
+
+Q89 | memories | E
+Assertion: The capacitor of a DRAM never loses its charge, so no refresh is needed. Reason: During the refresh the data cannot be used.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 4 During the refresh the memory is busy: R is correct.
+
+Q90 | mems-iot | E
+I: MEMS bring computing, sensors and actuators together on a chip that can be made in large numbers. II: In the IoT the integrity and authenticity of data are no longer a security problem at the sensor node.
+1) Both are correct
+2) Both are wrong
+3) I is correct, II is wrong
+4) I is wrong, II is correct
+= 3 I is correct.
+
+Q91 | mosfet-basics | E
+The current density in a MOSFET with drift and diffusion is
+1) $q\mu_nnE_y-qD_n\nabla n$
+2) $qnE_y+qD_n\nabla n$
+3) $qn\mu_n+qD_n\nabla n$
+4) $q\mu_nnE_y+qD_n\nabla n$
+= 4 Option 4.
+
+Q92 | mosfet-basics | M
+The threshold voltage of an ideal MOSFET is
+1) $2\psi_B$
+2) $2\psi_B-\frac{\sqrt{2\varepsilon_sqN_A}}{C_i}$
+3) $2\psi_B+\frac{\sqrt{2\varepsilon_sqN_A(2\psi_B)}}{C_i}$
+4) $\psi_B+\frac{\sqrt{2\varepsilon_sqN_A\psi_B}}{C_i}$
+= 3 Oxide: depletion charge $\sqrt{2\varepsilon_sqN_A(2\psi_B)}$ divided by $C_i$.
+
+Q93 | mosfet-basics | M
+The resistance of a small piece dy of the channel (width Z, charge $Q_n$ for each area) is
+1) $\frac{dy}{Z\mu_n}$
+2) $\frac{dy}{Z\mu_n|Q_n(y)|}$
+3) $\frac{dy}{|Q_n(y)|Z}$
+4) $\frac{dy}{\mu_n|Q_n(y)|}$
+= 2 All three are below: option 2.
+
+Q94 | mosfet-basics | H
+The inversion charge of an n-channel MOSFET at the distance y is $Q_n(y)$ =
+1) $[V_G+\psi_s(y)]C_i-Q_B(y)$
+2) $-[V_G-\psi_s(y)]C_i-Q_B(y)$
+3) $-[V_G-\psi_s(y)]C_i+Q_B(y)$
+4) $-[V_G+\psi_s(y)]C_i+Q_B(y)$
+= 2 Take the depletion charge $Q_B$ away: option 2.
+
+Q95 | mosfet-basics | M
+The one-dimensional Poisson equation of the space charge region is $\frac{\partial^2\psi}{\partial x^2}$ =
+1) $-\frac{q}{\varepsilon_s}(N_D^+-N_A^-+p-n)$
+2) $\frac{q}{\varepsilon_s}(N_D^++N_A^--p-n)$
+3) $-\frac{q}{\varepsilon_s}(N_A^--N_D^+-p-n)$
+4) $\frac{q}{\varepsilon_s}(N_A^--N_D^++p-n)$
+= 1 $\rho=q(N_D^+-N_A^-+p-n)$: option 1.
+
+Q96 | active-filters | M
+Which is NOT correct for a Chebyshev filter?
+1) It rings with sudden signals
+2) Its delay and phase are better than those of a Butterworth filter
+3) Its slope is steeper than that of a Butterworth filter
+4) It can give more attenuation in the stop band
+= 2 Option 2 is wrong.
+
+Q97 | active-filters | M
+Which is NOT correct for a Butterworth filter?
+1) It is the most used type
+2) Its amplitude and phase response are moderate
+3) It has the slowest roll-off of all monotonic filters
+4) Its 3 dB frequency is equal to its critical frequency
+= 3 Option 3 is wrong.
+
+Q99 | active-filters | M
+The output of the all-pass filter is
+1) $V_{in}\left(1+\frac{2}{j2\pi fRC}\right)$
+2) $V_{in}\left(-1+\frac{2}{j2\pi fRC}\right)$
+3) $V_{in}\left(-1+\frac{2}{1+j2\pi fRC}\right)$
+4) $V_{in}\left(1+\frac{2}{1+j2\pi fRC}\right)$
+= 3 Only the phase changes: $-2\tan^{-1}(2\pi fRC)$.
+
+Q100 | active-filters | H
+Active filters: (A) multiple feedback is used for Q ≤ 10 (B) for Q > 10 the state variable filter is used (C) for small Q the cut-off frequencies are arithmetically symmetric about $f_c$ (D) with rising Q the filter becomes less selective. Correct are
+1) A and B only
+2) A and C only
+3) B and C only
+4) C and D only
+= 1 A and B.
+
+Q101 | data-interpretation | M
+Motorcycles sold in six months: Germany 296, UK 260, France 200, Belgium 89, Spain 177, Italy 144. The share of Germany is
+1) 22.0%
+2) 25.4%
+3) 25.8%
+4) 24.6%
+= 2 296/1166 = 25.4%.
+
+Q102 | data-interpretation | E
+In six months 1166 motorcycles were sold, 208 of them in May. The share of May is
+1) 24.1%
+2) 25.6%
+3) 27.1%
+4) 17.8%
+= 4 208/1166 = 17.8%.
+
+Q103 | data-interpretation | E
+Total sales: January 176, February 190, March 179, April 206, May 208. The largest rise was in
+1) February
+2) March
+3) April
+4) May
+= 3 April.
+
+Q104 | data-interpretation | E
+In February 190 motorcycles were sold, 47 of them to the biggest importer. This is
+1) 24.7%
+2) 23.1%
+3) 36.5%
+4) 51.1%
+= 1 = 24.7%.
+
+Q105 | data-interpretation | M
+Total 1166. Germany 296, UK 260, France 200, Belgium 89, Spain 177, Italy 144. The three smallest importers together have
+1) 37.1%
+2) 14.8%
+3) 40.0%
+4) 35.2%
+= 4 410/1166 = 35.2%.
+
+Q106 | teaching-aptitude | E
+A scale that gives criteria and points for the quality of a pupil's work is called
+1) diffusion
+2) a rubric
+3) a track system
+4) deduction
+= 2 Rubric.
+
+Q107 | teaching-aptitude | E
+Thinking about one's own thinking while learning is called
+1) metacognition
+2) rubrics
+3) peer tutoring
+4) debriefing
+= 1 Metacognition.
+
+Q108 | ict | M
+I: With a free personal Google account you can record a Google Meet session. II: Nobody can join a Google Meet class without signing in to a Google account.
+1) Both are correct
+2) Both are wrong
+3) I is correct, II is wrong
+4) I is wrong, II is correct
+= 2 Guests can ask to join without an account, if the host allows it: II is wrong.
+
+Q110 | ict | M
+Match: (A) proprietary LMS (B) open source LMS (C) cloud based LMS (D) data collection and quiz with (I) Moodle (II) Google Classroom (III) Blackboard (IV) Google Forms
+1) A-IV, B-III, C-I, D-II
+2) A-II, B-IV, C-III, D-I
+3) A-I, B-II, C-IV, D-III
+4) A-III, B-I, C-II, D-IV
+= 4 Blackboard is sold by a company.
+
+Q111 | research-aptitude | E
+Science wants to explain things by
+1) conditional laws
+2) laws of uniqueness
+3) laws of intuition
+4) laws of generalisation
+= 4 Generalisation.
+
+Q112 | research-aptitude | M
+Case studies (A) are easy to generalise (B) normally look at one case at a time (C) are highly quantitative (D) bring different views together (E) start from the particular case. Correct are
+1) A, B and C only
+2) B, C and D only
+3) B, D and E only
+4) C, D and E only
+= 3 B, D and E.
+
+Q113 | research-aptitude | M
+Steps of focus group research: (A) choose a sample (B) prepare the material (C) define the problem (D) decide the number of groups (E) prepare the mechanics of the study
+1) A, E, D, C, B
+2) C, A, D, E, B
+3) B, C, A, D, E
+4) D, A, C, B, E
+= 2 Only option 2 starts with C.
+
+Q114 | research-aptitude | M
+I: Social scientists of the Verstehen tradition do not accept that human behaviour can be predicted like a machine. II: For them the aim of social research is human understanding.
+1) Both are correct
+2) Both are wrong
+3) I is correct, II is wrong
+4) I is wrong, II is correct
+= 1 Both are correct.
+
+Q115 | research-aptitude | H
+Match: (A) isomorphism (B) triangulation (C) principle of parsimony (D) parameter with (I) use of qualitative and quantitative methods together (II) the simplest is the best (III) a property of a population (IV) similarity of structure
+1) A-I, B-II, C-III, D-IV
+2) A-II, B-III, C-IV, D-I
+3) A-III, B-IV, C-I, D-II
+4) A-IV, B-I, C-II, D-III
+= 4 Parameter: population. Statistic: sample.
+
+Q116 | communication-skills | E
+In a classroom, turning the signs back into a message is called
+1) feedback
+2) encoding
+3) decoding
+4) reverse communication
+= 3 Decoding.
+
+Q117 | communication-skills | E
+Seeing a thing with the eyes of the other person supports (A) rigid behaviour (B) openness (C) sharing of information (D) trust (E) secrecy
+1) A, B and C only
+2) B, C and D only
+3) C, D and E only
+4) A, C and E only
+= 2 B, C and D.
+
+Q118 | communication-skills | E
+Assertion: Positive feedback from the teacher motivates pupils. Reason: Continuous criticism is the best way to get good results.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 3 A is correct.
+
+Q119 | communication-skills | M
+The stages of communication: (A) level of acceptance (B) sending the data (C) receiving the message (D) understanding (E) reaction
+1) A, B, C, D, E
+2) B, C, D, E, A
+3) C, E, D, A, B
+4) B, C, D, A, E
+= 4 B, C, D, A, E.
+
+Q120 | communication-skills | M
+Match: (A) network communication (B) mass communication (C) public communication (D) small group communication with (I) formal and planned (II) makes an identity and its own dynamics (III) interdependent relations (IV) unknown audience
+1) A-II, B-III, C-IV, D-I
+2) A-III, B-IV, C-I, D-II
+3) A-IV, B-I, C-II, D-III
+4) A-I, B-II, C-III, D-IV
+= 2 Public: a speech, planned.
+
+Q121 | maths-reasoning | M
+A phone is bought for 9/10 of its marked selling price and sold for 8% more than this price. The gain is
+1) 10%
+2) 12%
+3) 18%
+4) 20%
+= 4 18/90 = 20%.
+
+Q122 | maths-reasoning | E
+CHARCOAL = 45164913. COALCAR =
+1) 4913413
+2) 6194314
+3) 3194416
+4) 4913416
+= 4 C O A L C A R = 4 9 1 3 4 1 6.
+
+Q123 | logical-reasoning | M
+Ravi has no brothers and sisters. He looks at a photo: "His mother is the wife of my father's son." It is the photo of
+1) his cousin
+2) his son
+3) his uncle
+4) his nephew
+= 2 The photo shows his son.
+
+Q124 | maths-reasoning | E
+I: Interest that is always counted on the same sum is compound interest. II: The money that is lent is called simple interest.
+1) Both are correct
+2) Both are wrong
+3) I is correct, II is wrong
+4) I is wrong, II is correct
+= 2 The money that is lent is the principal. Both are wrong.
+
+Q125 | maths-reasoning | M
+Match: (A) sum of the first 45 natural numbers (B) smallest prime number (C) number of primes below 70 (D) divisor, if 4150 gives the quotient 55 and the remainder 25 with (I) 19 (II) 75 (III) 1035 (IV) 2
+1) A-II, B-III, C-I, D-IV
+2) A-III, B-II, C-IV, D-I
+3) A-III, B-IV, C-I, D-II
+4) A-II, B-IV, C-III, D-I
+= 3 (4150 − 25)/55 = 75.
+
+Q127 | logical-reasoning | E
+I: "True" and "false" are said of arguments. II: "True" and "false" are said of statements.
+1) Both are correct
+2) Both are wrong
+3) I is correct, II is wrong
+4) I is wrong, II is correct
+= 4 Statements are true or false.
+
+Q128 | logical-reasoning | H
+I: The fallacy viruddha occurs when the middle term is found with and also without the major term. II: It occurs when the middle term is found only where the major term is absent.
+1) Both are correct
+2) Both are wrong
+3) I is correct, II is wrong
+4) I is wrong, II is correct
+= 4 I describes savyabhichara (the irregular middle).
+
+Q129 | logical-reasoning | M
+Assertion: For the Nyaya philosophers logic is not only a matter of form, separate from existence. Reason: They want to find the truth about the real world with logic, not only study thought for its own sake.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 1 R explains A. (For this reason an example is always needed.)
+
+Q130 | logical-reasoning | E
+"Plan X is not recommended, because it would lower the quality of medical care. It could also cost the state too much." The conclusion is
+1) plan X is not recommended
+2) it would lower the quality
+3) it would cost too much
+4) there are many arguments against it
+= 1 Before it stands the conclusion. (Logic asks only how the argument is built, not if it is right.)
+
+Q131 | ict | E
+Only volatile memories are
+1) RAM and pen drive
+2) hard disk and ROM
+3) RAM and cache
+4) cache and ROM
+= 3 ROM, disk and pen drive keep it.
+
+Q132 | ict | E
+Intel processors from fast to slow: (A) 80486 (B) 8085 (C) Dual Core (D) Pentium III
+1) D, C, B, A
+2) C, D, A, B
+3) C, D, B, A
+4) B, D, C, A
+= 2 C, D, A, B.
+
+Q133 | ict | E
+I: USB drives are also called flash drives. II: Banks read the special numbers at the bottom of cheques with MICR.
+1) Both are correct
+2) Both are wrong
+3) I is correct, II is wrong
+4) I is wrong, II is correct
+= 1 Both are correct.
+
+Q134 | ict | M
+Which are software? (A) Adobe (B) web browser (C) compiler (D) device driver
+1) A, B and C only
+2) B, C and D only
+3) A, C and D only
+4) A, B and D only
+= 2 B, C and D.
+
+Q135 | ict | E
+Match the company and its founder: (A) Apple (B) Microsoft (C) Infosys (D) Airtel with (I) N. R. Narayana Murthy (II) Steve Jobs (III) Bill Gates (IV) Sunil Bharti Mittal
+1) A-III, B-IV, C-II, D-I
+2) A-IV, B-III, C-II, D-I
+3) A-II, B-IV, C-I, D-III
+4) A-II, B-III, C-I, D-IV
+= 4 Steve Wozniak and Paul Allen were co-founders.
+
+Q136 | environment | E
+By the Sustainable Development Goals, the food waste for each person must be cut by 2030 to
+1) one half
+2) one third
+3) one quarter
+4) one tenth
+= 1 Goal 12: responsible consumption and production.
+
+Q138 | environment | M
+Which stays in the air for the shortest time?
+1) nitric oxide (NO)
+2) nitrous oxide (N₂O)
+3) chlorofluorocarbons
+4) methane
+= 1 Methane 12 years, CFCs 50 to 100, N₂O about 120 years.
+
+Q139 | environment | E
+Sound levels in dB are compared with the threshold of hearing at
+1) 50 Hz
+2) 100 Hz
+3) 1 kHz
+4) 4 kHz
+= 3 The ear is most sensitive at 3 to 4 kHz, but the standard is 1 kHz.
+
+Q140 | environment | M
+The framework agreement of the International Solar Alliance came into force in
+1) 2015
+2) 2017
+3) 2016
+4) 2018
+= 2 Its seat is Gurugram.
+
+Q141 | higher-education | M
+The 64 kalaas (arts) in Banabhatta's Kadambari were
+1) only singing and painting
+2) only arts and vocational courses
+3) arts, vocational courses and medicine
+4) arts, vocational courses, engineering, medicine, mathematics, science and others
+= 4 This is the Indian root of multidisciplinary education.
+
+Q142 | research-aptitude | E
+Assertion: Interdisciplinary research is harder than research in one subject. Reason: The knowledge of two subjects cannot be combined.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 3 It is harder because you must learn both languages and methods: A.
+
+Q143 | higher-education | M
+Fewer women study science, technology, engineering and mathematics. Possible reasons: (A) they do not feel comfortable with the subjects (B) they cannot do well (C) they have no aptitude (D) negative stereotypes threaten them (E) parents do not encourage them
+1) A, C and E only
+2) B and E only
+3) C and D only
+4) D and E only
+= 4 D and E.
+
+Q144 | higher-education | E
+I: Holistic, multidisciplinary education develops the intellectual, aesthetic, social, physical, emotional and moral sides. II: In this century only intellectual ability is needed for success.
+1) Both are correct
+2) Both are wrong
+3) I is correct, II is wrong
+4) I is wrong, II is correct
+= 3 Working with people, feelings and values are needed too: II is wrong.
+
+Q145 | higher-education | E
+Global Citizenship Education wants to (A) make students members of the UN (B) help them understand the problems of the world (C) make them promoters of peaceful societies (D) prepare them for foreign service (E) make them diplomats
+1) A and B only
+2) B and C only
+3) C and D only
+4) D and E only
+= 2 B and C.
+
+Q146 | comprehension | M
+**The passage in short:** We need a theory of justice to reason in an orderly way about a subject that is hard to speak about.<br>The centre of a theory of justice is
+1) reasoning on a subject
+2) difficult interpretations
+3) subjective engagement
+4) naming an issue
+= 1 Option 1.
+
+Q147 | comprehension | M
+**The passage in short:** Some say: justice is not a matter of reasoning, we only need the right feeling for injustice. It is easy to think so.<br>The simple view of justice is that
+1) it is a matter of reasoning
+2) it is being rightly aware of injustice
+3) it has little importance
+4) it is a matter of protest
+= 2 Option 2. The writer does not agree.
+
+Q148 | comprehension | E
+**The passage in short:** A disaster is an injustice only if it could have been prevented, and if those who could prevent it did not try.<br>A disaster is felt as injustice when
+1) nobody notices it
+2) it hits weak people
+3) the authorities did not try to prevent it
+4) the authorities did not know how
+= 3 Option 3.
+
+Q149 | comprehension | M
+**The passage in short:** It is not the angry protester who avoids giving reasons, but the calm guardian of order, who has public power and does not want his policy to be examined.<br>Reasons are avoided by
+1) people who protest for justice
+2) people not touched by the decisions
+3) the public without interest
+4) the public authority
+= 4 Option 4.
+
+Q150 | comprehension | H
+**The passage in short:** For centuries writers have tried to give the intellectual basis for going from a general feeling of injustice to a reasoned diagnosis.<br>The reasoned diagnosis leads to a theory of justice based on
+1) a general feeling
+2) an empirical analysis
+3) intellectual evaluation
+4) historical tradition
+= 3 Option 3.

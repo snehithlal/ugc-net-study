@@ -92,6 +92,20 @@ $$d=4.12(\sqrt{h_t}+\sqrt{h_r})\text{ km},\quad h\text{ in metres}$$
 **Vertical** too. If they are at right angles, almost nothing is received.
 :::
 
+## Also asked in the exam
+
+**Small loop:** $R_r=320\pi^4\left(\dfrac{A}{\lambda^2}\right)^2$ Ω. A square with sides of λ/10: 3.1 Ω. Its far fields: $E_\phi=\dfrac{120\pi^2[I]\sin\theta}{r}\dfrac{A}{\lambda^2}$ and $H_\theta=\dfrac{E_\phi}{120\pi}$.
+
+**Short dipole of λ/10:** 7.9 Ω with uniform current, 1.97 Ω with the real (triangular) current. **λ/2 dipole:** 73 Ω.
+
+**Half-power beam width in degrees (sizes in λ):** uniform line $51/L$, circular aperture $58/D$, optimum horn: E-plane $56/a_E$, H-plane $67/a_H$.
+
+**Beam area of an isotropic antenna:** 4π.
+
+**Broadside array:** equal dipoles in a line, equally spaced, in phase. The beam is at right angles to the line.
+
+**Ionosphere:** $n=\sqrt{1-81N/f^2}$ and $v_gv_p=c^2$. n = 0 gives the critical frequency. Density of the air, small to large: F₂, F₁, E, D.
+
 ::: exam
 Directivities in dB or as ratio, folded dipole $n^2$, line of sight, order of ionosphere layers, which antenna is wide or narrow band.
 :::

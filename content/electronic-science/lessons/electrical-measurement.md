@@ -97,6 +97,10 @@ Energy $=5/600$ kWh in $30/3600$ h. $P=\dfrac{5/600}{1/120}=\mathbf{1\ kW}$.
 
 **Range of an ammeter with a shunt:** $I=I_m\left(1+\dfrac{R_m}{R_{sh}}\right)$. Example: 1 mA meter, $R_m=100$ Ω and $R_{sh}=1.01$ Ω give 100 mA.
 
+**Q-meter:** series: $Q_s=\dfrac{(C_1-C_2)Q_1Q_2}{C_1Q_1-C_2Q_2}$. Parallel: $Q_p=\dfrac{(C_1-C_2)Q_1Q_2}{C_1(Q_1-Q_2)}$.
+
+**Words:** correction = −error. Accuracy: near the true value. Precision: how finely and how equally. Reproducibility: same value under other conditions. Resolution: smallest change that is seen. Calibration: adjusting to a standard.
+
 ::: exam
 What each meter reads, shunt and multiplier values, two-wattmeter readings at pf 0.5, full-scale error.
 :::

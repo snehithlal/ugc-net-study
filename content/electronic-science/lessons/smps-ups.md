@@ -84,6 +84,16 @@ $\dfrac{12\times150\times0.8}{300}=\mathbf{4.8\ h}$.
 **5 V.**
 :::
 
+## Also asked in the exam
+
+**VSI:** small source impedance, forced commutation with SCRs. **CSI:** large source impedance.
+
+**60° PWM:** the devices are held on for one third of the cycle. Line voltage $V_s$, phase voltage $0.577V_s$.
+
+**Filter of a chopper:** the chopper frequency must be at least 2 to 3 times the resonant frequency of the filter.
+
+**Heat and electricity:** °C/W is like V/A. Heat flow (W) is like current, temperature like voltage.
+
 ::: exam
 The three duty cycle formulas, linear against SMPS, online UPS has no transfer time, reason for high frequency.
 :::

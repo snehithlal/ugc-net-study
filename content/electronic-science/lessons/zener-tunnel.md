@@ -98,6 +98,10 @@ $R=\Delta V/\Delta I=(350-50)/(1-10)=300/(-9)=\mathbf{-33\ \Omega}$.
 
 **Who made it:** Shockley: junction transistor (BJT). **Kilby:** first integrated circuit (1958). **Esaki:** tunnel diode. **Lilienfeld:** early idea of the field-effect transistor.
 
+**Tunnel diode, resistive cut-off:** $f_r=\dfrac{1}{2\pi RC}\sqrt{\dfrac{R}{R_s}-1}$.
+
+**Bar of the symbol:** p-n: straight. Zener: like a Z. Schottky: like an S. Tunnel: like a bracket.
+
 ::: exam
 Assertion and reason questions love this topic. Typical traps: the tunnel diode's negative resistance comes from fewer matching states, **not** from the rise after the valley. A Zener has no negative resistance.
 :::

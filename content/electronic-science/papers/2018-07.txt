@@ -1,3 +1,27 @@
+Q1 | doping-etching | E
+One-dimensional diffusion is described by
+1) $\frac{\partial C}{\partial t}=D\frac{\partial C}{\partial x}$
+2) $\frac{\partial^2C}{\partial t^2}=D\frac{\partial^2C}{\partial x^2}$
+3) $\frac{\partial C}{\partial t}=D\frac{\partial^2C}{\partial x^2}$
+4) $\frac{\partial^2C}{\partial t^2}=D\frac{\partial C}{\partial x}$
+= 3 With $\partial C/\partial t=-\partial J/\partial x$ we get option 3. (Option 2 would be a wave.)
+
+Q2 | fermi-carriers | E
+The intrinsic carrier density is
+1) $N_CN_Ve^{-E_g/2kT}$
+2) $\sqrt{N_CN_V}e^{-E_g/kT}$
+3) $\sqrt{N_CN_V}e^{-E_g/2kT}$
+4) $\sqrt{N_CN_V}e^{+E_g/kT}$
+= 3 The root halves the exponent: option 3.
+
+Q3 | resonance-filters | M
+An RC low pass has R = 100 Ω and C = 2 µF. At which frequency is |H| = 1/2?
+1) 50 Hz
+2) 200 Hz
+3) 1900 Hz
+4) 1378 Hz
+= 4 f = 1.732/(2π × 2×10⁻⁴) = 1378 Hz.
+
 Q4 | laplace | M
 The Laplace transform of a signal is $F(s)=\dfrac{5s+3}{s(s+1)}$. Find $f(t)$.
 1) $2u(t)+3e^{-t}$
@@ -9,6 +33,22 @@ At $s=0$: $A=3/1=3$. At $s=-1$: $B=(-5+3)/(-1)=2$.
 $1/s$ gives $u(t)$ and $1/(s+1)$ gives $e^{-t}$, so $f(t)=3u(t)+2e^{-t}$.
 Quick check: $f(0)=5$, and the initial value theorem gives $\lim_{s\to\infty}sF(s)=5$.
 
+Q5 | bjt-biasing | M
+Collector feedback bias: $V_{CC}=12$ V, $R_C=3$ kΩ, $R_B=120+68=188$ kΩ from collector to base, β = 140. $I_B$ is
+1) 18.58 µA
+2) 19.73 µA
+3) 60.10 µA
+4) 2.63 µA
+= 1 11.3 V/608 kΩ = 18.58 µA.
+
+Q6 | op-amps | E
+Which circuit is the unity follower?
+1) The output goes straight to the − input, the signal to the + input
+2) $R_f$ and $R_1$ to ground at the − input, the signal at the + input
+3) $R_1$ and $R_f$, with a battery at the + input
+4) $R_1$, $R_f$ and $R_c$, with no signal
+= 1 Option 1. It has a very high input and a very low output resistance.
+
 Q7 | logic-families | E
 What is the main feature of Schottky TTL compared with standard TTL?
 1) It uses little power
@@ -16,6 +56,14 @@ What is the main feature of Schottky TTL compared with standard TTL?
 3) Its circuit is simpler
 4) It switches slowly
 = 2 A Schottky diode between base and collector stops the transistor from going into deep saturation. There is no stored charge to remove, so it turns off quickly.
+
+Q8 | flip-flops-counters | M
+In a JK flip-flop J = Q̄ and K = 1. It starts at 0 and gets 6 pulses. Q is
+1) 010000
+2) 011001
+3) 010010
+4) 010101
+= 4 010101. The same question came again in December 2023.
 
 Q9 | 8086-instructions | E
 In the 8085, the auxiliary carry (AC) flag is used for work in which number system?
@@ -34,6 +82,14 @@ How long is the 8085 instruction `JMP 2034H`?
 4) None of these
 = 3 One byte is the opcode and two bytes hold the 16-bit address 2034H.
 
+Q14 | microwave-devices | M
+A TRAPATT diode has a doping of $2×10^{15}$ cm⁻³ and a current density of 20 kA/cm². The avalanche zone velocity is
+1) $2.25×10^5$ m/s
+2) $6.25×10^7$ cm/s
+3) $6.25×10^3$ m/s
+4) $2.35×10^8$ m/s
+= 2 = 6.25×10⁷ cm/s. This is quicker than the carriers themselves (10⁷ cm/s).
+
 Q15 | antennas | E
 Loading is sometimes added to an antenna to increase its
 1) bandwidth
@@ -41,6 +97,22 @@ Loading is sometimes added to an antenna to increase its
 3) effective height
 4) input capacitance
 = 3 A short antenna looks capacitive. A series coil or a "top hat" makes it behave like a taller one, so its effective height rises.
+
+Q16 | noise | M
+Thermal noise goes through an ideal low pass filter. The autocorrelation of the output is
+1) a delta function
+2) a Gaussian
+3) a sinc function
+4) a triangle
+= 3 The transform of a rectangle is a sinc. (Before the filter: flat spectrum, delta function.)
+
+Q17 | antennas | E
+Which is correct?
+1) MF are long waves, HF are short waves
+2) VLF and LF are long waves, HF are short waves
+3) ELF are long waves, HF are the medium waves
+4) LF are long waves, VHF are short waves
+= 2 Option 2.
 
 Q18 | optical | H
 A fibre has a core radius of 4.2 µm, core index 1.48 and cladding index 1.475. What is the cut-off wavelength for single-mode working?
@@ -50,6 +122,22 @@ A fibre has a core radius of 4.2 µm, core index 1.48 and cladding index 1.475. 
 4) 1290 nm
 = 1 $NA=\sqrt{1.48^2-1.475^2}=\sqrt{0.014775}=0.1216$.
 At cut-off $V=2.405$, so $\lambda_c=\dfrac{2\pi a\,NA}{2.405}=\dfrac{2\pi\times4.2\times0.1216}{2.405}=1.334$ µm.
+
+Q19 | process-measurement | E
+A thermostatic cut-out (as in an iron) works with
+1) the expansion of liquids
+2) the expansion of air
+3) the change of resistance
+4) the expansion of metals
+= 4 It opens the contact.
+
+Q20 | process-measurement | E
+h is the concentration of hydrogen ions. pH is
+1) log h
+2) −log h
+3) log(1 + h)
+4) log 1/(1 + h)
+= 2 Option 2.
 
 Q21 | jfet | E
 What is the largest transconductance of a JFET (magnitude)?
@@ -75,6 +163,22 @@ Which FM detector does not need a limiter before it?
 3) Ratio detector
 4) None
 = 3 The ratio detector has a large capacitor that keeps the total output voltage steady. This removes amplitude noise by itself.
+
+Q25 | oxidation-lithography | E
+In silicon oxidation the flux in the gas is ($C_G$ in the gas, $C_S$ at the surface): (a) $\frac{C_S-C_G}{h_G}$ (b) $\frac{C_G-C_S}{h_G}$ (c) $h_G(C_G-C_S)$ (d) $h_G(C_S-C_G)$
+1) a and c are correct
+2) b is correct, d is wrong
+3) c is correct, a is wrong
+4) a, b and c are correct
+= 3 c. This was asked again in December 2021.
+
+Q26 | fermi-carriers | M
+The density of ionised acceptors is
+1) $\frac{N_A}{1+4\exp\frac{E_A-E_F}{kT}}$
+2) $\frac{N_A}{1-4\exp\frac{E_A-E_F}{kT}}$
+3) $\frac{N_A}{1+4\exp\frac{E_D-E_F}{kT}}$
+4) $\frac{N_A}{1-2\exp\frac{E_D-E_F}{kT}}$
+= 1 Option 1. The 4 comes from heavy and light holes, with two spins each.
 
 Q27 | adc-dac | M
 Which statements about A/D converters are correct? (a) A dual slope converter makes a digital voltmeter accurate. (b) A 4-bit flash converter has 15 comparators. (c) An 8-bit flash converter needs 256 comparators. (d) A 3-bit flash converter needs 8.
@@ -116,6 +220,30 @@ Which statements about PCM are true? (a) One more bit per sample improves the si
 4) b and c
 = 2 One more bit halves the step size, and that is 6 dB. The noise depends on step size, so (b) is wrong. 4 levels use 2 bits and 64 levels use 6 bits, so bandwidth rises 3 times, not 4.
 
+Q34 | am-fm | M
+DSB-SC: (a) it is a low pass filter (b) it needs less transmitted power than AM (c) it comes from a product modulator (d) its bandwidth is twice the highest message frequency. The correct option is
+1) a, b and c
+2) b and d
+3) a, b and d
+4) a, c and d
+= 2 So b and d. (c is also true.)
+
+Q35 | pn-junction | M
+In an abrupt junction with $N_A\ll N_D$ the barrier potential is
+1) $\frac{qN_D}{2\varepsilon_s}W$
+2) $\frac{qN_A}{2\varepsilon_s}W^2$
+3) $\frac{qN_D}{2\varepsilon_s}W^2$
+4) $\frac{qN_A}{2\varepsilon_s}W$
+= 2 $V=\frac{qN_AW^2}{2\varepsilon_s}$.
+
+Q36 | feedback | E
+The input resistance with voltage series feedback is
+1) $R_i(1+\beta A_v)$
+2) $R_i(1-\beta A_v)$
+3) $\frac{R_i}{1+\beta A_v}$
+4) $\frac{R_i\beta A_v}{R_L}$
+= 1 $R_{if}=R_i(1+\beta A_v)$.
+
 Q37 | microwave-devices | E
 A magnetron is (a) an O-type tube, (b) a low power device, (c) a high power device, (d) an oscillator.
 1) a and b
@@ -124,6 +252,30 @@ A magnetron is (a) an O-type tube, (b) a low power device, (c) a high power devi
 4) a, c and d
 = 3 It is a high-power oscillator, used in radar and microwave ovens. Its electric and magnetic fields cross, so it is an **M-type** tube, not O-type.
 
+Q38 | microwave-devices | M
+A travelling wave tube amplifier (a) has an octave bandwidth (b) has a gain of 40 dB and more (c) has a low noise figure (d) has a very high noise figure
+1) a, b and d
+2) a and d
+3) a and b
+4) a, b and c
+= 4 With low noise types: a, b and c.
+
+Q39 | control-stability | M
+$G=\frac{K}{s(1+sT)}$ with the feedback $1+sK_t$: (a) for $K_t=0$ there is no compensation (b) for $K_t=0$ the compensation is best (c) the behaviour depends on $K_t$ and T (d) it does not depend on T
+1) a and c
+2) b and c
+3) a and d
+4) b and d
+= 1 a and c.
+
+Q40 | transducers-bridges | E
+The capacitor microphone is used for exact measurements, because it has (a) a good frequency response (b) excellent linearity (c) a large dynamic range
+1) a and b only
+2) a and c only
+3) b and c only
+4) a, b and c
+= 4 All three.
+
 Q41 | optical | H
 An avalanche photodiode has 5 pF capacitance and must work with a bandwidth of 50 MHz. The load resistor should be about
 1) 536.5 Ω
@@ -131,6 +283,14 @@ An avalanche photodiode has 5 pF capacitance and must work with a bandwidth of 5
 3) 835.5 Ω
 4) 83.5 Ω
 = 2 $R=\dfrac{1}{2\pi CB}=\dfrac{1}{2\pi\times5\times10^{-12}\times50\times10^6}=636.6$ Ω. The nearest option is 635.5 Ω.
+
+Q42 | optical | E
+An optical source should (a) have a large spectral width (b) have a very narrow line width (c) follow the electrical signal exactly (d) be linear
+1) a, b and c
+2) b, c and d
+3) b and c only
+4) a, c and d
+= 2 b, c and d.
 
 Q43 | optical | M
 A graded index fibre shows a total pulse broadening of 0.1 µs over 15 km, with no overlap of pulses. Which are correct? (a) Largest bandwidth is 5 MHz. (b) Dispersion is 6.67 ns/km. (c) Largest bandwidth is 10 MHz. (d) Dispersion is 3.37 ns/km.
@@ -149,6 +309,166 @@ Which statements about the z-transform are correct? (a) It replaces the Laplace 
 4) a, b and d
 = 1 $z=e^{sT}$ maps the s-plane to the z-plane, so (d) is wrong. The left half of the s-plane becomes the inside of the unit circle.
 
+Q45 | laplace | M
+Network functions: (a) the total number of poles is equal to the total number of zeros (b) poles and zeros fix the size of the response (c) the poles fix the form of the response in time
+1) a and b only
+2) a and c only
+3) b and c only
+4) a, b and c
+= 4 Zeros and poles together give the sizes: b. All three.
+
+Q46 | fermi-carriers | H
+Match: (A) ambipolar diffusion constant (B) ambipolar constant for high injection (C) $D_p$ (D) the constant γ with (I) $\sqrt{\frac{\mu_nD_n}{\mu_pD_p}}$ (II) $\frac{(n+p)D_nD_p}{nD_n+pD_p}$ (III) $\frac{2D_nD_p}{D_n+D_p}$ (IV) $\frac{D_a(1+\gamma)}{2\gamma}$
+1) A-II, B-III, C-IV, D-I
+2) A-I, B-II, C-III, D-IV
+3) A-III, B-IV, C-I, D-II
+4) A-IV, B-I, C-II, D-III
+= 1 Only option 1. γ has no unit: I.
+
+Q47 | zener-tunnel | E
+Match the diode and the bar of its symbol: (A) p-n diode (B) Zener diode (C) Schottky diode (D) tunnel diode with (I) bar bent like an S (II) bar like a Z with slanted ends (III) straight bar (IV) bar like a bracket, both ends turned back
+1) A-III, B-IV, C-II, D-I
+2) A-III, B-II, C-I, D-IV
+3) A-I, B-II, C-III, D-IV
+4) A-II, B-III, C-IV, D-I
+= 2 Option 2. The tunnel diode has the bracket.
+
+Q48 | jfet | M
+Match: (A) JFET (B) MOSFET (C) Gunn diode (D) BJT with (I) $\frac{\mu_nC_{ox}W}{2L}(V_{gs}-V_{th})^2$ (II) $\frac{2I_{DSS}}{|V_P|}\left(1-\frac{V_{GS}}{V_P}\right)$ (III) $q(n_l\mu_l+n_u\mu_u)$ (IV) stability factor with β and $R_B/R_E$
+1) A-I, B-II, C-III, D-IV
+2) A-II, B-I, C-III, D-IV
+3) A-III, B-IV, C-I, D-II
+4) A-IV, B-III, C-II, D-I
+= 2 III: electrons in the lower and the upper valley (Gunn).
+
+Q49 | mosfet-basics | H
+Match for a MOSFET: (A) surface potential at strong inversion, at the drain (B) charge in the inversion layer (C) charge in the depletion region (D) threshold voltage with (I) $-\sqrt{2\varepsilon_sqN_A[V(y)+2\psi_B]}$ (II) $V_D+2\psi_B$ (III) $2\psi_B+\frac{\sqrt{2\varepsilon_sqN_A(2\psi_B)}}{C_i}$ (IV) $-[V_G-\psi_s(y)]C_i+\sqrt{2\varepsilon_sqN_A[V(y)+2\psi_B]}$
+1) A-I, B-II, C-III, D-IV
+2) A-II, B-IV, C-I, D-III
+3) A-III, B-I, C-IV, D-II
+4) A-IV, B-III, C-II, D-I
+= 2 Total charge minus depletion charge = inversion charge: B-IV.
+
+Q50 | 8086-interfacing | H
+The 8257 DMA controller with memory-mapped I/O. Match the two highest bits of the count register: (A) 00 (B) 01 (C) 10 (D) 11 with (I) illegal (II) DMA write (III) DMA verify (IV) DMA read
+1) A-I, B-III, C-II, D-IV
+2) A-III, B-IV, C-II, D-I
+3) A-IV, B-I, C-III, D-II
+4) A-II, B-IV, C-I, D-III
+= 2 With memory-mapped I/O read and write change places: 01 read, 10 write. Option 2.
+
+Q51 | 8086-interfacing | M
+Match: (A) parallel ports of the 8051 (B) registers in each channel of the 8257 (C) hardware interrupts of the 8085 (D) priority modes of the 8259 with (I) 2 (II) 3 (III) 4 (IV) 5
+1) A-III, B-I, C-IV, D-II
+2) A-II, B-III, C-I, D-IV
+3) A-I, B-IV, C-III, D-II
+4) A-IV, B-II, C-III, D-I
+= 1 8257: address and count. 8085: TRAP, RST 7.5, 6.5, 5.5, INTR.
+
+Q54 | transducers-bridges | E
+Match: (A) LVDT (B) capacitive transducer (C) piezoelectric transducer (D) electromechanical transducer with (I) sensitive to displacement (II) motion transducer (III) magnetic coupling (IV) crystal
+1) A-III, B-II, C-IV, D-I
+2) A-III, B-I, C-IV, D-II
+3) A-II, B-III, C-IV, D-I
+4) A-II, B-I, C-III, D-IV
+= 2 Option 2.
+
+Q55 | control-stability | M
+The Nyquist (polar) plot cuts the negative real axis at the point X. Match: (A) X very near to 0 (B) X a little to the right of −1 (C) X at −1 (D) X left of −1 with (I) stable but oscillatory (II) stable and well damped (III) unstable (IV) marginal
+1) A-II, B-I, C-IV, D-III
+2) A-II, B-III, C-I, D-IV
+3) A-IV, B-III, C-I, D-II
+4) A-IV, B-I, C-II, D-III
+= 1 On it: marginal. Beyond: unstable.
+
+Q56 | fourier | M
+Match the signal and its spectrum: (A) δ(t) (B) u(t) (C) $e^{-t}u(t)$ (D) rectangular pulse with (I) goes to infinity at ω = 0 (II) constant 1 (III) sinc curve (IV) a smooth hill, highest at ω = 0
+1) A-III, B-IV, C-II, D-I
+2) A-II, B-I, C-III, D-IV
+3) A-II, B-I, C-IV, D-III
+4) A-IV, B-III, C-II, D-I
+= 3 C: $\frac{1}{\sqrt{1+\omega^2}}$, a hill.
+
+Q57 | two-port | E
+Match the parameters and the terms in their matrix: (A) open circuit (B) short circuit (C) hybrid (D) transmission with (I) all I/V (II) V₁/I₁, V₁/V₂, I₂/I₁, I₂/V₂ (III) V₁/V₂, V₁/−I₂, I₁/V₂, I₁/−I₂ (IV) all V/I
+1) A-IV, B-I, C-II, D-III
+2) A-IV, B-II, C-III, D-I
+3) A-II, B-III, C-I, D-IV
+4) A-II, B-IV, C-III, D-I
+= 1 Hybrid: mixed. Transmission: input by output.
+
+Q58 | energy-bands | M
+Match the material and its band gap: (A) GaAs (B) GaAlAs (C) InGaAs (D) InGaAsP with (I) 0.73 to 1.35 eV (II) 0.96 to 1.24 eV (III) 1.4 to 1.55 eV (IV) 1.4 eV
+1) A-I, B-II, C-IV, D-III
+2) A-II, B-I, C-III, D-IV
+3) A-IV, B-III, C-II, D-I
+4) A-I, B-III, C-IV, D-II
+= 3 Aluminium makes the gap larger: B-III. InGaAsP can be tuned from 0.73 to 1.35 eV, good for 1300 and 1550 nm.
+
+Q59 | microwave-devices | H
+Match the planar inductor and its formula: (A) wire (B) circular loop (C) square spiral (D) circular spiral with (I) $31.25N^2D$ (II) $8.5\sqrt AN^{5/3}$ (III) $5.08l\left[\ln\frac{l}{w+t}-1.76\right]$ (IV) $5.08l\left[\ln\frac ld+0.386\right]$
+1) A-IV, B-III, C-II, D-I
+2) A-I, B-III, C-IV, D-II
+3) A-II, B-I, C-III, D-IV
+4) A-I, B-IV, C-III, D-II
+= 1 A wire: l/d, so A-IV. Option 1.
+
+Q60 | magnetostatics | M
+Match the magnetic and the electric circuit: (A) Ni/φ (B) ΣN·i in a loop (C) Σφ = 0 at a node (D) μ with (I) ΣV in a loop (II) Σi = 0 (III) 1/ρ (IV) V/i
+1) A-IV, B-I, C-II, D-III
+2) A-I, B-III, C-IV, D-II
+3) A-II, B-I, C-III, D-IV
+4) A-I, B-IV, C-II, D-III
+= 1 μ is like the conductivity 1/ρ. Option 1.
+
+Q61 | antennas | M
+Match: (A) directive gain (B) directivity (C) efficiency (power gain by directive gain) (D) effective area with (I) radiated power/input power (II) $\frac{\lambda^2}{4\pi}D$ (III) $\frac{4\pi\psi}{P_{rad}}$ (IV) $10\log(g_d)_{max}$
+1) A-I, B-II, C-IV, D-III
+2) A-III, B-IV, C-I, D-II
+3) A-IV, B-III, C-II, D-I
+4) A-II, B-III, C-IV, D-I
+= 2 Directivity is the largest directive gain. (The paper wrote only "power gain" for C.)
+
+Q62 | digital-modulation | H
+Match: (A) ASK (B) matched filter (C) PSK (D) correlation receiver with (I) multiplier and integrator (II) best SNR at the moment of decision (III) digital to digital encoding (IV) largest probability of error
+1) A-III, B-II, C-I, D-IV
+2) A-IV, B-III, C-II, D-I
+3) A-II, B-IV, C-III, D-I
+4) A-IV, B-II, C-III, D-I
+= 4 ASK has the most errors. (The paper printed "minimizes SNR", but a matched filter makes it as large as possible.)
+
+Q63 | am-fm | M
+Match: (A) AM (B) FSK (C) FM (D) BPSK with (I) $V_c\cos[\omega_ct+m\cos\omega_mt]$ (II) $A\cos[\omega_0t+\phi(t)]$ (III) $V_c\cos[2\pi(f_c+v_m(t)\Delta f)t]$ (IV) $[1+m\sin2\pi f_mt]E_c\sin2\pi f_ct$
+1) A-IV, B-II, C-I, D-III
+2) A-III, B-IV, C-I, D-II
+3) A-I, B-III, C-IV, D-II
+4) A-IV, B-III, C-I, D-II
+= 4 Phase φ(t): D-II. Option 4.
+
+Q64 | memories | E
+Match: (A) RAM (B) EPROM (C) E²PROM (D) cache with (I) all data are erased together (II) helps the slower main memory (III) read-write memory (IV) single bytes can be changed
+1) A-III, B-I, C-IV, D-II
+2) A-II, B-IV, C-I, D-III
+3) A-III, B-IV, C-II, D-I
+4) A-III, B-IV, C-I, D-II
+= 1 Option 1.
+
+Q65 | boolean-kmap | M
+A lamp hangs on a source through R. Match the switches (on = 1) and the gate: (A) A and B in parallel, across the lamp (B) A and B in parallel, in series with the lamp (C) A and B in series, across the lamp (D) a bridge: the lamp burns only if one switch is closed with (I) NAND (II) NOR (III) XOR (IV) OR
+1) A-II, B-I, C-IV, D-III
+2) A-III, B-IV, C-II, D-I
+3) A-II, B-IV, C-I, D-III
+4) A-III, B-IV, C-I, D-II
+= 3 C: both are needed for dark: NAND. D: XOR. Option 3.
+
+Q66 | energy-bands | H
+By rising hole mobility at 300 K: (a) diamond (b) Si (c) GaAs (d) InP
+1) a, b, c, d
+2) b, c, d, a
+3) c, d, a, b
+4) d, c, b, a
+= 4 d, c, b, a.
+
 Q67 | amplifiers | M
 Arrange by increasing current gain: (a) common emitter, (b) common base, (c) Darlington common emitter, (d) common collector.
 1) b, a, d, c
@@ -157,6 +477,38 @@ Arrange by increasing current gain: (a) common emitter, (b) common base, (c) Dar
 4) d, c, b, a
 = 1 CB: $\alpha$, just below 1. CE: $\beta$. CC: $\beta+1$. Darlington: about $\beta^2$.
 
+Q68 | 8086-architecture | H
+Pins of the 8086, from the highest to the lowest number: (a) INTR (b) AD₀ (c) MN/MX (d) LOCK
+1) b, c, a, d
+2) c, d, a, b
+3) d, b, c, a
+4) a, d, b, c
+= 2 c, d, a, b.
+
+Q70 | led-lcd | H
+By rising recombination coefficient: (a) GaP (b) Si (c) InAs (d) GaAs
+1) b, a, c, d
+2) d, b, a, c
+3) a, b, c, d
+4) c, b, a, d
+= 1 b, a, c, d. So Si gives no light.
+
+Q72 | active-filters | E
+By falling complexity: (a) integrating circuit (b) active differentiator (c) notch filter
+1) a, b, c
+2) a, c, b
+3) b, c, a
+4) c, b, a
+= 4 The simple integrator needs one R and one C.
+
+Q74 | basics-electricity | E
+By rising frequency of operation: (a) satellite (b) public address system (c) radio receiver (d) laser detector
+1) c, b, a, d
+2) b, c, d, a
+3) a, b, c, d
+4) b, c, a, d
+= 4 b, c, a, d.
+
 Q75 | logic-families | M
 Arrange by decreasing power dissipation: (a) standard TTL, (b) ECL, (c) RTL, (d) CMOS.
 1) b, c, d, a
@@ -164,6 +516,22 @@ Arrange by decreasing power dissipation: (a) standard TTL, (b) ECL, (c) RTL, (d)
 3) c, b, a, d
 4) c, b, d, a
 = 2 Typical textbook values per gate: ECL about 25 to 50 mW, RTL about 12 mW, TTL about 10 mW, CMOS far below 1 mW at rest.
+
+Q76 | pn-junction | E
+Assertion: Electrons that cross a junction from right to left give a current in the same direction as holes that cross from left to right. Reason: Reverse bias makes the depletion capacitance small.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 2 Both true, but not connected.
+
+Q77 | oxidation-lithography | M
+Assertion: The limit of optical lithography in production was near 0.4 µm, and 0.2 µm under good control. Reason: A negative resist becomes less soluble with light, a positive resist more soluble.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 2 R is true, but it is not the reason. (Today 193 nm immersion and EUV print much smaller lines.)
 
 Q79 | zener-tunnel | M
 Assertion (A): A tunnel diode shows negative differential resistance between its peak and valley voltages. Reason (R): Beyond the valley voltage, the current rises exponentially.
@@ -181,6 +549,22 @@ Assertion (A): The 8086 gives an ALE signal to latch the address into 8282/8283 
 4) A is false but R is true
 = 1 The pins carry an address first and data later. ALE marks the moment when they hold an address, which is exactly when the latch must store it.
 
+Q86 | two-port | E
+Assertion: The z-parameters are open circuit parameters. Reason: They are measured at one port while the other port is open.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 1 From this comes the name.
+
+Q87 | mesh-nodal | E
+Assertion: All mesh currents are loop currents, but not all loop currents are mesh currents. Reason: A mesh current flows only around the edge of one mesh.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 1 R gives the reason.
+
 Q89 | digital-modulation | M
 Assertion (A): Differential PCM needs fewer bits per code than PCM. Reason (R): It quantises the difference between neighbouring samples, and this difference is small.
 1) Both are true and R explains A
@@ -189,6 +573,14 @@ Assertion (A): Differential PCM needs fewer bits per code than PCM. Reason (R): 
 4) A is false but R is true
 = 1 Small numbers need fewer bits. Neighbouring speech samples are alike, so their difference is small.
 
+Q90 | boolean-kmap | E
+Assertion: Hexadecimal numbers are first changed into binary, and the machine works with the binary form. Reason: It is easier for people to enter information in binary.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 3 A is correct.
+
 Q91 | logic-families | M
 Assertion (A): ECL is the fastest logic family. Reason (R): Its transistors form a difference amplifier and never saturate, so there is no storage time.
 1) Both are true and R explains A
@@ -196,6 +588,30 @@ Assertion (A): ECL is the fastest logic family. Reason (R): Its transistors form
 3) A is true but R is false
 4) A is false but R is true
 = 1 Storage time is the delay needed to clear a saturated transistor. No saturation means no such delay.
+
+Q92 | motors | M
+Assertion: The synchronous speed of an induction motor can be changed with the frequency. Reason: At low frequency the slip is large, and the motor turns non-linearly with f.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 3 With V/f constant the slip stays small and the speed follows f linearly: R is wrong.
+
+Q93 | optical | M
+Assertion: The core of a single mode fibre is so thin that only the fundamental ray goes straight along the axis. Reason: Its core is thicker than 10 µm and its outer diameter is less than 125 µm.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 3 A is correct.
+
+Q94 | bode | M
+Assertion: Systems with dead time are easily studied with the Bode plot. Reason: Dead time does not change the magnitude plot.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 1 So the old magnitude plot stays, and it is easy: R explains A.
 
 Q96 | block-diagrams | M
 Feedback can do what to the sensitivity of a control system?
@@ -221,6 +637,14 @@ A unity feedback system has $G(s)=\dfrac{25}{s(s+5)}$. The steady-state error, f
 4) 0.5 rad
 = 2 $K_v=\lim_{s\to0}sG(s)=25/5=5$, so the error is $1/5=0.2$.
 Note: the text we could read did not name the input. We took a unit ramp, because a step would give zero for this type 1 system.
+
+Q99 | control-stability | H
+$G=\frac{25}{s(s+2)}$ and H = 0.25. The sensitivity of the closed loop to G at ω = 1 rad/s is
+1) 0.938
+2) 0.583
+3) 0.25
+4) 0.398
+= 4 $\frac{\sqrt5}{\sqrt{27.6+4}}=\frac{2.236}{5.618}=0.398$.
 
 Q100 | block-diagrams | E
 In an open-loop system, the sensitivity of the overall gain $M(s)$ to the forward path $G(s)$ is

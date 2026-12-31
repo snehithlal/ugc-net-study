@@ -118,6 +118,14 @@ $$V_H=\frac{IB}{nqt}\qquad R_H=\frac{1}{nq}$$
 
 The **sign** tells n-type from p-type. The size gives $n$, and with conductivity it gives mobility: $\mu=\sigma|R_H|$.
 
+## Also asked in the exam
+
+**Continuity:** $\dfrac{\partial n}{\partial t}=G_n-U_n+\dfrac1q\nabla\cdot J_n$ and $\dfrac{\partial p}{\partial t}=G_p-U_p-\dfrac1q\nabla\cdot J_p$.
+
+**Ambipolar diffusion:** $D_a=\dfrac{(n+p)D_nD_p}{nD_n+pD_p}$. With n = p: $\dfrac{2D_nD_p}{D_n+D_p}$.
+
+**Ionised acceptors:** $\dfrac{N_A}{1+4e^{(E_A-E_F)/kT}}$ (4 for acceptors, 2 for donors).
+
 ::: exam
 This topic gives questions in almost every paper: the Einstein relation, drift time, mass action, position of $E_F$, and "which statements about mobility are right". The four formulas $\mu E$, $qD\,dn/dx$, $\sqrt{D\tau}$ and $D/\mu=kT/q$ are often asked as a match.
 :::

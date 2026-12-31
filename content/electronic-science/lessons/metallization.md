@@ -86,6 +86,8 @@ Yield falls exponentially with area. One dust particle kills the whole large chi
 
 **Thermal conductivity in packages, high to low:** gold, copper alloys, silicon, alumina, epoxy with silica.
 
+**Isolation walls** between the islands of an IC are p⁺: more doping keeps the depletion regions thin, so two islands never touch. **Interconnections** need low resistivity and low stress.
+
 ::: exam
 "Bird's beak goes with LOCOS", copper against aluminium, electromigration, matching isolation methods, and the order of self-aligned gate steps.
 :::

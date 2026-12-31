@@ -87,6 +87,12 @@ $C=1$ pF, $f_{clk}=100$ kHz: $R=\dfrac1{10^5\times10^{-12}}=\mathbf{10\ M\Omega}
 **Bessel**, because its phase is nearly linear, so all frequencies are delayed equally.
 :::
 
+## Also asked in the exam
+
+**Chebyshev:** steeper slope, but ripple, ringing and a worse phase. **Butterworth:** flattest pass band, $f_{3dB}=f_c$. **All-pass:** $\dfrac{V_o}{V_{in}}=-1+\dfrac{2}{1+j2\pi fRC}$.
+
+**Band pass:** multiple feedback for Q ≤ 10, state variable for Q > 10.
+
 ::: exam
 Slope per order, matching each type with its quality, advantages over passive filters, and $f_c$.
 :::

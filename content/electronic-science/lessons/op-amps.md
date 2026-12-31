@@ -104,6 +104,10 @@ $f_{max}=\dfrac{0.5\times10^6}{2\pi\times10}=\mathbf{7.96\ kHz}$.
 Note $0.5$ V/µs $=0.5\times10^6$ V/s. Halve the output and the limit doubles.
 :::
 
+## Also asked in the exam
+
+**Total output offset:** $\left(1+\frac{R_F}{R_1}\right)V_{io}+R_FI_B$. **Stages:** differential (balanced output), differential (one output), level shifter, push-pull. **Log amplifier** = current-to-voltage converter with a transistor. **Voltage-to-current converter:** testing LEDs and Zeners.
+
 ::: mistake
 - **Using the golden rules for a comparator.** With no negative feedback the inputs need not be equal.
 - **Forgetting the minus sign** or the **+1**.

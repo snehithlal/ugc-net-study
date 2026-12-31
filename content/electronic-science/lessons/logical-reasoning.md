@@ -142,6 +142,27 @@ The red part of tools may lie outside pens. **No.** (The middle term "tools" is 
 
 **Contradictory middle (viruddha):** "Sound is eternal because it is produced". The reason proves the opposite.
 
+**Square of opposition, quick results:**
+
+| Given true | Then |
+|---|---|
+| All S are P (A) | E false, I true, O false |
+| No S is P (E) | A false, I false, O true |
+| Some S are P (I) | E false, A and O not decided |
+| Some S are not P (O) | A false, E and I not decided |
+
+**Changing a sentence:** *obversion*: "No S is P" = "All S are non-P". *Contraposition*: "Some S are not P" = "Some non-P are not non-S". It works only for A and O.
+
+**Statements are true or false. Arguments are valid or invalid.** An argument by analogy is inductive: its conclusion is only probable. The conclusion stands before "because" and after "therefore".
+
+**More fallacies:** *petitio principii* = begging the question = circular argument. Appeal to ignorance: "nobody has disproved it, so it is true". Appeal to a wrong authority. Composition: what is true of the parts is said of the whole.
+
+**Nyaya, the example (udaharana) is necessary**, because logic there must also be true about the world.
+
+**Nyaya fallacies again:** *viruddha*: the reason is found only where the major term is absent. *Savyabhichara*: found with and without it. *Ashraya-asiddha*: the subject does not exist ("the sky-rose"). *Satpratipaksha* (also *prakaranasama*): an equally strong reason for the opposite.
+
+**Abhava (absence), four kinds:** *pragabhava* before a thing is made, *pradhvamsabhava* after it is destroyed, *atyantabhava* never at any time, *anyonyabhava* one thing is not the other.
+
 ::: exam
 A, E, I, O and their contradiction; two-statement syllogisms; name of a pramana from an example; number of pramanas by school; order of the five steps; fallacies.
 :::

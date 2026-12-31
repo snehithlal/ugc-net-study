@@ -82,6 +82,16 @@ At standstill $s=1$. At full load 2 to 5%.
 The **DC series** motor. With little current the flux is tiny and $N\propto1/\phi$ becomes dangerous.
 :::
 
+## Also asked in the exam
+
+**Regenerative braking:** the rotor is quicker than the field, the slip is negative.
+
+**Drive equation:** $J\dfrac{d\omega}{dt}+\dfrac{\omega^2}{2}\dfrac{dJ}{d\alpha}=T_m-T_L$. $T_m>T_L$: the speed rises. Equal: steady state.
+
+**Continuous armature current:** the conduction angle β − α must be at least 180° (two-quadrant, single phase).
+
+**Single-quadrant chopper:** reverse the *field* to reverse the motor. **Linear speed of the field:** $v=2\tau f$ (τ = pole pitch).
+
 ::: exam
 $N_s$ and slip, which motor for which job, speed control below and above rated speed, role of commutator and starter.
 :::

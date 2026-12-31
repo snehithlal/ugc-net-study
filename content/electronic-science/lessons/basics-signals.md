@@ -107,6 +107,10 @@ $\cos\phi=R/Z$ is the **power factor**. It is 1 for a pure resistor and 0 for a 
 
 An **analog** signal can take any value, like a mercury thermometer. A **digital** signal takes only fixed values, usually 0 and 1. Digital signals survive noise well because we only need to tell high from low.
 
+## Also asked in the exam
+
+**Linear or not?** y = 2x + 3 is *not* linear: zero input gives 3. A linear system must be additive and homogeneous.
+
 ::: exam
 RMS, wavelength and CIVIL are used in almost every AC, communication and instrument question. The mix of DC and AC in one RMS value is a favourite trap.
 :::

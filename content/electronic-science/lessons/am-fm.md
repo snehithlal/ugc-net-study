@@ -113,6 +113,20 @@ If $f_m$ doubles with the same loudness: in FM $\beta$ **halves**; in PM the ind
 - **Pre-emphasis** boosts high notes before sending. **De-emphasis** cuts them back at the receiver, along with the noise.
 - **Capture effect:** an FM receiver locks on to the stronger of two stations.
 
+## Also asked in the exam
+
+**Costas loop:** gets the carrier back from a DSB-SC signal with two product detectors, 90° apart.
+
+**Narrow or wide?** Narrowband FM: β much less than 1. Wideband: β more than 1. The change is taken at **β = 0.471**, where FM becomes better than AM in noise.
+
+**Powers:** one sideband $P_c\frac{m^2}{4}$ (SSB), two $P_c\frac{m^2}{2}$ (DSB-SC), VSB: one sideband and a small part of the other. Two messages: $m=\sqrt{m_1^2+m_2^2}$.
+
+**Bandwidth, large to small:** FM, DSB, VSB, SSB. **Linear modulation:** AM, DSB, SSB, VSB. **Not linear:** FM, PM.
+
+**Diode detector:** $\dfrac{1}{f_c}\ll RC\le\dfrac{\sqrt{1-m^2}}{m\,\omega_m}$.
+
+**Indirect FM transmitter:** crystal oscillator, phase modulator, frequency multiplier, power amplifier, antenna.
+
 ::: mistake
 - **"FM power rises with modulation."** It is constant. AM power rises.
 - **Using $2\Delta f$ as the bandwidth.** Add $f_m$ first.

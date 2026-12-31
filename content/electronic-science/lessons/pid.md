@@ -91,6 +91,16 @@ Use only P. Raise the gain until the output swings steadily: note the **ultimate
 **I** action: it removes the offset.
 :::
 
+## Also asked in the exam
+
+**Ziegler-Nichols, reaction curve (T time constant, L delay):**
+
+| Controller | $K_p$ | $T_i$ | $T_d$ |
+|---|---|---|---|
+| P | T/L | | |
+| PI | 0.9 T/L | L/0.3 | |
+| PID | 1.2 T/L | 2L | 0.5L |
+
 ::: exam
 Match P, I, D to effects; which removes offset; which amplifies noise; the table of effects; PI = lag, PD = lead.
 :::

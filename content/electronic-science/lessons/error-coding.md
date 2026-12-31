@@ -91,6 +91,12 @@ Check bits sit at positions **1, 2, 4, 8…** P1 checks 1,3,5,7. P2 checks 2,3,6
 No. Two errors leave the parity right.
 :::
 
+## Also asked in the exam
+
+**Parity checker:** all bits, with the parity bit, go through XOR gates. For even parity the result 0 means no error.
+
+**Turbo codes** come very near to the Shannon limit. **Convolutional codes** work well in very noisy channels.
+
 ::: exam
 $d_{min}$ rules, number of Hamming bits, parity limits, CRC remainder, position from the syndrome.
 :::

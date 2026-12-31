@@ -93,6 +93,10 @@ A CRO shows **amplitude against time**; a spectrum analyser shows **amplitude ag
 
 **Match:** mixer → spectrum analyser. **Gating error** (±1 count) → frequency counter. QRS wave → ECG. **Storage CRT:** the phosphor (bistable) type has the shorter life; the mesh type lasts longer.
 
+**Spectrum analyser:** attenuator, mixer with tunable oscillator, fixed IF filter, detector and video amplifier. It is a superheterodyne receiver.
+
+**Digital storage oscilloscope:** digitises, stores, and shows the signal whenever we want.
+
 ::: exam
 $t_rB=0.35$, Lissajous ratio, resolution of 3½ digits, DSO's pre-trigger, spectrum analyser axes.
 :::

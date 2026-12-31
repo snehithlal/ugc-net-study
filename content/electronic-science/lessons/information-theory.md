@@ -78,6 +78,12 @@ $$C_\infty=1.44\frac S{N_0}\qquad\text{Shannon limit: }E_b/N_0=-1.6\text{ dB}$$
 $\log_28=\mathbf3$.
 :::
 
+## Also asked in the exam
+
+**Vector quantisation:** a code book with N patterns, blocks of K samples: $r=\dfrac{\log_2N}{K}$ bits per sample.
+
+**Names:** Shannon: rate of information. Shannon-Hartley: capacity of a Gaussian channel. Bayes: conditional probability. Parseval: energy of a signal.
+
 ::: exam
 Entropy of short lists, $\log_2M$, capacity with S/N in dB, Huffman average length and efficiency.
 :::

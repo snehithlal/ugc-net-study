@@ -112,6 +112,12 @@ Solve $V_{GS}=V_G-I_DR_S$ together with the square law.
 **Saturation.** It is a closed switch.
 :::
 
+## Also asked in the exam
+
+**Stability for $V_{BE}$:** fixed bias $-\beta/R_B$, emitter bias $\dfrac{-\beta/R_E}{\beta+R_B/R_E}$, divider the same with $R_{Th}$, collector feedback $\dfrac{-\beta/R_C}{\beta+R_B/R_C}$. A small S is good.
+
+**Quiescent:** bias, but no signal.
+
 ::: exam
 Region from bias of the two junctions, α and β, values with β "very large", S of fixed bias, and what happens when hot.
 :::

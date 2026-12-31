@@ -99,6 +99,12 @@ $A_f=0$ is isotropic and 1 is perfectly anisotropic.
 Implantation is done near room temperature. Diffusion needs about 1000 °C, where the resist would burn.
 :::
 
+## Also asked in the exam
+
+**Fixed dose:** surface concentration $\dfrac{Q_T}{\sqrt{\pi Dt}}$, it falls with time. **Diffusivity:** $D=D_0e^{-E_a/kT}$. **Slow to fast:** arsenic, antimony, phosphorus, boron.
+
+**Sheet resistance:** $R_s=\dfrac{1}{q\int_0^{x_j}\mu C\,dx}$. **History:** Pfann's patent for diffusion, 1952.
+
 ::: exam
 erfc or Gaussian, "annealing is needed after implantation", "wet etching is isotropic", and what fixes depth (energy) and dose (current × time).
 :::

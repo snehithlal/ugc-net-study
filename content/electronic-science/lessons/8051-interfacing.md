@@ -91,6 +91,10 @@ $90/1.8=\mathbf{50\ steps}$.
 **RS.** It is 1, so 01H is taken as a character and not as a command.
 :::
 
+## Also asked in the exam
+
+**Read-modify-write** instructions (`ANL P1,A`, `CPL P1.0`) read the *latch*, not the pin. An external load can pull the pin low while the latch holds 1.
+
 ::: exam
 "RS = 0 is command", stepper steps, "stepper needs a driver", number of lines for a keyboard, port 0 pull-ups.
 :::

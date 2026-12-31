@@ -95,6 +95,36 @@ No. Microbes use much oxygen to break down the dirt. Fish cannot breathe.
 
 **By-products of chlorine in water:** chloroform CHCl₃, bromodichloromethane CHBrCl₂, dibromochloromethane CHBr₂Cl, bromoform CHBr₃.
 
+**Hard water** has calcium and magnesium ions. It needs more soap and leaves scale in pipes. Boiling removes only *temporary* hardness.
+
+**CBOD** is the oxygen used for matter with carbon, **NBOD** for matter with nitrogen.
+
+**Dust:** RSPM or PM10: below 10 micron. Fine: PM2.5.
+
+**Doses:** LD₅₀ kills half of the animals. **NOAEL:** highest dose without a bad effect. **LOAEL:** lowest dose with a bad effect. *Threshold dose:* below it nothing is seen.
+
+**Radiative forcing:** water vapour, methane, soot and ozone near the ground warm the earth. The *loss* of ozone in the stratosphere cools a little.
+
+**CO₂:** 280 ppm before industry, about 420 ppm now: 50% more. **How long gases stay:** NO hours to days, methane 12 years, CFCs 50 to 100, N₂O about 120 years.
+
+**Two kinds of smog:** *industrial* (London): coal, SO₂, cold and wet. *Photochemical* (Los Angeles): vehicles, NOx, sunlight, ozone.
+
+**Negative feedback** brings a system back (more warmth, more clouds that reflect light). **Positive feedback** makes a change larger (ice melts, the dark sea takes up more heat).
+
+**Carbon monoxide** in cities comes mostly from vehicles. It binds to the haemoglobin of the blood.
+
+**Noise rules in India (day/night, dB):** industrial 75/70, commercial 65/55, residential 55/45, silence zone 50/40. Schools and hospitals are silence zones. Night: 10 pm to 6 am. The reference for dB is the threshold of hearing at 1 kHz.
+
+**Waste:** *garbage* is wet food waste. *Rubbish* is dry, it can burn (paper) or not (glass).
+
+**Water on earth, small to large:** rivers, air, fresh lakes, ice.
+
+**Agreements:** Montreal Protocol 1987 (ozone, nearly 100 chemicals), Rio Summit 1992, Kyoto Protocol 1997, Paris Agreement 2015. **International Solar Alliance:** started 2015, in force 6 December 2017, seat in Gurugram.
+
+**SDGs 12 to 15:** responsible consumption (halve food waste by 2030), climate, life below water, life on land.
+
+**Hydrogen:** a fuel cell uses it better than an engine that burns it.
+
 ::: exam
 Years and agreements in order, SDG number, pollutant and illness, PM2.5, primary or secondary pollutant, India's targets. Check the newest numbers a week before the exam.
 :::

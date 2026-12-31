@@ -124,6 +124,12 @@ Ways: **burst**, **cycle stealing**, transparent.
 **HOLD** (DMA). The processor gives the buses at the end of the present bus cycle, not even waiting for the end of the instruction.
 :::
 
+## Also asked in the exam
+
+**After an interrupt:** push flags, clear TF and IF, push CS and IP, get the new CS and IP. **Priority:** INT n and divide error, NMI, INTR, single step (lowest).
+
+**8257 DMA (two highest bits of the count):** 00 verify, 01 write, 10 read, 11 illegal. With memory-mapped I/O, read and write change places. **Finding a fault:** look, check the power supply, check RD, WR, ALE, READY, RESET.
+
 ::: exam
 Type × 4, NMI type 2, IF controls INTR, names of support chips, 8255 address lines, order of DMA steps.
 :::

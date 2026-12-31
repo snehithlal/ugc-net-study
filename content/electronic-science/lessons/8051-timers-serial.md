@@ -114,6 +114,10 @@ They are 8 bytes apart. Reset is at 0000H.
 **TF0.** The order is INT0, TF0, INT1, TF1, serial.
 :::
 
+## Also asked in the exam
+
+**Order of priority:** INT0, T0, INT1, T1, serial (vectors 03, 0B, 13, 1B, 23H). After reset nothing is enabled. INT pins are normally high. The program must clear RI and TI.
+
 ::: exam
 Matching PCON, TMOD, TCON and PSW; mode 2 for the baud rate; interrupt order; delay calculations; full duplex.
 :::

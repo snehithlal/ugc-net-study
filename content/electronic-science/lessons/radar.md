@@ -97,6 +97,12 @@ $\lambda=3$ cm. $f_d=2\times30/0.03=\mathbf{2\ kHz}$.
 It is a **CW** radar. The wave has no beginning or end, so there is nothing to measure the time from.
 :::
 
+## Also asked in the exam
+
+**Bands (GHz):** L 1-2, S 2-4, C 4-8, X 8-12, Ku 12-18.
+
+**Smallest signal:** $P_{min}=kTB(F-1)$. **Doppler shift:** $f_d=2v/\lambda$. To measure it without confusion: PRF at least $2f_d$.
+
 ::: exam
 $R=ct/2$, fourth-power law, unambiguous range, duty cycle, and what the duplexer and MTI do.
 :::

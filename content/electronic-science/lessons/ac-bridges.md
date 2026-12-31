@@ -71,6 +71,10 @@ Stray capacitance, leakage, magnetic pick-up. **Wagner earth connection** brings
 **Kelvin double bridge.**
 :::
 
+## Also asked in the exam
+
+**Which bridge?** Maxwell: medium Q (1 to 10). Hay: high Q. Anderson: low Q, a changed Maxwell bridge, more complex. Schering: capacitance, dielectric loss, insulation. Owen: inductance. Wien: frequency, oscillators, and a *notch* filter.
+
 ::: exam
 Matching bridge with use is almost sure to come. Also both balance conditions, and formulas of Maxwell and Wien.
 :::

@@ -84,6 +84,8 @@ $2^5=32$: **5**.
 
 **Demultiplexers:** a 1 : 256 made from 1 : 4 needs $64+16+4+1=85$.
 
+**Large from small:** a 64-input multiplexer needs nine 8-input ones, a 6-to-64 decoder nine 3-to-8 ones. **Overflow:** the carries into and out of the sign bit differ.
+
 ::: exam
 Number of select lines, "BCD to 7 segment is a decoder", add 0110, and functions with a MUX.
 :::

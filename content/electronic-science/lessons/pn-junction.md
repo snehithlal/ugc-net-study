@@ -148,6 +148,8 @@ $m = 1/2$ for an abrupt junction and $1/3$ for a linearly graded one. More rever
 
 **Which plot is straight?** Abrupt junction: $1/C^2$ against V. Linearly graded junction: $1/C^3$ against V.
 
+**Built-in voltage from the bands:** $qV_{bi}=E_g-(qV_n+qV_p)$. **Debye length** is proportional to $1/\sqrt N$. For $N_A\ll N_D$: $V_{bi}=\dfrac{qN_AW^2}{2\varepsilon_s}$.
+
 ::: mistake
 - **"N-type is negatively charged."** No. It is neutral.
 - **"The field points from P to N."** No. It goes from the positive ions (N side) to the negative ions (P side).

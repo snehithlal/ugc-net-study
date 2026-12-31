@@ -109,6 +109,10 @@ Clean rooms are graded by dust: class 100 means at most 100 particles (0.5 µm o
 
 **Resist names:** the HPR series (such as HPR-206) are photoresists. **Match the step:** ion implantation → nuclear stopping; lithography → resist; metallisation → ohmic contact; packaging → TAB.
 
+**Silicon used up:** 0.44 of the oxide thickness. **With a first oxide:** $d^2+Ad=B(t+\tau)$, thin: $d=\frac BA(t+\tau)$. **Flux in the gas:** $h_G(C_G-C_S)$.
+
+**X-ray lithography:** PMMA resist and proximity printing. A positive resist becomes *more* soluble with light, a negative one *less*.
+
 ::: exam
 Dry or wet oxide, the 0.44 rule, linear and parabolic growth, positive or negative resist, and the trap that ordinary UV "easily" prints nanometres.
 :::

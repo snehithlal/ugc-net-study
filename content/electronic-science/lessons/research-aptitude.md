@@ -137,6 +137,30 @@ No. **Summer** causes both. Correlation is not cause.
 
 **Books:** Ranjit Kumar: *Research Methodology: A Step-by-Step Guide for Beginners*. Wimmer and Dominick: *Mass Media Research*. Ram Ahuja: *Research Methods*.
 
+**Variables:** a **discrete** variable takes separate values (number of children), a **continuous** one any value (height).
+
+**Ontology** asks what is real. **Epistemology** asks how we can know it. **Positivism:** only what is observed and measured is knowledge. **Phenomenology:** the experience of the person counts.
+
+**Errors:** type I: a true null hypothesis is rejected (false alarm). Type II: a false one is accepted (missed alarm). $H_0$ is the null, $H_1$ the alternative hypothesis.
+
+**Tests:** a t-test compares two means, so it needs measured numbers. Chi-square works with counts in categories.
+
+**Reliability is measured by** test-retest, split-half and inter-rater agreement. Chain-referral (snowball) is a way of *sampling*, not a test of reliability.
+
+**Closed questions** are easy to code and compare, but they do not allow unusual answers. Words such as "often" mean something different for each person.
+
+**Content analysis** studies texts, films or news. It is transparent, flexible and disturbs nobody.
+
+**Dispersion:** range, quartile deviation, standard deviation. The deviations from the mean always add up to zero.
+
+**Hawthorne effect:** people work better only because they know they are studied. **Field experiment:** natural place, natural behaviour, high external validity.
+
+**Case study:** one case, very deep, mostly qualitative, hard to generalise. **Focus group:** define the problem, choose the sample, decide the number of groups, prepare the mechanics, prepare the material.
+
+**More words:** isomorphism: same structure. Triangulation: several methods together. Parsimony: the simplest explanation is the best. Parameter: a value of the population. Statistic: a value of the sample.
+
+**Tools:** Turnitin, Urkund (now Ouriginal) and Quetext check plagiarism. **Scopus** (Elsevier) is a database of abstracts and citations. SPSS and EViews are for statistics.
+
 ::: exam
 Paper 1 usually has about five questions on research: sampling type from a short story, error types, scales, test selection, order of steps, qualitative against quantitative.
 :::

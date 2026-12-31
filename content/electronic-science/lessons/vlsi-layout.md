@@ -104,6 +104,12 @@ $3\times0.09=\mathbf{0.27\ \mu m}$.
 
 Holes are about 2 to 3 times slower than electrons. So for equal rise and fall time the pMOS is drawn **2 to 3 times wider** than the nMOS. Transistors in series are made wider, because their resistances add.
 
+## Also asked in the exam
+
+**Colours (nMOS):** n-diffusion green, polysilicon red, metal blue, implant yellow, contact black or brown. Red over green makes a transistor.
+
+**Design flow:** functional, logic, circuit, physical design, layout verification. **Floor planning** puts the blocks of the architecture on the chip. The smallest blocks are *leaf cells*.
+
 ::: exam
 Layer colours, "red crosses green", number of transistors, the meaning of λ, and series or parallel networks.
 :::

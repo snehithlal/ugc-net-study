@@ -106,6 +106,10 @@ Useful impedances: input impedance with load $Z_L$: $Z_{in}=Z_{11}-\dfrac{Z_{12}
 A true open or short is very hard to make at such frequencies, and it may make a transistor oscillate. **S-parameters** use matched loads and measure travelling waves.
 :::
 
+## Also asked in the exam
+
+**g-parameters** are the inverse of h: reciprocal if $g_{12}=-g_{21}$, symmetric if Δg = 1. **Y** is always measured with a *short* circuit, **Z** with an *open* one.
+
 ::: exam
 The conditions "open or short" for h-parameters, reciprocity in each set, which set to add for which connection, and T-network numbers.
 :::

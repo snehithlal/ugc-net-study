@@ -139,6 +139,18 @@ SGPA $=(4\times8+2\times9+4\times7)/10=78/10=\mathbf{7.8}$.
 
 **Order of a lesson plan:** preplanning, opening, layout, extended practice, closure.
 
+**Learning and memory words:** **sensory memory** keeps a thing for less than a second. **Semantic memory** keeps meanings and ideas. **Episodic memory** keeps events of our life. A **flashbulb memory** is a very clear picture of a shocking event. **Automaticity** means a skill runs without attention, like the multiplication tables. **Metacognition** is thinking about your own thinking.
+
+**Interference:** *proactive*: old learning disturbs new learning. *Retroactive*: new learning disturbs old learning.
+
+**Reflex:** an automatic answer without thinking, such as pulling the hand away from a pin.
+
+**Models and names:** mastery learning: Bloom and Block. Social learning (learning by watching): Bandura. Programmed learning with reinforcement: Skinner. Simulation: Carl Smith and Mary Smith.
+
+**Assessment words:** a **rubric** is a table of criteria and levels for judging work. A **portfolio** is a collection of the pupil's work with aims, selected pieces and the pupil's own reflection. Outcomes go from lesson to unit to course to **programme** (the full degree).
+
+**Methods:** problem-based learning and guided discovery are learner-centred. In guided discovery the teacher still helps with questions. A pupil who gets angry easily needs a respectful, short and firm message.
+
 ::: mistake
 - **Formative and summative swapped.** *Formative* forms the learner, while it is still going on.
 - **Choosing punishment, scolding or ignoring** in classroom situation questions. Choose understanding, talking or changing the method.

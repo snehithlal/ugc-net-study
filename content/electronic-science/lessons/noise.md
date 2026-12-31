@@ -88,6 +88,14 @@ Noise cannot be predicted, only described by averages.
 It **doubles** (+3 dB). So never use more bandwidth than the signal needs.
 :::
 
+## Also asked in the exam
+
+**Cascade of two stages (Friis):** $F=F_1+\dfrac{F_2-1}{G_1}$, with ratios and not dB. For $F_1=2.03$, $F_2=1.54$ and $G_1=62$: $F=2.04$. The first stage decides.
+
+**Filtered white noise:** before the filter the autocorrelation is a delta function. After an ideal low pass filter it is a **sinc** function.
+
+**Popcorn (burst) noise** comes from imperfect material. **Flicker noise** is large at *low* frequency.
+
 ::: exam
 $\sqrt{4kTRB}$, NF ↔ $T_e$, Friis for two stages, and the PSD-autocorrelation pair.
 :::

@@ -117,6 +117,40 @@ The **Kothari Commission** (1964-66).
 
 **Integrative learning map:** curriculum development, faculty development, assessment.
 
+**Commissions in order:**
+
+| Year | Commission or policy | Point |
+|---|---|---|
+| 1902 | Indian Universities Commission, Thomas Raleigh | led to the Act of 1904 |
+| 1917 | Calcutta University Commission, Sadler | |
+| 1944 | Sargent plan | post-war education |
+| 1948-49 | Radhakrishnan | universities, led to the UGC |
+| 1952-53 | Mudaliar | secondary schools |
+| 1961-64 | Hansa Mehta committee | education of girls |
+| 1964-66 | Kothari | all education |
+| 1983-85 | National Commission on Teachers | teachers |
+| 1986 | National Policy on Education | |
+| 1990 | Acharya Ramamurti | review of the policy |
+| 1993 | Yashpal | learning without burden |
+
+**Others:** Scientific Manpower Committee 1947: S. S. Bhatnagar. Rural higher education: K. L. Shrimali. Model Act for Universities 1961: D. S. Kothari. Sanskrit Commission: Suniti Kumar Chatterji.
+
+**Old institutions:** Fort William College 1800, Serampore College 1818, Poona Sanskrit College 1821, St. Stephen's College 1881. Sanskrit Sahitya Parishat (Kolkata) 1916. **Sridhanya Kataka** (near Amaravati, on the Krishna): a centre of learning in the time of Nagarjuna.
+
+**Ancient learning:** *Vaisheshika* (Kanada): atoms, matter and force. *Nirukta:* meaning of words. *Chhanda:* metre. **Triratna** of the Jains: right faith, right knowledge, right conduct. Of the Buddhists: Buddha, Dhamma, Sangha. The 64 *kalaas* of Banabhatta's Kadambari included arts, crafts, engineering, medicine and mathematics.
+
+**NEP 2020:** vocational education for 50% of learners by 2025. GER in higher education 50% by 2035. Education must be holistic: intellectual, aesthetic, social, physical, emotional, moral.
+
+**Academic Bank of Credits:** at least 50% of the credits must come from the institution that gives the degree. Used credits cannot be used again.
+
+**Inside a university:** the **Executive Council** approves appointments. The **Academic Council** looks after courses and research.
+
+**Institutes of Eminence** (public): for example IISc, some IITs, BHU, Delhi University, University of Hyderabad. **NEAT:** learning products with artificial intelligence for students.
+
+**Regulators:** NCTE: teachers. RCI: rehabilitation. AICTE: technical education. NMC: medical education. **Training places:** LBSNAA (civil services, Mussoorie), SVPNPA (police, Hyderabad), RIMC (army college for boys and girls, Dehradun), IIMC (journalism, New Delhi).
+
+**Global Citizenship Education** (UNESCO): understand the problems of the world and work for peaceful societies.
+
 ::: exam
 Order of commissions, body and task, ancient centre and founder, NEP numbers, articles of the Constitution. **Look at the news once more in the last week.**
 :::

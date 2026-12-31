@@ -128,6 +128,8 @@ $AB=\begin{pmatrix}1\\-3\end{pmatrix}$. $Q_c=\begin{pmatrix}0&1\\1&-3\end{pmatri
 
 *Example:* a current source i feeds C, in parallel with L and R in series. Then $\dot v_C=\dfrac{i-i_L}{C}$ and $\dot i_L=\dfrac{v_C-Ri_L}{L}$.
 
+**From a circuit:** choose the capacitor voltage and the coil current. Write one node equation and one loop equation. For i into C ∥ (L + R): $\dot v_C=\frac{i-i_L}{C}$ and $\dot i_L=\frac{v_C-Ri_L}{L}$.
+
 ::: exam
 Number of states, eigenvalues as poles, properties of $\Phi(t)$, and controllability of a 2×2 system.
 :::

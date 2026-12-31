@@ -102,6 +102,10 @@ $\omega_n=\mathbf5$. $2\zeta\times5=6$, so $\zeta=\mathbf{0.6}$. $M_p=e^{-\pi\ti
 **Open loop.** If a camera counted the cars, it would be closed.
 :::
 
+## Also asked in the exam
+
+**Signal flow graph:** signals go only with the arrow. A node adds the signals that *enter* and sends the sum into the branches that *leave*.
+
 ::: exam
 Closed loop T, Mason with two loops, comparison of ζ with 1, open or closed loop examples.
 :::

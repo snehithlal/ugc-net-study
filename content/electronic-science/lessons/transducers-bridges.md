@@ -124,6 +124,12 @@ At 50 °C: $R=100(1+0.00385\times50)=\mathbf{119.25\ \Omega}$.
 
 **Piezoelectric materials:** quartz, Rochelle salt, barium titanate, lead zirconate titanate (PZT), **lithium sulphate**. They also work in reverse: a voltage makes them move.
 
+**Pirani gauge:** a hot wire cooled by gas (vacuum, gas flow). **Dielectric gauge:** liquid level, thickness. **Resistance hygrometer:** humidity. **Moving coil:** velocity.
+
+**Piezoelectric** transducers cannot measure static values, because the charge leaks away. **Strain gauges** for quick signals need no temperature compensation.
+
+**Ionisation chamber:** $I_s=N_0SLPe$. **Capacitor microphone:** good frequency response, linear, large range.
+
 ::: mistake
 - **Calling a strain gauge active.** It needs a supply, so it is passive.
 - **Forgetting that microstrain is $10^{-6}$.**

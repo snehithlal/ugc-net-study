@@ -95,6 +95,8 @@ The moving magnet induces **eddy currents** in the pipe. By Lenz's law, their fi
 
 **Conductivity from low to high:** sea water (about 4 S/m), graphite, bronze (about $10^7$), tungsten ($1.8\times10^7$), then copper and silver.
 
+**Magnetic and electric circuit:** Ni is like V, flux like current, reluctance Ni/φ like resistance, μ like conductivity.
+
 ::: exam
 Field of a wire and a solenoid, $\nabla\cdot B=0$ and its meaning, Lenz's law, force between parallel wires.
 :::

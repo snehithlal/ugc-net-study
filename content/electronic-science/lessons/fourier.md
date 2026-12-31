@@ -110,6 +110,10 @@ An $N$-point DFT needs $N^2$ multiplications; the FFT needs about $\frac N2\log_
 It becomes **twice as wide**: the first zero moves from $1/\tau$ to $2/\tau$. Its height at zero frequency becomes half, because the area is halved.
 :::
 
+## Also asked in the exam
+
+**Pairs to know:** $u(t)\to\pi\delta(\omega)+\dfrac{1}{j\omega}$, $\;n\,x[n]\to j\dfrac{dX}{d\Omega}$, $\;x[n-1]\to e^{-j\Omega}X$. Also $t\,\delta'(t)=-\delta(t)$ and $\delta(at)=\dfrac{1}{\lvert a\rvert}\delta(t)$.
+
 ::: exam
 Match pairs of signals and transforms, symmetry of the series, "time shift changes the phase only", and Parseval.
 :::

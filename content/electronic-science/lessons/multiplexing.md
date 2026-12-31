@@ -105,6 +105,10 @@ Users simply try. If two speak together: **collision**.
 **FDMA and TDMA** together.
 :::
 
+## Also asked in the exam
+
+**Bit rate of a PCM frame:** (channels × bits + synchronising bits) × sampling rate. Ten channels with 6 bits and 5 bits for synchronising at 8 kHz: 65 × 8000 = 520 kbit/s.
+
 ::: exam
 T1 and E1 numbers, matching method to generation, near-far problem, ALOHA values, "guard bands ↔ FDM, sync ↔ TDM".
 :::

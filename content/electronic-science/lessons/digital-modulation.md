@@ -90,6 +90,18 @@ So BPSK needs **3 dB** less than FSK for the same error rate. **DPSK** needs no 
 The points are very close together. A little noise moves one into its neighbour.
 :::
 
+## Also asked in the exam
+
+**Bandwidth:** M-ary schemes need less bandwidth than BPSK by the factor $\log_2M$, but more power. When I and Q are independent, M-ary PSK becomes **M-ary QAM**.
+
+**Errors:** ASK is the worst, then FSK, PSK is the best. Coherent FSK needs 3 dB more than PSK.
+
+**Orthogonal FSK (coherent):** smallest spacing $\Delta f=\dfrac{1}{2T_b}$.
+
+**Matched filter:** the best signal-to-noise ratio at the moment of decision. **Correlation receiver:** multiplier and integrator, the same result.
+
+**A good line code:** small bandwidth, low power, no DC, easy timing.
+
 ::: exam
 PCM bit rate and SNR, Nyquist rate of a sum of signals (take the highest frequency), slope overload, baud and bits, ranking by error rate.
 :::
