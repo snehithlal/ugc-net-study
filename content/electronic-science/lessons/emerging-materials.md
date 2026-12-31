@@ -44,7 +44,13 @@ Roll a sheet of graphene into a tube about 1 nm wide.
 - **Made by:** arc discharge, laser ablation, CVD.
 
 ::: example metallic or not?
-Is a (10, 4) tube metallic? $10-4=6$, divisible by 3: **metallic**. Is a (10, 0) tube metallic? $10-0=10$, not divisible by 3: **semiconducting**.
+**Question.** Are the tubes (10, 4) and (10, 0) metallic?
+
+**Step 1.** *Rule.* Take $n-m$. If 3 divides it without a rest, the tube is metallic.
+
+**Step 2.** *(10, 4):* $10-4=6$, and $6\div3=2$ without a rest. [[Metallic]]
+
+**Step 3.** *(10, 0):* $10-0=10$, and $10\div3$ leaves 1. [[Semiconducting]]
 :::
 
 ## Zinc oxide (ZnO)

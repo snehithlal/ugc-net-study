@@ -6,6 +6,28 @@ In March 1973, workers came to a mountain village in what is now Uttarakhand to 
 *Chipko* means "to stick to". These women had read no book about ecology. But they knew what every scientist now repeats: forest means soil, water, fuel and life. This chapter is about how people live from nature, how they spoil it, and what the world has promised to do.
 :::
 
+## From zero: one small pond
+
+Everything in this lesson can be seen in one village pond.
+
+**At first** the pond is clear. The water has oxygen, and fish live in it. People take fish and water, but not more than what grows again. This is **sustainable**: our children can do the same.
+
+**Then** the farmers use more fertiliser. The rain washes it into the pond. Green **algae** love it and cover the water. (This is **eutrophication**: too much food for the water.)
+
+**The algae die.** Tiny living things, the microbes, eat them, and they need oxygen for that. The more dirt, the more oxygen they need. This need is the **BOD**. High BOD = much dirt.
+
+**The oxygen in the water (DO) falls.** The fish cannot breathe, and they die.
+
+**A factory** sends a little mercury into the pond. The small water animals have a little of it, the small fish eat a hundred of them, the large fish eats a hundred small fish, and the man eats the large fish. At each step there is more poison: **biomagnification**.
+
+::: idea
+**BOD is the bill, DO is the money in the purse.** A high bill (BOD) leaves an empty purse (DO).
+:::
+
+::: check A river has much DO and little BOD. Clean or dirty?
+**Clean.** Much oxygen, and the microbes have little to eat.
+:::
+
 ## Development and environment
 
 **Sustainable development** (**Brundtland Report**, *Our Common Future*, **1987**): development that meets the needs of today without harming the ability of **future generations** to meet theirs.
@@ -28,6 +50,24 @@ In March 1973, workers came to a mountain village in what is now Uttarakhand to 
 **Anthropogenic** = caused by people: burning coal, cutting forests, farming with much fertiliser, mining, building cities. **Problems by size:** *local* (waste, noise, dirty river), *regional* (acid rain, smoke from burning fields), *global* (climate change, ozone hole, loss of species).
 
 **Approaches:** *anthropocentric* (man first), *ecocentric* (nature first). **Ecological footprint:** land needed for our way of life. **Carbon footprint:** greenhouse gases we cause.
+
+## The big meetings, told as one story
+
+Do not learn a list of years. It is **one story of a family** that slowly understands that its house is in danger.
+
+1. **1972, Stockholm.** "Something is wrong with our house." The first family meeting. Since then, 5 June is Environment Day.
+2. **1987, Brundtland.** A wise woman gives the idea a name: **sustainable development**. "Live so that your children can also live here."
+3. **1987, Montreal.** First success: everybody agrees to stop the gases that make a hole in the roof (the **ozone layer**). It worked!
+4. **1992, Rio.** A huge meeting. They write a plan (**Agenda 21**) and promise to meet each year about the climate (**UNFCCC**, the yearly meeting is the **COP**).
+5. **1997, Kyoto.** The first **numbers**: the rich countries must send out less.
+6. **2000, MDGs.** Eight goals against poverty, until 2015.
+7. **2015, SDGs and Paris.** Seventeen goals until 2030, and **all** countries promise: not more than 2 °C warmer, better 1.5 °C.
+
+::: try who said what?
+Match: (a) ozone (b) the first numbers for rich countries (c) 17 goals (d) all countries, 1.5 to 2 °C.
+---
+**(a)** Montreal 1987. **(b)** Kyoto 1997. **(c)** SDGs 2015. **(d)** Paris 2015.
+:::
 
 ## Pollution
 
@@ -73,6 +113,18 @@ In March 1973, workers came to a mountain village in what is now Uttarakhand to 
 | Noise | hearing, sleep, blood pressure |
 | Germs in water | cholera, typhoid, hepatitis A |
 
+## Dirty air: straight from the chimney, or cooked in the sky
+
+**Primary** = it comes out **ready**: smoke, dust, CO from a motorbike, SO₂ from coal.
+
+**Secondary** = it is **cooked in the air** from other gases, often with sunlight as the fire: ozone near the ground, PAN, acid rain.
+
+**Two smogs (smoke + fog):** London, 1952: cold, wet, coal smoke. Los Angeles: hot, sunny, many cars.
+
+**PM2.5 or PM10, which is worse?** The number is the size. A hair is about 70 µm thick. PM10 is caught in the nose. **PM2.5** is so small that it goes into the lungs and even the blood. **Smaller = worse.**
+
+**Why is CO so dangerous?** The blood carries oxygen like a bus carries passengers. CO sits down on all the seats and does not get up. You cannot smell it.
+
 ## Climate change
 
 {{fig:greenhouse}}
@@ -84,6 +136,33 @@ In March 1973, workers came to a mountain village in what is now Uttarakhand to 
 **Mitigation** = less emission. **Adaptation** = live with the change.
 
 **India's promises:** by 2030: 50% of power capacity from non-fossil sources and 45% less emission intensity than in 2005. In March 2026 the government approved the next goals for 2035: **47%** less intensity and **60%** non-fossil capacity. Net zero in 2070.
+
+## The blanket around the earth
+
+At night you sleep under a blanket. The blanket makes no heat. It only lets your own heat **go away more slowly**. That is the **greenhouse effect**.
+
+1. The sun shines and warms the ground.
+2. The warm ground sends **heat** (infrared) back to the sky.
+3. CO₂, methane and water vapour hold a part of it back: the blanket.
+
+**Without any blanket** the earth would be frozen at about −18 °C. So the effect itself is good. The problem: by burning coal and oil we make the blanket **thicker** every year.
+
+**Two different problems, often mixed up:**
+
+| | Ozone hole | Global warming |
+|---|---|---|
+| What happens? | the sunshade gets a hole | the blanket gets thicker |
+| Because of | **CFCs** | **CO₂**, methane |
+| Danger | UV light: skin cancer, eyes | heat, storms, the sea rises |
+| Agreement | **Montreal** | **Kyoto, Paris** |
+
+**Mitigation or adaptation?** The bathtub runs over. *Close the tap:* **mitigation** (less CO₂). *Put on rubber boots:* **adaptation** (live with it, for example build walls against the sea).
+
+::: try which one?
+(a) Solar panels on the roof. (b) Houses on poles in a flooded area. (c) Planting a forest. (d) Rice that can stand salt water.
+---
+**(a)** Mitigation. **(b)** Adaptation. **(c)** Mitigation: trees take CO₂ out of the air. **(d)** Adaptation.
+:::
 
 ## Energy
 
@@ -99,6 +178,18 @@ In November 2026, about **56%** of India's installed power capacity was non-foss
 
 **Climate change is not only a matter of nature.** *Economic side:* lost harvests, damaged houses. *Social side:* the poor cause the least and suffer the most. *Political side:* rich countries have polluted longest, so they should do and pay more: **common but differentiated responsibilities** (Rio 1992).
 
+## Will it come again?
+
+**Renewable** = it comes again in a short time: sun, wind, water, wood. **Not renewable** = once burned, it is gone: coal, oil, gas, uranium.
+
+**Uranium gives little CO₂, but it is not renewable.** This is a favourite trap: *clean* and *renewable* are two different questions.
+
+::: try two questions for each
+Is it renewable? Does it make CO₂ when it works? Coal, wind, nuclear, wood.
+---
+**Coal:** no, yes. **Wind:** yes, no. **Nuclear:** no, no. **Wood:** yes, yes (but a new tree takes it back).
+:::
+
 ## Life and disasters
 
 - **Biodiversity hotspots in India:** Himalaya, Western Ghats, Indo-Burma, Sundaland (Nicobar).
@@ -110,6 +201,18 @@ In November 2026, about **56%** of India's installed power capacity was non-foss
 ::: check A lake has a very high BOD. Is the water good?
 No. Microbes use much oxygen to break down the dirt. Fish cannot breathe.
 :::
+
+## Before, during and after a flood
+
+- **Prevention:** no houses on the river bank.
+- **Mitigation:** build a dam, so that the damage is smaller.
+- **Preparedness:** practise, have boats and warnings ready.
+- **Response:** save people, now.
+- **Recovery:** build the houses again, and build them better.
+
+**Protecting animals: at home or in a hotel?** *In situ* = in their own **place**: a national park. *Ex situ* = **outside** of it: a zoo, a seed bank.
+
+**Three laws after one terrible night.** In December 1984 poison gas escaped from a factory in Bhopal and killed thousands in their sleep. After that came the **Environment Act 1986**, and later a special court, the **NGT 2010**. When you hear "1986", think of Bhopal.
 
 ## What the papers keep asking
 
@@ -175,6 +278,8 @@ Which goal: (a) every girl goes to school, (b) solar pumps for farmers, (c) less
 :::
 
 ## Also asked in the exam
+
+**This part is for your second reading. Skip it the first time.**
 
 **Latest climate conferences:** COP26 Glasgow (2021), COP28 UAE (2023: move away from fossil fuels), **COP29 Baku, Azerbaijan** (2024: new finance goal, at least 300 billion dollars a year by 2035), COP30 Belém, Brazil (2025).
 

@@ -28,7 +28,11 @@ Why hexagons? They fill a surface without gaps and are nearest to a circle.
 ::: example channels in a cell
 **Question.** 420 channels, cluster size 7, cell radius 2 km. Find the channels per cell and D.
 
-Channels $=420/7=\mathbf{60}$. $D=2\sqrt{21}=\mathbf{9.17\ km}$.
+**Step 1.** *Each cluster uses all channels once.* For one cell: $\dfrac{420}7=\mathbf{60}$.
+
+**Step 2.** *Formula.* $D=R\sqrt{3N}$.
+
+**Step 3.** *Put in.* $D=2\times\sqrt{21}=2\times4.58=\mathbf{9.17\ km}$.
 :::
 
 ## Moving about
@@ -78,7 +82,15 @@ Access: FDMA, TDMA, CDMA. **VSAT:** small dish networks.
 ::: example free space loss
 **Question.** Find the loss at 6 GHz over 36,000 km.
 
-$32.45+20\log36000+20\log6000=32.45+91.1+75.6=\mathbf{199\ dB}$.
+**Step 1.** *Formula.* $L=32.45+20\log d_{km}+20\log f_{MHz}$.
+
+**Step 2.** *Units first.* 6 GHz = 6000 MHz.
+
+**Step 3.** *Distance.* $20\log36000=91.1$ dB.
+
+**Step 4.** *Frequency.* $20\log6000=75.6$ dB.
+
+**Step 5.** *Add.* $32.45+91.1+75.6=\mathbf{199\ dB}$.
 :::
 
 ::: check Why can a GEO satellite not serve the North Pole?
@@ -118,13 +130,23 @@ A system has 420 channels and a cluster size of 7. How many channels has a cell?
 ::: try erlang
 100 people each make 2 calls an hour of 3 minutes. How much traffic is it?
 ---
-Calls in an hour: 200. Time: $200\times3=600$ minutes = 10 hours of talking in one hour: $\mathbf{10\ erlang}$.
+**Step 1.** *Calls in one hour.* $100\times2=200$.
+
+**Step 2.** *Talking time.* $200\times3=600$ minutes = 10 hours.
+
+**Step 3.** *Erlang = hours of talking in one hour.* $\mathbf{10}$ erlang: on average 10 lines are busy.
 :::
 
 ::: try signal delay
 How long does a signal need to a geostationary satellite and back to the earth?
 ---
-$\dfrac{2\times36000}{300000}=\mathbf{0.24\ s}$. For question and answer in a phone call: about half a second.
+**Step 1.** *Way.* Up and down: $2\times36000=72000$ km.
+
+**Step 2.** *Speed of light.* 300,000 km in one second.
+
+**Step 3.** *Divide.* $\dfrac{72000}{300000}=\mathbf{0.24\ s}$.
+
+**What does it mean?** Question and answer in a phone call need about half a second.
 :::
 
 ## Also asked in the exam

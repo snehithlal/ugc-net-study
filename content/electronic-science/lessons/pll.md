@@ -40,7 +40,11 @@ Here $V$ is the total supply voltage. Other ICs: **CD4046** (CMOS), 560 series.
 ::: example 565 lock range
 **Question.** A 565 has $f_o=10$ kHz with ±6 V supplies. Find the lock range.
 
-$f_L=\pm\dfrac{8\times10}{12}=\mathbf{\pm6.67\ kHz}$.
+**Step 1.** *Formula.* $f_L=\pm\dfrac{8f_o}V$, where V is the **whole** supply.
+
+**Step 2.** *The whole supply.* From −6 to +6 V: 12 V.
+
+**Step 3.** *Put in.* $\pm\dfrac{8\times10}{12}=\mathbf{\pm6.67\ kHz}$.
 :::
 
 ## Frequency synthesiser: multiply a frequency
@@ -56,7 +60,13 @@ If the reference is first divided by $M$: $f_{out}=\dfrac NMf_{ref}$. The step s
 ::: example synthesiser
 **Question.** A 10 MHz crystal is divided by 100, and N = 947. Find the output and the step size.
 
-Reference: $10/100=0.1$ MHz. Output: $947\times0.1=\mathbf{94.7\ MHz}$. Step: **100 kHz**, right for FM radio.
+**Step 1.** *Reference.* $\dfrac{10\text{ MHz}}{100}=0.1$ MHz.
+
+**Step 2.** *Rule.* Output = N × reference.
+
+**Step 3.** *Put in.* $947\times0.1=\mathbf{94.7\ MHz}$.
+
+**Step 4.** *Step.* N changes by 1, so the output changes by 0.1 MHz = **100 kHz**. Right for FM radio.
 :::
 
 ## Uses

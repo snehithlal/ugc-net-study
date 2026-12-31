@@ -2,6 +2,44 @@ import { figure, text, MIDDLE, path, resistor, dot, source, curve, type Figures,
 
 export const figures: Figures = {};
 
+// Ultraviolet, visible, infrared
+{
+  const bar = (x: number, width: number, fill: string) =>
+    `<rect x="${x}" y="46" width="${width}" height="34" fill="${fill}"/>`;
+  const colours = [
+    ['0', '#7a3fd1'],
+    ['0.2', '#2f6bff'],
+    ['0.43', '#1fae4b'],
+    ['0.6', '#e8c400'],
+    ['0.72', '#f08a00'],
+    ['0.85', '#e02a2a'],
+    ['1', '#a81414'],
+  ];
+  const stops = colours
+    .map(([offset, colour]) => `<stop offset="${offset}" stop-color="${colour}"/>`)
+    .join('');
+  const b =
+    `<defs><linearGradient id="seen">${stops}</linearGradient></defs>` +
+    bar(14, 90, '#8a7bb8') +
+    bar(104, 172, 'url(#seen)') +
+    bar(276, 90, '#b5654a') +
+    text(59, 34, 'ultraviolet', MIDDLE) +
+    text(190, 34, 'visible', MIDDLE) +
+    text(321, 34, 'infrared', MIDDLE) +
+    path('M104 80v10M276 80v10') +
+    text(104, 106, '400 nm', MIDDLE) +
+    text(276, 106, '700 nm', MIDDLE) +
+    text(59, 134, 'GaN 365 nm', MIDDLE) +
+    text(190, 134, 'GaP 550 nm', MIDDLE) +
+    text(321, 134, 'GaAs 870 nm', MIDDLE);
+  figures['light-ranges'] = figure(
+    380,
+    146,
+    b,
+    'Below 400 nm: ultraviolet. From 400 to 700 nm: visible. Above 700 nm: infrared.',
+  );
+}
+
 // PN junction
 {
   let b =

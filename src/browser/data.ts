@@ -1,5 +1,7 @@
 // The question files. They are large, so each one is loaded only when a page needs it.
 import type { CardQuestion } from '../lib/question-card.ts';
+import type { Word } from '../lib/mark-words.ts';
+import type { SymbolTable } from '../lib/symbols.ts';
 import { base } from './dom.ts';
 
 export interface BankQuestion extends CardQuestion {
@@ -18,6 +20,15 @@ export interface BankQuestion extends CardQuestion {
 export interface MockData {
   sets: { p1: string[]; p2: string[] }[];
   q: BankQuestion[];
+}
+export interface MeaningData {
+  words: Word[];
+  /** The unit of each lesson. */
+  units: Record<string, string>;
+  /** What each symbol means, for all lessons, one unit or one lesson. */
+  meanings: SymbolTable;
+  /** The HTML of each symbol. */
+  drawn: Record<string, string>;
 }
 type Recaps = Record<string, [title: string, theory: string]>;
 
@@ -42,6 +53,9 @@ export const loadBank = loadOnce<BankQuestion[]>('bank.json');
 export const loadMocks = loadOnce<MockData>('mocks.json');
 /** The short theory of each lesson. */
 export const loadRecaps = loadOnce<Recaps>('recap.json');
+
+/** The word list and the symbols of the formulas. */
+export const loadMeanings = loadOnce<MeaningData>('words.json');
 
 /** Questions by id. Those of the mock exams are loaded only when one of them is asked for. */
 export async function questionsById(ids: string[]): Promise<Map<string, BankQuestion>> {

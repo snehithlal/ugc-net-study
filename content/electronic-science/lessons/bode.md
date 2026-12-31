@@ -72,7 +72,15 @@ Slope change: **−20 dB/decade = −6 dB/octave**. The final slope is $-20\time
 ::: example gain at one frequency
 **Question.** $H(s)=\dfrac{10}{1+s/100}$. Find the gain at $\omega=1000$ rad/s.
 
-$|H|=\dfrac{10}{\sqrt{1+100}}=0.995$, about **0 dB**. By the straight lines: 20 dB − 20 dB = 0 dB. The ruler method works.
+**Step 1.** *Formula.* Size of the bottom: $\sqrt{1+(\omega/100)^2}$.
+
+**Step 2.** *Put in.* $\omega/100=1000/100=10$. So $\sqrt{1+100}=10.05$.
+
+**Step 3.** *Divide.* $|H|=\dfrac{10}{10.05}=0.995$, about 1.
+
+**Step 4.** *In dB.* $20\log1=\mathbf{0\ dB}$.
+
+**Check.** With straight lines: start at 20 dB, one decade after the corner: −20 dB. $20-20=0$ dB. The ruler method works.
 :::
 
 ## Stability from the plot

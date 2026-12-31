@@ -10,6 +10,68 @@ That is research: not to believe, not to laugh, but to **test fairly**. The "sup
 
 **Research** = a systematic, objective search for new knowledge or for the answer to a question. *Re-search:* to look again.
 
+## You already do research
+
+Your rice did not cook well yesterday. You think: "Maybe there was too little water." Today you use the same rice, the same pot, the same fire, but **more water**. It is better. You tell your sister: "This rice needs more water."
+
+This was research! Look at the words of the exam:
+
+| What you did | Its name |
+|---|---|
+| "Why is the rice hard?" | the **problem** |
+| You ask your mother and look in a book | **review of literature** |
+| "Maybe too little water" | the **hypothesis** (a guess that can be tested) |
+| The plan: change only the water | the **research design** |
+| You cook and taste | **collecting data** |
+| You compare the two days | **analysis** |
+| "This rice needs more water" | the **conclusion** |
+| You tell your sister | the **report** |
+
+::: idea
+Research is only **careful curiosity**. The long words describe simple steps, and their order is natural. You cannot taste before you cook.
+:::
+
+::: check Why did you keep the same pot and the same fire?
+If you change three things at once, you never know **which one** helped. Keeping the others the same is called **control**.
+:::
+
+**Variables in the kitchen.** The water is what **you change**: the **independent** variable. The softness of the rice is what you **observe**: the **dependent** variable. If the gas flame was also stronger today, it disturbs your result: a **confounding** (extraneous) variable.
+
+::: try find the variables
+A teacher wants to know if pupils learn more words with pictures. One class gets pictures, the other does not. After a week both write a test.
+---
+**Independent** (she changes it): pictures or no pictures.
+
+**Dependent** (she measures it): the number of words they know.
+
+**It could disturb:** one class was already better before; one class learns in the morning, the other in the tired afternoon.
+:::
+
+## Which kind? Ask "what for?" and "how?"
+
+**What for?** Three people look at the same leaf.
+
+- The first asks: "How does a leaf make food?" She only wants to **know**. *Basic (fundamental) research.*
+- The second asks: "Can we build a solar cell like a leaf?" He wants to **use** it. *Applied research.*
+- The third is a gardener: "Why are the leaves in **my** garden yellow? I will try something this week." *Action research*: my own problem, here and now.
+
+**How?** Again a few scenes:
+
+- Read old letters to know how girls studied in 1900: **historical**.
+- Ask 2000 families how many hours they use the phone: **survey (descriptive)**. Nothing is changed.
+- Give one group a medicine and the other a sugar pill: **experiment**. You **change** something.
+- Compare smokers and non-smokers. You cannot order people to smoke; it has already happened: **ex post facto** (*after the fact*).
+- Study one single school for a year in every detail: **case study**.
+- Live with a tribe for a year: **ethnography**.
+
+::: try which kind?
+(a) You look at accidents of last year to find out if rain was a cause. (b) Doctors try a new vaccine on two groups. (c) A teacher changes the seating in her own noisy class and watches. (d) How many people in a town read a newspaper?
+---
+**(a)** Ex post facto: the accidents have happened. **(b)** Experimental. **(c)** Action research. **(d)** Survey (descriptive).
+:::
+
+**Numbers or words?** "72% are happy" is **quantitative** (quantity = how many). "Tell me about your happiest day" is **qualitative** (quality = how is it). The first asks many people a little, the second asks few people a lot.
+
 ## Kinds of research
 
 **By purpose**
@@ -68,6 +130,34 @@ That is research: not to believe, not to laugh, but to **test fairly**. The "sup
 
 **Variables:** **independent** (cause; you change it), **dependent** (effect; you measure it), **extraneous / confounding** (disturbing), **moderator, intervening**.
 
+## Sampling: tasting one spoon of soup
+
+You do not eat the whole pot to know if there is enough salt. You **stir** and take one spoon. The pot is the **population**, the spoon is the **sample**. And why do we stir? So that the spoon is like the pot. That is the whole secret of sampling.
+
+A school has 1000 pupils in 10 classes, and you want to ask 100 of them.
+
+- **Simple random:** all names in a box, draw 100.
+- **Systematic:** take the list and choose every 10th name.
+- **Stratified:** from **every** class draw 10 pupils. Each layer is there. (*Stratum* = layer, like a layered cake: you cut through **all** layers.)
+- **Cluster:** draw one class by lot and ask **all** of its pupils. (A *cluster* is a bunch of grapes: you take the **whole** bunch.)
+
+These four are **fair by chance**. The next ones are not:
+
+- **Convenience:** you ask those who stand near the gate.
+- **Purposive:** you choose the pupils who can tell you most.
+- **Quota:** "I need 50 boys and 50 girls", and then you take the first ones who come.
+- **Snowball:** you search people who lost their job. One leads you to the next, and the ball grows.
+
+::: check You ask only your friends on WhatsApp if they like online shopping. 95% say yes. Can you say "95% of Indians like it"?
+No. Your spoon was not stirred. It was a **convenience** sample: people like you, with a phone.
+:::
+
+::: try cake or grapes?
+(a) From each of the 14 districts 100 families are drawn. (b) Three villages are drawn, and every family there is visited.
+---
+**(a)** Cake: some from **every** layer = stratified. **(b)** Grapes: **whole** bunches = cluster.
+:::
+
 ## Sampling
 
 **Probability** (everyone has a known chance; results can be generalised):
@@ -79,6 +169,24 @@ That is research: not to believe, not to laugh, but to **test fairly**. The "sup
 - **Multistage:** state → district → school.
 
 **Non-probability:** **convenience** (easy to reach), **purposive** (chosen by judgement), **quota** (fixed numbers), **snowball** (one leads to the next; hidden groups).
+
+## Four kinds of numbers
+
+A shirt number 10 in football is not twice as good as number 5. A number can mean very different things. Ask three questions, one after the other:
+
+**1. Is there an order?** Blood groups A, B, O: no. They are only **names** → **nominal**.
+
+**2. Are the steps equal?** First, second, third in a race: there is an order, but the first may have won by an hour → **ordinal**.
+
+**3. Does zero mean "nothing"?** 0 °C does not mean "no heat" → **interval**. But 0 rupees means no money → **ratio**.
+
+::: try name, order, interval or ratio?
+(a) Pin code. (b) Your weight. (c) "Good, better, best". (d) The year 2026. (e) The number of children in a family.
+---
+**(a)** Nominal: it is only a name made of digits. **(b)** Ratio: 0 kg is nothing. **(c)** Ordinal. **(d)** Interval: the year 0 is not "no time". **(e)** Ratio.
+:::
+
+**What can you calculate?** With names you can only count which one is **most common** (mode). With an order you can find the **middle** one (median). With real numbers you can take the **average** (mean).
 
 ## Data and tools
 
@@ -94,6 +202,35 @@ That is research: not to believe, not to laugh, but to **test fairly**. The "sup
 | **Ordinal** | order | rank | **median** |
 | **Interval** | equal steps, no true zero | °C | **mean** |
 | **Ratio** | true zero | height, income | all |
+
+## Statistics without fear
+
+**The average can lie.** Five friends earn 20, 20, 25, 30 and 30 thousand a month. The average is 25. Now a film star with 975 thousand joins them. The new average: 1100 ÷ 6 = about 183 thousand. Nobody earns that! The **median** (the middle one) is still 27.5. So with very uneven data we use the median.
+
+**Standard deviation = how far from the middle.** Two bus lines both need 30 minutes on average. Line A: 29, 30, 31. Line B: 10, 30, 50. The average is the same, but you trust line A. Its spread is small: a **small standard deviation**.
+
+**Correlation = do they move together?**
+
+- Taller children are heavier: up and up → **positive** (towards +1).
+- More price, fewer buyers: up and down → **negative** (towards −1).
+- Shoe size and marks: nothing → near **0**.
+
+But moving together is not a **cause**. Where there are many umbrellas there are many wet streets. Umbrellas do not make the streets wet. The rain makes both.
+
+**The null hypothesis = "nothing special is happening".** Fisher first said: "Suppose the lady is only guessing." We begin with this boring sentence, $H_0$, and look if the data make it hard to believe.
+
+**The smoke alarm explains both errors:**
+
+- It rings, but there is no fire: false alarm = **type I error**.
+- There is a fire, but it is silent: missed = **type II error**.
+
+::: try alarm or silence?
+(a) A healthy man is told he is ill. (b) A guilty man goes free. ($H_0$: "he is healthy"; "he is innocent".) (c) A good machine is thrown away as faulty.
+---
+**(a)** False alarm: **type I**. **(b)** The fire was missed: **type II**. **(c)** False alarm: **type I**.
+:::
+
+**p < 0.05 in simple words:** "If nothing special were happening, a result like this would come less than 5 times in 100. So I do not believe any more that nothing is happening." We reject $H_0$.
 
 ## Statistics in ten lines
 
@@ -112,6 +249,30 @@ That is research: not to believe, not to laugh, but to **test fairly**. The "sup
 A true $H_0$ was rejected: **Type I**.
 :::
 
+## Honest work: five short stories
+
+- **Plagiarism:** Anu copies a page from the internet and does not say from where. She takes the **words** of another.
+- **Fabrication:** Binu should ask 100 people. He asks 20 and **invents** 80.
+- **Falsification:** Chitra has real data, but two numbers do not fit. She **changes** them.
+- **No consent:** Deepak films children for his study and tells nobody.
+- **Broken secrecy:** Esha writes the name of a patient in her thesis.
+
+::: check You use an idea from a book, but in your own words. Must you name the book?
+Yes. The **idea** is also somebody's work. New words are not enough.
+:::
+
+**A reference tells the reader where to look.** *References* = only what you **cited**. *Bibliography* = everything you **read** for it. The styles are only different orders of the same things: author, year, title, publisher.
+
+**h-index with an example.** A scientist has 5 papers with 10, 8, 5, 4 and 1 citations. Count down: 4 papers have at least 4 citations. Do 5 papers have at least 5? No. So $h=\mathbf4$.
+
+::: try h-index
+Six papers have 25, 6, 5, 3, 3 and 0 citations. Find h.
+---
+At least 3 citations: 5 papers, so 3 is fine. At least 4 citations: only 3 papers. **h = 3**.
+
+The one very famous paper with 25 does not help much. That is the idea of this index.
+:::
+
 ## Writing and ethics
 
 - **Thesis parts:** title, abstract, introduction, review, method, results, discussion, conclusion, references, appendix.
@@ -126,6 +287,37 @@ A true $H_0$ was rejected: **Type I**.
 ::: check Ice cream sales and drownings rise together. Does ice cream cause drowning?
 No. **Summer** causes both. Correlation is not cause.
 :::
+
+## Validity and reliability: the arrows
+
+Four girls shoot arrows at a target.
+
+1. All arrows close together, in the centre: **reliable and valid**.
+2. All close together, but in a corner: **reliable, not valid**.
+3. Spread over the whole wall: **not reliable**, and so also not valid.
+
+*Reliable* = always the same. *Valid* = at the right place.
+
+**How to test reliability:** give the same test again after two weeks (**test-retest**), compare the two halves of a test (**split-half**), or let two people judge the same thing (**inter-rater**).
+
+::: try reliable, valid, both?
+(a) A maths test with such difficult English that only English is tested. (b) Two teachers give the same essay 4 and 9 marks. (c) A ruler which is 1 cm too short.
+---
+**(a)** Not **valid**: it measures the wrong thing. **(b)** Not **reliable** (inter-rater). **(c)** Reliable, but not valid.
+:::
+
+## Big words, small meanings
+
+| Word | Think of |
+|---|---|
+| **Empirical** | "I looked and counted", not "I believe" |
+| **Positivism** | Society can be measured like a stone |
+| **Interpretivism** | First understand what it **means** for the people |
+| **Ontology** | What **is** there? |
+| **Epistemology** | How do I **know** it? |
+| **Triangulation** | Ask three witnesses, not one |
+| **Falsification** (Popper) | "All swans are white" can never be proved, but one black swan ends it |
+| **Hawthorne effect** | You clean your room because guests come. People change when they are watched |
 
 ## What the papers keep asking
 
@@ -194,6 +386,8 @@ Problem → review → hypothesis → design → data → analysis → conclusio
 :::
 
 ## Also asked in the exam
+
+**This part is for your second reading. Skip it the first time.**
 
 **Names to match:** Comte: positivism. Popper: **falsification** (a theory must be open to being proved false). Weber: interpretivism, *Verstehen*. **Hypothetico-deductive method:** observe → hypothesis → collect → analyse → accept or reject.
 

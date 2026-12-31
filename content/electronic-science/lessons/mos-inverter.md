@@ -50,9 +50,15 @@ $$V_T = V_{T0}+\gamma\left(\sqrt{2\phi_F+V_{SB}}-\sqrt{2\phi_F}\right)$$
 ::: example oxide capacitance
 **Question.** Find $C_{ox}$ for a 20 nm oxide.
 
-$\varepsilon_{ox} = 3.9\times8.85\times10^{-14} = 3.45\times10^{-13}$ F/cm, and $t_{ox} = 20$ nm $= 2\times10^{-6}$ cm.
+**Step 1.** *Formula.* $C_{ox}=\dfrac{\varepsilon_{ox}}{t_{ox}}$.
 
-$C_{ox} = 3.45\times10^{-13}/2\times10^{-6} = 1.726\times10^{-7}$ F/cm² $= \mathbf{172.6\ nF/cm^2}$.
+**Step 2.** *Permittivity of SiO₂.* $\varepsilon_{ox}=3.9\times8.85\times10^{-14}=3.45\times10^{-13}$ F/cm.
+
+**Step 3.** *Units first.* 1 nm = $10^{-7}$ cm, so 20 nm = $2\times10^{-6}$ cm.
+
+**Step 4.** *Divide.* $C_{ox}=\dfrac{3.45\times10^{-13}}{2\times10^{-6}}=1.726\times10^{-7}$ F/cm².
+
+**Step 5.** *Change F into nF.* 1 F = $10^9$ nF: $\mathbf{172.6\ nF/cm^2}$.
 
 This exact number was asked in November 2017.
 :::
@@ -103,9 +109,19 @@ $$V_M=\frac{V_{Tn}+r(V_{DD}-|V_{Tp}|)}{1+r},\qquad r=\sqrt{\frac{\beta_p}{\beta_
 If $\beta_n=\beta_p$ and the thresholds match, $V_M=V_{DD}/2$. Holes move about 2 to 3 times slower than electrons, so the **pMOS is made 2 to 3 times wider** to match.
 
 ::: example switching point
-$V_{DD}=5$ V, $V_{Tn}=|V_{Tp}|=1$ V, $\beta_p=\beta_n/4$. Then $r=0.5$.
+**Question.** $V_{DD}=5$ V, $V_{Tn}=|V_{Tp}|=1$ V, $\beta_p=\beta_n/4$. Where does the inverter switch?
 
-$V_M=(1+0.5\times4)/1.5=\mathbf{2.0\ V}$. A stronger nMOS pulls the switching point **down**.
+**Step 1.** *Formula.* $V_M=\dfrac{V_{Tn}+r(V_{DD}-|V_{Tp}|)}{1+r}$ with $r=\sqrt{\beta_p/\beta_n}$.
+
+**Step 2.** *Find r.* $\sqrt{1/4}=0.5$.
+
+**Step 3.** *Top.* $1+0.5\times(5-1)=1+2=3$.
+
+**Step 4.** *Bottom.* $1+0.5=1.5$.
+
+**Step 5.** *Divide.* $V_M=\dfrac3{1.5}=\mathbf{2.0\ V}$.
+
+**Remember.** A stronger nMOS pulls the switching point **down**.
 :::
 
 ## Power

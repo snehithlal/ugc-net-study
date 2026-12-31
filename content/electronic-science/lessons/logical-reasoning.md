@@ -8,6 +8,31 @@ Two friends walk in the hills. One points: *"Look, smoke. There is a fire on tha
 This little talk is about two thousand years old. It is the favourite example of the **Nyaya** thinkers of India, and in five steps it holds the whole science of reasoning: a claim, a reason, a universal rule with an example, its use, and the conclusion. In Greece, Aristotle was doing the same with *"All men are mortal; Socrates is a man…"*. This lesson joins both schools.
 :::
 
+## From zero: you do this every day
+
+"The milk smells bad, **so** we should not drink it." That is already an **argument**: a reason, and a conclusion.
+
+- The **reason** is called the **premise**: the milk smells bad.
+- What follows is the **conclusion**: we should not drink it.
+
+**How to find the conclusion?** Put "therefore" in front of each sentence. Where it sounds right, there is the conclusion.
+
+::: try find the conclusion
+"Take an umbrella. The sky is black, and yesterday it rained at this time."
+---
+"**Therefore** the sky is black"? No. "**Therefore** take an umbrella"? Yes.
+
+**Conclusion:** take an umbrella. It stands first here! The other two sentences are premises.
+:::
+
+**Two ways to think:**
+
+**From the rule down to one case (deduction).** *All buses of line 5 stop at the temple. This is line 5. So it stops at the temple.* If the rule is true, you are **certain**.
+
+**From cases up to a rule (induction).** *On Monday, Tuesday and Wednesday the bus was late. So this bus is always late.* That is only **probable**. Tomorrow it may be on time.
+
+**Valid or true?** *All cats can fly. Tom is a cat. So Tom can fly.* The first sentence is nonsense, but the **form** is right: **if** it were true, Tom could fly. So the argument is **valid**, though it is not **sound**.
+
 ## Argument: premises and conclusion
 
 **Premises** are the reasons; the **conclusion** is what they support. (Conclusion words: therefore, so, hence. Premise words: because, since, as.)
@@ -24,6 +49,39 @@ This little talk is about two thousand years old. It is the favourite example of
 **Abductive:** the best explanation (a doctor's diagnosis). **Analogical:** similar in some ways, so similar in others.
 
 **Analogy** compares two pairs: *bird : nest = bee : hive*. First say the relation in a short sentence ("a bird lives in a nest"), then look for the option with the same sentence. Common relations: worker and tool, part and whole, cause and effect, opposite, degree (warm : hot).
+
+## All, no, some: with a basket of fruit
+
+Only four kinds of sentences exist here. Think of a basket.
+
+| Letter | Sentence | What you see in the basket |
+|---|---|---|
+| **A** | **All** the mangoes are ripe. | not one green mango |
+| **E** | **No** mango is ripe. | not one ripe mango |
+| **I** | **Some** mangoes are ripe. | **at least one** ripe mango |
+| **O** | **Some** mangoes are **not** ripe. | at least one green mango |
+
+::: idea
+In logic "some" means **at least one, perhaps all**. In daily life we hear "some, but not all". Forget that for the exam.
+:::
+
+**When is "All mangoes are ripe" false?** You need to find only **one** green mango. So the exact opposite (**contradictory**) of A is O: "Some are not ripe". It is **not** "No mango is ripe".
+
+::: try what is the exact opposite?
+(a) All shops are closed. (b) No student is absent. (c) Some doors are open. (d) Some windows are not clean.
+---
+**Ask:** what is the least that I must find to call it false?
+
+**(a)** One open shop: **some shops are not closed**.
+
+**(b)** One absent student: **some students are absent**.
+
+**(c)** I must find that not one is open: **no door is open**.
+
+**(d)** I must find that every one is clean: **all windows are clean**.
+
+**Pattern:** all ↔ some not, no ↔ some.
+:::
 
 ## Categorical statements
 
@@ -47,6 +105,22 @@ This little talk is about two thousand years old. It is the favourite example of
 **Question.** "All birds fly" is false. Which one is surely true?
 
 The contradictory of A is **O**: "Some birds do not fly." E ("No bird flies") is not certain.
+:::
+
+## The square, slowly
+
+Take the sentence with teachers and tea. **Suppose A is true: "All teachers drink tea."**
+
+- E, "No teacher drinks tea"? **False**, of course.
+- I, "Some teachers drink tea"? **True**: if all do, then some do.
+- O, "Some teachers do not drink tea"? **False**.
+
+**Now suppose A is false.** Somebody does not drink tea, so **O is true**. But E and I? We **do not know**. Perhaps nobody drinks tea, perhaps half of them.
+
+**Suppose I is true: "Some teachers drink tea."** Then E is false. A and O: **we do not know**.
+
+::: idea
+From **true** above you may go down (all → some). From **false** below you may go up (if not even some, then not all). In every other case say: "not certain".
 :::
 
 ## Syllogism with circles
@@ -86,6 +160,40 @@ There are $4\times4\times4=64$ moods and 4 figures, so 256 forms. Only a few are
 
 **Uses of language:** *informative* (tells facts), *expressive* (shows feeling), *directive* (asks or orders).
 
+## Drawing circles, step by step
+
+**One circle for each word.**
+
+- *All A are B:* the small circle A **inside** the large circle B.
+- *No A is B:* two circles **apart**.
+- *Some A are B:* two circles that **overlap**.
+
+::: try all inside all
+All roses are flowers. All flowers need water. Do all roses need water?
+---
+**Draw:** roses inside flowers, flowers inside "need water".
+
+So roses are inside "need water" too. **Yes, it follows.**
+:::
+
+::: try some can deceive
+All doctors are graduates. Some graduates are singers. Are some doctors singers?
+---
+**Draw 1:** the singers touch the doctors. Then yes.
+
+**Draw 2:** the singers touch graduates **outside** the doctors. Then no.
+
+One drawing says no, so it does **not follow**. "Possible" is not enough.
+:::
+
+::: try with "no"
+No fish has fur. All cats have fur. Is a cat a fish?
+---
+**Draw:** fish and "has fur" are apart. Cats are inside "has fur".
+
+So cats and fish are apart: **No cat is a fish** follows.
+:::
+
 ## Common mistakes in arguments (fallacies)
 
 | Fallacy | Meaning |
@@ -100,6 +208,26 @@ There are $4\times4\times4=64$ moods and 4 figures, so 256 forms. Only a few are
 | **False cause (post hoc)** | after it, therefore because of it |
 | **False dilemma** | only two choices, though more exist |
 | **Red herring** | changes the subject |
+
+## Fallacies at the family table
+
+A fallacy is a bad argument that sounds good. You hear them every day:
+
+- "Don't ask **him** about money, he is divorced." → **ad hominem** (against the man).
+- "Everybody has this phone, so it is good." → **ad populum** (to the people).
+- "I washed my car and then it rained. So washing brings rain." → **post hoc** (after it, so because of it).
+- "Either you become a doctor or you are a failure." → **false dilemma** (only two ways).
+- "First one biscuit, then ten, then you never eat rice again." → **slippery slope**.
+- "He is honest because he says so, and an honest man does not lie." → **begging the question** (a circle).
+- "You want us to save water? So you want the garden to die!" → **straw man**.
+- "Why are you late?" "And who broke the cup yesterday?" → **red herring** (another topic).
+- "My neighbour from that town is rude, so they all are." → **hasty generalisation**.
+
+::: try name them
+(a) "This actor uses the medicine, so it helps." (b) "Nobody has proved that the water is bad, so it is surely clean." (c) "Every player is good, so the team is good."
+---
+**(a)** Appeal to a wrong authority. **(b)** Appeal to ignorance. **(c)** Composition: from the parts to the whole.
+:::
 
 ## Indian logic: how do we know?
 
@@ -142,6 +270,31 @@ There are $4\times4\times4=64$ moods and 4 figures, so 256 forms. Only a few are
 ::: check A friend says: "Don't listen to his plan for the exam; he failed once." Which fallacy?
 **Ad hominem.** The plan may still be good.
 :::
+
+## Six ways to know, in one morning
+
+Before you learn the Sanskrit names, live through this morning:
+
+1. You open the window and **see** the sun. → **Pratyaksha** (seeing, perception).
+2. You see smoke over the kitchen of the neighbour, so there is fire. → **Anumana** (inference).
+3. Somebody told you: "A mule looks like a small horse with long ears." On the road you see such an animal and know its name. → **Upamana** (comparison).
+4. The radio says that the train is late, and you believe it. → **Shabda** (trusted word).
+5. Your brother gets fat, but nobody ever sees him eat. So he eats secretly at night. → **Arthapatti** (the only explanation).
+6. You look on the shelf: the key is **not** there. → **Anupalabdhi** (you know what is missing).
+
+**How many does each school accept?** Go up one step at a time: **C**harvaka 1, **B**uddhists 2, **S**amkhya 3, **N**yaya 4, **P**rabhakara 5, **B**hatta and Advaita 6. A line to remember: "**C**lever **B**oys **S**tudy **N**yaya **P**erfectly **B**etter."
+
+**The five steps of Nyaya are like speaking in court:**
+
+| Step | In court | With the hill |
+|---|---|---|
+| Pratijna | what I claim | There is fire on the hill. |
+| Hetu | why | Because there is smoke. |
+| Udaharana | the rule, with an example | Where smoke is, there is fire, as in a kitchen. |
+| Upanaya | it fits here | This hill has such smoke. |
+| Nigamana | so it is proved | So there is fire on the hill. |
+
+**Vyapti** is the "always" in step 3. Without it nothing is proved. *Where smoke is, there is always fire* is a vyapti. *Where fire is, there is always smoke* is **not**: a red-hot iron ball has fire without smoke.
 
 ## What the papers keep asking
 
@@ -234,6 +387,8 @@ In the middle part: shaded means **No S are P** (E), × means **Some S are P** (
 :::
 
 ## Also asked in the exam
+
+**This part is for your second reading. Skip it the first time.**
 
 **Denotation (extension)** of a word: all the things it applies to. **Connotation (intension):** the qualities it means. More qualities, fewer things.
 

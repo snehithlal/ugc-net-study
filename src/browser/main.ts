@@ -5,6 +5,7 @@ import { setUpFormulaTest } from './formula-test.ts';
 import { setUpHome } from './home.ts';
 import { setUpLessonList } from './lesson-list.ts';
 import { setUpLessonPage } from './lesson/index.ts';
+import { setUpMeanings, setUpWordFilter } from './meanings.ts';
 import { setUpMockList } from './mock-list.ts';
 import { setUpNotesPage } from './notes-page.ts';
 import { setUpPlan } from './plan.ts';
@@ -15,7 +16,6 @@ import { setUpRevision } from './revise.ts';
 import { setUpSearch } from './search.ts';
 import { progress, save } from './store.ts';
 import { setUpTheme } from './theme.ts';
-import { setUpWordFilter, setUpWordMeanings } from './word-meanings.ts';
 
 // Every page
 setUpTheme();
@@ -25,7 +25,7 @@ setUpSubjectChoice((id) => {
   progress.subject = id;
   save();
 });
-setUpWordMeanings();
+setUpMeanings();
 
 // One page each. The name comes from <Layout page="...">, the element tells pages with the same name apart.
 const lesson = maybe('.topic');

@@ -40,7 +40,13 @@ $\eta$ = **intrinsic stand-off ratio** (0.5 to 0.8).
 ::: example UJT period
 **Question.** $R=10$ kΩ, $C=0.1$ µF, $\eta=0.632$. Find the period.
 
-$\ln\dfrac1{0.368}=1$. $T=RC=\mathbf{1\ ms}$: 1 kHz.
+**Step 1.** *Formula.* $T=RC\ln\dfrac1{1-\eta}$.
+
+**Step 2.** *The logarithm.* $1-0.632=0.368$, and $\ln\dfrac1{0.368}=1$.
+
+**Step 3.** *RC.* $10^4\times10^{-7}=10^{-3}$ s.
+
+**Answer.** $T=\mathbf{1\ ms}$, so 1000 pulses in one second: 1 kHz.
 :::
 
 **Which signal for the gate?**
@@ -69,7 +75,11 @@ $\ln\dfrac1{0.368}=1$. $T=RC=\mathbf{1\ ms}$: 1 kHz.
 ::: example di/dt inductor
 **Question.** Peak voltage 300 V and allowed $di/dt=50$ A/µs. Find L.
 
-$L=\dfrac V{di/dt}=\dfrac{300}{50\times10^6}=\mathbf{6\ \mu H}$.
+**Step 1.** *Formula.* $V=L\,\dfrac{di}{dt}$, so $L=\dfrac V{di/dt}$.
+
+**Step 2.** *Units first.* 50 A in one µs = $50\times10^6$ A in one second.
+
+**Step 3.** *Put in.* $L=\dfrac{300}{50\times10^6}=6\times10^{-6}$ H $=\mathbf{6\ \mu H}$.
 :::
 
 ## Series and parallel

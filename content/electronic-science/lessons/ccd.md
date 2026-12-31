@@ -49,7 +49,13 @@ $$\frac{Q_n}{Q_0}=\eta^n\approx1-n\epsilon\qquad\epsilon=1-\eta$$
 ::: example why 99.9% is not good enough
 **Question.** $\eta=0.999$. What part of the charge is left after 1000 transfers?
 
-$0.999^{1000}\approx e^{-1}=\mathbf{0.37}$. Two thirds are lost! So real CCDs have $\eta$ above 0.99999.
+**Step 1.** *Formula.* Charge that is left $=\eta^n$.
+
+**Step 2.** *Put in.* $0.999^{1000}$. For a calculator: 0.37. (Close to $e^{-1}$, because $1000\times0.001=1$.)
+
+**Answer.** Only **37%** arrives. Two thirds are lost!
+
+**Remember.** So real CCDs need $\eta$ above 0.99999.
 :::
 
 **Why is charge left behind?** Not enough time (clock too fast), and **traps** at the oxide interface. Two cures:

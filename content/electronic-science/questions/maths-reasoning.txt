@@ -128,3 +128,106 @@ $P=₹5000$.
 ~ Who is the only daughter of Meena's mother?
 = The only daughter of Meena's mother is Meena herself.
 So the man's mother is Meena.
+? E The HCF of 48 and 60 is
++ 12
+- 6
+- 240
+- 24
+~ The largest number that divides both.
+= $48=2\times2\times2\times2\times3$ and $60=2\times2\times3\times5$.
+Both have $2\times2\times3$.
+So the HCF is 12.
+? E Two bells ring every 8 and every 12 minutes. They ring together now. When do they ring together again?
++ after 24 minutes
+- after 20 minutes
+- after 96 minutes
+- after 4 minutes
+~ "Together again" means LCM.
+= Times of the first bell: 8, 16, 24. Times of the second: 12, 24.
+The first time in both lists is 24.
+? M The HCF of two numbers is 8 and their LCM is 96. One number is 32. The other is
++ 24
+- 12
+- 48
+- 64
+~ HCF × LCM = product of the two numbers.
+= $8\times96=768$.
+$768\div32=24$.
+? M The LCM of $\frac12$ and $\frac34$ is
++ $\frac32$
+- $\frac38$
+- $\frac14$
+- 3
+~ LCM of the tops ÷ HCF of the bottoms.
+= LCM of 1 and 3 is 3.
+HCF of 2 and 4 is 2.
+So $\frac32$.
+? M The smallest number that leaves the remainder 2 when divided by 3, by 4 and by 5 is
++ 62
+- 60
+- 58
+- 32
+~ First find a number that leaves nothing, then add the remainder.
+= LCM of 3, 4 and 5 is 60.
+$60+2=62$.
+? M If $x+\frac1x=4$, then $x^2+\frac1{x^2}$ is
++ 14
+- 16
+- 18
+- 12
+~ Square both sides. The middle part becomes 2.
+= $\left(x+\frac1x\right)^2=16$.
+$x^2+2+\frac1{x^2}=16$.
+Take 2 away: 14.
+? H If $x-\frac1x=5$, then $x^2+\frac1{x^2}$ is
++ 27
+- 23
+- 25
+- 10
+~ This time the middle part is −2.
+= $\left(x-\frac1x\right)^2=25$.
+$x^2-2+\frac1{x^2}=25$.
+Add 2: 27.
+? M The top of a 20 m high pole is seen at 45° from a point on the ground. How far is the point from the pole?
++ 20 m
+- 40 m
+- 10 m
+- 34.6 m
+~ tan 45° = 1.
+= $\tan45°=\frac{\text{height}}{\text{distance}}=1$.
+So distance = height = 20 m.
+? E The value of $\sin^230°+\cos^230°$ is
++ 1
+- 0.5
+- 2
+- 0.75
+~ The angle does not matter.
+= $\sin30°=\frac12$, its square is $\frac14$.
+$\cos30°=\frac{\sqrt3}2$, its square is $\frac34$.
+Together 1. This is so for every angle.
+? M A pipe fills a tank in 3 hours, a leak empties it in 6 hours. With both open, the tank is full in
++ 6 hours
+- 2 hours
+- 4.5 hours
+- 9 hours
+~ Think of a tank with 6 litres.
+= The pipe brings $6\div3=2$ litres an hour. The leak takes $6\div6=1$ litre an hour.
+1 litre an hour stays in.
+$6\div1=6$ hours.
+? H Two phones are sold for ₹9900 each. One brings 10% profit, the other 10% loss. In all there is
++ a loss of 1%
+- no profit and no loss
+- a profit of 1%
+- a loss of 2%
+~ Same selling price, same per cent: always a loss.
+= First cost: $9900\div1.1=9000$. Second cost: $9900\div0.9=11000$.
+Cost of both 20,000, received 19,800.
+Loss $200\div20000=1\%$.
+? E The sum of the numbers from 1 to 40 is
++ 820
+- 800
+- 780
+- 1640
+~ First plus last, times half the number of terms.
+= $1+40=41$. There are 20 such pairs.
+$20\times41=820$.

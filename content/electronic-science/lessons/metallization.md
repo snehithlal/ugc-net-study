@@ -56,7 +56,11 @@ A good wiring metal has low resistance, sticks to SiO₂, makes ohmic contact, i
 ::: example electromigration
 **Question.** A line lasts 10 years at a current density J. How long at 2J, at the same temperature?
 
-$MTTF\propto1/J^2$, so $10/4=\mathbf{2.5\ years}$.
+**Step 1.** *Rule (Black).* Life goes with $\dfrac1{J^2}$.
+
+**Step 2.** *The current is 2 times larger.* $2^2=4$, so the life is 4 times shorter.
+
+**Step 3.** *Put in.* $\dfrac{10}4=\mathbf{2.5\text{ years}}$.
 :::
 
 ## Packaging: the box

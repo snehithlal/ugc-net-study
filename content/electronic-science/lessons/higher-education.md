@@ -6,6 +6,22 @@ Around the year 640, a Chinese monk named Xuanzang (Hiuen Tsang) reached **Nalan
 About 1200 the university was destroyed. It is said that its library burned for three months. In 2014 classes began again at a new Nalanda, a few kilometres from the ruins. India's higher education is a very old story with a gap in the middle; this lesson fills both sides.
 :::
 
+## The whole topic as one long life
+
+Think of Indian higher education as an old woman who tells her life.
+
+**Childhood (before 1200).** "I sat at the feet of the teacher and lived in his house." (**Gurukula**) "Then I had great schools: **Takshashila**, **Nalanda**, **Vikramashila**. Students came from China." Then they were burned.
+
+**Youth under foreign rule (1781 to 1947).** "The British wanted clerks who know English." **Macaulay** (1835) said: English. **Wood** (1854) made a whole plan, and in **1857** came the first three universities: Calcutta, Bombay, Madras.
+
+**Grown up (from 1947).** "Now I decide myself. I ask wise people every few years." **Radhakrishnan** (1948): what is a university for? **UGC** (1953). **Kothari** (1964): one plan for school and college, 10+2+3.
+
+**Today (2020).** "I have a new plan: **NEP 2020**. The student can choose, stop and come back."
+
+::: idea
+Three men, three words: **Macaulay = English. Wood = the great plan (Magna Carta). Kothari = 10+2+3 and 6% of the national income.**
+:::
+
 ## Ancient centres
 
 | Centre | Where | Known for |
@@ -18,6 +34,19 @@ About 1200 the university was destroyed. It is said that its library burned for 
 | Kanchi, Mithila, Nadia | | Sanskrit, Nyaya |
 
 **Gurukula:** pupils lived with the teacher. *Shravana* (hear), *manana* (think), *nididhyasana* (deep meditation). **Upanayana** began Vedic study; **pabbajja** (entry) and **upasampada** (full order) in Buddhist education. **14 vidyas, 64 kalas.** Two kinds of knowledge: *para* and *apara*.
+
+## Ancient words, explained
+
+- **Guru** + **kula** (family): the pupils live **as a family** with the teacher. They help in the house and pay at the end (*dakshina*).
+- **Shravana, manana, nididhyasana:** hear it, think about it, make it your own. This is still the best way to study this website!
+- **Upanayana:** "to lead near": the day when a child is brought to the teacher.
+- **Vihara:** a Buddhist monastery. The large ones became universities.
+
+::: try which centre?
+(a) Panini and Chanakya were there; today it is in Pakistan. (b) A gatekeeper asked questions; Xuanzang studied there. (c) King Dharmapala built it. (d) It was in Gujarat.
+---
+**(a)** Takshashila, the **oldest**. **(b)** Nalanda. **(c)** Vikramashila. **(d)** Vallabhi.
+:::
 
 ## British time
 
@@ -53,6 +82,23 @@ About 1200 the university was destroyed. It is said that its library burned for 
 | 2015 | **NIRF** |
 | **2020** | **NEP 2020** (chair of the draft committee: **K. Kasturirangan**) |
 
+## Commissions: who said what?
+
+A **commission** is a group of wise people. The government asks them a question, they travel and listen, and then they write a report.
+
+| Whom do you ask? | The one thing to remember |
+|---|---|
+| **Radhakrishnan** (1948-49) | **universities**; a UGC should be made |
+| **Mudaliar** (1952-53) | **secondary** school |
+| **Kothari** (1964-66) | **everything**: 10+2+3, "the destiny of India is being shaped in her classrooms" |
+| **Yashpal** (1993 and 2009) | "learning **without burden**"; renew the universities |
+| **Knowledge Commission** (2005, Sam Pitroda) | India as a **knowledge** society |
+| **Kasturirangan** (2019) | wrote the draft for **NEP 2020** |
+
+::: check Which commission spoke about the whole of education, from the first class to the university?
+**Kothari**, 1964 to 1966.
+:::
+
 ## NEP 2020
 
 - School **5+3+3+4** in place of 10+2.
@@ -63,6 +109,31 @@ About 1200 the university was destroyed. It is said that its library burned for 
 - One regulator, a **National Research Foundation** (now **ANRF**, Act of 2023).
 - Mother tongue at least to class 5; Indian Knowledge Systems; 6% of GDP; "light but tight" regulation.
 - Four-year integrated B.Ed.
+
+## NEP 2020 in the life of one girl
+
+**Lakshmi is three years old.** She goes to a play school (NEP begins at 3: **5 + 3 + 3 + 4**). In the first classes she learns in her **mother tongue**. From class 6 she also learns a craft and a little coding.
+
+**At 18 she goes to college.** She likes physics **and** music, and she may take both (**multidisciplinary**).
+
+**After one year** her father falls ill and she must stop. Before, everything would be lost. Now she gets a **certificate** (multiple **exit**).
+
+**Two years later** she comes back (multiple **entry**). Her credits have waited in the **Academic Bank of Credits**, like money.
+
+| She stops after | She gets |
+|---|---|
+| 1 year | certificate |
+| 2 years | diploma |
+| 3 years | bachelor's degree |
+| 4 years | bachelor's degree with honours or research |
+
+**And the country?** By **2035** one half of all young people (**GER 50%**) shall study, and **6%** of the national income shall go to education.
+
+::: try numbers of NEP
+(a) 5 + 3 + 3 + 4: how many years in all? (b) GER aim and year? (c) What does a student get after 2 years?
+---
+**(a)** 15 years, from 3 to 18. **(b)** 50% by 2035. **(c)** A diploma.
+:::
 
 ## Kinds of programmes
 
@@ -75,6 +146,16 @@ About 1200 the university was destroyed. It is said that its library burned for 
 - **Environmental education:** the Supreme Court ordered it for all levels (M. C. Mehta case, 1991), and UGC gives a compulsory course for undergraduates. Aims: awareness, knowledge, attitude, skill, participation (**Tbilisi**, 1977).
 
 **Research after independence:** laboratories of **CSIR** (from 1942), DRDO 1958, ICSSR 1969, DST 1971, and now **ANRF** (2023), which gives money for research to universities as well.
+
+## GER with a small village
+
+In a village live 200 young people between 18 and 23. 60 of them go to a college.
+
+$$\text{GER}=\frac{60}{200}\times100=30\%$$
+
+That is about the number for the whole of India.
+
+**General, professional, vocational, technical?** *General:* BA, BSc: to know. *Professional:* doctor, lawyer, teacher: a profession with rules. *Technical:* engineer. *Vocational:* a trade for the hands: electrician, tailor, nurse's helper.
 
 ## How it is governed
 
@@ -110,6 +191,37 @@ About 1200 the university was destroyed. It is said that its library burned for 
 ::: check Which commission said "The destiny of India is now being shaped in her classrooms"?
 The **Kothari Commission** (1964-66).
 :::
+
+## Who does what? The family of councils
+
+Think of a large house with many servants. Each has **one** task:
+
+- **UGC:** gives money to universities and watches their standards.
+- **NAAC:** the **examiner of colleges**. It gives grades. (**A**ccreditation = a stamp "this is good".)
+- **NIRF:** makes the **list of ranks**, 1, 2, 3 …
+- **NTA:** makes **examinations** (also your NET!).
+- **AICTE:** **technical** colleges. **NCTE:** training of **teachers**. **BCI:** law. **NMC:** medicine.
+- **AIU:** says if a foreign degree is **equal** to an Indian one.
+- **NCERT:** **school** books.
+
+**Kinds of universities: who is the father?**
+
+| Kind | Made by |
+|---|---|
+| **Central** | a law of the **Parliament** in Delhi (BHU, JNU) |
+| **State** | a law of the **state** (Kerala University) |
+| **Deemed** | "counted as" one: the central government, on the advice of the UGC (IISc) |
+| **Private** | a state law, but with private money |
+
+**Who stands at the top?** The **Visitor** of a central university is the **President** of India. The **Chancellor** of a state university is mostly the **Governor**. The person who really does the daily work is the **Vice-Chancellor**.
+
+::: try who is responsible?
+(a) A college wants a grade. (b) A new engineering college wants to open. (c) You want to know if your cousin's London degree counts in India. (d) A university needs money for a library.
+---
+**(a)** NAAC. **(b)** AICTE. **(c)** AIU. **(d)** UGC.
+:::
+
+**Values, slowly.** The Constitution says what we owe each other. **Fundamental Rights** (what I may ask for) are in Part **III**. **Directive Principles** (what the state should try) are in Part **IV**. **Fundamental Duties** (what I should do) are in Part **IV-A**, Article 51A; there are **11**. The right to education for children from 6 to 14 is Article **21A**.
 
 ## What the papers keep asking
 
@@ -170,6 +282,8 @@ Takshashila, Nalanda, Vikramashila, Vallabhi with: Gujarat; Kumaragupta; Dharmap
 :::
 
 ## Also asked in the exam
+
+**This part is for your second reading. Skip it the first time.**
 
 **AICTE schemes:** PRAGATI (girls), SAKSHAM (specially-abled students), QIP (teachers' development), MODROB (modern laboratories).
 

@@ -53,7 +53,13 @@ The pattern of a dipole is a **doughnut**: strongest at right angles to the wire
 ::: example radiation resistance
 **Question.** A short dipole is $\lambda/20$ long. Find $R_r$.
 
-$80\pi^2(1/20)^2=790/400=\mathbf{1.97\ \Omega}$. So small that most power is lost in the wire: short antennas are inefficient.
+**Step 1.** *Formula.* $R_r=80\pi^2\left(\dfrac l\lambda\right)^2$.
+
+**Step 2.** *The fraction.* $\dfrac l\lambda=\dfrac1{20}$, its square is $\dfrac1{400}$.
+
+**Step 3.** *Put in.* $80\pi^2=790$, and $\dfrac{790}{400}=\mathbf{1.97\ \Omega}$.
+
+**What does it mean?** This is so small that most power is lost in the wire: short antennas are inefficient.
 :::
 
 ## Friis equation
@@ -65,7 +71,15 @@ $$P_r=P_tG_tG_r\left(\frac\lambda{4\pi d}\right)^2$$
 ::: example Friis
 **Question.** $P_t=10$ W, both gains 1, $\lambda=1$ m, $d=1$ km. Find the received power.
 
-$\left(\dfrac1{4\pi\times1000}\right)^2=6.33\times10^{-9}$. $P_r=\mathbf{63.3\ nW}$.
+**Step 1.** *Formula (Friis).* $P_r=P_tG_tG_r\left(\dfrac\lambda{4\pi d}\right)^2$.
+
+**Step 2.** *Units first.* 1 km = 1000 m.
+
+**Step 3.** *The bracket.* $\dfrac1{4\pi\times1000}=7.96\times10^{-5}$. Its square: $6.33\times10^{-9}$.
+
+**Step 4.** *Put in.* $P_r=10\times6.33\times10^{-9}=6.33\times10^{-8}$ W.
+
+**Step 5.** *Change W into nW.* $\mathbf{63.3\ nW}$.
 :::
 
 ## Families
@@ -132,21 +146,25 @@ A 2 m dish works at 10 GHz with an efficiency of 0.6. Find gain and beam width.
 ::: try gain and catching area
 An antenna has a gain of 100 at 3 GHz. How large is its effective aperture? How much does it catch from a wave of 1 mW/m²?
 ---
-**Step 1.** $\lambda=0.1$ m.
+**Step 1.** *Wavelength.* $\lambda=\dfrac{3\times10^8}{3\times10^9}=0.1$ m.
 
-**Step 2.** $A_e=\dfrac{G\lambda^2}{4\pi}=\dfrac{100\times0.01}{12.57}=\mathbf{0.0796\ m^2}$.
+**Step 2.** *Formula.* $A_e=\dfrac{G\lambda^2}{4\pi}$.
 
-**Step 3.** Power = density × area = $\mathbf{79.6\ \mu W}$.
+**Step 3.** *Put in.* $\dfrac{100\times0.01}{12.57}=\mathbf{0.0796\ m^2}$.
+
+**Step 4.** *Power = density × area.* $1\text{ mW/m}^2\times0.0796\text{ m}^2=0.0796$ mW $=\mathbf{79.6\ \mu W}$.
 :::
 
 ::: try cut your own dipole
 Make a half-wave dipole for FM radio at 100 MHz.
 ---
-**Step 1.** $\lambda=3$ m. Half is 1.5 m.
+**Step 1.** *Wavelength.* $\lambda=\dfrac{3\times10^8}{100\times10^6}=3$ m.
 
-**Step 2.** The real wire is about 5% shorter: $143/100=\mathbf{1.43\ m}$. Each arm 71.5 cm.
+**Step 2.** *Half of it.* 1.5 m.
 
-**Step 3.** Its resistance is 73 Ω, so 75 Ω cable fits almost exactly.
+**Step 3.** *The real wire is about 5% shorter.* $\dfrac{143}{100}=\mathbf{1.43\ m}$. Each arm: 71.5 cm.
+
+**Step 4.** *Resistance.* 73 Ω, so 75 Ω cable fits almost exactly.
 :::
 
 ## Also asked in the exam

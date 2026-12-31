@@ -25,7 +25,15 @@ $$H=\sum p_i\log_2\frac1{p_i}\text{ bits/symbol}$$
 ::: example entropy
 **Question.** Four symbols have probabilities 1/2, 1/4, 1/8, 1/8. Find H.
 
-$\frac12(1)+\frac14(2)+\frac18(3)+\frac18(3)=0.5+0.5+0.375+0.375=\mathbf{1.75\ bits}$. With equal probabilities it would be 2.
+**Step 1.** *Information of each symbol:* $\log_2\dfrac1p$. For 1/2: 1 bit. For 1/4: 2 bits. For 1/8: 3 bits.
+
+**Step 2.** *Formula.* H = sum of (probability × information).
+
+**Step 3.** *Put in.* $\tfrac12\times1=0.5$. $\;\tfrac14\times2=0.5$. $\;\tfrac18\times3=0.375$, twice.
+
+**Step 4.** *Add.* $0.5+0.5+0.375+0.375=\mathbf{1.75\text{ bits}}$.
+
+**Check.** With equal probabilities it would be 2, the largest possible.
 :::
 
 ## Source coding: remove the extra
@@ -56,7 +64,15 @@ S/N is a **ratio**. To convert dB: $S/N=10^{dB/10}$. (30 dB = 1000.)
 ::: example telephone line
 **Question.** B = 3.1 kHz and S/N = 30 dB. Find C.
 
-$3100\times\log_2(1001)=3100\times9.97=\mathbf{30.9\ kbit/s}$. This is why old modems stopped near 33.6 kbit/s.
+**Step 1.** *From dB to a plain number.* 30 dB: $10^{30/10}=1000$.
+
+**Step 2.** *Formula.* $C=B\log_2(1+S/N)$.
+
+**Step 3.** *The logarithm.* $\log_2(1001)=9.97$. (Nearly 10, because $2^{10}=1024$.)
+
+**Step 4.** *Put in.* $3100\times9.97=30900$ bit/s $=\mathbf{30.9\ kbit/s}$.
+
+**Trap.** Never put "30" into the formula. S/N must be a plain number, not dB.
 :::
 
 **Shannon's second theorem:** if $R<C$, codes exist that make the error as small as you like. If $R>C$, impossible.

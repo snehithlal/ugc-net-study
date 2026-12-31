@@ -225,3 +225,825 @@ autonomy, autonomous | The right to decide for oneself. | higher-education
 accreditation | An official check that an institution is good enough. | higher-education
 stakeholder, stakeholders | Everybody who is affected by a decision. | ict
 eutrophication | Too much fertiliser in water, so algae grow and fish die. | environment
+
+
+# Materials: the full name first
+Si | Silicon. The most used semiconductor. Band gap 1.12 eV, indirect. It is cheap, and it grows a very good oxide. | energy-bands | *
+Ge | Germanium. A semiconductor like silicon, used in the first transistors. Band gap 0.66 eV, so it leaks more when it is hot. | energy-bands | *
+GaAs | Gallium arsenide: gallium (group III) + arsenic (group V). Direct gap of 1.42 eV and fast electrons: for LEDs, lasers and microwave parts. | energy-bands | *
+InSb | Indium antimonide: indium + antimony (Sb is its Latin name, stibium). Very small gap, 0.17 eV, and very fast electrons. Used for infrared detectors and Hall sensors. | energy-bands | *
+InAs | Indium arsenide: indium + arsenic. Small gap of 0.36 eV, fast electrons. For infrared detectors. | energy-bands | *
+InP | Indium phosphide: indium + phosphorus. Direct gap of 1.35 eV. For lasers and fast parts of fibre links. | energy-bands | *
+GaP | Gallium phosphide: gallium + phosphorus. Indirect gap of 2.26 eV. For red and green LEDs. | energy-bands | *
+GaN | Gallium nitride: gallium + nitrogen. Wide direct gap of 3.4 eV. For blue LEDs and strong, fast power transistors. | led-lcd | *
+AlAs | Aluminium arsenide: aluminium + arsenic. Indirect gap of 2.16 eV. Mixed with GaAs to make AlGaAs. | energy-bands | *
+AlP | Aluminium phosphide: aluminium + phosphorus. Wide indirect gap, about 2.45 eV. | energy-bands | *
+AlN | Aluminium nitride: aluminium + nitrogen. Very wide gap of about 6.2 eV. It insulates, but carries heat well. | emerging-materials | *
+AlGaAs, GaAlAs | Aluminium gallium arsenide: GaAs in which some gallium is replaced by aluminium. Its gap is wider than that of GaAs, and both fit together like two bricks. | low-dimensional | *
+AlGaN | Aluminium gallium nitride: GaN with some aluminium. A wider gap than GaN. | low-dimensional | *
+AlGaInP, InAlGaP | Aluminium gallium indium phosphide: a mixture for bright red, orange and yellow LEDs. | led-lcd | *
+GaAsP | Gallium arsenide phosphide: a mixture of GaAs and GaP. The mixture decides the colour, red to yellow. | led-lcd | *
+InGaN | Indium gallium nitride: a mixture of InN and GaN. For blue and green LEDs, and so also for white ones. | led-lcd | *
+InGaAs, GaInAs | Indium gallium arsenide: a mixture for detectors of infrared light around 1550 nm. | optical | *
+InGaAsP | Indium gallium arsenide phosphide: a mixture for lasers at 1300 and 1550 nm, the colours used in glass fibres. | optical | *
+GaInP | Gallium indium phosphide: the top layer of the best solar cells. | solar-cell | *
+SiC | Silicon carbide: silicon + carbon. Wide gap of about 3 eV. For high voltage, high temperature and electric cars. | emerging-materials | *
+SiGe | Silicon-germanium: silicon with some germanium. A smaller gap than silicon; used in the base of fast transistors. | bjt-biasing | *
+ZnO | Zinc oxide: zinc + oxygen. Transparent, with a wide gap of 3.3 eV. For sensors, UV light and clear electronics. | emerging-materials | *
+CdTe | Cadmium telluride: cadmium + tellurium. Gap of 1.45 eV. For thin film solar cells. | solar-cell | *
+CdS | Cadmium sulphide: cadmium + sulphur. For light sensors (LDR) and thin solar cells. | energy-bands | *
+CdSe | Cadmium selenide: cadmium + selenium. For quantum dots. | low-dimensional | *
+PbTe | Lead telluride: lead (Pb) + tellurium. Small gap. For infrared detectors and heat to electricity converters. | energy-bands | *
+CIGS | Copper indium gallium selenide: a material for thin film solar cells. | solar-cell | *
+IGZO | Indium gallium zinc oxide: a transparent semiconductor for the small transistors behind a screen. | thin-films | *
+MoS₂ | Molybdenum disulphide: a semiconductor that can be one layer thin, like graphene, but with a band gap. | emerging-materials | *
+Ga₂O₃ | Gallium oxide: a very wide gap of about 4.8 eV, for high voltage. | emerging-materials | *
+CNT | Carbon nanotube: a sheet of graphene rolled into a tiny tube. | emerging-materials | *
+SWCNT | Single-walled carbon nanotube: one rolled sheet. | emerging-materials | *
+MWCNT | Multi-walled carbon nanotube: several tubes inside each other. | emerging-materials | *
+SiO₂ | Silicon dioxide: silicon + oxygen, the same stuff as glass and sand. The usual insulator in chips. | oxidation-lithography | *
+Si₃N₄ | Silicon nitride: silicon + nitrogen. A hard, dense insulator that stops water, sodium and oxygen. | thin-films | *
+Al₂O₃ | Aluminium oxide (alumina): a hard insulator. | thin-films | *
+HfO₂ | Hafnium dioxide: an insulator with a high dielectric constant (about 25). It replaces SiO₂ under the gate of small transistors. | mos-scaling | *
+TiO₂ | Titanium dioxide (rutile): white powder with a very high dielectric constant. | electrostatics | *
+Ta₂O₅ | Tantalum pentoxide: an insulator with a high dielectric constant, for small capacitors. | thin-films | *
+BaTiO₃ | Barium titanate: a ceramic that keeps its electric polarisation (ferroelectric). For capacitors. | electrostatics | *
+PZT | Lead zirconate titanate (Pb, Zr, Ti): the most used piezoelectric ceramic. Press it, and it gives a voltage. | transducers-bridges | *
+ITO | Indium tin oxide: transparent and conducting. The clear electrode of screens and solar cells. | led-lcd | *
+PET | Polyethylene terephthalate: the clear plastic of water bottles. Base for flexible displays. | led-lcd | u1 u2 *
+PMMA | Polymethyl methacrylate (acrylic glass): a resist for electron beams. | oxidation-lithography | *
+TiN | Titanium nitride: a hard, conducting film. It keeps metals from mixing with silicon. | metallization | *
+TaN | Tantalum nitride: a barrier film that stops copper from moving into the oxide. | metallization | *
+CoSi₂ | Cobalt silicide: metal + silicon with a very small resistance, for contacts. | metallization | *
+NiSi | Nickel silicide: like cobalt silicide, for the smallest transistors. | metallization | *
+TiSi₂ | Titanium silicide: metal + silicon, for contacts with small resistance. | metallization | *
+SiH₄ | Silane: silicon + hydrogen, a gas. It brings silicon in CVD. | crystal-growth | *
+SiCl₄ | Silicon tetrachloride: a liquid that brings silicon in epitaxy. | crystal-growth | *
+SiHCl₃ | Trichlorosilane: silicon, hydrogen and chlorine. It is distilled to make very pure silicon. | crystal-growth | *
+HCl | Hydrochloric acid, or hydrogen chloride gas. It cleans, and it etches silicon. | crystal-growth | *
+HF | Hydrofluoric acid: dissolves SiO₂ but not silicon. Very dangerous for the skin. | doping-etching | u2 *
+KOH | Potassium hydroxide: a strong base. It etches silicon much faster in some directions than in others. | doping-etching | *
+HNO₃ | Nitric acid. With HF it etches silicon equally in all directions. | doping-etching | *
+BBr₃ | Boron tribromide: a liquid source of boron, for P-type doping. | doping-etching | *
+B₂H₆ | Diborane: boron + hydrogen, a gas for P-type doping. | doping-etching | *
+POCl₃ | Phosphorus oxychloride: a liquid source of phosphorus, for N-type doping. | doping-etching | *
+PH₃ | Phosphine: phosphorus + hydrogen, a poisonous gas for N-type doping. | doping-etching | *
+AsH₃ | Arsine: arsenic + hydrogen, a very poisonous gas for N-type doping. | doping-etching | *
+P₂O₅ | Phosphorus pentoxide: a solid source of phosphorus. | doping-etching | *
+BN | Boron nitride: here a solid disc that gives off boron for P-type doping. | doping-etching | u2 *
+CF₄ | Carbon tetrafluoride: a gas for dry etching of silicon and its oxide. | doping-etching | *
+SF₆ | Sulphur hexafluoride: a gas for fast dry etching of silicon. | doping-etching | u2 *
+HMDS | Hexamethyldisilazane: a liquid that helps the photoresist to stick to the wafer. | oxidation-lithography | *
+PSG | Phosphosilicate glass: SiO₂ with phosphorus. It flows when hot and makes steps smooth. | metallization | *
+BPSG | Borophosphosilicate glass: SiO₂ with boron and phosphorus. It flows at a lower temperature than PSG. | metallization | *
+AgCl | Silver chloride. Silver coated with it makes a quiet, steady electrode for ECG. | biomedical | *
+LiCl | Lithium chloride: a salt whose resistance changes with the moisture of the air. | process-measurement | *
+MQ | A family of cheap gas sensors (MQ-2, MQ-7). A tin oxide film changes its resistance when gas comes near. | mems-iot | *
+Al | Aluminium: a light metal that conducts well. For the wires on older chips. | metallization | u1 u2 *
+Cu | Copper: conducts better than aluminium. For the wires on modern chips. | metallization | u2 *
+Ta | Tantalum: a hard metal. Here a barrier around copper wires. | metallization | u2 *
+Constantan | An alloy of copper and nickel. Its resistance hardly changes with temperature. | process-measurement | *
+Chromel | An alloy of nickel and chromium, one wire of the type K thermocouple. | process-measurement | *
+Alumel | An alloy of nickel and aluminium, the other wire of the type K thermocouple. | process-measurement | *
+mica | A clear mineral that splits into thin sheets. It insulates well, also when hot. | electrostatics | *
+porcelain | A hard white ceramic, like a teacup. For insulators on power lines. | electrostatics | *
+steatite | A ceramic made from soapstone, with little loss at high frequency. | electrostatics | *
+
+# Laws, rules, principles and effects
+Pauli's rule, Pauli exclusion principle, Pauli | Pauli exclusion principle: no two electrons in the same system can be in exactly the same state. Think of seats in a cinema: one person for each seat, so the next one must take another seat. This is why energy levels split and make bands. | energy-bands | *
+Ohm's law | The current through a resistor grows in step with the voltage: V = IR. Double the voltage, double the current. | basics-electricity | *
+Kirchhoff's current law, KCL | Kirchhoff's Current Law: what flows into a node also flows out. Like water at a pipe junction: nothing is lost. | basics-electricity | *
+Kirchhoff's voltage law, KVL | Kirchhoff's Voltage Law: go once round a loop, and all rises and drops of voltage add up to zero. Like a walk in the hills that ends where it began. | basics-electricity | *
+Schrödinger equation | The rule that says how an electron behaves as a wave. Solving it gives the energies that are allowed. | energy-bands | *
+Newton's law, Newton's second law | Force = mass × acceleration. A heavier thing needs a stronger push. | energy-bands | *
+Brillouin zone | The basic range of wave numbers k that an electron in a crystal needs. Everything outside only repeats it. | energy-bands | *
+Boltzmann approximation | A simpler form of the Fermi function. It is good when the energy is at least 3kT away from the Fermi level. | fermi-carriers | *
+Fermi-Dirac | The Fermi-Dirac function tells how likely it is that a state of energy E holds an electron: 1 far below the Fermi level, 0 far above, and one half exactly at it. | fermi-carriers | *
+Matthiessen's rule | Different obstacles slow the electrons independently. So their effects add: 1/µ = 1/µ₁ + 1/µ₂. The smallest mobility wins. | fermi-carriers | *
+Einstein relation | It links diffusion and drift: D/µ = kT/q. What spreads easily is also moved easily by a field. | fermi-carriers | *
+mass action law, law of mass action | In a semiconductor at rest, electrons × holes is always the same: n·p = nᵢ². More of one means less of the other. | fermi-carriers | *
+image force | A charge near a metal is pulled towards it, as if its mirror image with the opposite sign stood inside the metal. | metal-semiconductor | *
+Schottky effect | A strong field makes the barrier between metal and semiconductor a little lower, so more current passes. | metal-semiconductor | *
+Fermi level pinning | States at the surface hold the Fermi level at one place. So the barrier hardly depends on which metal you choose. | metal-semiconductor | *
+work function | The energy needed to pull an electron out of a metal. | metal-semiconductor | *
+Zener breakdown | A strong field in a very thin junction pulls electrons straight through (tunnelling). It happens below about 5 V. | zener-tunnel | *
+avalanche breakdown, avalanche | One fast electron knocks out another, both knock out more, like stones that start a landslide. It happens above about 6 V. | zener-tunnel | *
+impact ionisation | A fast electron hits an atom and sets another electron free. The first step of an avalanche. | zener-tunnel | *
+photovoltaic effect | Light makes electron-hole pairs, the field in the junction separates them, and a voltage appears. | solar-cell | *
+Shockley-Queisser limit | The best possible efficiency of a solar cell with one junction: about 33%. | solar-cell | *
+photoelectric effect | Light hits a metal and frees electrons. The colour (energy) of the light decides, not its strength. | characterization | *
+Shockley's equation | The formula of the JFET: the drain current falls with the square as the gate voltage goes to pinch-off. | jfet | *
+Early effect | A larger collector voltage makes the base thinner, so the collector current rises a little. Named after James Early. | bjt-biasing | *
+Miller effect | A small capacitance between input and output of an inverting amplifier looks (1 + gain) times larger at the input. It limits the high frequencies. | amplifiers | *
+Miller capacitance | The capacitance between input and output, seen enlarged by the gain at the input. See Miller effect. | amplifiers | *
+Moore's law | A remark by Gordon Moore (1965): the number of transistors on a chip doubles about every two years. | mos-scaling | *
+Dennard | Dennard scaling: if length, width, thickness and voltage all shrink by the same factor, the field and the power per area stay the same. | mos-scaling | *
+velocity saturation | In a strong field the electrons reach a top speed. More field does not make them faster. | mos-scaling | *
+body effect | A voltage between source and substrate raises the threshold voltage. | mosfet-basics | *
+Fick's laws, Fick's law | Fick's laws of diffusion. First: things flow from where there are many to where there are few. Second: how this changes with time. Like perfume in a room. | doping-etching | *
+Deal-Grove model | It tells how thick an oxide grows: first in step with time, later slower, because oxygen must pass the oxide that is already there. | oxidation-lithography | *
+Black's equation | It tells how long a thin wire on a chip lives. More current and more heat shorten its life. | metallization | *
+electromigration | A strong current pushes the metal atoms along, like a river moves sand. In the end the wire breaks. | metallization | *
+Bragg's law | X-rays reflected from layers of atoms add up only at certain angles: 2d sin θ = nλ. From the angle we find the distance of the layers. | characterization | *
+Moseley's law | The X-rays that an atom sends out depend in a simple way on its atomic number. So they tell which element it is. | characterization | *
+Scherrer's formula | Small crystals make wide X-ray peaks. From the width we find the size of the crystals. | characterization | *
+Thevenin's theorem | Any mixture of sources and resistors, seen from two points, behaves like one voltage source with one resistor in series. | network-theorems | *
+Norton's theorem | The same idea as Thevenin, but with one current source and a resistor in parallel. | network-theorems | *
+superposition | In a linear circuit let each source work alone, and add the results. | network-theorems | u3 u4 u7 *
+Tellegen | Tellegen's theorem: the powers of all branches of a network add up to zero. What the sources give, the others take. | network-theorems | *
+Millman | Millman's theorem: a quick formula for the voltage where several sources with resistors meet in one node. | network-theorems | *
+reciprocity | Exchange source and meter in a simple network, and the meter shows the same as before. | network-theorems | u3 u7 *
+Gibbs | Gibbs phenomenon: if you build a square wave from sines, an overshoot of about 9% stays at each jump, however many sines you take. | fourier | *
+Parseval's theorem | The energy of a signal is the same if you add it up in time or in frequency. | fourier | *
+Barkhausen criterion | An oscillator keeps going when the loop gain is exactly 1 and the signal comes back in step (phase 0° or 360°). Like pushing a swing at the right moment, just strongly enough. | oscillators | *
+De Morgan | De Morgan's laws: break the bar and change the sign. NOT (A OR B) = (NOT A) AND (NOT B). "Not tea or coffee" means "no tea and no coffee". | boolean-kmap | *
+Quine | Quine-McCluskey method: simplifies a logic function with tables, step by step. Good for a computer and many variables. | boolean-kmap | *
+Coulomb's law | Two charges pull or push each other. The force grows with both charges and falls with the square of the distance. | electrostatics | *
+Gauss's law | The flux out of a closed surface tells how much charge is inside. | electrostatics | *
+Poisson's equation | It gives the potential from the charge in a region. | electrostatics | *
+Laplace's equation | Poisson's equation for a place without charge. | electrostatics | *
+Biot-Savart law | It gives the magnetic field of a small piece of wire with a current. Add up all pieces to get the whole field. | magnetostatics | *
+Ampere's law | Go once round a wire: the magnetic field along this path tells how much current goes through. | magnetostatics | *
+Faraday's law | A changing magnetic flux makes a voltage. This is how a generator works. | magnetostatics | *
+Lenz's law, Lenz | The voltage made by a changing field always works against the change. Nature does not like change. | magnetostatics | *
+Lorentz force, Lorentz | The force on a moving charge in an electric and a magnetic field: F = q(E + v × B). | magnetostatics | *
+Fleming's left hand | Fleming's left hand rule for motors. Thumb = force, first finger = field, second finger = current. | motors | *
+eddy currents | Rings of current that a changing field makes inside a metal. They heat it. Thin sheets keep them small. | magnetostatics | *
+Maxwell's equations | Four equations that hold all of electricity and magnetism: two of Gauss, one of Faraday, one of Ampere. | maxwell | *
+Poynting theorem, Poynting's theorem | The energy balance of a field: what flows in = what is stored + what becomes heat. | maxwell | *
+Poynting vector | S = E × H. It shows where the energy of a wave goes, and how much per square metre. | maxwell | *
+displacement current | A changing electric field acts like a current, for example between the plates of a capacitor. Maxwell's great idea. | maxwell | *
+Helmholtz | Helmholtz equation: the wave equation for one single frequency. | plane-waves | *
+Snell's law, Snell | It tells how much light bends when it goes into another material: n₁ sin θ₁ = n₂ sin θ₂. | wave-optics | *
+Brewster angle, Brewster | At this angle one polarisation is not reflected at all. The reflected light is then fully polarised. | wave-optics | *
+Malus's law | Light through two polarising sheets: intensity goes with cos² of the angle between them. Crossed sheets: dark. | wave-optics | *
+Fresnel | Fresnel diffraction: the screen or the source is near, so the waves are curved. Named after a French engineer. | wave-optics | *
+Fraunhofer | Fraunhofer diffraction: source and screen are far away, so the waves are flat. | wave-optics | *
+Rayleigh scattering | Light is scattered by things much smaller than its wavelength. Blue is scattered most (1/λ⁴): that is why the sky is blue. | optical | *
+Rayleigh criterion | Two points can just be seen as two when the bright centre of one falls on the first dark ring of the other. | wave-optics | *
+Friis | Harald Friis. One formula gives the received power of a radio link, another the noise of amplifiers in a row. | antennas | *
+Faraday rotation | A magnetic field turns the direction of polarisation of a wave, for example in the ionosphere. | antennas | *
+Doppler | Doppler effect: a moving source changes the frequency. The horn of a passing train sounds first high, then low. | radar | *
+Carson's rule | The bandwidth of an FM signal is about 2 × (deviation + highest message frequency). | am-fm | *
+Shannon's formula | The highest error-free bit rate of a channel: C = B log₂(1 + S/N). | information-theory | *
+Shannon limit, Shannon's limit | Below −1.6 dB (Eb/N0) no code in the world can give error-free data. | information-theory | *
+Nyquist rate | Two samples for each period of the highest frequency: 2 × f(max). Fewer samples give a false signal. | sampling-dsp | *
+Nyquist plot | A drawing of the loop gain for all frequencies. How it goes round the point −1 tells if the system is stable. | control-stability | *
+Routh-Hurwitz, Routh test, Routh | Routh-Hurwitz test: a small table from the coefficients. It tells if a system is stable, without finding the roots. | control-stability | *
+Wiener-Khinchine theorem | The power spectrum of a signal is the Fourier transform of its autocorrelation. | noise | *
+Johnson | Johnson noise = thermal noise: the electrons in every resistor move because of heat, and this makes a small random voltage. | noise | u8 u4 u10
+Mason's rule | A formula that finds the gain of a signal flow graph in one step, from its paths and loops. | block-diagrams | *
+Seebeck effect | Two different metals joined at two places with different temperatures give a voltage. This is a thermocouple. | process-measurement | *
+Peltier | Peltier effect: the reverse of Seebeck. A current makes one joint cold and the other warm. | process-measurement | *
+Bernoulli | Bernoulli's principle: where a liquid flows faster, its pressure is lower. | process-measurement | *
+Einthoven triangle, Einthoven | The triangle of right arm, left arm and left leg around the heart, used for the ECG. | biomedical | *
+Korotkoff sounds, Korotkoff | The knocking sounds that a doctor hears in the arm while the cuff is slowly opened. The first is the upper, the last the lower blood pressure. | biomedical | *
+Casimir effect | Two plates extremely close together pull each other, although nothing is between them. It can make tiny machines stick. | mems-iot | *
+piezoresistive | It changes its electric resistance when it is pressed or bent. (Piezoelectric gives a voltage.) | mems-iot | *
+Curie temperature | Above this temperature a magnet loses its magnetism, and a ferroelectric its polarisation. | electrostatics | *
+Fowler-Nordheim | Fowler-Nordheim tunnelling: a very strong field pulls electrons through a thin oxide. Flash memory is erased this way. | memories | *
+Gajski | Gajski's Y-chart: a picture with three arms (behaviour, structure, geometry) that shows the steps of a chip design. | vlsi-layout | *
+quantum confinement | In a very thin layer the electron has no room, and only certain energies are left. Like a guitar string: a shorter string gives a higher tone. | low-dimensional | *
+de Broglie wavelength | Every moving particle is also a wave: λ = h / momentum. For electrons in a crystal about 10 to 50 nm. | low-dimensional | *
+phonon, phonons | A small packet of vibration (heat) of the crystal, as a photon is a small packet of light. | energy-bands | *
+effective mass | In a crystal the electron moves as if it were lighter or heavier than a free one. This apparent mass is its effective mass. | energy-bands | *
+density of states | How many places for electrons exist at each energy. Like the number of seats in each row. | fermi-carriers | *
+degenerate | Doped so heavily that the Fermi level lies inside the band. The semiconductor behaves nearly like a metal. | fermi-carriers | *
+lifetime | The average time that an electron or hole lives before it meets a partner and disappears. | fermi-carriers | u1 u2 *
+diffusion length | How far a carrier comes on average before it recombines. | fermi-carriers | *
+Dirac points | The places in graphene where valence and conduction band just touch. | emerging-materials | *
+ballistic transport | Electrons fly through without hitting anything, like a bullet. | emerging-materials | *
+population inversion | More electrons are up than down. Only then can light be made stronger in a laser. | optical | *
+thermal runaway | Heat makes more current, more current makes more heat, and so on until the transistor burns. | bjt-biasing | *
+crossover distortion | A small step in the wave near zero, because both transistors of a class B stage are off below 0.7 V. | amplifiers | *
+dead time | A waiting time: nothing happens at the output although the input has already changed. | bode | *
+metastability | A flip-flop cannot decide between 0 and 1 for a while, because its input changed too near to the clock. | flip-flops-counters | *
+race-around | A JK flip-flop with J = K = 1 toggles again and again while the clock is high. Cure: master-slave or edge triggering. | flip-flops-counters | *
+don't care | An input combination that never happens. In the K-map we may take it as 0 or 1, as we like. | boolean-kmap | *
+eigenvalues | The special numbers of a matrix. For a system they are its poles: they tell if it is stable. | state-variables | *
+evanescent | A wave that does not travel but dies out quickly, for example below cut-off. | waveguides | *
+population of states | How many of the available states are filled. | fermi-carriers | *
+stealth aircraft | An aeroplane whose shape and paint send very little radar echo back. | radar | *
+chatter | A comparator switches many times because noise crosses its level again and again. | comparators-schmitt | *
+fading | A radio signal becomes stronger and weaker, because many paths add and cancel. | mobile-satellite | *
+Rician | Rician fading: there is a direct path to the sender and also reflections. | mobile-satellite | *
+Erlang | A unit for telephone traffic. 1 Erlang = one line busy all the time. | mobile-satellite | *
+ferrite | A magnetic ceramic that hardly conducts. For cores at high frequency. | microwave-devices | *
+litz wire | A wire made of many thin insulated threads, so that high frequency current uses all of the copper. | plane-waves | *
+isotropic antenna | An imagined antenna that sends equally in all directions. We compare real antennas with it. | antennas | *
+gettering | Bad atoms are pulled away from the active part of a wafer to a place where they do no harm. | crystal-growth | *
+Miller indices | Three small numbers such as (100) or (111) that name a plane of a crystal. | crystal-growth | *
+damascene | Cut a trench, fill it with copper, polish the top flat. Named after old metal work from Damascus. | metallization | *
+dummy gauge | A second strain gauge that feels the same temperature but no force. It cancels the effect of temperature. | transducers-bridges | *
+magnetostriction, magnetostrictive | Some metals change their length a little in a magnetic field. | motion-force | *
+macroshock | An electric shock through the skin and the whole body. Dangerous from about 50 to 100 mA. | biomedical | *
+microshock | A tiny current directly at the heart, through a wire or tube. Already 20 to 100 µA can kill. | biomedical | *
+artefact, artefacts | A false signal in a recording that does not come from the body, for example from a moving cable. | biomedical | *
+
+# Short forms of Paper 2
+BJT | Bipolar Junction Transistor. A small base current controls a large collector current. Both electrons and holes take part. | basics-parts | *
+FET | Field Effect Transistor. A voltage at the gate controls the current. | jfet | *
+JFET | Junction Field Effect Transistor. The gate is a PN junction that squeezes the channel. | jfet | *
+MOSFET, MOSFETs | Metal Oxide Semiconductor Field Effect Transistor. The gate is insulated by a thin oxide. The switch in nearly every chip. | mosfet-basics | *
+MOS | Metal Oxide Semiconductor: three layers on each other, gate, insulator and silicon. | mosfet-basics | *
+CMOS | Complementary MOS. An nMOS and a pMOS work together: one is always off, so hardly any power is used at rest. | mos-inverter | *
+NMOS | N-channel MOS transistor. Electrons carry the current. On with a high gate voltage. | mos-inverter | *
+PMOS | P-channel MOS transistor. Holes carry the current. On with a low gate voltage. | mos-inverter | *
+MESFET | Metal Semiconductor Field Effect Transistor. Its gate is a Schottky contact. For microwaves, mostly in GaAs. | low-dimensional | *
+HEMT, HEMTs | High Electron Mobility Transistor. The electrons run in a very clean thin layer, so they are very fast. | low-dimensional | *
+MODFET | Modulation Doped FET: another name for the HEMT. | low-dimensional | *
+HFET | Heterostructure FET: another name for the HEMT. | low-dimensional | *
+HBT | Heterojunction Bipolar Transistor. Emitter and base are of different materials. Very fast. | bjt-biasing | *
+FinFET | A MOSFET whose channel stands up like the fin of a fish. The gate holds it from three sides. | mos-scaling | *
+TFT | Thin Film Transistor. Made on glass, one for each point of a screen. | thin-films | *
+LED, LEDs | Light Emitting Diode. Electrons and holes meet and give light. | led-lcd | *
+OLED | Organic Light Emitting Diode. Its light comes from thin organic films. | led-lcd | *
+LCD | Liquid Crystal Display. It makes no light itself; it only lets light pass or stops it. | led-lcd | *
+VCSEL | Vertical Cavity Surface Emitting Laser. The light comes out of the top. | led-lcd | *
+DBR | Distributed Bragg Reflector: a mirror of many thin layers. | led-lcd | *
+IC, ICs | Integrated Circuit: a whole circuit on one small piece of silicon. | metallization | *
+SSI | Small Scale Integration: up to about 10 gates on a chip. | metallization | *
+MSI | Medium Scale Integration: about 10 to 100 gates on a chip. | metallization | *
+LSI | Large Scale Integration: about 100 to 10,000 gates on a chip. | metallization | *
+VLSI | Very Large Scale Integration: more than about 10,000 gates on a chip. | metallization | *
+CZ | Czochralski method: a seed crystal is slowly pulled out of melted silicon. | crystal-growth | *
+FZ | Float Zone method: a hot ring moves along a silicon rod and cleans it. No crucible, so very pure. | crystal-growth | *
+MGS | Metallurgical Grade Silicon: about 98% pure. The raw material. | crystal-growth | *
+EGS | Electronic Grade Silicon: extremely pure, one foreign atom among a billion. | crystal-growth | *
+LEC | Liquid Encapsulated Czochralski: a liquid lid keeps arsenic from leaving. For GaAs crystals. | crystal-growth | *
+VPE | Vapour Phase Epitaxy: the crystal layer grows from gases. | crystal-growth | *
+LPE | Liquid Phase Epitaxy: the crystal layer grows from a melted solution. | crystal-growth | *
+MBE | Molecular Beam Epitaxy: beams of atoms build the crystal layer by layer in a very high vacuum. | crystal-growth | *
+MOCVD | Metal Organic Chemical Vapour Deposition: the metal comes as an organic gas. For LEDs and lasers. | crystal-growth | *
+CVD | Chemical Vapour Deposition: gases react on the hot surface and leave a film. | thin-films | *
+APCVD | CVD at normal air pressure (Atmospheric Pressure). Fast, but less even. | thin-films | *
+LPCVD | CVD at Low Pressure. Very even films, but hot. | thin-films | *
+PECVD | Plasma Enhanced CVD. A plasma gives the energy, so the wafer stays cooler (about 300 °C). | thin-films | *
+PVD | Physical Vapour Deposition: material is evaporated or knocked off and settles on the wafer. No chemical reaction. | thin-films | *
+ALD | Atomic Layer Deposition: one layer of atoms after the other. | thin-films | *
+RTA | Rapid Thermal Annealing: very hot for some seconds only. It heals the crystal, and the dopants hardly move. | doping-etching | *
+RIE | Reactive Ion Etching: gas chemistry and flying ions together. It cuts straight down. | doping-etching | *
+DRIE | Deep Reactive Ion Etching: cuts deep, narrow holes (Bosch process). | mems-iot | *
+UV | Ultraviolet: light with a wavelength shorter than violet. We cannot see it. | oxidation-lithography | *
+EUV | Extreme Ultraviolet: light of 13.5 nm, for the smallest chip patterns. | oxidation-lithography | *
+NA | Numerical Aperture: how wide a cone of light a lens or a fibre can take. | optical | u2 u8 *
+LOCOS | Local Oxidation of Silicon: thick oxide is grown only between the transistors, to keep them apart. | metallization | *
+STI | Shallow Trench Isolation: a small trench filled with oxide between two transistors. | metallization | *
+BGA | Ball Grid Array: a chip package with small solder balls below. | metallization | *
+TAB | Tape Automated Bonding: the chip is connected with copper strips on a tape. | metallization | u2 *
+XRD | X-Ray Diffraction: finds out how the atoms are arranged. | characterization | *
+SEM | Scanning Electron Microscope: an electron beam runs over the surface and gives a picture. | characterization | *
+TEM | Transmission Electron Microscope: electrons go through a very thin sample. It can show single rows of atoms. | characterization | u2 *
+HRTEM | High Resolution TEM: shows rows of atoms. | characterization | *
+AFM | Atomic Force Microscope: a tiny needle feels the surface, like a finger. | characterization | u1 u2 *
+STM | Scanning Tunnelling Microscope: measures the tunnel current between a needle and the surface. It sees atoms. | characterization | u1 u2 *
+EDX, EDS | Energy Dispersive X-ray analysis: tells which elements are in a sample. | characterization | *
+XPS, ESCA | X-ray Photoelectron Spectroscopy (old name ESCA): X-rays free electrons, and these tell which elements and bonds are at the surface. | characterization | *
+SIMS | Secondary Ion Mass Spectrometry: shoots away the surface and weighs the atoms. It finds the smallest impurities. | characterization | *
+FTIR | Fourier Transform Infrared spectroscopy: finds chemical bonds with infrared light. | characterization | *
+SAED | Selected Area Electron Diffraction: a pattern of points from a small area that shows the crystal. | characterization | *
+RBS | Rutherford Back-Scattering: helium ions bounce back from the sample and tell which atoms are there. | characterization | *
+DIBL | Drain Induced Barrier Lowering: in a short transistor the drain voltage helps to switch it on, although only the gate should. | mos-scaling | *
+LDD | Lightly Doped Drain: a softly doped zone near the drain that keeps the field small. | mos-scaling | *
+SOI | Silicon On Insulator: the transistors sit on oxide, so less leakage and less capacitance. | mos-scaling | *
+EOT | Equivalent Oxide Thickness: how thick a layer of SiO₂ would have the same capacitance. | mos-scaling | *
+CCD, CCDs | Charge Coupled Device: small packets of charge are handed on from one place to the next, like buckets of water. For cameras. | ccd | *
+DRC | Design Rule Check: a program tests if all distances in the layout are allowed. | vlsi-layout | *
+LVS | Layout Versus Schematic: a program tests if the layout is the same circuit as the drawing. | vlsi-layout | *
+EMF | Electromotive Force: the voltage of a source without load. | magnetostatics | *
+VCVS | Voltage Controlled Voltage Source: a source whose voltage depends on another voltage. | mesh-nodal | *
+CCVS | Current Controlled Voltage Source. | mesh-nodal | *
+VCCS | Voltage Controlled Current Source, for example a FET. | mesh-nodal | *
+CCCS | Current Controlled Current Source, for example a BJT. | mesh-nodal | *
+ROC | Region Of Convergence: the values of s or z for which the transform exists. | laplace | *
+DFT | Discrete Fourier Transform: N samples in, N frequency values out. | sampling-dsp | *
+FFT | Fast Fourier Transform: a quick way to calculate the DFT. | sampling-dsp | *
+DTFT | Discrete Time Fourier Transform: the spectrum of samples, for all frequencies. | sampling-dsp | *
+DSP | Digital Signal Processing: working on signals with numbers. | sampling-dsp | *
+FIR | Finite Impulse Response: a digital filter without feedback. Always stable. | sampling-dsp | *
+IIR | Infinite Impulse Response: a digital filter with feedback. Fewer calculations, but it can become unstable. | sampling-dsp | *
+PIV | Peak Inverse Voltage: the largest reverse voltage that a diode must bear. | rectifiers-regulators | *
+TUF | Transformer Utilisation Factor: how well a rectifier uses its transformer. | rectifiers-regulators | *
+LDO | Low Drop-Out regulator: it works even when the input is only a little higher than the output. | rectifiers-regulators | *
+GBW | Gain Bandwidth product: gain × bandwidth stays the same. More of one means less of the other. | op-amps | *
+PLL | Phase Locked Loop: a circuit whose oscillator follows the input exactly in step. | pll | *
+TTL | Transistor Transistor Logic: gates made of bipolar transistors, 5 V supply. | logic-families | *
+ECL | Emitter Coupled Logic: the fastest bipolar gates. They use much power. | logic-families | *
+RTL | Resistor Transistor Logic: the first, slow gates. | logic-families | *
+DTL | Diode Transistor Logic: the parent of TTL. | logic-families | *
+HTL | High Threshold Logic: for noisy places such as factories. | logic-families | *
+BiCMOS | Bipolar and CMOS on one chip: small power inside, strong output. | logic-families | *
+BCD | Binary Coded Decimal: each decimal digit gets its own 4 bits. 25 = 0010 0101. | boolean-kmap | *
+ASCII | American Standard Code for Information Interchange: a number for each letter. A = 65. | boolean-kmap | *
+SOP | Sum Of Products: AND first, then OR. For example AB + CD. | boolean-kmap | *
+POS | Product Of Sums: OR first, then AND. For example (A + B)(C + D). | boolean-kmap | *
+MSB | Most Significant Bit: the bit with the largest value, on the left. | boolean-kmap | *
+LSB | Least Significant Bit: the bit with the smallest value, on the right. | boolean-kmap | *
+SISO | Serial In, Serial Out. | shift-registers | *
+SIPO | Serial In, Parallel Out. | shift-registers | *
+PISO | Parallel In, Serial Out. | shift-registers | *
+PIPO | Parallel In, Parallel Out. | shift-registers | *
+LFSR | Linear Feedback Shift Register: makes a long row of bits that looks random. | shift-registers | *
+RAM | Random Access Memory: quick working memory. It forgets when the power goes off. | memories | *
+ROM | Read Only Memory: keeps its content without power. | memories | *
+SRAM | Static RAM: six transistors for each bit. Very fast, for the cache. | memories | *
+DRAM | Dynamic RAM: one transistor and one capacitor for each bit. It must be refreshed. | memories | *
+SDRAM | Synchronous DRAM: works in step with the clock. | memories | *
+PROM | Programmable ROM: can be written once. | memories | *
+EPROM | Erasable Programmable ROM: erased with ultraviolet light. | memories | *
+EEPROM | Electrically Erasable Programmable ROM: erased with a voltage, byte by byte. | memories | *
+MRAM | Magnetic RAM: stores bits in tiny magnets. | memories | *
+FeRAM | Ferroelectric RAM: stores bits in the polarisation of a crystal. | memories | *
+ReRAM | Resistive RAM: stores bits as high or low resistance. | memories | *
+CAM | Content Addressable Memory: you give the content, and it tells the place. | memories | *
+FIFO | First In, First Out: like people waiting at a counter. | memories | *
+LIFO | Last In, First Out: like a pile of plates. | memories | *
+SAR | Successive Approximation Register: finds the digital value bit by bit, like weighing with weights. | adc-dac | u5 u6 u10 *
+FSM | Finite State Machine: a circuit that goes from one state to another. | state-machines | *
+PLD | Programmable Logic Device: a chip whose logic you choose yourself. | pld-fpga | *
+PLA | Programmable Logic Array: AND part and OR part can both be programmed. | pld-fpga | *
+PAL | Programmable Array Logic: only the AND part can be programmed. | pld-fpga | *
+GAL | Generic Array Logic: like a PAL, but it can be erased and written again. | pld-fpga | *
+CPLD | Complex PLD: several PLDs on one chip. | pld-fpga | *
+FPGA, FPGAs | Field Programmable Gate Array: thousands of small logic blocks that you connect as you like. | pld-fpga | *
+LUT, LUTs | Look-Up Table: a small memory that holds the truth table. | pld-fpga | *
+ASIC | Application Specific Integrated Circuit: a chip made for one job only. | pld-fpga | *
+JTAG | Joint Test Action Group: a standard plug to test and load chips. | pld-fpga | *
+HDL | Hardware Description Language: a circuit written as text. | hdl | *
+VHDL | VHSIC Hardware Description Language (VHSIC: Very High Speed Integrated Circuit). | hdl | *
+CPU | Central Processing Unit: the part that does the calculating and gives the orders. | 8086-architecture | *
+ALU | Arithmetic Logic Unit: adds, subtracts and compares. | 8086-architecture | *
+BIU | Bus Interface Unit of the 8086: fetches instructions and data. | 8086-architecture | *
+EU | Execution Unit of the 8086: carries the instructions out. | 8086-architecture | *
+ALE | Address Latch Enable: a signal that says "the pins carry an address now, store it". | 8086-architecture | *
+BHE | Bus High Enable: a signal that switches on the upper half of the data bus. | 8086-architecture | *
+NMI | Non-Maskable Interrupt: it cannot be switched off. | 8086-interfacing | *
+ISR | Interrupt Service Routine: the small program that answers an interrupt. | 8086-interfacing | *
+DMA | Direct Memory Access: data go between device and memory without passing the CPU. | 8086-interfacing | *
+PPI | Programmable Peripheral Interface: the chip 8255 with three ports. | 8086-interfacing | *
+USART | Universal Synchronous Asynchronous Receiver Transmitter: the chip 8251 for serial data. | 8086-interfacing | *
+UART | Universal Asynchronous Receiver Transmitter: sends data bit by bit without a common clock. | 8051-timers-serial | *
+SFR, SFRs | Special Function Register: a register of the 8051 with a fixed job, such as a port or a timer. | 8051-architecture | *
+DPTR | Data Pointer: the 16-bit address register of the 8051. | 8051-architecture | *
+PSW | Program Status Word: the flags of the 8051. | 8051-architecture | *
+TMOD | Timer Mode register of the 8051. | 8051-timers-serial | *
+TCON | Timer Control register of the 8051. | 8051-timers-serial | *
+SCON | Serial Control register of the 8051. | 8051-timers-serial | *
+SBUF | Serial Buffer: the 8051 register for the byte that is sent or received. | 8051-timers-serial | *
+PCON | Power Control register of the 8051. | 8051-architecture | *
+SMOD | The top bit of PCON. If it is 1, the baud rate doubles. | 8051-timers-serial | *
+TEM | Transverse Electro-Magnetic wave: E and H stand across the direction of travel. | waveguides | u7 *
+TE | Transverse Electric: only E stands fully across the guide; H also has a part along it. | waveguides | u7 *
+TM | Transverse Magnetic: only H stands fully across the guide; E also has a part along it. | waveguides | u7 *
+EIRP | Effective Isotropic Radiated Power: power × antenna gain. | antennas | *
+HPBW | Half Power Beam Width: the angle between the two points where the power is one half. | antennas | *
+MUF | Maximum Usable Frequency: the highest frequency that the ionosphere still sends back. | antennas | *
+TWT | Travelling Wave Tube: a microwave amplifier with a very wide band. | microwave-devices | *
+IMPATT | Impact Avalanche Transit Time diode: a strong microwave source, but noisy. | microwave-devices | *
+TRAPATT | Trapped Plasma Avalanche Triggered Transit diode: high power at lower frequency. | microwave-devices | *
+BARITT | Barrier Injection Transit Time diode: weak, but quiet. | microwave-devices | *
+PRF | Pulse Repetition Frequency: how many pulses a radar sends in one second. | radar | *
+MTI | Moving Target Indicator: a radar that shows only things that move. | radar | *
+CW | Continuous Wave: a radar that sends without a pause. It measures speed. | radar | *
+AM | Amplitude Modulation: the message changes the height of the carrier. | am-fm | u8 *
+FM | Frequency Modulation: the message changes the frequency of the carrier. | am-fm | *
+PM | Phase Modulation: the message changes the phase of the carrier. | am-fm | u8 *
+DSB | Double Sideband: both sidebands are sent. | am-fm | *
+SSB | Single Sideband: only one sideband is sent. Half the bandwidth. | am-fm | *
+VSB | Vestigial Sideband: one sideband and a small rest (vestige) of the other. For TV pictures. | am-fm | *
+AGC | Automatic Gain Control: keeps the loudness the same for near and far stations. | receivers | *
+RF | Radio Frequency: the high frequency on which a signal travels. | receivers | u4 u7 u8 *
+LNA | Low Noise Amplifier: the first amplifier, near the antenna. It must add very little noise. | noise | *
+PSD | Power Spectral Density: how the power is spread over the frequencies. | noise | *
+ARQ | Automatic Repeat Request: "Please send it again." | error-coding | *
+FEC | Forward Error Correction: extra bits let the receiver repair errors by itself. | error-coding | *
+CRC | Cyclic Redundancy Check: the remainder of a division is sent along to find errors. | error-coding | *
+BCH | Bose-Chaudhuri-Hocquenghem code: corrects several errors. | error-coding | *
+LDPC | Low Density Parity Check code: comes very near to Shannon's limit. | error-coding | *
+PCM | Pulse Code Modulation: sample, round to a level, write as bits. | digital-modulation | *
+DPCM | Differential PCM: sends only the difference from the value that was expected. | digital-modulation | *
+DM | Delta Modulation: one bit for each sample: up or down. | digital-modulation | u8 *
+PAM | Pulse Amplitude Modulation: the height of the pulse carries the message. | digital-modulation | *
+PWM | Pulse Width Modulation: the width of the pulse carries the message or the power. | digital-modulation | *
+PDM | Pulse Duration Modulation: another name for PWM. | digital-modulation | *
+PPM | Pulse Position Modulation: the place of the pulse in time carries the message. | digital-modulation | *
+ASK | Amplitude Shift Keying: bits change the height of the carrier. | digital-modulation | *
+FSK | Frequency Shift Keying: bits change its frequency. | digital-modulation | *
+PSK | Phase Shift Keying: bits change its phase. | digital-modulation | *
+BPSK | Binary PSK: two phases, 1 bit for each symbol. | digital-modulation | *
+QPSK | Quadrature PSK: four phases, 2 bits for each symbol. | digital-modulation | *
+DPSK | Differential PSK: the change of phase carries the bit. | digital-modulation | *
+MSK | Minimum Shift Keying: FSK with the smallest possible step. | digital-modulation | *
+GMSK | Gaussian MSK: used in GSM telephones. | digital-modulation | *
+QAM | Quadrature Amplitude Modulation: amplitude and phase together. | digital-modulation | *
+ISI | Intersymbol Interference: one symbol runs into the next. | digital-modulation | *
+TDM | Time Division Multiplexing: the signals take turns in time. | multiplexing | *
+FDM | Frequency Division Multiplexing: each signal has its own frequency band. | multiplexing | *
+WDM | Wavelength Division Multiplexing: several colours in one fibre. | optical | *
+DWDM | Dense WDM: many colours very close together. | optical | *
+CWDM | Coarse WDM: few colours with wide gaps. Cheap. | optical | *
+FDMA | Frequency Division Multiple Access: each user has a frequency. | multiplexing | *
+TDMA | Time Division Multiple Access: each user has a time slot. | multiplexing | *
+CDMA | Code Division Multiple Access: all speak at once, each with a different code. | multiplexing | *
+SDMA | Space Division Multiple Access: each user has a direction of the antenna. | multiplexing | *
+OFDM | Orthogonal Frequency Division Multiplexing: data spread over many narrow carriers that do not disturb each other. For Wi-Fi and 4G. | multiplexing | *
+OFDMA | OFDM where the carriers are shared among several users. | multiplexing | *
+FHSS | Frequency Hopping Spread Spectrum: the frequency jumps in a secret order. | multiplexing | *
+DSSS | Direct Sequence Spread Spectrum: each bit is multiplied by a fast code. | multiplexing | *
+OSI | Open Systems Interconnection: a model with seven layers for networks. | data-communication | *
+LAN | Local Area Network: one house or office. | data-communication | *
+MAN | Metropolitan Area Network: one city. | data-communication | u8 *
+WAN | Wide Area Network: countries, the whole world. | data-communication | *
+TCP | Transmission Control Protocol: makes sure that all data arrive in the right order. | data-communication | *
+UDP | User Datagram Protocol: quick, without any check. For video and calls. | data-communication | *
+DNS | Domain Name System: finds the number that belongs to a web address. | data-communication | *
+FTP | File Transfer Protocol: for sending files. | data-communication | *
+SMTP | Simple Mail Transfer Protocol: for sending mail. | data-communication | *
+HTTP | HyperText Transfer Protocol: for web pages. | data-communication | *
+GSM | Global System for Mobile communication: the second generation (2G). | mobile-satellite | *
+GPS | Global Positioning System: finds your place with satellites. | mobile-satellite | *
+GEO | Geostationary Earth Orbit: 36,000 km high. The satellite seems to stand still. | mobile-satellite | *
+LEO | Low Earth Orbit: some hundred km high. Short delay, but it moves quickly. | mobile-satellite | *
+MEO | Medium Earth Orbit: for example 20,000 km for GPS. | mobile-satellite | *
+HLR | Home Location Register: the home list of all customers of a network. | mobile-satellite | *
+VLR | Visitor Location Register: the list of visitors in an area. | mobile-satellite | *
+MIMO | Multiple Input Multiple Output: several antennas on both sides. | mobile-satellite | *
+VSAT | Very Small Aperture Terminal: a small satellite dish for an office. | mobile-satellite | *
+APD | Avalanche Photo Diode: a light detector that multiplies the current by an avalanche. | optical | *
+PIN | P-Intrinsic-N: a diode with an undoped layer in the middle. | optical | *
+EDFA | Erbium Doped Fibre Amplifier: makes light stronger inside the fibre, near 1550 nm. | optical | *
+IoT | Internet of Things: devices with sensors that send their data over the internet. | iot | *
+MQTT | Message Queuing Telemetry Transport: a light way for IoT devices to publish and receive data. | iot | *
+CoAP | Constrained Application Protocol: a small version of HTTP for IoT. | iot | *
+RFID | Radio Frequency Identification: a tag without battery that answers by radio. | iot | *
+NFC | Near Field Communication: works over some centimetres, as when you pay by phone. | iot | *
+SCR, SCRs | Silicon Controlled Rectifier: a diode that begins to conduct only after a pulse at its gate. | power-devices | *
+TRIAC | Triode for Alternating Current: conducts both ways after a gate pulse. | power-devices | *
+DIAC | Diode for Alternating Current: conducts both ways above about 30 V. It has no gate. | power-devices | *
+GTO | Gate Turn-Off thyristor: the gate can also switch it off. | power-devices | *
+IGBT | Insulated Gate Bipolar Transistor: controlled like a MOSFET, strong like a BJT. | power-devices | *
+LASCR | Light Activated SCR: light switches it on. | power-devices | *
+UJT | Unijunction Transistor: gives sharp pulses to fire an SCR. | scr-triggering | *
+SMPS | Switched Mode Power Supply: a transistor switches very quickly. Small, light and cool. | smps-ups | *
+UPS | Uninterruptible Power Supply: a battery takes over when the mains fails. | smps-ups | *
+EMI | Electromagnetic Interference: a device disturbs others by radio waves. | smps-ups | *
+BLDC | Brushless DC motor: electronics take the place of the brushes. | motors | *
+PID | Proportional, Integral, Derivative: a controller that looks at the error now, in the past and in the near future. | pid | *
+BIBO | Bounded Input, Bounded Output: a system is stable if a limited input always gives a limited output. | control-stability | *
+RTD, RTDs | Resistance Temperature Detector: a platinum wire whose resistance rises with temperature. | process-measurement | *
+RVDT | Rotary Variable Differential Transformer: like the LVDT, but for angles. | motion-force | *
+PMMC | Permanent Magnet Moving Coil: the classic pointer meter for DC. | electrical-measurement | *
+CRO | Cathode Ray Oscilloscope: draws voltage against time on a screen. | instruments-cro | *
+CRT | Cathode Ray Tube: the glass tube with the electron beam and the screen. | instruments-cro | *
+DSO | Digital Storage Oscilloscope: samples the signal and keeps it in memory. | instruments-cro | *
+DMM | Digital Multimeter: measures voltage, current and resistance and shows numbers. | instruments-cro | *
+ECG | Electrocardiogram: the electric signal of the heart, about 1 mV. | biomedical | *
+EEG | Electroencephalogram: the electric signal of the brain, some µV. | biomedical | *
+EMG | Electromyogram: the electric signal of the muscles. | biomedical | *
+EOG | Electro-oculogram: the electric signal of eye movements. | biomedical | *
+ERG | Electroretinogram: the electric answer of the retina to light. | biomedical | *
+MRI | Magnetic Resonance Imaging: pictures of the body with a strong magnet and radio waves. | biomedical | *
+MEMS | Micro Electro-Mechanical Systems: tiny machines on a chip, such as the motion sensor in your phone. | mems-iot | *
+NEMS | Nano Electro-Mechanical Systems: the same, but still a thousand times smaller. | mems-iot | *
+LIGA | German: Lithographie, Galvanoformung, Abformung (lithography, plating, moulding): makes high, narrow metal parts. | mems-iot | *
+DMD | Digital Micromirror Device: thousands of tiny mirrors, in projectors. | mems-iot | *
+IMU | Inertial Measurement Unit: accelerometer and gyroscope together. | mems-iot | *
+IBM | International Business Machines: a large American computer company. | 8086-architecture | *
+IEEE | Institute of Electrical and Electronics Engineers: it makes many technical standards. | hdl | *
+
+# Paper 1: words and short forms
+NEP | National Education Policy (2020): the present plan for schools and colleges in India. | higher-education | *
+GER | Gross Enrolment Ratio: how many of 100 young people (18 to 23) study in higher education. | higher-education | *
+UGC | University Grants Commission: looks after universities and gives them money. | higher-education | *
+AICTE | All India Council for Technical Education: looks after engineering and technical colleges. | higher-education | *
+NCTE | National Council for Teacher Education: looks after the training of teachers. | higher-education | *
+NAAC | National Assessment and Accreditation Council: checks the quality of colleges. | higher-education | *
+NIRF | National Institutional Ranking Framework: ranks universities every year. | higher-education | *
+NTA | National Testing Agency: holds UGC NET and other examinations. | higher-education | *
+NCERT | National Council of Educational Research and Training: makes school books. | higher-education | *
+AIU | Association of Indian Universities: says which degrees are equal. | higher-education | *
+AISHE | All India Survey on Higher Education: counts colleges and students every year. | higher-education | *
+RUSA | Rashtriya Uchchatar Shiksha Abhiyan: money for state universities. Now PM-USHA. | higher-education | *
+ANRF | Anusandhan National Research Foundation: gives money for research (since 2023). | higher-education | *
+CSIR | Council of Scientific and Industrial Research. | higher-education | *
+ICSSR | Indian Council of Social Science Research. | higher-education | *
+ICAR | Indian Council of Agricultural Research. | higher-education | *
+ICMR | Indian Council of Medical Research. | higher-education | *
+DRDO | Defence Research and Development Organisation. | higher-education | *
+INFLIBNET | Information and Library Network: joins the libraries of universities. | higher-education | *
+IGNOU | Indira Gandhi National Open University: the largest open university. | higher-education | *
+NSQF | National Skills Qualifications Framework: gives a level to every skill. | higher-education | *
+NCrF | National Credit Framework: credits from school, college and skill training can be added. | higher-education | *
+RCI | Rehabilitation Council of India: training for work with disabled people. | higher-education | *
+NMC | National Medical Commission: looks after medical colleges. | higher-education | *
+GATS | General Agreement on Trade in Services: a world trade agreement that also covers education. | higher-education | *
+WTO | World Trade Organization. | higher-education | *
+GDP | Gross Domestic Product: the value of everything a country makes in one year. | higher-education | *
+UNESCO | United Nations Educational, Scientific and Cultural Organization. | higher-education | *
+CBCS | Choice Based Credit System: students choose courses and collect credits. | teaching-aptitude | *
+SGPA | Semester Grade Point Average: the average of one semester. | teaching-aptitude | *
+CGPA | Cumulative Grade Point Average: the average of all semesters so far. | teaching-aptitude | *
+MOOC, MOOCs | Massive Open Online Course: an online course open to everybody. | ict | *
+SWAYAM | Study Webs of Active Learning for Young Aspiring Minds: free online courses of the government. | ict | *
+SWAYAM PRABHA | A group of educational TV channels, for places with weak internet. | ict | *
+ICT | Information and Communication Technology. | ict | *
+LMS | Learning Management System: a program for courses, homework and marks, such as Moodle. | ict | *
+NPTEL | National Programme on Technology Enhanced Learning: courses of the IITs and IISc. | ict | *
+NDLI | National Digital Library of India. | ict | *
+DIKSHA | Digital Infrastructure for Knowledge Sharing: material for school teachers and pupils. | ict | *
+NMEICT | National Mission on Education through ICT. | ict | *
+CEC | Consortium for Educational Communication. | ict | *
+NIOS | National Institute of Open Schooling. | ict | *
+NITTTR | National Institute of Technical Teachers' Training and Research. | ict | *
+OER | Open Educational Resources: learning material that everybody may use and change. | ict | *
+UMANG | Unified Mobile Application for New-age Governance: many government services in one app. | ict | *
+UPI | Unified Payments Interface: paying by phone. | ict | *
+CPU | Central Processing Unit: the brain of the computer. | ict | *
+ALU | Arithmetic Logic Unit: the part that calculates and compares. | ict | *
+RAM | Random Access Memory: the working table. It is empty after switching off. | ict | *
+ROM | Read Only Memory: keeps its content for ever. | ict | *
+BIOS | Basic Input Output System: the first program that runs when you switch on. | ict | *
+SSD | Solid State Drive: a quick store without moving parts. | ict | *
+OMR | Optical Mark Recognition: reads the dark circles on answer sheets. | ict | *
+OCR | Optical Character Recognition: turns a picture of text into text. | ict | *
+MICR | Magnetic Ink Character Recognition: reads the numbers at the bottom of cheques. | ict | *
+LAN | Local Area Network: one house or office. | ict | *
+WAN | Wide Area Network: countries, the whole world. | ict | *
+URL | Uniform Resource Locator: the address of a web page. | ict | *
+HTTP | HyperText Transfer Protocol: the language between browser and server. | ict | *
+HTML | HyperText Markup Language: the language in which web pages are written. | ict | *
+DNS | Domain Name System: the telephone book of the internet. It finds the number for a name. | ict | *
+IP | Internet Protocol: gives every computer a number. | ict | *
+ISP | Internet Service Provider: the company that brings the internet to you. | ict | *
+FTP | File Transfer Protocol: for sending files. | ict | *
+SMTP | Simple Mail Transfer Protocol: sends mail. | ict | *
+IMAP | Internet Message Access Protocol: reads mail and leaves it on the server. | ict | *
+SaaS | Software as a Service: you use a program over the internet, such as Gmail. | ict | *
+PaaS | Platform as a Service: a place on the internet to build your own programs. | ict | *
+IaaS | Infrastructure as a Service: rented computers on the internet. | ict | *
+CAPTCHA | Completely Automated Public Turing test to tell Computers and Humans Apart. | ict | *
+DoS | Denial of Service: a site is flooded until it stops. | ict | *
+CERN | The European laboratory for particle physics, near Geneva. The web was born there. | ict | *
+SDG, SDGs | Sustainable Development Goals: 17 goals of the United Nations for 2030. | environment | *
+MDGs | Millennium Development Goals: 8 goals for 2000 to 2015, before the SDGs. | environment | *
+UNFCCC | United Nations Framework Convention on Climate Change (1992). Its yearly meeting is the COP. | environment | *
+BOD | Biochemical Oxygen Demand: how much oxygen the microbes need to clean the water. High = dirty. | environment | *
+DO | Dissolved Oxygen: the oxygen in the water that fish breathe. High = clean. | environment | *
+AQI | Air Quality Index: one number for the air of today. Small = good. | environment | *
+EIA | Environmental Impact Assessment: a study before a project: what will it do to nature? | environment | *
+NGT | National Green Tribunal: a special court for the environment. | environment | *
+NDMA | National Disaster Management Authority. | environment | *
+EPR | Extended Producer Responsibility: the maker must take back the old product. | environment | *
+DDT | Dichloro-diphenyl-trichloroethane: a poison against insects that stays in nature for many years. | environment | *
+CFCs | Chlorofluorocarbons: gases from old refrigerators and sprays. They destroy the ozone layer. | environment | *
+PAN | Peroxyacetyl nitrate: a gas in smog that burns the eyes. | environment | !ict
+NOx, NOₓ | Nitrogen oxides (NO and NO₂): from engines and power stations. | environment | *
+SO₂ | Sulphur dioxide: from burning coal. It makes acid rain. | environment | *
+CO₂ | Carbon dioxide: the most important greenhouse gas made by people. | environment | *
+CH₄ | Methane: from cattle, rice fields and waste. | environment | *
+N₂O | Nitrous oxide: mostly from fertiliser. | environment | *
+ANOVA | Analysis of Variance: a test that compares three or more averages. | research-aptitude | *
+APA | American Psychological Association: a style for references (author, year). | research-aptitude | *
+MLA | Modern Language Association: a style for references in literature and languages. | research-aptitude | *
+ISBN | International Standard Book Number. | research-aptitude | *
+ISSN | International Standard Serial Number, for journals. | research-aptitude | *
+DOI | Digital Object Identifier: a lasting address of an article. | research-aptitude | *
+ORCID | Open Researcher and Contributor ID: a number for each scientist. | research-aptitude | *
+SPSS | Statistical Package for the Social Sciences: a program for statistics. | research-aptitude | *
+TRP | Television Rating Point: how many people watch a programme. | communication-skills | *
+HCF | Highest Common Factor: the largest number that divides all of them. | maths-reasoning | *
+LCM | Lowest Common Multiple: the smallest number that all of them divide. | maths-reasoning | *
+NFHS | National Family Health Survey. | data-interpretation | *
+NSO | National Statistical Office. | data-interpretation | *
+taxonomy | A system that sorts things into levels or groups. | teaching-aptitude | *
+cognitive | About thinking and knowing: the head. | teaching-aptitude | *
+affective | About feelings and values: the heart. | teaching-aptitude | *
+psychomotor | About movement and skill: the hands. | teaching-aptitude | *
+andragogy | The teaching of adults. | teaching-aptitude | *
+scaffolding | Help that is given while somebody learns, and is taken away step by step. | teaching-aptitude | *
+empirical | Based on what was observed or measured, not on opinion. | research-aptitude | *
+qualitative | About words and meanings: "how is it?" | research-aptitude | *
+quantitative | About numbers: "how many?" | research-aptitude | *
+null hypothesis | The starting sentence "there is no difference". The test tries to reject it. | research-aptitude | *
+standard deviation | How far the values lie from the average. Small = close together. | research-aptitude | *
+jargon | Special words of one profession that others do not understand. | communication-skills | *
+stereotype, stereotypes | One fixed picture for a whole group of people. | communication-skills | *
+grapevine | Informal news in an office, from person to person. | communication-skills | *
+pramana, pramanas | In Indian logic: a way to get true knowledge. | logical-reasoning | *
+vyapti | The rule "where there is smoke, there is always fire". | logical-reasoning | *
+anthropogenic | Caused by people. | environment | *
+biodiversity | The number of different kinds of plants and animals in a place. | environment | *
+mitigation | Making the damage smaller before it happens. | environment | *
+statutory | Made by a law of the parliament. | higher-education | *
+
+# Light, waves and other everyday words of physics
+visible light | Light that we can see: wavelengths from 400 nm (violet) to 700 nm (red). | energy-bands | *
+infrared, IR | Light with waves longer than 700 nm. We cannot see it, but we feel it as warmth. TV remotes use it. | energy-bands | *
+ultraviolet | Light with waves shorter than 400 nm. We cannot see it. It burns the skin in the sun. | energy-bands | *
+X-rays, X-ray | Very short waves, about 0.01 to 10 nm. They go through the body and show the bones. | characterization | *
+microwave, microwaves | Radio waves from about 1 GHz to 300 GHz: wavelengths from 30 cm down to 1 mm. For radar, satellites and ovens. | microwave-devices | *
+photon, photons | The smallest packet of light. Its energy depends on the colour: E = 1.24 / wavelength (eV and µm). | energy-bands | *
+wave number | How many waves fit into a length (times 2π). For an electron it tells the momentum. | energy-bands | *
+momentum | "How much movement" a thing has: mass × speed. | energy-bands | *
+indirect gap | The electron must also change its momentum to fall down. So it gives heat and hardly any light. Silicon and germanium. | energy-bands
+lattice | The regular pattern in which the atoms of a crystal stand. | crystal-growth
+dopant, dopants | The foreign atoms that are put into a pure semiconductor. | fermi-carriers
+free electron, free electrons | An electron that can move through the crystal and carry current. | energy-bands
+carrier, carriers | A thing that carries charge through the material: an electron or a hole. | fermi-carriers | u1 u2 u4 u9
+conduction | The flow of current through a material. | energy-bands | -
+insulator, insulators | A material that lets no current pass, such as glass. | energy-bands
+crystal | A solid in which all atoms stand in a regular pattern. | crystal-growth | -
+absolute zero | 0 K = −273 °C. The coldest that is possible: the atoms stand still. | fermi-carriers
+room temperature | 300 K = 27 °C. | fermi-carriers
+eV | Electron volt: the energy that one electron gets from 1 volt. 1 eV = 1.6 × 10⁻¹⁹ joule. | energy-bands | *
+nm | Nanometre: a billionth of a metre (10⁻⁹ m). 1000 nm = 1 µm. | basics-maths | *
+µm | Micrometre: a millionth of a metre (10⁻⁶ m). 1 µm = 1000 nm. A hair is about 70 µm thick. | basics-maths | *
+
+# Parts, tools and terms that come up in many lessons
+resistor, resistors | A part that holds the current back and turns energy into heat. | basics-parts | u1 u5 u6 u8 u9 u10
+diode, diodes | A part that lets current pass in one direction only, like a valve in a pipe. | basics-parts | *
+transistor, transistors | A part with three legs. A small signal at one leg controls a large current through the other two. | basics-parts | u2 u5 u6 u7 u8 u9 u10
+emitter | The leg of a bipolar transistor that sends the carriers out. | basics-parts | *
+collector | The leg of a bipolar transistor that collects the carriers. The main current flows here. | basics-parts | *
+cathode | The negative side: the electrons go in here (at a diode: the N side, marked with a ring). | basics-parts | *
+anode | The positive side: at a diode the P side. | basics-parts | *
+resistivity | How badly a material conducts. It does not depend on size or shape. Unit: Ω·m or Ω·cm. | basics-electricity | *
+shunt | Something that is connected in parallel, beside the main way. | electrical-measurement | *
+Zener diode, Zener | A diode that is used in breakdown. It holds a fixed voltage. | zener-tunnel | *
+tunnel diode | A diode with very heavy doping. In a part of its curve more voltage gives less current. | zener-tunnel | *
+varactor | A diode that works as a capacitor. A voltage changes its value, for tuning a radio. | pn-junction | *
+Schottky diode | A diode made of metal and semiconductor. Very fast, small drop of about 0.3 V. | metal-semiconductor | *
+Schottky contact | Metal on semiconductor with a barrier: it conducts one way, like a diode. | metal-semiconductor | *
+ohmic contact, ohmic | A contact that conducts equally well both ways, like a plain resistor. | metal-semiconductor | *
+Gunn diode | A piece of N-type GaAs that makes microwaves by itself. It has no PN junction. | microwave-devices | *
+photodiode | A diode that gives a current when light falls on it. | optical | *
+phototransistor | A transistor that is switched on by light. | mems-iot | *
+optocoupler | An LED and a light detector in one case. The signal passes as light, so both sides stay electrically apart. | smps-ups | *
+ideality factor, ideality | A number from 1 to 2 that shows how near a diode is to the perfect formula. | pn-junction | *
+heterojunction, heterojunctions | A junction of two different semiconductors. | low-dimensional | *
+superlattice | Many very thin layers of two materials, one after the other. | low-dimensional | *
+amorphous | Without order: the atoms stand like people in a crowd, not like soldiers. | thin-films | *
+polycrystalline | Made of many small crystals. | thin-films | *
+graphene | A sheet of carbon, only one atom thick. | emerging-materials | *
+boron | An element with 3 outer electrons. For P-type doping. | crystal-growth | *
+phosphorus | An element with 5 outer electrons. For N-type doping. | crystal-growth | *
+arsenic | An element with 5 outer electrons. For N-type doping. | crystal-growth | *
+antimony | An element (Sb) with 5 outer electrons. For N-type doping. | crystal-growth | *
+impurity | A foreign atom in a crystal: wanted (doping) or not wanted (dirt). | crystal-growth | *
+lithography | Printing a pattern on the wafer with light. | oxidation-lithography | *
+ion implantation | Dopant atoms are shot into the silicon like tiny arrows. | doping-etching | *
+passivation | A last protecting layer over the whole chip. | thin-films | *
+mean free path | How far a particle flies on average before it hits another one. | thin-films | *
+eutectic | A mixture that melts at a lower temperature than each of its parts. | metallization | *
+electroplating | Metal is deposited from a liquid by an electric current, as in gold plating. | metallization | *
+Bosch process | Etching deep holes in small steps: etch, protect the walls, etch again. | mems-iot | *
+Bridgman method | A crystal grows while the melt is slowly pulled out of the hot part of an oven. | crystal-growth | *
+Siemens process | Makes very pure silicon from trichlorosilane gas on hot rods. | crystal-growth | *
+subthreshold | Below the threshold voltage: the transistor should be off, but a tiny current still flows. | mosfet-basics | *
+triode | Here: the region where a MOSFET works like a resistor (small drain voltage). | mosfet-basics | *
+conjugate | The same complex number with the opposite sign of the j part: 3 + j4 becomes 3 − j4. | basics-maths | *
+determinant | One number calculated from a square matrix. For 2 × 2: ad − bc. | basics-maths | *
+matrix | Numbers written in rows and columns, like a small table. | basics-maths | u3 u7 u9
+polynomial | A sum of powers, such as s² + 3s + 2. | basics-maths | *
+phasor, phasors | An arrow that shows size and phase of a sine wave. | basics-maths | *
+radian, radians | Another way to measure an angle. 180° = π radians, so 1 radian = 57.3°. | basics-maths | *
+sinc | The curve sin(x)/x: a high hill in the middle and smaller waves on both sides. | fourier | *
+orthogonal | They do not disturb each other, like north and east. | fourier | *
+underdamped | It swings a few times before it comes to rest. | transient | *
+overdamped | It creeps slowly to the end value, without swinging. | transient | *
+critically damped, critical damping | The quickest way to the end value without any swinging. | transient | *
+asymptote, asymptotes | A straight line that a curve comes nearer and nearer to. | bode | *
+root locus | A drawing that shows how the poles walk when the gain grows. | control-stability | *
+Bode plot, Bode plots | Two drawings over the frequency: the gain in dB, and the phase. | bode | *
+twig, twigs | A branch that belongs to the tree. | network-graphs | *
+supermesh | Two meshes taken together, because a current source lies between them. | mesh-nodal | *
+supernode | Two nodes taken together, because a voltage source lies between them. | mesh-nodal | *
+lumped | Small parts at one place, not spread along a line. | network-theorems | *
+selectivity | How well a circuit separates the wanted station from its neighbours. | receivers | *
+integrator | A circuit that adds up its input over time. | op-amps | *
+differentiator | A circuit that shows how fast its input changes. | op-amps | *
+Schmitt trigger | A comparator with two different levels: one for "on", a lower one for "off". So noise does not make it flicker. | comparators-schmitt | *
+clamper | A circuit that moves a whole wave up or down without changing its shape. | multivibrators | *
+clipper | A circuit that cuts off a part of a wave. | multivibrators | *
+astable | It never rests: it swings between two states by itself. A clock. | multivibrators | *
+monostable | It has one rest state. A trigger gives one single pulse. | multivibrators | *
+bistable | It has two rest states and stays in each: a flip-flop. | multivibrators | *
+bootstrapping | A part of the output is led back so that a resistor seems much larger. | amplifiers | *
+cascode | Two transistors on top of each other: wide band, because there is little Miller effect. | amplifiers | *
+intermodulation | Two tones mix in an amplifier and make new, false tones. | amplifiers | *
+minterm, minterms | One row of the truth table in which the output is 1. | boolean-kmap | *
+maxterm, maxterms | One row of the truth table in which the output is 0. | boolean-kmap | *
+prime implicant | A group in the K-map that cannot be made larger. | boolean-kmap | *
+Gray code | From one number to the next only one bit changes. | boolean-kmap | *
+truth table | A table with all possible inputs and the output for each. | boolean-kmap | *
+combinational | The output depends only on the inputs of this moment. No memory. | combinational | *
+sequential | The output depends also on what happened before. It has memory. | combinational | *
+synchronous | All in step with one clock. | flip-flops-counters | u5 u6 u8
+asynchronous | Without a common clock. | flip-flops-counters | u5 u6 u8
+encoder | Changes one active line into its number. The opposite of a decoder. | combinational | u5 u6
+ring counter | A shift register in a circle: one single 1 walks round. | shift-registers | *
+accumulator | The most important register: the results of calculations land here. | 8051-architecture | *
+operand, operands | The value that an instruction works on. | 8086-instructions | *
+mnemonic, mnemonics | A short word for an instruction, such as MOV or ADD. | 8086-instructions | *
+assembler | The program that changes MOV and ADD into numbers for the machine. | 8086-instructions | *
+linker | A program that joins several program parts into one. | 8086-instructions | *
+debounce | Waiting some milliseconds, because a key jumps on and off several times when you press it. | 8051-interfacing | *
+microcontroller | A small computer on one chip: processor, memory and ports together. | 8051-architecture | *
+dipole | Two equal, opposite charges close together; or an antenna of two equal rods. | electrostatics | *
+equipotential | All points have the same voltage, like a line of equal height on a map. | electrostatics | *
+ferroelectric | A material that keeps its electric polarisation, as a magnet keeps its magnetism. | electrostatics | *
+tangential | Along the surface. | maxwell | *
+refraction | Light changes its direction when it goes into another material. | wave-optics | *
+diffraction | Waves bend round edges and spread behind a small opening. | wave-optics | *
+interference | Two waves add or cancel each other. | wave-optics | u7
+waveguide, waveguides | A hollow metal pipe that guides microwaves. | waveguides | *
+circulator | A three-door part: what goes in at 1 comes out at 2, from 2 to 3, from 3 to 1. | microwave-devices | *
+isolator | Lets microwaves pass in one direction only. | microwave-devices | *
+magnetron | A tube that makes strong microwaves, for radar and ovens. | microwave-devices | *
+klystron | A tube that amplifies microwaves by bunching the electrons into groups. | microwave-devices | *
+ionosphere | A layer of charged air, about 60 to 400 km high. It sends short radio waves back to the earth. | antennas | *
+steradian | The unit of a piece of a ball's surface (solid angle). The whole ball has 4π. | antennas | *
+side lobe, side lobes | Power that an antenna sends in unwanted directions. | antennas | *
+superheterodyne | A receiver that first moves every station to one fixed frequency and amplifies it there. | receivers | *
+local oscillator | The small generator in a receiver. Mixed with the station it gives the intermediate frequency. | receivers | *
+image frequency | A second, unwanted station that would give the same intermediate frequency. | receivers | *
+overmodulation | m is larger than 1: the envelope is spoiled and the sound is distorted. | am-fm | *
+pre-emphasis | High tones are made stronger before sending, because they suffer most from noise. | am-fm | *
+de-emphasis | The receiver makes the high tones weaker again, and the noise with them. | am-fm | *
+thermal noise | The small noise that every warm resistor makes. | noise | *
+shot noise | Noise because current comes in single electrons, like rain drops on a roof. | noise | *
+flicker noise | Noise that is strong at low frequency (1/f noise). | noise | *
+syndrome | The result of the parity checks. It tells which bit is wrong. | error-coding | *
+trellis | A drawing of all possible ways of a convolutional code through time. | error-coding | *
+Huffman | Huffman code: frequent symbols get short words, rare ones long words. | information-theory | *
+Hamming code | A code that finds and repairs one wrong bit. | error-coding | *
+Viterbi algorithm, Viterbi | Finds the most likely way through the trellis, and so repairs errors. | error-coding | *
+crosstalk | A signal jumps from one line into the neighbouring one. | multiplexing | *
+multipath | The same signal arrives on several ways, after reflections. | mobile-satellite | *
+uplink | From the earth up to the satellite (or from the phone to the mast). | mobile-satellite | *
+downlink | From the satellite down to the earth (or from the mast to the phone). | mobile-satellite | *
+geostationary | The satellite turns with the earth and seems to stand still in the sky. | mobile-satellite | *
+single mode | A fibre so thin that light has only one way through it. | optical | *
+cladding | The outer glass of a fibre. It keeps the light inside. | optical | *
+freewheeling diode | A diode across a coil. When the switch opens, the current can go round through it, and no spark jumps. | power-devices | *
+breakover | The voltage at which an SCR switches on without a gate pulse. | power-devices | *
+varistor | A resistor that suddenly conducts at high voltage. It protects against lightning. | scr-triggering | *
+armature | The turning coil of a motor, where the main current flows. | motors | *
+commutator | A ring with segments that turns the current round at the right moment, so that the motor keeps turning. | motors | *
+brushes | Pieces of carbon that bring the current to the turning part. | motors | u9
+actuator, actuators | A part that does something: a motor, a valve, a heater. | pid | *
+integral windup, windup | The integral part grows and grows while the output is already at its end. | pid | *
+Wheatstone bridge | Four resistors in a square. It shows very small changes of one of them. | transducers-bridges | *
+potentiometer | A resistor with a sliding contact. | transducers-bridges | *
+accelerometer | Measures acceleration: how quickly the speed changes. | motion-force | *
+tachometer | Measures how fast something turns. | motion-force | *
+hygrometer | Measures the moisture of the air. | process-measurement | *
+seismic | It uses a heavy mass on a spring that stays still while the case shakes. | motion-force | *
+calibration, calibrate | Comparing a meter with a very exact one, and setting it right. | electrical-measurement | *
+linearity | How straight the line between input and output is. | electrical-measurement | *
+voltmeter | Measures voltage. It has a very large resistance and is put across a part. | electrical-measurement | *
+ammeter | Measures current. It has a very small resistance and is put into the line. | electrical-measurement | *
+wattmeter, wattmeters | Measures power: voltage × current × power factor. | electrical-measurement | *
+oscilloscope | An instrument that draws voltage against time on a screen. | instruments-cro | *
+spectrum analyser | An instrument that shows how strong each frequency is. | instruments-cro | *
+systolic | The upper blood pressure, when the heart pumps. | biomedical | *
+diastolic | The lower blood pressure, when the heart rests. | biomedical | *
+depolarisation | The electric change in a cell that makes the muscle contract. | biomedical | *
+repolarisation | The cell goes back to rest and gets ready again. | biomedical | *
+defibrillator | Gives the heart one strong shock, so that it beats regularly again. | biomedical | *
+pacemaker | A small device that gives the heart its beat. | biomedical | *
+torr | A unit for very low pressure. Normal air has 760 torr. | thin-films | *
+micron | Another word for micrometre: a millionth of a metre. | basics-maths | *
+baud | Symbols in one second. | digital-modulation | *
+antilog | The way back from a logarithm: 10 to the power of it. | basics-maths | *
+
+# More short forms
+PAN | Personal Area Network: your phone and your earphones. | ict | !environment
+MAN | Metropolitan Area Network: one city. | ict | *
+WWW | World Wide Web: all pages that are joined by links. It is one service on the internet. | ict | *
+POP3 | Post Office Protocol 3: brings mail to you and mostly takes it from the server. | ict | *
+HTTPS | HTTP Secure: nobody can read it on the way. | ict | *
+TCP | Transmission Control Protocol: makes sure that all pieces arrive in the right order. | ict | *
+ARPANET | The first network of this kind (USA, 1969). The internet grew out of it. | ict | *
+IPv4 | Internet addresses with 32 bits. | ict | *
+IPv6 | Internet addresses with 128 bits, because the old ones ran out. | ict | *
+IoT | Internet of Things: things such as lamps and watches that are on the internet. | ict | *
+AI | Artificial Intelligence: programs that learn from examples and do work that needs thinking. | ict | *
+VR | Virtual Reality: you wear glasses and see only an artificial world. | ict | *
+AR | Augmented Reality: artificial pictures are added to the real world. | ict | *
+CU | Control Unit: the part of the CPU that gives the orders. | ict | *
+ICs | Integrated circuits: chips. | ict | *
+blockchain | A list of records that many computers keep together, so that nobody can change it secretly. | ict | *
+machine learning | A program finds rules by itself from many examples. | ict | *
+big data | So many data that ordinary programs cannot handle them. | ict | *
+NOIR | Nominal, Ordinal, Interval, Ratio: the four scales of measurement. | research-aptitude | *
+PM2.5 | Particulate Matter below 2.5 µm: dust so fine that it goes deep into the lungs. | environment | *
+PM10 | Particulate Matter below 10 µm: dust that is mostly caught in the nose. | environment | *
+O₃ | Ozone: three oxygen atoms. Good high above, bad near the ground. | environment | *
+NH₃ | Ammonia: from cattle and fertiliser. | environment | *
+STP | Sewage Treatment Plant: cleans the waste water of a town. | environment | *
+ETP | Effluent Treatment Plant: cleans the waste water of a factory. | environment | *
+NPE | National Policy on Education (1986). | higher-education | *
+NITs, IITs | Indian (or National) Institutes of Technology: the well-known engineering colleges of the country. | higher-education | *
+DC | Direct Current: it always flows in the same direction, as from a battery. | basics-signals | u0 u4 u9 u10
+AC | Alternating Current: it changes its direction again and again, as from the wall socket. | basics-signals | u0 u4 u9 u10

@@ -10,6 +10,30 @@ The words were correct. The **meaning** did not arrive. Communication is not wha
 
 From Latin *communicare*: **to make common, to share**.
 
+## One phone call, all the parts
+
+You want your brother to buy milk. Watch what happens in ten seconds:
+
+1. You have an idea in your head: *milk*. You are the **sender**.
+2. You put it into words: "Bring one litre of milk." This is **encoding**: putting into a code.
+3. The words are the **message**.
+4. The phone line carries it: the **channel**.
+5. A bus passes, and he hears only half: **noise**.
+6. He turns the sounds back into an idea: **decoding**. He is the **receiver**.
+7. "One or two litres?" he asks: **feedback**. Now you know what has arrived.
+
+::: idea
+Without number 7 you only **hope**. Feedback is the only way to know if the meaning arrived. This is why a good teacher asks questions, and why most right answers in this unit have something to do with feedback.
+:::
+
+::: try find the part
+In a class: (a) the teacher thinks how to explain gravity simply, (b) the pupils work out what she means, (c) their faces show that they are lost, (d) a drill outside.
+---
+**(a)** Encoding. **(b)** Decoding. **(c)** Feedback, and without any word! **(d)** Noise.
+:::
+
+**Three kinds of traffic.** A radio talk goes one way: **linear**. Letters go there and come back: **interactive**. Two people who talk face to face send and receive **at the same moment**, for while you speak you already see her smile: **transactional**.
+
 ## The parts
 
 {{fig:communication}}
@@ -28,6 +52,41 @@ From Latin *communicare*: **to make common, to share**.
 | Barnlund | **transactional**: at the same time |
 
 Linear: no feedback. Interactive: feedback. Transactional: both at once.
+
+## How many people? How near?
+
+Go through one day of Meera and count the people:
+
+- In bed she thinks: "Today I will be brave." One person: **intrapersonal**. (*Intra* = inside.)
+- She talks with her mother at breakfast. Two: **interpersonal**. (*Inter* = between.)
+- She meets five colleagues to plan the sports day: **group**.
+- She gives a speech to 300 parents in the hall: **public**. She still sees their faces.
+- In the evening she watches the news. The speaker reaches millions and sees nobody: **mass**.
+
+**In an office, look at the direction.** The boss sends an order: **downward**. You send a report to the boss: **upward**. Two clerks talk about work: **horizontal**. And the news that spreads at the tea stall, "the boss is leaving!", is the **grapevine**: quick, informal, half true.
+
+::: try which kind?
+(a) A nurse asks a patient how he slept. (b) A minister speaks on TV. (c) "Did I lock the door?" (d) A principal's circular to all teachers.
+---
+**(a)** Interpersonal. **(b)** Mass. **(c)** Intrapersonal. **(d)** Downward, and formal.
+:::
+
+## The body speaks too
+
+Your friend says "I am fine", looks at the floor, and her voice is flat. What do you believe? The body. The exam gives long names to these signs. Learn them with **your own** body:
+
+| Name | Do this now | Remember |
+|---|---|---|
+| **Kinesics** | wave your hand | *kinetic* = moving |
+| **Oculesics** | look into somebody's eyes | *ocular* = of the eye |
+| **Proxemics** | step nearer | *proximity* = nearness |
+| **Haptics** | touch an arm | your phone has *haptic* vibration |
+| **Chronemics** | come late | *chronic, chronology* = time |
+| **Paralanguage** | say "yes" happily, then angrily | the voice **beside** the words |
+
+::: check She says the same sentence, "Very clever!", once with a smile and once with a cold voice. What has changed?
+Only the **paralanguage** (tone). The words are the same and the meaning is the opposite.
+:::
 
 ## Kinds
 
@@ -54,6 +113,26 @@ Linear: no feedback. Interactive: feedback. Transactional: both at once.
 
 **Characteristics of communication:** it needs at least two sides, it is a process that goes on, it has a purpose, it can be with or without words, and it cannot be taken back.
 
+## Barriers: four doors that are closed
+
+A message must pass four doors.
+
+**Door 1: does it reach the ear?** Noise, distance, a bad line → **physical** barrier.
+
+**Door 2: are the words understood?** "Sir, you have hypertension." The farmer nods and understands nothing → **semantic** barrier (*semantic* = about meaning). Special words of one profession are **jargon**.
+
+**Door 3: is the mind open?** She is afraid, angry, tired or in love → **psychological** barrier.
+
+**Door 4: does the sign mean the same in both worlds?** In some countries a thumb up is friendly, in others it is rude → **cultural** barrier.
+
+::: try which door?
+(a) The microphone is broken. (b) "This teacher does not like me, so I do not listen." (c) A new teacher says "Take the bus", and the pupils from another state know another word for it. (d) A guest refuses food out of politeness, and the host thinks he does not like it.
+---
+**(a)** Physical. **(b)** Psychological. **(c)** Semantic. **(d)** Cultural.
+:::
+
+**Stereotype** is a special barrier: one fixed picture for a whole group ("all engineers are bad speakers"). You no longer see the person in front of you.
+
 ## What stands in the way
 
 | Barrier | Example |
@@ -70,12 +149,51 @@ Linear: no feedback. Interactive: feedback. Transactional: both at once.
 
 **Listening:** *active* (you respond), *empathetic* (you feel with the speaker), *critical* (you judge). Hearing happens; listening is a choice.
 
+## Listening is work
+
+Hearing happens to you. Listening is something you **do**.
+
+Your friend says: "I failed again."
+
+- "Oh." *(hearing)*
+- "So you failed again? What happened?" → **active** listening: you ask and repeat.
+- "That must hurt after so much work." → **empathetic** listening: you feel with her.
+- "You say the paper was unfair. But did you finish the syllabus?" → **critical** listening: you judge the arguments.
+
+Each has its time. A crying friend does not need critical listening.
+
 ## In the classroom
 
 - **Two-way**, with questions and feedback; simple words; examples; eye contact; voice changes.
 - The teacher **encodes** at the level of the learners.
 - **Flanders' interaction analysis:** ten categories: teacher talk (7), pupil talk (2), silence (1).
 - **Proximity**, movement and pauses hold attention.
+
+## What do the media do to us?
+
+Seven theories sound like a lot. Look at them as answers to **one** question: *How strong are the media?*
+
+**"Very strong!"** People once believed that a message goes into everyone like a bullet or an injection. All react alike → **magic bullet** or **hypodermic needle** theory. Today we know it is too simple.
+
+**"Not directly."** In a village only the teacher reads the paper. The others ask her. The media reach the leader, the leader reaches the people → **two-step flow**.
+
+**"They do not tell us what to think, but what to think ABOUT."** All channels talk for a week about one wedding, and suddenly the wedding is important → **agenda setting**.
+
+**"We use them!"** I watch comedy to relax, my brother watches news to feel clever. Each takes what he needs → **uses and gratifications**.
+
+**"Slowly, over years."** Someone who watches crime shows every day believes the world is full of murderers → **cultivation**.
+
+**"They make us silent."** If I believe that everybody thinks differently, I keep quiet. So my opinion looks even rarer → **spiral of silence**.
+
+**"Somebody has chosen it for us."** A thousand things happened today, but the paper has room for forty. The editor stands at the gate → **gatekeeping**.
+
+::: try which theory?
+(a) An editor throws a story away. (b) A girl shows her new phone, and her whole class wants it; they had all seen the advertisement, but only now they believe it. (c) An old man who watches much crime on TV is afraid to go out.
+---
+**(a)** Gatekeeping. **(b)** Two-step flow: the opinion leader made the difference. **(c)** Cultivation.
+:::
+
+**The three filters in your own head.** You support a party. You choose its channel (**selective exposure**). You hear a speech, and you find it better than it was (**selective perception**). After a month you remember only its good points (**selective retention**).
 
 ## Mass media
 
@@ -141,6 +259,8 @@ The **voice and face**. When words and body disagree, people trust the body.
 :::
 
 ## Also asked in the exam
+
+**This part is for your second reading. Skip it the first time.**
 
 **Three selective processes:** selective **exposure** (I choose what I see), selective **perception** (I understand it in my own way), selective **retention** (I remember what suits me).
 

@@ -28,7 +28,13 @@ Doping: emitter **heavy**, base **light and thin**, collector medium and largest
 **HBT (heterojunction bipolar transistor).** Its emitter is made of a material with a **larger band gap** than the base, for example AlGaAs on GaAs, or Si on SiGe. Holes from the base then cannot easily go back into the emitter. So the base can be doped heavily and made very thin, and the transistor becomes very fast. The Si/SiGe HBT is slower than GaAs and InP types, because electrons have a lower mobility in silicon.
 
 ::: example from alpha to beta
-$\alpha=0.98$: $\beta=0.98/0.02=\mathbf{49}$.
+**Question.** α = 0.98. Find β.
+
+**Step 1.** *Formula.* $\beta=\dfrac\alpha{1-\alpha}$.
+
+**Step 2.** *Bottom.* $1-0.98=0.02$.
+
+**Step 3.** *Divide.* $\dfrac{0.98}{0.02}=\mathbf{49}$.
 :::
 
 ## DC load line

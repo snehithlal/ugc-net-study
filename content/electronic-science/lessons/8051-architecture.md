@@ -52,13 +52,21 @@ Program and data have separate memories: this is the **Harvard** style. (The 808
 ::: example where is R3?
 **Question.** PSW has RS1 RS0 = 10. What is the address of R3?
 
-Bank 2 begins at 10H. R3 is at $10H+3=\mathbf{13H}$.
+**Step 1.** *Which bank?* 10 in binary = 2.
+
+**Step 2.** *Where does it begin?* Each bank has 8 bytes: $2\times8=16=10H$.
+
+**Step 3.** *R3 is three places further.* $10H+3=\mathbf{13H}$.
 :::
 
 ::: example bit address
 **Question.** Which byte holds the bit with address 4FH?
 
-$4FH=79$. $79/8=9$ remainder 7. Byte $20H+9=\mathbf{29H}$, bit 7.
+**Step 1.** *Change to decimal.* $4FH=4\times16+15=79$.
+
+**Step 2.** *8 bits in each byte.* $79\div8=9$, and 7 is left.
+
+**Step 3.** *The bit area begins at 20H.* $20H+9=\mathbf{29H}$, bit **7**.
 :::
 
 ## Important registers

@@ -39,7 +39,9 @@ $$HR=\frac{60}{RR\text{ (s)}}=\frac{1500}{\text{small squares}}=\frac{300}{\text
 ::: example heart rate
 **Question.** The R peaks are 20 mm apart at 25 mm/s. Find the heart rate.
 
-$RR=20/25=0.8$ s. $60/0.8=\mathbf{75\ per\ minute}$.
+**Step 1.** *Time from beat to beat.* Distance ÷ speed: $\dfrac{20\text{ mm}}{25\text{ mm/s}}=0.8$ s.
+
+**Step 2.** *Beats in 60 seconds.* $\dfrac{60}{0.8}=\mathbf{75}$ in a minute. Normal (60 to 100).
 :::
 
 ## EEG
@@ -76,7 +78,13 @@ Normal about **120/80 mm Hg** (systolic / diastolic). Mean $\approx P_d+\dfrac{P
 ::: example mean pressure
 **Question.** 120/80. Find the mean pressure.
 
-$80+40/3=\mathbf{93.3\ mm\ Hg}$.
+**Step 1.** *Formula.* Mean $=P_d+\dfrac{P_s-P_d}3$.
+
+**Step 2.** *The difference.* $120-80=40$, a third of it is 13.3.
+
+**Step 3.** *Put in.* $80+13.3=\mathbf{93.3}$ mm Hg.
+
+**Trap.** It is not the simple middle (100), because the heart rests longer than it pumps.
 :::
 
 **Others:** **pulse oximeter** (red 660 nm and infrared 940 nm light; oxygen in blood), **pacemaker**, **defibrillator** (a strong short shock), ultrasound (1 to 15 MHz), CT (X-rays), MRI (magnet + radio), PET.

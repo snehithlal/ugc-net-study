@@ -95,7 +95,11 @@ They need the input about **2 to 3 V above** the output (**dropout voltage**). A
 ::: example LM317
 **Question.** $R_1=240$ Ω, $R_2=720$ Ω. Find the output (ignore $I_{adj}$).
 
-$V_o=1.25(1+3)=\mathbf{5\ V}$.
+**Step 1.** *Formula.* $V_o=1.25\left(1+\dfrac{R_2}{R_1}\right)$.
+
+**Step 2.** *The fraction.* $\dfrac{720}{240}=3$.
+
+**Step 3.** *Put in.* $V_o=1.25\times(1+3)=\mathbf{5\ V}$.
 :::
 
 ::: check A 7805 gets 12 V and gives 1 A. How much heat must it lose?
@@ -148,7 +152,11 @@ A 7805 gets 12 V and gives 5 V at 0.8 A. How much heat? How large is the efficie
 ::: try ripple rejection
 A regulator has 60 dB ripple rejection and gets 1 V ripple. What is left?
 ---
-60 dB = 1000 times. $\mathbf{1\ mV}$.
+**Step 1.** *From dB to times.* 60 dB: $10^{60/20}=10^3=1000$ times.
+
+**Step 2.** *Divide.* 1 V ÷ 1000 = 0.001 V.
+
+**Answer.** $\mathbf{1\ mV}$.
 :::
 
 ## Also asked in the exam

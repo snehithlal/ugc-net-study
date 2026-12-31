@@ -1,5 +1,6 @@
 /* Words with a meaning, hidden steps, formula sheets, speeds */
-.wd {
+.wd,
+.wd-look {
   text-decoration: underline dotted var(--act);
   text-decoration-thickness: 2px;
   text-underline-offset: 0.22em;
@@ -18,12 +19,64 @@
 #wordbox {
   position: absolute;
   z-index: 9;
-  width: min(23rem, calc(100vw - 1.5rem));
+  width: min(26rem, calc(100vw - 1.5rem));
+  max-height: min(60vh, 30rem);
+  overflow-y: auto;
   padding: 1rem 1.1rem 1.1rem;
   background: var(--bg);
   border: 2px solid var(--act);
   border-radius: 14px;
   box-shadow: 0 8px 28px rgb(0 0 0 / 0.22);
+}
+#wordbox .symbols {
+  margin: 0.5rem 0 0;
+  clear: both;
+}
+#wordbox .symbols > div {
+  display: grid;
+  grid-template-columns: minmax(3rem, max-content) 1fr;
+  gap: 0.8rem;
+  padding: 0.45rem 0;
+  border-top: 1px solid var(--line);
+}
+#wordbox .symbols dt {
+  max-width: 7rem;
+}
+#wordbox .symbols dd {
+  margin: 0;
+}
+.taptip {
+  color: var(--soft);
+  font-size: 0.97rem;
+}
+/* A tap on a formula explains its letters */
+.prose .katex-display,
+.prose .katex,
+.sol .katex,
+.ask .katex,
+.fx .katex {
+  cursor: help;
+}
+.katex-display.on,
+.katex.on,
+.prose .katex-display:hover {
+  background: var(--wash);
+  border-radius: 8px;
+}
+.prose .katex-display {
+  position: relative;
+}
+.prose .katex-display > .katex::after {
+  content: '?';
+  display: inline-block;
+  width: 1.35em;
+  margin-left: 0.7em;
+  border-radius: 50%;
+  background: var(--wash);
+  color: var(--act);
+  font: 700 0.75em/1.35 var(--sans, sans-serif);
+  text-align: center;
+  vertical-align: middle;
 }
 #wordbox.sheetbox {
   position: fixed;

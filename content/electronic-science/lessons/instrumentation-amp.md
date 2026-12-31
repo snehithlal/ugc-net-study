@@ -45,7 +45,9 @@ $$\boxed{V_o=\left(1+\frac{2R}{R_G}\right)\frac{R_3}{R_2}(V_2-V_1)}$$
 ::: example finding $R_G$
 **Question.** The AD620 has $G=1+\dfrac{49.4\text{ k}\Omega}{R_G}$. What $R_G$ gives a gain of 100?
 
-$R_G=49400/99=\mathbf{499\ \Omega}$.
+**Step 1.** *Bring $R_G$ alone.* $G-1=\dfrac{49.4\text{ k}\Omega}{R_G}$, so $R_G=\dfrac{49.4\text{ k}\Omega}{G-1}$.
+
+**Step 2.** *Put in.* $\dfrac{49400}{100-1}=\dfrac{49400}{99}=\mathbf{499\ \Omega}$.
 :::
 
 ## Its good points

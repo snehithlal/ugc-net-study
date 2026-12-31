@@ -60,7 +60,13 @@ Rules for reading it:
 ::: example count the transistors
 **Question.** How many transistors are needed for $F=\overline{AB+C}$ in static CMOS?
 
-Three inputs, so $2\times3=\mathbf{6}$. Pull-down: A and B in series, together in parallel with C. Pull-up: A and B in parallel, together in series with C.
+**Step 1.** *Count the inputs.* A, B, C: three.
+
+**Step 2.** *Rule.* Each input needs one nMOS and one pMOS: $2\times3=\mathbf6$ transistors.
+
+**Step 3.** *Below (nMOS).* AND = in series, OR = in parallel. So A and B in series, and C beside them.
+
+**Step 4.** *Above (pMOS).* Exactly turned round: A and B in parallel, then C in series.
 :::
 
 ::: check How many transistors make a 2-input AND gate in static CMOS?

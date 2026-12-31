@@ -60,7 +60,13 @@ The **LM2907/2917** are F/V chips for tachometers. LM331 can do both jobs. A **d
 ::: example F/V
 **Question.** Each cycle makes a pulse of 5 V and 50 µs. Find the output at 2 kHz.
 
-$V_o=5\times50\times10^{-6}\times2000=\mathbf{0.5\ V}$.
+**Step 1.** *Rule.* Output = height × width × how often: the average of the pulses.
+
+**Step 2.** *Units first.* 50 µs = $50\times10^{-6}$ s, 2 kHz = 2000 for each second.
+
+**Step 3.** *Part of the time that is "high".* $50\times10^{-6}\times2000=0.1$.
+
+**Step 4.** *Average.* $5\times0.1=\mathbf{0.5\ V}$.
 :::
 
 ## Uses

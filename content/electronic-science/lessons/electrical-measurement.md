@@ -33,9 +33,17 @@ $$R_{sh}=\frac{R_m}{n-1}\ \text{(parallel, ammeter)}\qquad R_s=R_m(n-1)\ \text{(
 ::: example shunt and multiplier
 **Question.** A meter: 1 mA, 100 Ω. Make it (a) 100 mA, (b) 10 V.
 
-(a) $n=100$: $R_{sh}=100/99=\mathbf{1.01\ \Omega}$.
+**(a) From 1 mA to 100 mA: a small resistor beside the meter.**
 
-(b) $R_s=\dfrac{10}{1\text{ mA}}-100=\mathbf{9.9\ k\Omega}$.
+**Step 1.** The range grows $n=\dfrac{100}1=100$ times.
+
+**Step 2.** $R_{sh}=\dfrac{R_m}{n-1}=\dfrac{100}{99}=\mathbf{1.01\ \Omega}$.
+
+**(b) 10 V: a large resistor in line with the meter.**
+
+**Step 3.** At 10 V only 1 mA may flow. All resistance: $\dfrac{10\text{ V}}{1\text{ mA}}=10000$ Ω.
+
+**Step 4.** The meter itself has 100 Ω: $10000-100=\mathbf{9900\ \Omega}$.
 :::
 
 **Sensitivity of a voltmeter** $=1/I_{fs}$ in Ω/V. 50 µA gives 20 kΩ/V. Higher is better: less **loading**.
@@ -64,7 +72,11 @@ $$P=W_1+W_2\qquad\tan\phi=\sqrt3\,\frac{W_1-W_2}{W_1+W_2}$$
 ::: example energy meter
 **Question.** 600 rev/kWh. The disc makes 5 turns in 30 s. Find the load.
 
-Energy $=5/600$ kWh in $30/3600$ h. $P=\dfrac{5/600}{1/120}=\mathbf{1\ kW}$.
+**Step 1.** *Energy.* 600 turns are 1 kWh, so 5 turns are $\dfrac5{600}=0.00833$ kWh.
+
+**Step 2.** *Time in hours.* 30 s $=\dfrac{30}{3600}=0.00833$ h.
+
+**Step 3.** *Power = energy ÷ time.* $\dfrac{0.00833}{0.00833}=\mathbf{1\ kW}$.
 :::
 
 ## Frequency, time and phase
@@ -82,7 +94,11 @@ Energy $=5/600$ kWh in $30/3600$ h. $P=\dfrac{5/600}{1/120}=\mathbf{1\ kW}$.
 ::: example full scale error
 **Question.** A 100 V meter with 1% accuracy reads 25 V. What is the largest error in per cent of the reading?
 
-1% of 100 = 1 V. $1/25=\mathbf{4\%}$. So choose a range in which the pointer is far to the right.
+**Step 1.** *The error belongs to the full scale.* 1% of 100 V = 1 V, everywhere.
+
+**Step 2.** *Compare with the reading.* $\dfrac1{25}\times100=\mathbf{4\%}$.
+
+**Remember.** Choose a range in which the pointer is far to the right.
 :::
 
 **Combining errors:** products and quotients: relative errors add. Power $x^n$: $n$ times.

@@ -154,7 +154,13 @@ $Y=AB+\bar A\bar B$. This is **XNOR**: 1 when both are equal. Only two switches 
 ::: try speed-power product
 A gate needs 2 mW and has a delay of 9 ns. Another needs 10 mW and 3 ns. Which one is better by the speed-power product?
 ---
-$2\times9=18$ pJ. $10\times3=30$ pJ. The **first** one is better: less energy for each switching.
+**Step 1.** *Rule.* Speed-power product = power × delay. **Small** is good.
+
+**Step 2.** *First gate.* $2\text{ mW}\times9\text{ ns}=18$ pJ.
+
+**Step 3.** *Second gate.* $10\text{ mW}\times3\text{ ns}=30$ pJ.
+
+**Answer.** The **first** one is better: it needs less energy for each switching.
 :::
 
 ## Also asked in the exam

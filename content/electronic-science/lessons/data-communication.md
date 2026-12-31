@@ -17,7 +17,11 @@ The telephone line was made for voices, not for bits. So a small box **mod**ulat
 ::: example asynchronous line
 **Question.** 9600 baud, 1 start, 8 data, 1 parity, 1 stop bit. How many characters per second?
 
-$9600/11=\mathbf{872}$. Efficiency $8/11=\mathbf{73\%}$.
+**Step 1.** *Bits for one character.* $1+8+1+1=11$.
+
+**Step 2.** *Characters in one second.* $\dfrac{9600}{11}=\mathbf{872}$.
+
+**Step 3.** *Efficiency.* Only 8 of 11 bits are data: $\dfrac8{11}=0.73=\mathbf{73\%}$.
 :::
 
 ## Modems

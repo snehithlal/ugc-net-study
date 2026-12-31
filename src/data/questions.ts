@@ -2,7 +2,7 @@
 import { pathToFileURL } from 'node:url';
 import path from 'node:path';
 import type { ProblemSet } from '../../content/electronic-science/generators/kit.ts';
-import { inline } from '../lib/markdown.ts';
+import { inline, solutionStep } from '../lib/markdown.ts';
 import { hash, pickFrom, randomFrom, shuffleOptions } from '../lib/random.ts';
 import { readIfThere, subjectFolder } from './files.ts';
 import type { Level, Question, RawQuestion } from './types.ts';
@@ -25,7 +25,7 @@ export function toHtml<T extends { q: string; options: string[]; hint?: string; 
     q: inline(raw.q.replace(/\b([Aa]) (?=(8|11|18|80)\b)/g, '$1n ')),
     options: raw.options.map(inline),
     hint: raw.hint && inline(raw.hint),
-    sol: lines.filter(Boolean).map(inline),
+    sol: lines.filter(Boolean).map(solutionStep),
   };
 }
 
@@ -58,6 +58,20 @@ function parseQuestions(text: string, topic: string): RawQuestion[] {
   });
 }
 
+/** "P = V²/R = 100/5 = 20 W" in one line becomes three steps: formula, numbers, answer. */
+function slowly(solution: string): string {
+  return solution
+    .split('\n')
+    .map((line) => {
+      const parts = line.split(' = ');
+      const [left, formula, numbers, answer] = parts;
+      const isOneCalculation = parts.length === 4 && !/[;:]|\. |, /.test(left + formula + numbers);
+      if (!isOneCalculation || !/[a-zA-Zα-ωΑ-Ω]/.test(formula)) return line;
+      return `Formula: ${left} = ${formula}.\nPut in the numbers: ${numbers}.\nSo ${left} = ${answer}`;
+    })
+    .join('\n');
+}
+
 /** The number problems of a topic: the same method, fresh values, and the answer computed by code. */
 function makeProblems(topic: string): RawQuestion[] {
   const questions: RawQuestion[] = [];
@@ -72,7 +86,15 @@ function makeProblems(topic: string): RawQuestion[] {
       if (wrong.length < 3 || seen.has(made.q)) continue;
       seen.add(made.q);
       const options = shuffleOptions([String(made.ans), ...wrong], id);
-      questions.push({ id, topic, level: problem.level, group, q: made.q, ...options, sol: made.sol });
+      questions.push({
+        id,
+        topic,
+        level: problem.level,
+        group,
+        q: made.q,
+        ...options,
+        sol: slowly(made.sol),
+      });
     }
   }
   return questions;

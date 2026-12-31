@@ -83,9 +83,17 @@ Put $z=e^{j\omega}$ and you get the DTFT: the Fourier transform is the z-transfo
 ::: example inverse
 **Question.** Invert $X(z)=\dfrac{z}{(z-1)(z-0.5)}$, $|z|>1$.
 
-$\dfrac{X}{z}=\dfrac1{(z-1)(z-0.5)}=\dfrac2{z-1}-\dfrac2{z-0.5}$.
+**Step 1.** *Divide by z.* $\dfrac Xz=\dfrac1{(z-1)(z-0.5)}$.
 
-So $X=\dfrac{2z}{z-1}-\dfrac{2z}{z-0.5}$ and $x[n]=\mathbf{2[1-0.5^n]u[n]}$. Check: $x[0]=0$.
+**Step 2.** *Cover $(z-1)$, put $z=1$.* $\dfrac1{1-0.5}=2$.
+
+**Step 3.** *Cover $(z-0.5)$, put $z=0.5$.* $\dfrac1{0.5-1}=-2$.
+
+**Step 4.** *Multiply by z again.* $X=\dfrac{2z}{z-1}-\dfrac{2z}{z-0.5}$.
+
+**Step 5.** *Table:* $\dfrac z{z-a}$ belongs to $a^n$. So $x[n]=\mathbf{2(1-0.5^n)u[n]}$.
+
+**Check.** $x[0]=2(1-1)=0$. Right, because the bottom has the higher power.
 :::
 
 **2. Long division:** gives the numbers one by one.

@@ -95,7 +95,13 @@ At high fields, above about $10^4$ to $10^5$ V/cm, the speed stops rising at abo
 ::: example resistivity
 **Question.** n-type silicon has $n=10^{16}$ cm⁻³ and $\mu_n=1250$ cm²/V·s. Find its resistivity.
 
-$\sigma=qn\mu_n=1.6\times10^{-19}\times10^{16}\times1250=2$ S/cm. $\rho=1/2=\mathbf{0.5\ \Omega\,cm}$.
+**Step 1.** *Formula.* $\rho=\dfrac1\sigma$ and $\sigma=qn\mu_n$.
+
+**Step 2.** *Put in.* $\sigma=1.6\times10^{-19}\times10^{16}\times1250$.
+
+**Step 3.** *Powers of ten first.* $10^{-19}\times10^{16}=10^{-3}$. Then $1.6\times1250=2000$. Together $2000\times10^{-3}=2$ S/cm.
+
+**Step 4.** *Turn it round.* $\rho=\dfrac12=\mathbf{0.5\ \Omega\,cm}$.
 :::
 
 ## Moving by diffusion
@@ -150,7 +156,11 @@ $n=10^{16}$ cm⁻³ and $N_c=2.8\times10^{19}$ cm⁻³ at 300 K. How far below t
 ::: try drift current
 $n=10^{16}$ cm⁻³, $\mu_n=1250$ cm²/Vs, field 10 V/cm. Find the current density.
 ---
-$J=qn\mu E=1.6\times10^{-19}\times10^{16}\times1250\times10=\mathbf{20\ A/cm^2}$.
+**Step 1.** *Formula.* $J=\sigma E$ and $\sigma=qn\mu$.
+
+**Step 2.** *Conductivity.* $\sigma=1.6\times10^{-19}\times10^{16}\times1250=2$ S/cm.
+
+**Step 3.** *Put in.* $J=2\times10=\mathbf{20\ A/cm^2}$.
 :::
 
 ::: try diffusion current

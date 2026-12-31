@@ -86,7 +86,9 @@ As a switch, its **on-resistance** is $R_{on}=\dfrac{1}{\mu_nC_{ox}\frac WLV_{ov
 ::: example transconductance
 **Question.** $I_D=4$ mA and $V_{ov}=2$ V. Find $g_m$.
 
-$g_m=2I_D/V_{ov}=8/2=\mathbf{4\ mS}$.
+**Step 1.** *Formula.* $g_m=\dfrac{2I_D}{V_{ov}}$.
+
+**Step 2.** *Put in.* $g_m=\dfrac{2\times4\text{ mA}}{2\text{ V}}=\mathbf{4\ mS}$. (mA ÷ V = mS.)
 :::
 
 ::: check Why must you never touch the gate pin of a bare MOSFET?

@@ -28,9 +28,10 @@ const { sheet, previous, next } = Astro.props;
         Hide the formulas and test me
       </button>
     </p>
+    <p class="fine">Tap a formula to see what its letters mean.</p>
     <div class="fgroups">
       {sheet.groups.map((group) => (
-        <section>
+        <section data-slug={group.slug}>
           <h2>
             <a href={url(`learn/${group.slug}/`)}>{topicBySlug[group.slug].title}</a>
           </h2>

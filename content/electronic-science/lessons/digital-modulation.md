@@ -66,7 +66,9 @@ $$SNR=6.02n+1.76\text{ dB}$$
 ::: example bandwidth of QPSK
 **Question.** 10 Mbit/s with QPSK. Find the baud and the null-to-null bandwidth.
 
-Baud $=10/2=\mathbf{5\ Mbaud}$. Bandwidth $=2\times5=\mathbf{10\ MHz}$.
+**Step 1.** *QPSK carries 2 bits in each symbol.* $\dfrac{10}2=\mathbf{5\ Mbaud}$.
+
+**Step 2.** *From null to null* the spectrum is twice the symbol rate: $2\times5=\mathbf{10\ MHz}$.
 :::
 
 ## Error probability

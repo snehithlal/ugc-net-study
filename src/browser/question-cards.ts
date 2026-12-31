@@ -2,6 +2,7 @@
 // The HTML of a card comes from src/lib/question-card.ts.
 import { loadRecaps } from './data.ts';
 import { $, $$, closest, escapeHtml, lessonUrl, maybe, setPressed, toast } from './dom.ts';
+import { markWordsIn } from './meanings.ts';
 import { progress, recordAnswer, save, toggleSaved } from './store.ts';
 
 export const optionsOf = (card: HTMLElement) => $$('.opts button', card);
@@ -16,6 +17,7 @@ export function showSolution(card: HTMLElement, open: boolean) {
   const lessonLink = $<HTMLAnchorElement>('.read', card);
   lessonLink.href = lessonUrl(slug);
   lessonLink.hidden = maybe('.topic')?.dataset.slug === slug; // we are in that lesson already
+  if (open) markWordsIn(card);
   if (open)
     loadRecaps()
       .then((recaps) => {
@@ -36,6 +38,7 @@ async function showHint(card: HTMLElement, open: boolean) {
   $('.theory', card).hidden = !open;
   button.setAttribute('aria-expanded', String(open));
   $('span', button).textContent = open ? 'Hide hint' : 'Hint';
+  if (open) markWordsIn(card);
   if (!open || theory.innerHTML) return;
   try {
     const [title, html] = (await loadRecaps())[card.dataset.topicOf!];

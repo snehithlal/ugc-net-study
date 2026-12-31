@@ -56,7 +56,13 @@ The first slope would reach the final value in exactly **one τ** if it continue
 ::: example a coil with a hidden trap
 **Question.** 12 V feeds 4 Ω in series with 2 H for a long time. What is the current, and what happens if the switch is opened suddenly?
 
-Steady: the coil is a wire, so $I=12/4=3$ A. On opening, the current must stop at once, so $L\,di/dt$ becomes huge and a **spark** jumps. A **freewheeling diode** across the coil gives the current a safe path.
+**Step 1.** *After a long time a coil is only a wire.* So $I=\dfrac{12}4=\mathbf{3\ A}$.
+
+**Step 2.** *Now the switch opens.* The current must fall from 3 A to 0 at once.
+
+**Step 3.** *Formula.* $v=L\,\dfrac{di}{dt}$. A sudden change means a **huge** voltage: a **spark** jumps.
+
+**Remember.** A **freewheeling diode** across the coil gives the current a safe way, and the spark does not come.
 :::
 
 ## Second order: RLC

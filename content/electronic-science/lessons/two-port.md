@@ -57,7 +57,13 @@ $$Y_{11}=Y_a+Y_c\qquad Y_{22}=Y_b+Y_c\qquad Y_{12}=Y_{21}=-Y_c$$
 ::: example a T network
 **Question.** A T network has arms 2 Ω and 3 Ω and a stem of 4 Ω. Find the Z-parameters.
 
-$Z_{11}=2+4=\mathbf6$, $Z_{22}=3+4=\mathbf7$, $Z_{12}=Z_{21}=\mathbf4$ (all in Ω).
+**Step 1.** *Rule for a T.* $Z_{11}$ = left arm + stem. $Z_{22}$ = right arm + stem. $Z_{12}=Z_{21}$ = stem alone.
+
+**Step 2.** *Put in.* $Z_{11}=2+4=\mathbf6$ Ω.
+
+**Step 3.** $Z_{22}=3+4=\mathbf7$ Ω.
+
+**Step 4.** $Z_{12}=Z_{21}=\mathbf4$ Ω.
 :::
 
 ## Reciprocal and symmetrical

@@ -19,7 +19,13 @@ $\theta_a$ = **acceptance angle**: light within this cone is caught. $\sin\theta
 ::: example acceptance angle
 **Question.** $n_1=1.50$, $n_2=1.47$. Find NA and $\theta_a$.
 
-$NA=\sqrt{2.25-2.1609}=\mathbf{0.298}$. $\theta_a=\sin^{-1}0.298=\mathbf{17.4°}$.
+**Step 1.** *Formula.* $NA=\sqrt{n_1^2-n_2^2}$.
+
+**Step 2.** *Squares.* $1.50^2=2.25$ and $1.47^2=2.1609$.
+
+**Step 3.** *Subtract, then root.* $\sqrt{0.0891}=\mathbf{0.298}$.
+
+**Step 4.** *Angle.* $\theta_a=\sin^{-1}0.298=\mathbf{17.4°}$.
 :::
 
 ## Kinds of fibre
@@ -47,7 +53,11 @@ $$\alpha=\frac{10}L\log_{10}\frac{P_{in}}{P_{out}}\text{ dB/km}$$
 ::: example fibre link
 **Question.** 1 mW enters a 50 km fibre with 0.2 dB/km. What comes out?
 
-Loss $=10$ dB: one tenth. $\mathbf{0.1\ mW}$ (−10 dBm).
+**Step 1.** *Loss of the whole fibre.* $50\times0.2=10$ dB.
+
+**Step 2.** *10 dB means one tenth.*
+
+**Step 3.** *Output.* $\dfrac{1\text{ mW}}{10}=\mathbf{0.1\ mW}$, that is −10 dBm.
 :::
 
 ## Dispersion: pulses become wide
@@ -82,7 +92,11 @@ $$R=\frac{I_p}P=\eta\frac{q\lambda}{hc}=\frac{\eta\lambda(\mu m)}{1.24}\text{ A/
 ::: example responsivity
 **Question.** $\eta=0.8$, $\lambda=1.55$ µm. Find R.
 
-$0.8\times1.55/1.24=\mathbf{1\ A/W}$.
+**Step 1.** *Formula.* $R=\dfrac{\eta\lambda}{1.24}$, with λ in µm.
+
+**Step 2.** *Put in.* $R=\dfrac{0.8\times1.55}{1.24}=\dfrac{1.24}{1.24}=\mathbf{1\ A/W}$.
+
+**What does it mean?** 1 mW of light gives 1 mA.
 :::
 
 ## WDM and amplifiers
@@ -154,11 +168,17 @@ An APD with a gain of 20 would give 100 µA.
 ::: try energy of photons
 A material takes in one photon of 150 nm and gives out two photons. One has 250 nm. Find the other.
 ---
-**Step 1.** Energy stays. Energy goes with $1/\lambda$: $\dfrac1{150}=\dfrac1{250}+\dfrac1\lambda$.
+**Step 1.** *Rule.* Energy is not lost: energy in = energy out.
 
-**Step 2.** $\dfrac1\lambda=0.006667-0.004=0.002667$.
+**Step 2.** *Energy goes with $\dfrac1\lambda$.* So $\dfrac1{150}=\dfrac1{250}+\dfrac1\lambda$.
 
-**Answer.** $\lambda=\mathbf{375\ nm}$. Longer waves carry less energy.
+**Step 3.** *Bring it alone.* $\dfrac1\lambda=0.006667-0.004=0.002667$.
+
+**Step 4.** *Turn round.* $\lambda=\dfrac1{0.002667}=\mathbf{375\ nm}$.
+
+**Step 5.** *Which light?* 375 nm is less than 400 nm. [[Ultraviolet]]
+
+**Check.** It is longer than 150 nm, because each new photon has less energy.
 :::
 
 ## Also asked in the exam

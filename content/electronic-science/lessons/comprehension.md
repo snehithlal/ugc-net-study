@@ -6,6 +6,28 @@ A lawyer asked a witness: "Did you see the man break the window?" "I saw him sta
 The witness is the model for this lesson. He knew the difference between what he **saw** and what one might **think**. In the examination you are this witness and the passage is your scene. Five questions, ten marks, and every answer lies on the page in front of you. You need no knowledge from outside. In fact, outside knowledge is the trap.
 :::
 
+## Why this topic is a gift
+
+You get a text of about 250 words and **five questions**. All five answers are **in the text**. You need no knowledge at all. So these are the ten easiest marks of the paper, if you stay calm.
+
+**Three things make it hard, and each has a cure:**
+
+- *Long sentences.* Cut them at **and, but, which, because**. Read one piece at a time.
+- *A word that you do not know.* Do not stop. Read on; the next sentence often explains it.
+- *Your own opinion.* The question is never "What is right?" but "What does the **writer** say?"
+
+::: try cut a long sentence
+"The river, which had fed the villages for centuries, was now so dirty that even the cattle refused to drink from it."
+---
+**Piece 1.** The river had fed the villages for centuries.
+
+**Piece 2.** Now it was dirty.
+
+**Piece 3.** So dirty that even the cattle did not drink.
+
+**In your own words:** a good old river is now very dirty.
+:::
+
 ## How to read the passage
 
 1. **Look at the questions first** (not the options): 30 seconds. Now you know what to look for.
@@ -25,6 +47,34 @@ Time: about 8 to 10 minutes for the five questions.
 | **Word in context** | "The word X means…" | put the option in its place |
 | **Tone, attitude** | "The writer is…" | feeling of the words |
 | **Purpose** | "Why does the writer mention…" | what does it support? |
+
+## Each kind of question with one tiny text
+
+Read this small text twice:
+
+> *Radha's shop had been empty for months. Then she put a bench and a pot of tea in front of the door. People sat down, talked, and looked into the window. By winter she had to hire a girl to help her.*
+
+**1. A fact** ("What did she put before the door?"): the answer stands there word for word. *A bench and tea.*
+
+**2. The main idea:** what is the **whole** text about? *A small friendly idea saved a shop.* Not "Tea is good": that is only one part.
+
+**3. A conclusion (inference):** not written, but certain. *The shop had more customers in winter.* How do we know? Nobody hires help for an empty shop.
+
+**4. The meaning of a word:** "hire" = give somebody paid work. Put your word into the sentence: does it still make sense?
+
+**5. The feeling of the writer (tone):** friendly, hopeful. Not angry, not sad.
+
+::: try true, false or not in the text?
+(a) Radha sold more in winter. (b) Radha was rich before. (c) The bench stood inside the shop. (d) Tea is healthy.
+---
+**(a)** True: it follows from the help that she needed.
+
+**(b)** **Not in the text.** We only know that the shop had been empty.
+
+**(c)** False: "in front of the door".
+
+**(d)** Not in the text. It may be true in life, but the writer does not say it.
+:::
 
 ## Throwing out wrong options
 
@@ -50,6 +100,21 @@ Time: about 8 to 10 minutes for the five questions.
 **Step 2.** (1) is only true on an empty road. (2) is the opposite. (4) is not written. Answer: **(3)**.
 :::
 
+## The four masks of a wrong option
+
+A wrong option looks good because it wears a mask:
+
+| Mask | Example for Radha's shop |
+|---|---|
+| **Too strong** (all, never, only) | "Tea **always** brings customers." |
+| **Half true** | "She put a bench inside and sold tea." |
+| **From outside** | "Small shops pay less tax." |
+| **Turned round** | "Because people came, she put out the bench." |
+
+::: idea
+Put your finger on the line that proves your answer. No line, no answer.
+:::
+
 ## Inference: one small step
 
 An inference is **one** small step from the text, never a jump.
@@ -62,6 +127,14 @@ An inference is **one** small step from the text, never a jump.
 
 ::: check A passage says "Some villages have no school." An option says "Most villages have no school." Right?
 No. "Some" is not "most". Small words decide.
+:::
+
+::: try one step, not two
+"The lights in the office were still on at midnight, and two coats hung at the door." Which conclusion is safe? (1) Two people love their work. (2) Somebody was probably still there. (3) The boss is strict. (4) The electricity bill was not paid.
+---
+**(2).** Lights and coats: one small step to "somebody is there".
+
+**(1)** and **(3)** need a second step that we invent: we do not know **why** they are there. **(4)** has nothing to do with it.
 :::
 
 ## What the papers keep asking
@@ -120,6 +193,46 @@ How does the writer see forgetting? (1) angry, (2) positive, (3) without interes
 
 ::: exam
 One passage with five questions in Paper 1. Usually detail (2 to 3), main idea (1), inference (1).
+:::
+
+## Two more passages to practise
+
+> *When the first mobile phones came to the fishing villages of Kerala, prices changed. Before, each boat went to the nearest beach. On some days there was too much fish and it was thrown away; ten kilometres further there was none. With a phone the fishermen asked at several beaches while they were still at sea. Waste almost disappeared, the fishermen earned a little more, and, which surprised many, the buyers paid a little less.*
+
+::: try question 1: the main idea
+(1) Fish is cheap in Kerala. (2) Information made the market better for both sides. (3) Phones are expensive. (4) Fishermen like phones.
+---
+**Ask:** what does the **whole** text show? Phones brought **information**; then less waste, more income, lower prices.
+
+**(2).** The others are too small, or not in the text.
+:::
+
+::: try question 2: a fact
+What happened to much of the fish before the phones came, on some beaches?
+---
+Put the finger on the line: "there was too much fish and it was **thrown away**".
+:::
+
+::: try question 3: a conclusion
+Why could the fishermen earn more **and** the buyers pay less?
+---
+It is not written in one sentence. One small step: earlier a part of the fish was lost. Now it is sold. So there is **more to share** for both.
+:::
+
+> *My grandmother could not read. But she could look at the sky in the evening and tell my father to bring in the rice. In forty years, he says, she was wrong three times. Later the school gave us a book about the weather. It was a good book. It did not know our hill.*
+
+::: try question 4: what does the last sentence mean?
+"It did not know our hill."
+---
+Books cannot know a hill, so it is a picture. The book tells **general** things; grandmother knew **this place**.
+
+**The writer's view:** knowledge from experience has its own value. He does not say that books are bad ("It was a good book").
+:::
+
+::: try question 5: the tone
+(1) angry (2) warm and respectful (3) bored (4) mocking
+---
+**(2).** Look at the details: "in forty years … wrong three times". The writer is proud of her.
 :::
 
 ::: mistake

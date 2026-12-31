@@ -78,7 +78,11 @@ $$R_s=4.532\,\frac VI$$
 ::: example a film resistor
 **Question.** $R_s=50$ Ω/□, length 200 µm, width 10 µm. Find R.
 
-Squares $=200/10=20$. $R=50\times20=\mathbf{1\ k\Omega}$.
+**Step 1.** *Count the squares.* Length ÷ width: $200\div10=20$ squares.
+
+**Step 2.** *Formula.* R = sheet resistance × squares.
+
+**Step 3.** *Put in.* $50\times20=1000$ Ω $=\mathbf{1\ k\Omega}$.
 :::
 
 ## Thin film devices

@@ -85,7 +85,13 @@ Good: hard to jam or to overhear, resists fading, many users on one band. **PN s
 ::: example processing gain
 **Question.** Chip rate 3.84 Mchip/s, voice 12.2 kbit/s. Find the processing gain.
 
-$3.84\times10^6/12200=315$, or $10\log315=\mathbf{25\ dB}$.
+**Step 1.** *Formula.* Processing gain = chip rate ÷ bit rate.
+
+**Step 2.** *Same units.* 3.84 Mchip/s = 3,840,000 and 12.2 kbit/s = 12,200.
+
+**Step 3.** *Divide.* $\dfrac{3840000}{12200}=315$ times.
+
+**Step 4.** *In dB.* $10\log315=\mathbf{25\ dB}$.
 :::
 
 ## Random access

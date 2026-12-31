@@ -68,7 +68,13 @@ It can also be written $g_m=\dfrac{2}{|V_P|}\sqrt{I_DI_{DSS}}$.
 ::: example transconductance
 **Question.** For the same device, find $g_m$ at $V_{GS}=-2$ V.
 
-$g_{m0}=2\times8/4=4$ mS. $g_m=4\times0.5=\mathbf{2\ mS}$.
+**Step 1.** *Formula.* $g_{m0}=\dfrac{2I_{DSS}}{|V_P|}$ and $g_m=g_{m0}\left(1-\dfrac{V_{GS}}{V_P}\right)$.
+
+**Step 2.** *At zero gate voltage.* $g_{m0}=\dfrac{2\times8}4=4$ mS.
+
+**Step 3.** *The bracket.* $1-\dfrac{-2}{-4}=1-0.5=0.5$.
+
+**Step 4.** *Multiply.* $g_m=4\times0.5=\mathbf{2\ mS}$.
 :::
 
 ::: check At which gate voltage is the transconductance largest?
@@ -125,17 +131,29 @@ $I_{DSS}=12$ mA, $V_P=-4$ V, $V_{GS}=-2$ V. Find $I_D$ and $g_m$.
 ::: try as a resistor
 The same JFET with small $V_{DS}$ and $V_{GS}=0$. What is its resistance? And at $V_{GS}=-2$ V?
 ---
-**Step 1.** $\dfrac4{2\times12\text{ mA}}=\mathbf{167\ \Omega}$.
+**Step 1.** *Formula.* For a small $V_{DS}$ and $V_{GS}=0$: $r_{DS}=\dfrac{|V_P|}{2I_{DSS}}$.
 
-**Step 2.** At half of the pinch-off the conductance is half: $\mathbf{333\ \Omega}$. So a JFET is a resistor that a voltage controls.
+**Step 2.** *Put in.* $\dfrac{4\text{ V}}{2\times12\text{ mA}}=\dfrac4{24}$ kΩ $=0.167$ kΩ $=\mathbf{167\ \Omega}$.
+
+**Step 3.** *At half of the pinch-off* the channel conducts half as well, so the resistance is double: $\mathbf{333\ \Omega}$.
+
+**What does it mean?** A JFET is a resistor that a voltage controls.
 :::
 
 ::: try pinch-off from the size
 $N_D=10^{16}$ cm⁻³, half channel height 0.5 µm, silicon ($\varepsilon=1.04\times10^{-12}$ F/cm).
 ---
-$V_P=\dfrac{1.6\times10^{-19}\times10^{16}\times(0.5\times10^{-4})^2}{2\times1.04\times10^{-12}}=\dfrac{4\times10^{-12}}{2.08\times10^{-12}}=\mathbf{1.9\ V}$.
+**Step 1.** *Formula.* $V_P=\dfrac{qN_Da^2}{2\varepsilon}$.
 
-Twice the height would need **four** times the voltage.
+**Step 2.** *Units first.* 0.5 µm = $0.5\times10^{-4}$ cm. Its square is $2.5\times10^{-9}$ cm².
+
+**Step 3.** *Top.* $1.6\times10^{-19}\times10^{16}\times2.5\times10^{-9}=4\times10^{-12}$.
+
+**Step 4.** *Bottom.* $2\times1.04\times10^{-12}=2.08\times10^{-12}$.
+
+**Step 5.** *Divide.* $V_P=\dfrac4{2.08}=\mathbf{1.9\ V}$.
+
+**Remember.** Twice the height would need **four** times the voltage, because $a$ is squared.
 :::
 
 ## Also asked in the exam

@@ -1,0 +1,1703 @@
+# What each symbol in an equation means. A tap on an equation shows this list.
+# symbol, other symbols with the same meaning (space between them) | meaning
+# "# all" is for every lesson, "# u1" for one unit, "@lesson" for one lesson. The nearest one wins.
+# R_1, R_2 ... need no line of their own if R is explained.
+
+# all
+\lim | limit: the value that we come nearer and nearer to
+\log_2 | logarithm to base 2: "2 to which power?"
+V v | voltage, in volts (V)
+I i | current, in amperes (A)
+R | resistance, in ohms (Ω)
+C | capacitance, in farads (F)
+L | inductance of a coil, in henry (H)
+Z | impedance: resistance for AC, in ohms
+X | reactance: the part of the impedance from coils and capacitors, in ohms
+X_L | reactance of the coil
+X_C | reactance of the capacitor
+G | conductance: 1 / resistance, in siemens
+Y | admittance: 1 / impedance
+P | power, in watts (W)
+W | energy, in joules
+E | electric field, in volts per metre
+Q | electric charge, in coulombs
+q | charge of one electron, 1.6 × 10⁻¹⁹ C
+A | area
+d | distance
+l | length
+t | time, in seconds
+T | period: the time of one full cycle
+f | frequency: cycles in one second, in hertz (Hz)
+\omega | angular frequency, 2πf, in radians per second
+\lambda | wavelength
+\pi | 3.1416
+\theta | an angle
+\phi \varphi | phase angle: how far one wave is ahead of or behind another
+\tau | time constant: after this time a change is 63% done
+\alpha | alpha, a constant of this formula
+\beta | beta, a constant of this formula
+\eta | efficiency: useful output divided by input
+\mu | mobility: how easily a carrier moves in a field
+\rho | resistivity: how badly a material conducts
+\sigma | conductivity: how well a material conducts
+\varepsilon | permittivity: how strongly a material reacts to an electric field
+\varepsilon_0 | permittivity of empty space, 8.85 × 10⁻¹² F/m
+\varepsilon_r | relative permittivity (dielectric constant): how many times more than empty space
+\varepsilon_s | permittivity of the semiconductor
+\varepsilon_{ox} | permittivity of the oxide
+\mu_0 | permeability of empty space, 4π × 10⁻⁷ H/m
+\mu_r | relative permeability: how many times more than empty space
+\Delta | delta: the change in, or the difference of
+\hbar | Planck's constant divided by 2π
+h\nu | energy of one photon: Planck's constant × frequency
+kT | heat energy: Boltzmann's constant k × temperature T in kelvin. At 300 K it is 0.026 eV
+kT/q \frac{kT}q | thermal voltage, 26 mV at 300 K
+V_T | thermal voltage kT/q, 26 mV at 300 K
+j | the imaginary unit, √−1. In circuits it means "turned by 90°"
+e^ e | the number 2.718, base of the natural logarithm
+n | a whole number: 1, 2, 3 …
+N | number of
+x | the unknown, or the position
+y | the result, or the second position
+s | s = σ + jω, the variable of the Laplace transform
+c | speed of light, 3 × 10⁸ m/s
+g | acceleration of falling, 9.8 m/s²
+V_{in} V_i | input voltage
+V_o V_{out} | output voltage
+v_o | output voltage at one moment
+V_{ref} | reference voltage: a fixed voltage to compare with
+V_{pp} | peak-to-peak voltage: from the lowest to the highest point
+V_m V_p | peak voltage: the highest point of the wave
+V_{max} | the largest voltage
+V_{min} | the smallest voltage
+V_{rms} I_{rms} | RMS value: the steady value that gives the same heat
+V_{dc} I_{dc} | average (DC) value
+V_{ac} | the changing (AC) part
+V_{CC} | positive supply voltage
+V_{DD} | supply voltage of a FET circuit
+V_{EE} V_{SS} | negative supply, or ground
+R_L | load resistance: the part that uses the power
+R_S R_s | series resistance, or resistance of the source
+R_f R_F | feedback resistor, from the output back to the input
+R_{in} R_i Z_{in} Z_i | input resistance (impedance): what the source sees
+R_{out} R_o Z_o | output resistance (impedance): what the load sees
+Z_L | load impedance
+I_L | current through the load
+f_c | cut-off frequency: here the signal is down by 3 dB
+f_0 \omega_0 | resonance (or centre) frequency
+f_{max} | the highest frequency that still works
+f_H | upper cut-off frequency: here the gain is down by 3 dB
+f_L | lower cut-off frequency: here the gain is down by 3 dB
+f_s | sampling frequency: samples in one second
+f_m | highest frequency in the message
+f_{3dB} | frequency where the output is down by 3 dB
+BW | bandwidth: the range of frequencies that pass
+B | bandwidth, in hertz
+t_r | rise time: from 10% to 90% of the final value
+SNR | signal-to-noise ratio: signal power divided by noise power
+D | duty cycle: the part of the period in which the switch is on
+\Omega | ohm, the unit of resistance
+\int | integral: add up all the small pieces
+\oint | integral once round a closed path, or over a closed surface
+\sum | sum: add them all
+\prod | product: multiply them all
+\partial | a small change of one thing while the others stay fixed
+\nabla | nabla: how something changes in space
+\infty | infinity: without end
+\propto | grows in step with (is proportional to)
+\log | logarithm to base 10: "10 to which power?"
+\ln | natural logarithm: "e to which power?"
+\gg | much larger than
+\ll | much smaller than
+\approx | about equal to
+\parallel | in parallel with
+\frac{dv}{dt} \frac{dV}{dt} | how fast the voltage changes
+\frac{di}{dt} \frac{dI}{dt} | how fast the current changes
+dB | decibel: a ratio written as a logarithm. 3 dB = 2 times the power
+
+# u0
+\tau | time constant: after this time a change is 63% done
+\varepsilon | permittivity of the insulator between the plates
+I_B | base current, small
+I_C | collector current, large
+I_E | emitter current, the sum of both
+\beta | current gain of the transistor: collector current / base current
+@basics-electricity
+L | length of the wire
+A | thickness of the wire: area of the cut end
+W | energy or work, in joules
+\sigma | conductivity: 1 / resistivity
+n | number of equal resistors
+@basics-parts
+E | energy that is stored, in joules
+@basics-signals
+c | speed of light, 3 × 10⁸ m/s
+@basics-maths
+a b c d | any numbers
+m | slope of the line: how steep it is
+x | the unknown number
+@how-to-solve
+n | number of free electrons in each cm³
+\mu_n | electron mobility: how easily electrons move
+f | frequency, in hertz
+
+# u1
+E | energy, in electron volts (eV)
+E_g | band gap: the energy an electron needs to become free
+E_c | lowest energy of the conduction band
+E_v | highest energy of the valence band
+E_F | Fermi level: here a state is filled with a chance of one half
+E_i | Fermi level of the pure semiconductor, about in the middle of the gap
+m^* | effective mass: how heavy the electron seems inside the crystal
+m_0 | mass of a free electron, 9.1 × 10⁻³¹ kg
+k | wave number: tells the momentum of the electron
+n | free electrons in each cm³
+p | holes in each cm³
+n_i | electrons (or holes) in each cm³ of the pure material. Si: 1.5 × 10¹⁰
+N_D N_d | donor atoms in each cm³ (they give electrons)
+N_A N_a | acceptor atoms in each cm³ (they give holes)
+\mu_n | electron mobility: speed for each unit of field
+\mu_p | hole mobility
+\sigma | conductivity: how well the material conducts
+T | temperature, in kelvin (°C + 273)
+V_{bi} | built-in voltage: the natural voltage across the junction, without a battery
+V_R | reverse voltage
+V_F | forward voltage
+W | width of the depletion region (the zone without free carriers)
+x_n | part of the depletion region on the N side
+x_p | part of the depletion region on the P side
+I_0 I_S | reverse saturation current: the tiny leakage current
+\eta | ideality factor: 1 for a perfect diode, up to 2 for a real one
+J | current density: current for each cm²
+g_m | transconductance: how much the output current changes for each volt at the input
+\Delta | a small change of
+V_{GS} | voltage between gate and source
+V_{DS} | voltage between drain and source
+V_G | gate voltage
+V_D | drain voltage
+I_D | drain current
+r_d r_o | output resistance of the transistor
+v_{gs} | small signal voltage between gate and source
+C_{gs} | capacitance between gate and source
+C_{gd} | capacitance between gate and drain
+C_{ds} | capacitance between drain and source
+@energy-bands
+m | mass
+\alpha \beta | two constants of the material
+\lambda | wavelength of the light, here in µm
+F | force
+a | acceleration
+v | speed of the electron
+d | small change of. d/dk = slope, d²/dk² = curvature
+n | electrons in each cm³
+@fermi-carriers
+f f(E) | chance (0 to 1) that a state with energy E holds an electron
+g g(E) | density of states: number of places at energy E
+N_c | effective number of places at the edge of the conduction band
+N_v | effective number of places at the edge of the valence band
+v_d | drift speed: average speed in the field
+E | energy (in the band formulas) or electric field (in the current formulas)
+\mu | mobility: speed for each unit of electric field
+\mu_L | mobility if only the shaking atoms slow the electron
+\mu_I | mobility if only the charged dopants slow the electron
+J_n | current density of the electrons
+J_p | current density of the holes
+D_n D_p D | diffusion constant of electrons (n) or holes (p): how fast they spread
+\frac{dn}{dx} \frac{dp}{dx} | how quickly the number of carriers changes along the way
+L L_n L_p | diffusion length: how far a carrier comes before it meets a partner
+\tau \tau_n \tau_p | lifetime: how long a carrier lives on average
+V_H | Hall voltage, across the sample
+B | magnetic field, in tesla
+R_H | Hall coefficient. Negative: electrons. Positive: holes
+t | thickness of the sample
+I | current through the sample
+A | area through which the current goes
+G_n G_p | carriers made in each cm³ in one second
+U_n U_p | carriers lost in each cm³ in one second
+D_a | ambipolar diffusion constant: electrons and holes spread together
+E_A E_a | activation energy: the step a dopant needs
+d x | thickness, or the position in the material
+N | dopant atoms in each cm³
+c | c in cm: centi
+@pn-junction
+r_d | dynamic resistance of the diode for small signals
+C_j | junction capacitance (reverse bias)
+C_{j0} | junction capacitance at 0 volts
+C_D | diffusion capacitance (forward bias)
+\tau | lifetime of the carriers
+E_{max} | strongest electric field, right at the junction
+A | area of the junction
+C | capacitance of the junction
+N | dopant atoms in each cm³ on the weakly doped side
+V_D | voltage across the diode
+V_n V_p | the part of the voltage on the N side and on the P side
+n | electrons in each cm³ (as a power: a number between 1/3 and 1/2)
+m | grading number: 1/2 for a sudden junction, 1/3 for a gradual one
+@zener-tunnel
+M | multiplication factor: how many times the avalanche makes the current larger
+V_{BR} | breakdown voltage
+n | a number between 3 and 6 for this junction
+V_Z | Zener voltage, the steady output
+I_Z | current through the Zener diode
+P_Z | power that becomes heat in the Zener diode
+R_S | series resistor that limits the current
+I_S | current through the series resistor
+I_P | peak current of the tunnel diode
+I_V | valley current of the tunnel diode
+V_P | peak voltage
+V_V | valley voltage
+R | size of the negative resistance
+R_s | series resistance of the diode
+f_r | highest frequency at which the resistance is still negative
+W | width of the junction
+@metal-semiconductor
+\phi_m | work function of the metal: energy to pull an electron out
+\phi_s | work function of the semiconductor
+\phi | work function, or barrier height
+\chi | electron affinity: energy from the conduction band to the outside
+\phi_B \phi_{B} | barrier height between metal and semiconductor
+\phi_{Bn} | barrier for electrons (N-type)
+\phi_{Bp} | barrier for holes (P-type)
+A^* | Richardson constant of the material
+J | current density
+F | force that pulls the electron to the metal
+C | capacitance of the junction
+A | area of the contact
+x | distance of the electron from the metal
+f_{co} | cut-off frequency of the diode
+R_F | forward resistance
+C_F | forward capacitance
+@jfet
+V_P V_{GS(off)} | pinch-off voltage: the channel is closed
+I_{DSS} | largest drain current, with the gate at 0 V
+g_{m0} g_{max} | largest transconductance, with the gate at 0 V
+\mu | amplification factor: transconductance × drain resistance
+A_v | voltage gain
+R_D | resistor at the drain
+R_S | resistor at the source
+R_E | resistor at the emitter
+V_{BE} | voltage between base and emitter, about 0.7 V
+r_{DS} R_{DS} | resistance of the channel
+a | half the thickness of the channel
+S | siemens, the unit of conductance
+x | width of the depletion region
+@mosfet-basics
+W/L \frac~WL | width divided by length of the channel: the size that the designer chooses
+n | carriers in each cm³ (as a power: a number from 1 to 2)
+V_T | threshold voltage: the gate voltage at which the channel appears
+V_{T0} | threshold voltage without body effect
+V_{ov} | overdrive voltage: gate voltage above the threshold
+C_{ox} C_i | oxide capacitance for each cm²
+W Z | width of the channel (in the band picture: width of the depletion region)
+L | length of the channel
+\frac~WL | width divided by length of the channel: the size that the designer chooses
+k | constant of the transistor: mobility × oxide capacitance × W/L
+\lambda | channel length modulation: how much the current still rises with the drain voltage
+\gamma | body effect number
+\phi_F | distance of the Fermi level from the middle of the gap, in volts
+V_{SB} | voltage between source and substrate
+f_T | transition frequency: here the current gain is 1
+R_{on} | resistance when the transistor is on
+g_{ds} | output conductance
+Q_n | charge of the electrons in the channel
+R | resistance of a small piece of the channel
+V V(y) | voltage at the place y in the channel
+y | place along the channel
+C_G | capacitance of the gate
+V_{FB} | flat band voltage: with it the bands are straight
+\phi_{ms} | difference of the work functions of gate and silicon
+Q_{ox} | fixed charge in the oxide
+\phi_s \psi_s | surface potential: how far the bands bend at the surface
+Q_d Q_B | charge of the depletion region
+L_D | Debye length: how far a charge is felt in the material
+v v_s | speed of the electrons (s: the highest speed)
+E | electric field along the channel
+d | thickness of the oxide
+@low-dimensional
+E_n E_1 | allowed energy number n in the thin layer
+h | Planck's constant, 6.63 × 10⁻³⁴ J·s
+L | thickness of the well
+n | number of the level: 1, 2, 3 …
+V_P | pinch-off voltage
+d | thickness of the doped layer
+\varepsilon | permittivity of the material
+@solar-cell
+I_L | current made by the light
+I | current that flows out of the cell
+I_{sc} | short circuit current: the largest current, with the ends joined
+V_{oc} | open circuit voltage: the largest voltage, without load
+P_m | largest power
+V_m | voltage at the largest power
+I_m | current at the largest power
+FF | fill factor: how "square" the curve is. Good cells: 0.7 to 0.85
+P_{in} | power of the light that falls on the cell
+\eta | efficiency (in the diode formula: ideality factor)
+R_s | series resistance, should be small
+R_{sh} | shunt (parallel) resistance, should be large
+@led-lcd
+\nu | frequency of the light
+h | Planck's constant
+\eta_{int} | internal efficiency: photons made for each electron
+\eta_{ext} | external efficiency: photons that really come out for each electron
+\tau_r | average time until a pair meets **with** light
+\tau_{nr} | average time until a pair meets **without** light (heat)
+\tau | average lifetime of the carriers
+\theta_c | critical angle: light beyond it cannot leave the crystal
+n | refractive index: how much slower light is in the material
+V_S | supply voltage
+V_F | voltage across the LED
+I_F | current through the LED
+@emerging-materials
+n m | two numbers that say how the tube is rolled
+d | thickness, or diameter of the tube
+
+# u2
+T | temperature, in kelvin
+E_a | activation energy: the energy step that the process needs
+k | Boltzmann's constant, 8.6 × 10⁻⁵ eV/K
+D | diffusion constant: how fast the atoms move
+C | capacitance (or number of atoms in each cm³)
+\Omega/\square \square | ohm per square: sheet resistance
+R_s | sheet resistance: resistance of one square of the film
+V_T | threshold voltage: the gate voltage that switches the transistor on
+C_{ox} | capacitance of the gate oxide for each cm²
+t_{ox} | thickness of the gate oxide
+W | width
+L | length
+N_A | acceptor atoms in each cm³
+@crystal-growth
+K | segregation coefficient: impurity in the solid / impurity in the liquid
+k_0 | segregation coefficient: impurity in the solid / impurity in the liquid
+C_S C_s | impurity in the solid crystal
+C_L C_l | impurity in the melt
+C_0 | impurity in the melt at the beginning
+X | part of the melt that is already solid (0 to 1)
+N_d | defects in each cm³
+A | a constant
+@oxidation-lithography
+h | hours
+Si | silicon
+O_2 | oxygen
+SiO_2 | silicon dioxide (glass)
+H_2O | water vapour (steam)
+H_2 | hydrogen
+x d | thickness of the oxide
+A | constant of the model. B/A is the rate at the beginning
+B | parabolic constant: the rate for thick oxide
+t | time of the oxidation
+\tau | extra time for the oxide that was already there
+R | smallest line that can be printed
+k_1 k_2 | numbers of the process, about 0.3 to 0.8
+\lambda | wavelength of the light
+NA | numerical aperture: how wide a cone of light the lens takes
+DOF | depth of focus: how far up and down the picture stays sharp
+n | refractive index of air or water at the lens
+h_G | how easily the gas reaches the surface
+C_G | oxidant in the gas
+C_S | oxidant at the surface
+s | gap between mask and wafer
+@doping-etching
+F | flux: atoms that pass 1 cm² in one second
+N C | dopant atoms in each cm³
+N_0 C_s | dopant atoms in each cm³ at the surface
+\frac{dN}{dx} | how quickly the number of atoms falls with depth
+x | depth in the silicon
+t | time of the diffusion
+D_0 | diffusion constant at very high temperature
+Q Q_T \phi | dose: dopant atoms for each cm²
+x_j | junction depth: here dopant and substrate are equal
+R_p | range: average depth of the ions
+\Delta~R_p | straggle: how much the depth varies
+I | current of the ion beam
+q | charge of one ion
+A | area
+N_p | largest number of ions in each cm³, at the depth of the range
+A_f | anisotropy: 1 = straight down, 0 = equal in all directions
+R | etch rate, or range
+c | speed, or a constant
+@metallization
+MTTF | mean time to failure: average life of the wire
+A | a constant
+J | current density in the wire
+RC | time constant of the wire: resistance × capacitance. Small = fast
+\rho | resistivity of the metal
+Y | yield: part of the chips that work (0 to 1)
+D | defects in each cm²
+A_c | area of the chip
+\varepsilon | permittivity of the insulator
+@thin-films
+SiH_4 | silane gas
+Si | silicon
+O_2 | oxygen
+H_2 | hydrogen
+SiO_2 | silicon dioxide
+SiCl_2H_2 SiH_2Cl_2 | dichlorosilane gas
+NH_3 | ammonia
+Si_3N_4 | silicon nitride
+HCl | hydrogen chloride
+N_2 | nitrogen
+\lambda | mean free path: how far an atom flies before it hits another
+P | pressure
+N_s | atoms for each cm² in one layer
+M | mass of one molecule
+P_e | vapour pressure of the material
+t | thickness of the film (or time)
+k | dielectric constant of the film
+\varepsilon | permittivity
+A | area of the plates
+@characterization
+n | order: 1, 2, 3 …
+d | distance between two layers of atoms
+\lambda | wavelength of the X-rays
+\theta | angle between beam and layer (Bragg angle)
+a | side of the unit cell
+h k l | Miller indices: the numbers that name the plane
+D | size of the small crystals
+\beta | width of the peak at half height, in radians
+\nu | frequency of the X-rays
+Z | atomic number of the element
+\lambda_e | wavelength of the electrons
+V | voltage that speeds up the electrons
+m | mass of the electron
+e | charge of the electron
+@mos-inverter
+V_{th} V_{T0} | threshold voltage
+\phi_F | distance of the Fermi level from the middle of the gap, in volts
+\phi_{ms} | difference of the work functions of gate and silicon
+Q_{ox} | fixed charge in the oxide
+Q_d | charge of the depletion region
+n_i | electrons in each cm³ of pure silicon, 1.5 × 10¹⁰
+\gamma | body effect number
+V_{SB} | voltage between source and substrate
+V_{ov} | overdrive voltage: gate voltage above the threshold
+V_{GS} V_G | gate voltage
+V_{DS} | voltage between drain and source
+\mu_n | electron mobility
+\beta \beta_n \beta_p k_n k_p | strength of the transistor: mobility × oxide capacitance × W/L (n: nMOS, p: pMOS)
+g_m | transconductance: change of drain current for each volt at the gate
+I_D | drain current
+V_M V_{inv} | switching voltage: here input and output are equal
+V_{Tn} V_t | threshold voltage of the nMOS
+V_{Tp} | threshold voltage of the pMOS
+V_{td} | threshold voltage of the depletion load
+r | square root of the strength ratio pMOS / nMOS
+C_L | capacitance at the output
+P_{dyn} | dynamic power: used only while switching
+\alpha | activity: how often the gate really switches (0 to 1)
+f | clock frequency
+Z_{pu} | length / width of the pull-up transistor
+Z_{pd} | length / width of the pull-down transistor
+V_{OH} | output voltage for "high"
+A | area, or gain
+@mos-scaling
+I_D | drain current
+V_{DS} | voltage between drain and source
+V_{GS} | voltage between gate and source
+S | scaling factor (or subthreshold swing: gate voltage for ten times more current)
+x_j | depth of source and drain
+I | current of the transistor
+U | energy for one switching
+C_{dep} | capacitance of the depletion region
+EOT | equivalent oxide thickness: SiO₂ that would give the same capacitance
+t_{high-k} | real thickness of the high-k layer
+D | density of transistors
+@ccd
+Q_{max} | full well capacity: the largest charge packet
+A | area of the gate
+V_G | gate voltage
+\eta \epsilon | part of the charge that is handed on (\eta) or left behind (\epsilon) in one step
+n | number of steps
+Q_n | charge that is left after n steps
+Q_0 | charge at the start
+Q | charge packet
+f_c | clock frequency
+@vlsi-layout
+A B C F | logic signals, 0 or 1
+\lambda | the unit of the layout rules: half of the smallest line
+L_{min} | smallest channel length
+n | number of inputs
+
+# u3
+G | conductance: 1 / resistance
+@network-theorems
+V_{TH} | Thevenin voltage: the voltage at the open ends
+R_{TH} | Thevenin resistance: seen from the ends, with all sources switched off
+Z_{TH} | Thevenin impedance
+Z_{TH}^* ^* | complex conjugate: the same number with the opposite sign of j
+V_{oc} | open circuit voltage: nothing connected
+I_{sc} | short circuit current: the ends joined
+I_N | Norton current: equal to the short circuit current
+R_N | Norton resistance: equal to the Thevenin resistance
+V_X | voltage at the node that we look for
+i_x | current that controls the dependent source
+P_{max} | largest power that the load can get
+V_k R_k | voltage and resistance of branch number k
+Z_{11} Z_{22} | input impedance at port 1, output impedance at port 2
+Z_{12} Z_{21} | effect of one port on the other
+@mesh-nodal
+N | number of nodes
+B | number of branches
+V_S | voltage of the source
+I_S | current of the source
+R_{star} R_Y | resistor of the star (Y)
+R_{delta} R_\Delta | resistor of the delta (triangle)
+@network-graphs
+N | number of nodes (points)
+B | number of branches (lines)
+L | number of links: branches that are not in the tree
+A | incidence matrix: which branch touches which node
+I_b | list of all branch currents
+V_b | list of all branch voltages
+B_f | tie-set matrix: the loops
+Q_f | cut-set matrix: the cuts
+T ^T | transposed: rows and columns exchanged
+@laplace
+F(s) F | the transform: the signal written with s instead of time
+f(t) f | the signal in time
+s | s = σ + jω, the variable of the Laplace transform
+\sigma | real part of s: how fast the signal dies out or grows
+\delta \delta(t) | impulse: a very short, strong kick
+u u(t) | step: 0 before t = 0, then 1
+a b | any constants
+n | a whole number (as a power)
+g G | a second signal and its transform
+T | period of the signal
+V_C v_C | voltage across the capacitor
+Y | transform of the output
+X | transform of the input
+y(t) | output signal
+x(t) | input signal
+A B | numbers that we look for (partial fractions)
+t_0 | the delay
+c | a constant
+@fourier
+\omega_0 | basic frequency of the signal, 2π/T
+a_0 | average (DC) value
+a_n | strength of the cosine number n
+b_n | strength of the sine number n
+c_n | strength of the harmonic number n, written with e
+d_n | strength of the harmonic number n
+n | number of the harmonic: 1, 2, 3 …
+A | height of the signal
+X X(\omega) | the spectrum: how much of each frequency is in the signal
+x(t) x | the signal in time
+\delta | impulse: a very short, strong kick
+u | step: 0 before t = 0, then 1
+a | a positive constant
+\tau | width of the pulse
+t_0 | the delay
+h h(t) | impulse response: the answer of the system to a short kick
+H H(\omega) | frequency response of the system
+P | average power of the signal
+N | number of samples in one period
+E | energy of the signal
+k m | whole numbers
+@z-transform
+z | the variable of the z-transform. z⁻¹ means "one sample later"
+X X(z) | z-transform of the input
+Y Y(z) | z-transform of the output
+x x[n] | the input samples
+y y[n] | the output samples
+n | number of the sample: 0, 1, 2 …
+\delta | impulse: 1 at n = 0, else 0
+u u[n] | step: 0 before n = 0, then 1
+a b | constants
+h h[n] | impulse response: the output for one single 1
+H H(z) | transfer function: output / input
+k | number of steps of delay
+T_s T | time between two samples
+\Omega | digital frequency, in radians for each sample
+A B | numbers that we look for (partial fractions)
+N_1 N_2 | lengths of the two signals
+@sampling-dsp
+T_s T | time between two samples
+\delta | impulse
+a a_k | filter numbers of the feedback part
+b_k | filter numbers of the input part
+N | number of samples
+k | number of the frequency point (or of the sample)
+n | number of the sample
+X X[k] | the spectrum
+x x[n] | the samples
+X^* | complex conjugate: opposite sign of j
+W_N | twiddle factor: a turn by 1/N of a circle
+H H(z) | transfer function of the filter
+h h[n] | impulse response of the filter
+z | the variable of the z-transform. z⁻¹ means "one sample later"
+f_m | highest frequency in the signal
+N_1 N_2 | lengths of the two signals
+y y[n] | the output samples
+\Omega | analog frequency
+u | step
+@transient
+v_C | voltage across the capacitor (it cannot jump)
+i_L | current through the coil (it cannot jump)
+V_0 I_0 | value at the start
+x(t) x | the voltage or current that we look for
+x_\infty x(\infty) | final value, after a long time
+x_0 x(0) | value at the start
+R_{th} | resistance seen by the capacitor or coil
+\alpha | damping: how fast the swinging dies out
+\zeta | damping ratio. Below 1: it swings. Above 1: it creeps
+\omega_d | frequency of the damped swinging
+Q | quality factor: how long it swings
+A | a constant, found from the start
+W | energy that is stored
+@resonance-filters
+Q | quality factor: how sharp the resonance is
+V_L | voltage across the coil
+V_C | voltage across the capacitor
+f_1 f_2 f_{1,2} | lower and upper half power frequency
+R_0 Z_0 | design resistance of the filter
+Z_1 | impedance in the series arm
+Z_2 | impedance in the shunt arm
+T | here: shape of the filter (T section)
+I | current
+@two-port
+V_1 I_1 | voltage and current at the input port
+V_2 I_2 | voltage and current at the output port
+Z_{11} Z_{12} Z_{21} Z_{22} Z | Z parameters (open circuit): voltages from currents
+Y_{11} Y_{12} Y_{21} Y_{22} Y | Y parameters (short circuit): currents from voltages
+h_{11} h_i h_{ie} | input impedance, with the output shorted
+h_{12} h_r h_{re} | reverse voltage ratio, with the input open
+h_{21} h_f h_{fe} | current gain, with the output shorted
+h_{22} h_o h_{oe} | output admittance, with the input open
+A B C D | ABCD parameters: input written with the output, for ports in a chain
+g_{12} g_{21} | two of the g parameters (the inverse of h)
+Z_a Z_b Z_c | the three arms of the T network
+Y_a Y_b Y_c | the three arms of the π network
+Z_0 | characteristic impedance: the line looks endless
+Z_{oc} | input impedance with the output open
+Z_{sc} | input impedance with the output shorted
+\Delta | determinant: 11 × 22 − 12 × 21
+A_v | voltage gain
+S | scattering parameters, for high frequency
+@bode
+H H(s) G | transfer function: output / input
+K | constant gain
+z_1 z_2 | zeros: here the function is 0
+p_1 p_2 | poles: here the function is endless
+s | s = jω for steady waves
+\omega_c | corner frequency: here the line bends
+\omega_n | natural frequency
+\omega_1 \omega_2 | the two frequencies that we compare
+\zeta | damping ratio: small = high peak
+\omega_{gc} | gain crossover: the gain is 0 dB
+\omega_{pc} | phase crossover: the phase is −180°
+PM | phase margin: degrees left until −180°
+GM | gain margin: decibels left until 0 dB
+T | dead time: a pure delay
+n | number of poles at zero
+@state-variables
+z | the new variables
+x x_1 x_2 x_3 | states: the values that the system remembers
+\dot | a dot above: how fast it changes
+A | system matrix: how the states act on each other
+B | input matrix: how the input acts on the states
+C | output matrix: which states we see
+D | direct way from input to output
+u | input
+y | output
+n | number of states
+I | identity matrix: 1 on the diagonal, else 0
+\Phi \Phi(t) e^{At} | state transition matrix: from the state now to the state later
+\lambda | eigenvalue of A: a pole of the system
+Q_c | controllability matrix. Full rank: we can steer every state
+Q_o | observability matrix. Full rank: we can find out every state
+a_0 a_1 a_2 b | constants of the equation
+v_C | voltage of the capacitor
+i_L | current of the coil
+P | matrix that changes the variables
+H | transfer function
+v | voltage
+t_1 t_2 | two moments
+\tau | time inside the integral
+k | a constant
+
+# u4
+\beta | current gain of the transistor: collector current / base current
+\alpha | collector current / emitter current, just below 1
+A A_v | voltage gain: output voltage / input voltage
+A_i | current gain
+A_d | gain for the difference of the two inputs
+A_{cm} | gain for what both inputs have in common (should be tiny)
+CMRR | common mode rejection ratio: difference gain / common gain. Large is good
+I_B | base current
+I_C | collector current
+I_E | emitter current
+V_{BE} | voltage between base and emitter, about 0.7 V
+V_{CE} | voltage between collector and emitter
+R_C | resistor at the collector
+R_E | resistor at the emitter
+R_B | resistor at the base
+g_m | transconductance: change of output current for each volt at the input
+h_{fe} | current gain (the same as β)
+f_o | output frequency
+M | mega: a million (in a coil pair: mutual inductance)
+\Delta | change of
+f_C | cut-off frequency
+@rectifiers-regulators
+R_f | resistance of the diode in forward direction
+R_S | resistance of the transformer winding
+I_m | peak current
+V_{r(pp)} | ripple voltage, from peak to peak
+V_r | ripple voltage: the small wave that is left
+f_r | ripple frequency: 50 Hz for half wave, 100 Hz for full wave (India)
+V_{NL} | output voltage without load
+V_{FL} | output voltage with full load
+I_{adj} | small current out of the adjust pin
+\gamma r | ripple factor: AC part / DC part
+n | turns ratio of the transformer
+@bjt-biasing
+I_{CBO} | leakage current of the collector junction. It doubles for each 10 °C
+V_C | voltage at the collector
+V_B | voltage at the base
+V_E | voltage at the emitter
+V_{CB} | voltage between collector and base
+S | stability factor: how much the collector current changes with leakage. Small is good
+R_{Th} | Thevenin resistance of the two base resistors
+V_{GS} | voltage between gate and source
+V_{DS} | voltage between drain and source
+V_G | gate voltage
+I_D | drain current
+R_S | resistor at the source
+I_{DSS} | largest drain current, with the gate at 0 V
+V_P | pinch-off voltage
+I_o | output current of the mirror
+I_{ref} | reference current
+@amplifiers
+r_e | small resistance inside the emitter: 26 mV / emitter current
+r_\pi | input resistance at the base: β × r_e
+h_{oe} g_{os} | output conductance of the transistor
+n | number of equal stages
+C_{in} | input capacitance (with Miller effect)
+C_f C_\mu | capacitance between input and output (base and collector)
+C_\pi | capacitance between base and emitter
+f_T | transition frequency: here the current gain is 1
+f_\beta | frequency where β is down by 3 dB
+P_o P_{o(max)} | power that goes to the load
+P_{in} | power taken from the supply
+THD | total harmonic distortion: how much the wave is spoiled
+D_2 D_3 D | distortion by the 2nd, 3rd … harmonic
+r_d | drain resistance of the FET
+R_D | resistor at the drain
+@feedback
+A | gain without feedback (open loop)
+A_f | gain **with** feedback (closed loop)
+\beta | feedback factor: part of the output that goes back
+A\beta | loop gain: once round the loop
+D | distortion, or 1 + Aβ
+I_o | output current
+I_i | input current
+@oscillators
+A | gain of the amplifier
+\beta | feedback factor: part of the output that goes back
+A\beta | loop gain: once round the loop
+A_f | gain with feedback
+C | capacitance (for crystals and coils: the total one)
+M | mutual inductance: how strongly two coils act on each other
+C_M | capacitance of the crystal holder
+f_s | series resonance of the crystal
+f_p | parallel resonance of the crystal, a little higher
+Q | quality factor: how pure and steady the frequency is
+\eta | stand-off ratio of the UJT
+@op-amps
+A | gain without feedback, very large
+A_f | gain with feedback
+\beta | feedback factor
+S SR | slew rate: the fastest change of the output, in V/µs
+V_{io} | input offset voltage: a small error at the input
+I_B | bias current: tiny current into the inputs
+V_p V_m | peak voltage of the wave
+GBW | gain × bandwidth: always the same number
+@comparators-schmitt
+V_+ | voltage at the plus input
+V_- | voltage at the minus input
+V_{sat} | saturation voltage: the highest output, about 1 V below the supply
+V_{UT} | upper threshold: here the output falls
+V_{LT} | lower threshold: here the output rises
+V_H | hysteresis: distance between the two thresholds
+@instrumentation-amp
+V_d | difference of the two inputs: the signal that we want
+V_{cm} | common voltage of both inputs: usually hum
+R_G | the one resistor that sets the gain
+G | gain
+@multivibrators
+R_A | upper resistor: only for charging
+R_B | lower resistor: for charging and discharging
+T | period, or length of the pulse
+\beta | feedback factor: R₂ / (R₁ + R₂)
+t_{on} | time with high output
+t_{off} | time with low output
+@pll
+f_o | free running frequency: the oscillator alone
+f_L | lock range: it can follow this far
+f_C | capture range: it can catch the input this far. Smaller than the lock range
+f_{VCO} | frequency of the oscillator
+f_{in} | input frequency
+f_{out} | output frequency
+f_{ref} | exact reference frequency, from a crystal
+N | number by which the divider divides
+M | number of the second divider
+@active-filters
+A | gain in the pass band
+Q | quality factor: how sharp the filter is
+n | order of the filter: each order gives 20 dB per decade
+f_N | notch frequency: this one is removed
+R_{eq} | resistance that the switched capacitor imitates
+f_{clk} | clock frequency of the switch
+H H(s) | transfer function: output / input
+B | bandwidth
+@vf-converters
+k | constant of the converter: hertz for each volt
+I_{ref} | fixed current of the chip
+t_{os} | length of the one-shot pulse
+R_t C_t | resistor and capacitor that set the pulse length
+f_{in} F_{in} | input frequency
+C_{ref} | capacitor for the pulse
+R_{int} | resistor of the integrator
+T | time for which the pulses are counted
+N | number of counted pulses
+
+# u5
+\overline \bar | a bar means NOT: 0 becomes 1, and 1 becomes 0
+A B C D F Y X | logic signals: only 0 or 1
+n | number of bits (or inputs)
+m | minterm: one row of the truth table with output 1
+\Sigma | list of the rows with output 1
+\Pi | list of the rows with output 0
+M | maxterm: one row with output 0
+\oplus | XOR: 1 if the two are different
+T | period of the clock
+@logic-families
+t_p | propagation delay: how long the gate needs to answer
+t_{PHL} | delay when the output goes from high to low
+t_{PLH} | delay when the output goes from low to high
+I_{OH} | current that the output can give at high
+I_{IH} | current that one input takes at high
+I_{OL} | current that the output can take in at low
+I_{IL} | current that comes out of one input at low
+N | fan-out: how many inputs one output can drive
+M_H NM_H | noise margin at high (its first letter N: noise)
+M_L NM_L | noise margin at low
+V_{OH} | lowest output voltage that is sent as "1"
+V_{IH} | lowest input voltage that is understood as "1"
+V_{IL} | highest input voltage that is understood as "0"
+V_{OL} | highest output voltage that is sent as "0"
+C | capacitance at the output
+\alpha | activity: how often it switches (0 to 1)
+f | clock frequency
+V_T | threshold voltage of the transistor
+V V_{DD} | supply voltage
+@boolean-kmap
++ | OR: 1 if at least one is 1
+\cdot | AND: 1 only if all are 1
+k | number of cells of a group, as a power of 2
+@combinational
++ | OR: 1 if at least one is 1
+\cdot | AND: 1 only if all are 1
+t_{carry} | delay of the carry in one full adder
+G G_i | generate: this place makes a carry itself
+P P_i | propagate: this place hands a carry on
+C_i | carry that comes in
+C_{i+1} | carry that goes out
+S_0 S_1 | select inputs: they choose the line
+I_0 I_1 I_2 I_3 | data inputs
+S | sum
+@flip-flops-counters
++ | OR: 1 if at least one is 1
+\cdot | AND: 1 only if all are 1
+Q | the stored bit now
+Q_{n+1} Q^+ | the stored bit after the clock
+S | set input: makes Q = 1
+R | reset input: makes Q = 0
+J | like set
+K | like reset. J = K = 1: change over
+D | data input: Q becomes D
+T | toggle input: 1 = change over (in time formulas: period)
+t_{pd} | delay of one flip-flop
+t_{gate} | delay of the gate
+N | number of states of the counter
+n | number of flip-flops
+@shift-registers
+t | time
+f | clock frequency
+@memories
+K | 1024 = 2¹⁰
+n | number of address lines
+m | number of data lines (bits in each word)
+V_T | threshold voltage of the cell
+h | hit ratio: how often the data are already in the cache
+t_c | time for the cache
+t_m | time for the main memory
+@adc-dac
+k | a whole number: the nearest multiple
+n | number of bits
+V_{FS} | full scale voltage: the largest value
+b_1 b_2 b_3 | the bits, the first is the largest
+t_1 | time for which the input is integrated (fixed)
+t_2 | time for the way back (this is measured)
+@state-machines
+n | number of flip-flops
+S | number of states
+D | input of the flip-flop: the next state
+Q | output of the flip-flop: the present state
+t_{CQ} | time from the clock until Q changes
+t_{logic} | delay of the logic between two flip-flops
+t_{setup} t_{su} | setup time: the input must be ready this long before the clock
+@pld-fpga
+k | number of inputs of the table
+
+# u6
+A B C D E F | digits of a hexadecimal number: A = 10, B = 11, C = 12, D = 13, E = 14, F = 15
+H | hexadecimal number
+f_{osc} | frequency of the crystal
+f | frequency
+TH1 TH | upper byte of the timer
+SMOD | bit in PCON that doubles the baud rate
+V_{LED} | voltage across the LED
+
+# u7
+E | electric field, in V/m
+D | electric flux density: ε × E, in C/m²
+B | magnetic flux density (magnetic field), in tesla
+H | magnetic field strength, in A/m
+J | current density: current for each m²
+\mu | permeability: how well a material carries a magnetic field
+\mu \mu_0\mu_r | permeability of the material
+\varepsilon | permittivity of the material
+\rho | density of charge
+\eta | wave impedance of the material: E / H. Empty space: 377 Ω
+\beta | phase constant: radians for each metre, 2π/λ
+\gamma | propagation constant: α + jβ
+\alpha | attenuation: how fast the wave becomes weaker
+\delta | skin depth: here the wave is down to 37%
+\Gamma | reflection coefficient: reflected wave / arriving wave
+Z_0 | characteristic impedance of the line
+v | speed of the wave
+r | distance from the centre
+z | position along the way of the wave
+y | the second position
+\times\vec | cross product: the result stands at right angles to both
+\nabla\cdot | divergence: how much flows out of a point
+\nabla\times | curl: how much the field turns round a point
+\nabla^2 | second change in space
+ds dS | a small piece of the surface
+dl | a small piece of the path
+dv | a small piece of the volume
+G | gain of the antenna
+S | power for each square metre
+P_r | received power
+P_t | sent power
+A_e | effective area of the antenna
+@electrostatics
+s | a small piece of the surface (in ds)
+l | a small piece of the path (in dl), or a length
+L | length, or the closed path
+S | the surface
+R | distance between the charges
+A B | any two vectors
+F | force, in newtons
+Q_{inside} | charge inside the closed surface
+\rho_v | charge in each cubic metre
+\rho_s | charge on each square metre
+\rho_L | charge on each metre of the line
+V | potential, in volts
+E_{1t} E_{2t} E_t | part of E **along** the surface, on both sides
+D_{1n} D_{2n} D_n | part of D **straight out of** the surface, on both sides
+a b | inner and outer radius
+\tau | relaxation time: how fast charge disappears inside a material
+\sigma | conductivity
+p | dipole moment: charge × distance
+q | a charge
+h | height above the plane
+n | direction straight out of the surface
+W | energy that is stored
+\phi | angle around the axis
+@magnetostatics
+s | a small piece of the surface (in ds)
+m | mass
+I_{enclosed} | current that goes through the closed path
+a_n | direction straight out of the surface
+N n | number of turns (n: for each metre)
+F | force, in newtons
+a | radius, or a direction
+\phi | magnetic flux: field × area
+E | electric field (or voltage that is made)
+e V | voltage that is made (induced)
+M | mutual inductance: how strongly two coils act on each other
+k | coupling: 1 = all flux goes through both coils
+L | inductance (or length of the wire)
+K | current on each metre of a surface
+R | distance to the point
+v | speed of the charge
+dl d l | a small piece of the wire
+T | tesla, or torque
+W | energy that is stored
+@maxwell
+s | a small piece of the surface (in ds)
+l | a small piece of the path (in dl)
+\rho_v \rho | charge in each cubic metre
+Q | charge
+J_d | displacement current density: from the changing electric field
+I_d | displacement current
+J_c | conduction current density: from moving charges
+\sigma | conductivity
+S S_{av} | Poynting vector (av: average): power for each square metre
+H^* | complex conjugate of H
+E_0 | peak value of the electric field
+k | direction of travel (or wave number)
+A | area
+M | magnetisation, or a number
+E_x | part of E in the direction x
+E_n | part of E straight out of the surface
+W | power flowing through
+I_m | peak current
+\delta | loss angle: how much is lost as heat
+@plane-waves
+\eta_0 | wave impedance of empty space, 377 Ω
+E_0 | peak value of the electric field
+R_s | surface resistance of the metal
+T | transmission coefficient: wave that goes on / arriving wave
+v_p | phase velocity: speed of one wave crest
+v_g | group velocity: speed of the energy and the message
+\sigma | conductivity
+S | power for each square metre (or standing wave ratio)
+P | power
+\theta_B | Brewster angle: nothing of one polarisation is reflected
+k | wave number, the same as β
+B | magnetic field
+E_1 E_2 | the two fields that we compare
+x y | directions
+@wave-optics
+n n_1 n_2 | refractive index: how much slower light is in the material
+\theta_1 | angle of the arriving light
+\theta_2 | angle of the light that goes on
+\theta_c | critical angle: beyond it everything is reflected
+\theta_B | Brewster angle: nothing of one polarisation is reflected
+E_x E_y | part of the field in direction x and y
+A B | peak values of the two parts
+I | intensity (brightness)
+I_0 | intensity of the arriving light
+I_{max} I_{min} | brightest and darkest place
+m | number of the stripe: 0, 1, 2 …
+w | distance between two stripes
+D | distance to the screen, or diameter of the opening
+d | distance between the slits
+r | radius of the ring
+R | radius of the lens, or resolving power
+\tau_c | coherence time: how long the wave stays regular
+L_c | coherence length: how far the wave stays regular
+\Delta\nu | how wide the colour is, in hertz
+a | width of the slit
+N | number of slits
+W | width
+\phi | difference of phase
+@transmission-lines
+R | resistance of the wire for each metre
+L | inductance for each metre
+G | leakage for each metre
+C | capacitance for each metre
+S | standing wave ratio (VSWR): largest / smallest voltage
+VSWR | voltage standing wave ratio: 1 = perfect, no reflection
+l | length of the line
+Z_{oc} | input impedance with the end open
+Z_{sc} | input impedance with the end shorted
+Z_T | impedance of the quarter wave piece
+a b | inner and outer radius (or width of the plates)
+W | width of the strip
+h d | thickness of the insulator, or distance
+r | a ratio, or radius
+n | a whole number
+\sigma | conductivity of the insulator
+@waveguides
+a | wide side of the guide
+b | narrow side of the guide
+m n | number of half waves along the wide and the narrow side
+d | length of the resonator
+p | number of half waves along the length
+f_c | cut-off frequency: below it nothing passes
+f_{c10} | cut-off frequency of the TE₁₀ wave
+\lambda_c | cut-off wavelength
+\lambda_g | wavelength inside the guide, longer than outside
+v_p | phase velocity, faster than c
+v_g | group velocity: speed of the energy, slower than c
+Z_{TE} Z_{TM} | wave impedance of TE and TM waves
+E_z H_z | part of the field along the guide
+F | short for √(1 − (f_c/f)²), always below 1
+k_c | cut-off wave number
+@antennas
+L | length of the whole row of antennas
+I_0 | largest current in the antenna
+D | directivity: how strongly it sends in the best direction (or diameter of the dish)
+U | radiation intensity: power for each piece of angle
+U_0 U_{av} | average intensity over all directions
+U_{max} | intensity in the best direction
+P P_{rad} | radiated power
+\eta | efficiency: radiated power / input power (or 377 Ω)
+\theta_E \theta_H | beam width in the two planes, in degrees
+R_r | radiation resistance: stands for the power that is sent out
+R_l | loss resistance: stands for the heat
+G_t G_r | gain of the sending and of the receiving antenna
+d_{km} | distance in kilometres
+f_{MHz} | frequency in megahertz
+n N | number of elements (or electrons in each m³)
+N_{max} | most electrons in each m³ of the layer
+f_c | critical frequency: straight up it just comes back
+h_t h_r | height of the sending and of the receiving antenna
+h | height
+E_\phi H_\theta E_\theta H_\phi | the parts of the fields that are really sent out
+a_E a_H | sides of the horn
+A_{et} A_{er} | effective area of the sending and of the receiving antenna
+B | magnetic field of the earth, or bandwidth
+A | area of the dish
+v_p v_g | phase and group velocity
+l | length of the antenna
+r | distance from the antenna
+@microwave-devices
+d | distance between the electrodes (or thickness of a wire)
+n | a whole number (or electrons in each cm³)
+n_0 | electrons in each cm³
+C N | from "carrier" and "number"
+P_1 | power at the input port
+P_3 P_4 | power at the coupled and at the isolated port
+C | coupling
+D | directivity: how well forward and backward are kept apart
+L | length of the active layer
+J | current density
+q | charge of the electron
+A | area
+v v_s v_z | speed of the electrons
+\omega_c f_c | cyclotron frequency: how fast electrons turn in the magnetic field
+B B_0 | magnetic field
+m | mass of the electron
+e | charge of the electron
+a b | radius of the cathode and of the anode
+V V_0 | voltage that speeds up the electrons
+N_A | doping of the P layer
+E | electric field
+@radar
+F | noise factor of the receiver
+R | distance of the target (range)
+R_{max} | largest distance that the radar can see
+R_{un} | largest distance without mistake: the echo returns before the next pulse
+t | time until the echo returns
+\tau | length of one pulse
+T | time from pulse to pulse
+PRF | pulses in one second
+P_{av} | average power
+P_{peak} | power during the pulse
+\sigma | radar cross-section: how large the target looks to the radar
+P_{min} S_{min} | weakest echo that can still be seen
+f_d | Doppler shift: change of frequency by the speed
+v_r v | speed towards the radar
+v_b | blind speed: the target looks as if it stands still
+f f_t | frequency that is sent
+n | 1, 2, 3 …
+B | bandwidth
+\theta | angle between speed and beam
+
+# u8
+B | bandwidth, in hertz
+S | signal power
+N | noise power
+k | Boltzmann's constant, 1.38 × 10⁻²³ J/K
+P_e | chance of a wrong bit
+E_b | energy of one bit
+N_0 | noise power in 1 Hz
+E_b/N_0 \frac{E_b}{N_0} | energy of one bit compared with the noise: the fair way to compare systems
+R | bit rate: bits in one second
+R_b | bit rate: bits in one second
+M | number of different symbols
+@am-fm
+A_c | peak value of the carrier
+A_m | peak value of the message
+\omega_m f_m | frequency of the message
+\omega_c f_c | frequency of the carrier
+m m_1 m_2 | modulation index: how deep the modulation is, 0 to 1
+m_t | total modulation index
+P_c | power of the carrier
+P_t | total power
+V_{max} V_{min} | highest and lowest height of the envelope
+\beta | modulation index of FM: deviation / message frequency
+\Delta~f | frequency deviation: how far the frequency swings
+\eta | efficiency: power in the sidebands / total power
+A | height of the signal
+s(t) s | the modulated signal
+x(t) x | the message
+RC | time constant of the detector
+m(t) | the message
+@receivers
+f_{LO} | frequency of the local oscillator
+f_s | frequency of the station
+f_{IF} | intermediate frequency, for AM radio 455 kHz
+f_{image} f_{im} | image frequency: the unwanted twin
+\alpha | image rejection: how much the twin is weakened
+Q | quality factor of the tuned circuit
+\rho | f_im/f_s − f_s/f_im
+@noise
+s | the signal that we expect
+m | mean (average)
+I_n | noise current (RMS)
+V_n | noise voltage (RMS)
+P_n | noise power
+I_{dc} | direct current through the part
+T | temperature, in kelvin
+F | noise factor: how much worse the SNR becomes. 1 = perfect
+NF | noise figure: noise factor in decibels
+SNR_{in} | signal-to-noise ratio at the input
+SNR_{out} | signal-to-noise ratio at the output
+T_e | noise temperature of the amplifier
+T_0 | 290 K, room temperature
+F_1 F_2 F_3 | noise factor of stage 1, 2, 3
+G_1 G_2 | power gain of stage 1, 2
+T_1 T_2 T_3 | noise temperature of stage 1, 2, 3
+L | loss of the cable
+\sigma | standard deviation: how far the values spread
+\sigma^2 | variance: average square distance from the mean
+\mu | mean (average)
+E E[X] | average (expected) value
+x X | the random value
+p f(x) | probability density: how likely each value is
+\tau | time shift between the two copies
+R R(\tau) | autocorrelation: how similar a signal is to itself a little later (or resistance)
+S S(f) S_i S_o | power spectral density (i: input, o: output)
+H H(f) | frequency response of the filter
+h | impulse response of the filter
+q | charge of one electron
+P | probability, or power
+\delta | impulse
+@information-theory
+r | messages in one second (for codes: useful bits / all bits)
+N | noise power (or number of messages)
+I | information, in bits: how surprising the message is
+p p_i | probability: how likely (0 to 1)
+H H(X) | entropy: average information of each message, in bits
+H_{max} | largest entropy: all messages equally likely
+M | number of different messages
+R | information rate: bits in one second
+L | average length of the code words
+l_i | length of code word number i
+\eta | efficiency of the code: H / L
+C | channel capacity: the most bits per second without error
+S/N \frac~SN | signal power / noise power, as a plain number, not in dB
+C_\infty | capacity with endless bandwidth
+X Y | what is sent and what is received
+H(X|Y) | what we still do not know about X after we have seen Y
+I(X;Y) | mutual information: what Y tells us about X
+K k | number of messages, or of bits
+d | a distance
+@error-coding
+k | number of data bits
+n | number of all bits: data + check bits
+d_{min} | smallest distance: in how many places two code words differ at least
+t | number of errors that can be repaired
+s | number of errors that can be noticed
+r m | number of check bits
+R | code rate: k / n, the useful part
+x | place holder of the polynomial (power = position of the bit)
+d | data polynomial, or distance
+g(x) | generator polynomial: we divide by it
+@digital-modulation
+m m(t) | the message
+f_m | highest frequency in the message
+L | number of levels
+n | bits for each sample
+\Delta | step size
+V_{pp} | range of the signal from lowest to highest
+SQNR | signal compared with the rounding noise
+T_s | time of one sample
+A | height of the signal
+f_1 f_2 | frequency for 0 and for 1
+u | the number inside the Q function
+Q Q(x) | Q function: the tail of the bell curve. Larger number inside = fewer errors
+\alpha | roll-off: extra bandwidth, 0 to 1
+T_b | time of one bit
+S | signal power
+B | bandwidth
+@multiplexing
+n | number of channels, or bits
+@data-communication
+n | number of devices, or bits
+a | delay on the way / time to send one frame
+t_{prop} | time on the way
+t_{frame} | time to send one frame
+M | number of devices
+@mobile-satellite
+N | number of cells in one cluster
+i j | steps from cell to cell: whole numbers
+D | distance to the next cell with the same frequency
+R | radius of one cell (or bit rate, or distance to the satellite)
+S/I \frac~SI | signal compared with interference
+n | how fast the signal falls with distance (2 to 5)
+k | number of channels
+f_d | Doppler shift: change of frequency by the speed
+v | speed
+G | mass constant, 6.67 × 10⁻¹¹ (for antennas: gain)
+M | mass of the earth, 5.97 × 10²⁴ kg
+r | distance from the centre of the earth
+T | time for one round (or noise temperature)
+C C/N | received carrier power (C/N: compared with the noise)
+EIRP | sent power × antenna gain
+L_{fs} | free space loss
+d_{km} | distance in kilometres
+f_{MHz} | frequency in megahertz
+G/T \frac~GT | quality of the receiver: antenna gain / noise temperature
+d | distance
+g | gravity
+@optical
+W | thickness of the layer
+n_1 | refractive index of the core (a little larger)
+n_2 | refractive index of the cladding
+NA | numerical aperture: how wide a cone of light the fibre takes
+\theta_a | acceptance angle: light inside this cone is guided
+\theta_c | critical angle: beyond it everything is reflected
+\Delta | relative difference of the two indices, about 1%
+V | V number. Below 2.405 only one mode is possible
+a | radius of the core
+\alpha | loss, in dB for each kilometre
+L | length of the fibre
+P_{in} P_{out} | power at the start and at the end
+\Delta~t \Delta\tau | how much the pulse becomes wider
+D | dispersion: spread in ps for each nm and km
+\Delta\lambda | width of the colour of the source
+B_{max} B | highest bit rate
+E_g | band gap, in eV
+R | responsivity: amperes for each watt of light
+I_p | current made by the light
+\eta | quantum efficiency: electrons for each photon
+h | Planck's constant
+M | multiplication by the avalanche; number of modes
+\tau | lifetime, or time
+v_g v_d | speed of the light pulse; drift speed
+\beta \beta_2 | phase constant and its curvature
+d | thickness of the layer
+t_d | time to cross the layer
+n | refractive index
+I | current
+e q | charge of the electron
+P | power of the light
+
+# u9
+V_m | peak voltage of the mains
+\alpha | firing angle: how late the SCR is switched on
+\pi | 180°, half a cycle
+V_P | peak point voltage: here the UJT fires
+V_{BB} | voltage across the UJT
+V_D | voltage of a diode, about 0.7 V
+\eta | stand-off ratio of the UJT, 0.5 to 0.8 (else: efficiency)
+D | duty cycle: part of the time that the switch is on
+t_{on} | time for which the switch is on
+t_{off} | time for which the switch is off
+T | period of the switching
+P | power
+@power-devices
+I_A | anode current: the main current
+\alpha_1 \alpha_2 | current gain of the two transistors inside the SCR
+I_G | gate current
+I_{CO} | leakage current
+I_L | latching current: needed to **stay** on just after firing
+I_H | holding current: below it the SCR goes off
+t_q | turn-off time
+R_{on} | resistance when it is on
+V V_{dc} | voltage
+P_0 | power
+A | ampere
+I_m | peak current
+@scr-triggering
+T | time between two pulses
+T_j | temperature of the junction
+T_a | temperature of the air
+V_{BO} | breakover voltage: here it switches on without a gate
+C_j | capacitance of the middle junction
+V_g I_g | gate voltage and gate current
+V_{gm} I_{gm} P_{gm} | largest allowed gate voltage, current and power
+\theta_{jc} \theta_{cs} \theta_{sa} \theta | thermal resistance: °C for each watt (junction to case, case to sink, sink to air)
+I_L | latching current
+n | number of SCRs
+I | current
+V | voltage
+@motors
+m | metre
+F | force on the wire
+B | magnetic field
+L l | length of the wire (or inductance)
+E_b | back EMF: the voltage that the turning motor makes itself
+I_a | armature current: in the turning part
+R_a | resistance of the armature
+\phi | magnetic flux of each pole
+Z | number of wires
+N | speed, in turns per minute
+N_s | synchronous speed: speed of the turning field
+P | number of poles (or power)
+A | number of parallel paths
+f | frequency of the supply
+f_r | frequency in the rotor
+s | slip: how much slower the rotor is than the field
+R_2 | resistance of the rotor
+X_2 | reactance of the rotor
+N_1 N_2 E_{b1} E_{b2} | speed and back EMF before (1) and after (2)
+J | moment of inertia: how hard it is to speed up
+\omega | speed in radians per second
+T T_m | torque of the motor: its turning force
+T_L | torque that the load needs
+\alpha | step angle, or acceleration
+\tau | time constant
+W | work
+v | speed of the wire
+@smps-ups
+\eta | efficiency: output power / input power
+E | voltage made in the winding
+N N_1 N_2 | number of turns
+\phi | magnetic flux in the core
+V_i I_i | input voltage and current
+V_o I_o | output voltage and current
+L | inductance of the coil
+\Delta~I | ripple current: how much the current goes up and down
+V_s | voltage of the secondary winding
+h | hours
+@block-diagrams
+L | gain of a loop: all blocks on it multiplied
+k | number of the path
+S^T_G | sensitivity: how much T changes when G changes
+T T(s) | transfer function of the whole system: output / input
+G G(s) | transfer function of the forward path
+H H(s) | transfer function of the feedback path
+E E(s) | error: wish minus reality
+R R(s) | input: the wish
+C C(s) | output: the reality
+S S_G^T | sensitivity: how much T changes when G changes
+P_k | gain of forward path number k
+\Delta | 1 − (all loops) + (products of two loops that do not touch) − …
+\Delta_k | Δ without the loops that touch path k
+K | gain that we can choose
+\omega_n | natural frequency: how fast it would swing without damping
+\zeta | damping ratio. Below 1: it swings
+\omega_d | frequency of the damped swinging
+t_p | time of the first peak
+M_p | overshoot: how far above the final value
+t_s | settling time: from now on within 2%
+L_1 L_2 | gains of the loops
+e | the number 2.718 (or the error)
+a_1 a_2 | constants
+K_p | position error constant (or gain of the controller)
+\tau | time constant
+@control-stability
+T G | transfer function (T: whole system, G: forward path)
+H | feedback path
+\sigma | real part of s
+\omega | imaginary part of s
+a_n a_0 a_1 a_2 a_3 | numbers in front of the powers of s
+n | order of the system
+K | gain that we can choose
+\varepsilon | a tiny positive number instead of 0
+N | how often the plot goes round −1
+Z | closed loop poles on the right side. Must be 0
+P | open loop poles on the right side
+K_p | position error constant, for a step
+K_v | velocity error constant, for a ramp
+K_a | acceleration error constant, for a parabola
+q | small helper value
+S | sensitivity
+\theta | angle
+@pid
+e e(t) | error: wish minus reality
+u u(t) | order that goes to the motor or heater
+K_p K | proportional gain: looks at the error **now**
+K_i | integral gain: looks at the **past**
+K_d | derivative gain: looks at the **future**
+T_i | integral time
+T_d | derivative time
+G_c | transfer function of the controller
+K_u | gain at which it just keeps swinging
+T_u | period of that swinging
+
+# u10
+R_x L_x C_x Z_x | the unknown part that we want to measure
+\Delta~R | change of the resistance
+\Delta | change of
+G_f GF | gauge factor: how strongly the strain changes the resistance
+\varepsilon | strain: change of length / length (for capacitors: permittivity)
+T | temperature
+f | frequency
+F | force
+B | magnetic field
+@transducers-bridges
+\nu | Poisson's ratio: how much thinner a stretched wire becomes
+\rho | resistivity
+A | area
+D | diameter
+E | supply voltage of the bridge
+V_o | output voltage of the bridge
+V_{s1} V_{s2} | voltage of the two secondary coils
+R_T | resistance at temperature T
+R_0 | resistance at 0 °C
+\alpha | change of resistance for each °C
+G | gain, or modulus of the material
+P | pressure
+d | distance of the plates; for piezo: charge for each newton
+g | piezo: field for each unit of pressure
+t | thickness
+Q | charge
+p | pressure
+N | number of turns
+n | carriers in each m³
+K_H | Hall constant
+I_s I | current through the sample
+N_0 | a number at the start
+S | sensitivity: output change for each unit of input
+e | charge of the electron
+l | length
+@motion-force
+V_o | output voltage
+v | speed
+x | distance that it moved
+C | capacitance
+\varepsilon | permittivity, or strain
+S | sensitivity
+n N | number of teeth, turns or lines
+E | voltage (or stiffness of the material)
+f | frequency of the pulses
+r | radius, or damping
+p m | mass and measured value
+k | stiffness of the spring
+a | acceleration
+\omega_n | natural frequency: how fast mass and spring swing alone
+\omega | frequency of the shaking
+q | charge
+\sigma | stress: force for each area
+\theta | angle of twist
+G | shear stiffness of the material
+J | shape of the shaft (polar moment)
+P | power
+W | weight, or width
+T | torque: turning force
+\tau_i | input torque
+\eta | efficiency
+N_i N_o | speed (or teeth) at input and output
+B | magnetic field
+l | length
+d | distance of the plates, or depth
+@process-measurement
+l | distance between the electrodes
+m | mass
+V_{BE} | voltage between base and emitter: falls 2 mV for each °C
+R | resistance at temperature T
+R_0 | resistance at 0 °C (thermistor: at T₀)
+\alpha | change of resistance for each °C
+\beta | constant of the thermistor, about 4000 K
+T_0 | reference temperature, usually 298 K (25 °C)
+E | voltage of the thermocouple
+T_h T_c | hot and cold joint
+C a b | constants
+\Delta~P P | pressure (Δ: difference)
+P | pressure
+\rho | density of the liquid
+g | 9.8 m/s²
+h | height of the liquid
+Q | flow: volume for each second
+D | diameter of the pipe
+v | speed of the liquid
+B | magnetic field
+H | magnetic field, or height
+I I_0 | radiation after and before the material
+\mu | how strongly the material weakens the radiation
+x d | thickness
+t | time that the sound needs
+A | area
+W | power, or weight
+@ac-bridges
+Z_1 Z_2 Z_3 Z_4 | impedances of the four arms
+\theta_1 \theta_2 \theta_3 \theta_4 | phase angles of the four arms
+Q | quality factor of the coil: ωL / R
+D | loss factor of the capacitor: ωRC
+\delta | loss angle: a perfect capacitor has 0
+E_1 E_2 | voltages along the wire
+l_1 l_2 | lengths on the wire
+C_d | capacitance of the coil itself
+r | small resistance
+V_C | voltage across the capacitor
+@electrical-measurement
+T | torque: turning force on the pointer (or time)
+N | number of turns (or of pulses)
+B | magnetic field
+A | area of the coil
+I_m I_{fs} | current for the full pointer
+V_m | voltage across the moving coil
+R_{sh} | shunt: small resistor **beside** the meter
+R_m | resistance of the meter
+R_s | series resistor, in line with the meter
+n | how many times the range grows (or number of pulses)
+P | real power, in watts
+Q | reactive power, in VAR
+S | apparent power, in VA (or sensitivity in Ω/V)
+W W_1 W_2 | reading of the wattmeter
+\cos\phi | power factor
+\phi | angle between voltage and current
+y_{max} | largest height of the figure
+x_n | one single reading
+\sigma | standard deviation: how far the readings spread
+Q_s Q_p | quality factor, series and parallel
+V_C | voltage across the capacitor
+x | the measured value
+C_1 C_2 Q_1 Q_2 | the two settings of the Q meter
+@instruments-cro
+THD | total harmonic distortion: how much the wave is spoiled
+n | number of bits, or a whole number
+D | deflection: how far the spot moves
+L | distance to the screen
+l_d | length of the plates
+E_d | voltage at the plates
+d | distance between the plates
+E_a | voltage that speeds up the electrons
+S | deflection sensitivity: movement for each volt
+t_{signal} | real rise time of the signal
+t_{scope} t_{CRO} | rise time of the oscilloscope itself
+t_{shown} | rise time that we see
+y_{x=0} y_{~x=0} | height where the figure crosses the middle line
+y_{max} | largest height of the figure
+f_x f_y | frequency at the horizontal and at the vertical input
+n_h n_v | points where the figure touches a horizontal and a vertical line
+BW | bandwidth
+@biomedical
+HR | heart rate, beats in a minute
+RR | time from one R wave to the next
+P_s | systolic pressure: the upper value
+P_d | diastolic pressure: the lower value
+MAP | mean arterial pressure
+@mems-iot
+\varepsilon | permittivity of the air gap
+L | length
+F | force, or capacitance unit
+A | area of the plates
+V | voltage
+d | distance of the plates
+C | capacitance
+p | pressure
+@8086-interfacing
+K | 1024 = 2¹⁰
+SP | stack pointer
+@8051-interfacing
+m n | number of rows and columns
+
+# p1
+P | principal: the money that is given or borrowed
+A | amount: principal + interest
+r | rate of interest, in % for one year
+t | time, in years
+SI | simple interest: always counted on the first amount
+CI | compound interest: counted on the amount with the earlier interest
+a b c d | numbers of the question
+x y | the unknown numbers (or two speeds)
+n | a number, or how many
+H | the hour on the clock
+M | the minutes on the clock
+d | discount, in %
+\bar | a bar over a letter: the average
+\sigma | standard deviation: how far the values lie from the average
+N | how many people or values
+f | how often a value comes
+@maths-reasoning
+d | step from one number to the next, or discount in %
+S | sum of all numbers
+\theta | the angle that we look at

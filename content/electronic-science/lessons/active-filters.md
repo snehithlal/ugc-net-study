@@ -38,7 +38,13 @@ With equal R and equal C, the gain decides the shape: $A=3-\dfrac1Q$. For **Butt
 ::: example how many dB?
 **Question.** A third-order low-pass filter has $f_c=1$ kHz. How much does it weaken a 10 kHz signal?
 
-10 kHz is one decade above. $3\times20=\mathbf{60\ dB}$, a voltage ratio of 1/1000.
+**Step 1.** *Rule.* Each order weakens by 20 dB for each decade.
+
+**Step 2.** *How many decades?* From 1 kHz to 10 kHz is 10 times: one decade.
+
+**Step 3.** *Put in.* Order 3: $3\times20=\mathbf{60\ dB}$.
+
+**Step 4.** *In plain numbers.* 60 dB = 1000 times. From 1 V only 1 mV is left.
 :::
 
 ## Band filters
@@ -68,7 +74,13 @@ Butterworth of order $n$: $|H|=\dfrac1{\sqrt{1+(f/f_c)^{2n}}}$. At $f_c$ it is a
 ::: example order needed
 **Question.** A Butterworth low-pass must reduce a signal at $4f_c$ by at least 40 dB. Find the order.
 
-$20n\log_{10}4\ge40$, so $12.04n\ge40$ and $n\ge3.3$. Choose $n=\mathbf4$.
+**Step 1.** *Rule.* Attenuation $=20n\log_{10}\dfrac f{f_c}$.
+
+**Step 2.** *For $4f_c$.* $\log_{10}4=0.602$, so each order gives $20\times0.602=12.04$ dB.
+
+**Step 3.** *We need 40 dB.* $\dfrac{40}{12.04}=3.3$.
+
+**Step 4.** *Only whole numbers exist.* 3 is too few, so $n=\mathbf4$.
 :::
 
 ## Switched capacitor filters
@@ -80,7 +92,13 @@ $$R_{eq}=\frac{1}{f_{clk}C}$$
 The cut-off depends on a **ratio of capacitors** and the clock, both very exact. Change the clock and you tune the filter.
 
 ::: example switched capacitor
-$C=1$ pF, $f_{clk}=100$ kHz: $R=\dfrac1{10^5\times10^{-12}}=\mathbf{10\ M\Omega}$, on a tiny area.
+**Question.** A switched capacitor has $C=1$ pF and $f_{clk}=100$ kHz. Which resistor does it replace?
+
+**Step 1.** *Formula.* $R=\dfrac1{f_{clk}C}$.
+
+**Step 2.** *Units first.* 100 kHz = $10^5$ Hz, 1 pF = $10^{-12}$ F.
+
+**Step 3.** *Put in.* $R=\dfrac1{10^5\times10^{-12}}=\dfrac1{10^{-7}}=10^7$ Ω $=\mathbf{10\ M\Omega}$, on a tiny area.
 :::
 
 ::: check An ECG pulse must keep its exact shape. Which filter type would you choose?

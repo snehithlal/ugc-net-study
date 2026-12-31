@@ -25,7 +25,13 @@ Nobody can put a finger into a boiler. So for each of these there is a sensor th
 ::: example thermocouple
 **Question.** A K type (41 µV/°C) has its cold junction at 25 °C and gives 8.2 mV. Find the hot temperature.
 
-$8200/41=200$ °C difference. $200+25=\mathbf{225\ °C}$.
+**Step 1.** *Units first.* 8.2 mV = 8200 µV.
+
+**Step 2.** *Difference of temperature.* $\dfrac{8200}{41}=200$ °C.
+
+**Step 3.** *Add the cold end.* $200+25=\mathbf{225}$ °C.
+
+**Remember.** A thermocouple measures only the **difference** between its two ends.
 :::
 
 ## Pressure
@@ -62,7 +68,9 @@ $$Q\propto\sqrt{\Delta P}$$
 ::: example flow and pressure
 **Question.** The pressure difference at an orifice rises 4 times. What happens to the flow?
 
-$\sqrt4=\mathbf2$ times.
+**Step 1.** *Rule.* Flow goes with the **root** of the pressure difference.
+
+**Step 2.** *Put in.* $\sqrt4=\mathbf2$ times.
 :::
 
 **Level:** float, capacitive, ultrasonic, pressure at the bottom, gamma rays.
@@ -121,13 +129,23 @@ A type K thermocouple gives 40 µV for each °C. The meter shows 8 mV, and the c
 ::: try flow with an orifice
 The pressure drop is 4 kPa at 10 litres a minute. What is the flow at 9 kPa?
 ---
-Flow goes with the **root**: $10\times\sqrt{9/4}=10\times1.5=\mathbf{15}$ litres a minute.
+**Step 1.** *Rule.* Flow goes with the **root** of the pressure drop.
+
+**Step 2.** *How much more pressure?* $\dfrac94=2.25$ times. Root: 1.5.
+
+**Step 3.** *Put in.* $10\times1.5=\mathbf{15}$ litres a minute.
 :::
 
 ::: try electromagnetic flow meter
 Pipe 10 cm, field 0.05 T, the meter shows 5 mV. Find the speed.
 ---
-$e=Blv$, with $l$ = the diameter. $v=\dfrac{0.005}{0.05\times0.1}=\mathbf{1\ m/s}$.
+**Step 1.** *Formula.* $e=Blv$, where $l$ is the diameter of the pipe.
+
+**Step 2.** *Bring v alone.* $v=\dfrac e{Bl}$.
+
+**Step 3.** *Units first.* 5 mV = 0.005 V, 10 cm = 0.1 m.
+
+**Step 4.** *Put in.* $v=\dfrac{0.005}{0.05\times0.1}=\mathbf{1\ m/s}$.
 :::
 
 ## Also asked in the exam

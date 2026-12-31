@@ -36,9 +36,19 @@ Zero divergence: **solenoidal** (B). Zero curl: **irrotational, conservative** (
 ::: example gradient and divergence
 **Question.** $V=x^2y+z$. Find $\nabla V$ at (1, 2, 0). And find $\nabla\cdot\vec A$ for $\vec A=x^2\hat x+xy\,\hat y$.
 
-$\nabla V=2xy\,\hat x+x^2\hat y+\hat z=\mathbf{4\hat x+\hat y+\hat z}$.
+**Step 1.** *Gradient: how does V change in each direction?*
 
-$\nabla\cdot\vec A=2x+x=\mathbf{3x}$.
+With x: $2xy$. With y: $x^2$. With z: 1.
+
+**Step 2.** *Put in the point (1, 2, 0).* $2\times1\times2=4$, then $1^2=1$, then 1.
+
+**Answer.** $\nabla V=\mathbf{4\hat x+\hat y+\hat z}$.
+
+**Step 3.** *Divergence: change of the x part with x + change of the y part with y.*
+
+$x^2$ changes with x as $2x$. $xy$ changes with y as $x$.
+
+**Answer.** $\nabla\cdot\vec A=2x+x=\mathbf{3x}$.
 :::
 
 ## Coulomb's law and the field
@@ -80,7 +90,13 @@ $$\nabla^2V=-\frac{\rho_v}\varepsilon\ \text{(Poisson)}\qquad\nabla^2V=0\ \text{
 ::: example is it a possible potential?
 **Question.** Can $V=x^2-y^2$ exist in charge-free space?
 
-$\nabla^2V=2-2=0$. It satisfies Laplace's equation, so **yes**.
+**Step 1.** *Rule.* Without charge the potential must satisfy Laplace: $\nabla^2V=0$.
+
+**Step 2.** *Second change with x.* $x^2\to2x\to2$.
+
+**Step 3.** *Second change with y.* $-y^2\to-2y\to-2$.
+
+**Step 4.** *Add.* $2-2=0$. **Yes**, it is possible.
 :::
 
 ## Conductors, dielectrics, capacitors

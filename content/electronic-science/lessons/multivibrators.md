@@ -64,7 +64,15 @@ The duty cycle is always **above 50%**. A diode across $R_B$ allows 50% or less.
 ::: example a 555 clock
 **Question.** $R_A=1$ kΩ, $R_B=10$ kΩ, $C=0.1$ µF. Find $f$ and duty cycle.
 
-$f=\dfrac{1.44}{(1+20)\times10^3\times10^{-7}}=\mathbf{686\ Hz}$. $D=11/21=\mathbf{52\%}$.
+**Step 1.** *Formulas.* $f=\dfrac{1.44}{(R_A+2R_B)C}$ and $D=\dfrac{R_A+R_B}{R_A+2R_B}$.
+
+**Step 2.** *The resistors.* $R_A+2R_B=1+20=21$ kΩ $=21000$ Ω.
+
+**Step 3.** *Units first.* 0.1 µF = $10^{-7}$ F.
+
+**Step 4.** *Frequency.* $21000\times10^{-7}=0.0021$, and $\dfrac{1.44}{0.0021}=\mathbf{686\ Hz}$.
+
+**Step 5.** *Duty cycle.* $\dfrac{1+10}{21}=\dfrac{11}{21}=0.52=\mathbf{52\%}$.
 :::
 
 A voltage on **pin 5** moves both levels, so the frequency changes: a **VCO**. That is also how a 555 works as a V/F converter, a PWM and a PPM generator.
@@ -84,7 +92,13 @@ A voltage on **pin 5** moves both levels, so the frequency changes: a **VCO**. T
 ::: example a clamper
 **Question.** A 10 V peak sine goes through an ideal negative clamper (its top is held at 0 V). What are the limits of the output?
 
-Peak to peak stays 20 V. The top is at 0, so the wave goes from **0 to −20 V**.
+**Step 1.** *A sine of 10 V peak* goes from +10 to −10 V: 20 V from top to bottom.
+
+**Step 2.** *A clamper moves the wave,* but it does not change its height.
+
+**Step 3.** *The top is held at 0 V.* Then the bottom is 20 V lower.
+
+**Answer.** The output goes from **0 to −20 V**.
 :::
 
 **Precision rectifier:** a diode inside the feedback loop of an op-amp. The 0.7 V drop is divided by the gain, so even millivolts are rectified.

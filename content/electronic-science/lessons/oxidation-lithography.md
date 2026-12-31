@@ -36,7 +36,9 @@ The temperature is 900 to 1200 °C. Oxygen passes **through** the oxide and reac
 ::: example silicon used
 **Question.** 1 µm of oxide is grown. How much silicon is used?
 
-$0.44\times1=\mathbf{0.44\ \mu m}$.
+**Step 1.** *Rule.* Oxide eats silicon: 0.44 µm of silicon for each 1 µm of oxide.
+
+**Step 2.** *Put in.* $0.44\times1=\mathbf{0.44\ \mu m}$.
 :::
 
 ## Deal-Grove model
@@ -51,7 +53,13 @@ $B$ is the parabolic constant and $B/A$ the linear constant.
 ::: example parabolic growth
 **Question.** In the parabolic region 0.5 µm grows in 1 hour. How long for 1 µm?
 
-$x^2\propto t$. Twice the thickness needs $2^2=\mathbf{4\ hours}$.
+**Step 1.** *Formula.* For thick oxide $x^2=Bt$: the **square** of the thickness grows with time.
+
+**Step 2.** *How many times thicker?* $1\div0.5=2$ times.
+
+**Step 3.** *Square it.* $2^2=4$ times the time.
+
+**Step 4.** *Put in.* $4\times1=\mathbf{4\text{ hours}}$.
 :::
 
 Oxide **grows faster** on (111) than (100), on heavily doped silicon, at higher temperature and at higher pressure.
@@ -96,7 +104,13 @@ Light sources: g-line 436 nm, i-line 365 nm, KrF 248 nm, ArF 193 nm, ArF with wa
 ::: example resolution
 **Question.** ArF light (193 nm), NA = 0.93, $k_1=0.4$. Find the resolution.
 
-$R=0.4\times193/0.93=\mathbf{83\ nm}$.
+**Step 1.** *Formula.* $R=\dfrac{k_1\lambda}{NA}$.
+
+**Step 2.** *Put in.* $R=\dfrac{0.4\times193}{0.93}$.
+
+**Step 3.** *Calculate.* Top: 77.2. Then $77.2\div0.93=\mathbf{83\ nm}$.
+
+**What does it mean?** The light has 193 nm, but it can print lines of 83 nm.
 :::
 
 ::: check Why are lithography rooms lit with yellow light?

@@ -27,7 +27,13 @@ Silicon and germanium are not used, because their gap is indirect and the energy
 ::: example the colour of an LED
 **Question.** An LED has $E_g=1.9$ eV. What colour is it?
 
-$\lambda=1.24/1.9=0.653$ µm = 653 nm. That is **red** (red is about 620 to 750 nm).
+**Step 1.** *Formula.* $\lambda(\mu m)=\dfrac{1.24}{E_g(eV)}$.
+
+**Step 2.** *Put in.* $\lambda=\dfrac{1.24}{1.9}=0.653$ µm.
+
+**Step 3.** *Change µm into nm.* $0.653\times1000=653$ nm.
+
+**Step 4.** *Compare.* Visible light goes from 400 to 700 nm, and red lies from about 620 nm up. [[Red light]]
 :::
 
 ## How much light gets out?
@@ -48,7 +54,13 @@ An LED drops 1.5 to 3.5 V, more for blue than for red, and needs a **series resi
 $$R=\frac{V_S-V_F}{I_F}$$
 
 ::: example resistor for an LED
-5 V supply, red LED of 2 V at 15 mA: $R=(5-2)/0.015=\mathbf{200\ \Omega}$.
+**Question.** A red LED (2 V) shall get 15 mA from 5 V. Which resistor?
+
+**Step 1.** *What voltage is left for the resistor?* $5-2=3$ V.
+
+**Step 2.** *Units first.* 15 mA = 0.015 A.
+
+**Step 3.** *Ohm.* $R=\dfrac VI=\dfrac3{0.015}=\mathbf{200\ \Omega}$.
 :::
 
 LEDs are quick (nanoseconds), last long, and need little power. Brightness is proportional to current.

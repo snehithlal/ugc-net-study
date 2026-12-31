@@ -31,6 +31,10 @@ function splitIntoParts(html: string): LessonPart[] {
     });
 }
 
+/** The lesson as it was written. */
+export const lessonSource = (slug: string) =>
+  exists('lessons', `${slug}.md`) ? read('lessons', `${slug}.md`) : '';
+
 function loadLesson(slug: string): Lesson | null {
   if (!exists('lessons', `${slug}.md`)) return null;
   const html = markWords(markdown(read('lessons', `${slug}.md`)), slug);

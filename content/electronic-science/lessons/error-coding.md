@@ -29,7 +29,9 @@ The number of places in which two words differ: 1**0**11**0** and 1**1**11**1** 
 ::: example what can it do?
 **Question.** A code has $d_{min}=5$. What can it detect and correct?
 
-Detect $5-1=\mathbf4$. Correct $(5-1)/2=\mathbf2$.
+**Step 1.** *See mistakes.* $d_{min}-1=5-1=\mathbf4$.
+
+**Step 2.** *Repair mistakes.* $\dfrac{d_{min}-1}2=\dfrac42=\mathbf2$.
 :::
 
 ## Detecting

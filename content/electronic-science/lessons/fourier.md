@@ -40,7 +40,11 @@ $$\frac{4A}\pi\left(\sin\omega_0t+\frac13\sin3\omega_0t+\frac15\sin5\omega_0t+\d
 ::: example third harmonic
 **Question.** A square wave swings between +5 V and −5 V. Find the peak of its third harmonic.
 
-$\dfrac{4A}{n\pi}=\dfrac{4\times5}{3\pi}=\mathbf{2.12\ V}$.
+**Step 1.** *Rule.* A square wave has only odd harmonics, with the peak $\dfrac{4A}{n\pi}$.
+
+**Step 2.** *Given.* $A=5$ V, and the third harmonic means $n=3$.
+
+**Step 3.** *Put in.* $\dfrac{4\times5}{3\times3.14}=\dfrac{20}{9.42}=\mathbf{2.12\ V}$.
 :::
 
 ## Fourier transform: for signals that do not repeat

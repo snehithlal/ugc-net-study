@@ -36,7 +36,13 @@ The **junction depth** $x_j$ is where the new doping equals the background dopin
 ::: example deeper junction
 **Question.** A junction is 1 µm deep after 1 hour. Roughly how deep after 4 hours at the same temperature?
 
-Depth goes as $\sqrt t$: $\sqrt4=2$. About **2 µm**.
+**Step 1.** *Rule.* The depth grows with the **root** of the time.
+
+**Step 2.** *How much more time?* 4 times.
+
+**Step 3.** *Root.* $\sqrt4=2$, so twice as deep.
+
+**Answer.** About **2 µm**, not 4 µm.
 :::
 
 Dopant sources: solid (BN discs, P₂O₅), liquid (**BBr₃, POCl₃**), gas (**B₂H₆, PH₃, AsH₃**).
@@ -72,7 +78,13 @@ The peak lies **below the surface**, at $R_p$. Peak concentration $N_p=0.4\,\phi
 ::: example implant dose
 **Question.** A beam of 10 µA implants a 100 cm² area for 160 s. Find the dose.
 
-$\phi=\dfrac{10\times10^{-6}\times160}{1.6\times10^{-19}\times100}=\mathbf{10^{14}}$ ions/cm².
+**Step 1.** *Formula.* Dose = number of ions ÷ area. Number = charge ÷ charge of one ion: $\phi=\dfrac{It}{qA}$.
+
+**Step 2.** *Charge.* $10\ \mu A\times160$ s $=10^{-5}\times160=1.6\times10^{-3}$ C.
+
+**Step 3.** *How many ions?* $\dfrac{1.6\times10^{-3}}{1.6\times10^{-19}}=10^{16}$.
+
+**Step 4.** *For each cm².* $\dfrac{10^{16}}{100}=\mathbf{10^{14}}$ ions/cm².
 :::
 
 ## Etching
@@ -120,7 +132,11 @@ A drive-in of 1 hour gives a junction at 1 µm. How deep is it after 4 hours at 
 ::: try surface concentration
 A dose of $10^{15}$ cm⁻² is driven in with $Dt=10^{-9}$ cm². Find the surface concentration.
 ---
-$C_s=\dfrac{10^{15}}{\sqrt{\pi\times10^{-9}}}=\dfrac{10^{15}}{5.6\times10^{-5}}=\mathbf{1.8\times10^{19}\ cm^{-3}}$.
+**Step 1.** *Formula.* $C_s=\dfrac{Q}{\sqrt{\pi Dt}}$.
+
+**Step 2.** *The root.* $\pi\times10^{-9}=3.14\times10^{-9}$, and its root is $5.6\times10^{-5}$ cm.
+
+**Step 3.** *Divide.* $C_s=\dfrac{10^{15}}{5.6\times10^{-5}}=\mathbf{1.8\times10^{19}\ cm^{-3}}$.
 :::
 
 ::: try sheet resistance
@@ -134,7 +150,13 @@ A layer of 0.5 µm has an average resistivity of 0.01 Ω·cm. Find the sheet res
 ::: try how far does the etch go sideways?
 A film of 1 µm is etched with an anisotropy of 0.8. How much is removed under the mask on each side?
 ---
-$A=1-\dfrac{\text{side}}{\text{down}}$, so side $=0.2\times1=\mathbf{0.2\ \mu m}$. A line of 2 µm becomes 1.6 µm. With A = 1 it stays 2 µm.
+**Step 1.** *Formula.* Anisotropy $=1-\dfrac{\text{etched sideways}}{\text{etched down}}$.
+
+**Step 2.** *Put in.* $0.8=1-\dfrac{\text{sideways}}{1}$, so sideways $=\mathbf{0.2\ \mu m}$ on each side.
+
+**Step 3.** *What is left of a line of 2 µm?* $2-0.2-0.2=1.6$ µm.
+
+**Remember.** With an anisotropy of 1 the line stays 2 µm wide.
 :::
 
 ## Also asked in the exam

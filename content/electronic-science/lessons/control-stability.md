@@ -120,7 +120,15 @@ The **type** is the number of open-loop poles at $s=0$ (unity feedback).
 Here $K_p=\lim G$, $K_v=\lim sG$, $K_a=\lim s^2G$ as $s\to0$. These hold only if the closed loop is **stable**.
 
 ::: example ramp error
-$G=\dfrac{25}{s(s+5)}$. $K_v=25/5=5$. Error $=1/5=\mathbf{0.2}$.
+**Question.** $G=\dfrac{25}{s(s+5)}$ with unity feedback and a ramp. Find the error that stays.
+
+**Step 1.** *Formula.* $K_v=\lim_{s\to0}sG(s)$.
+
+**Step 2.** *The s cancels.* $sG=\dfrac{25}{s+5}$.
+
+**Step 3.** *Put $s=0$.* $K_v=\dfrac{25}5=5$.
+
+**Step 4.** *Error.* $\dfrac1{K_v}=\dfrac15=\mathbf{0.2}$.
 :::
 
 ## The method, slowly

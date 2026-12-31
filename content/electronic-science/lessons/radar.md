@@ -17,7 +17,15 @@ $$R=\frac{ct}2$$
 ::: example an echo
 **Question.** An echo comes back after 200 µs. How far is the target?
 
-$200\times150=\mathbf{30\ km}$.
+**Step 1.** *Formula.* $R=\dfrac{ct}2$. Half, because the wave goes there **and** back.
+
+**Step 2.** *Units first.* 200 µs = $200\times10^{-6}$ s.
+
+**Step 3.** *Put in.* $R=\dfrac{3\times10^8\times200\times10^{-6}}2=30000$ m.
+
+**Step 4.** *Change m into km.* $\mathbf{30\ km}$.
+
+**Remember.** 1 µs = 150 m. So $200\times150=30000$ m, at once.
 :::
 
 ## Pulse radar numbers
@@ -57,7 +65,13 @@ $\sigma$ is the **radar cross section**: how large the target *looks*. $S_{min}$
 ::: example more power
 **Question.** The power of a radar is increased 3 times. By what factor does the range grow?
 
-$3^{1/4}=\mathbf{1.32}$.
+**Step 1.** *Rule.* Range goes with the **fourth root** of the power.
+
+**Step 2.** *Root of 3.* $\sqrt3=1.732$.
+
+**Step 3.** *Root again.* $\sqrt{1.732}=\mathbf{1.32}$.
+
+**What does it mean?** Three times the power gives only 32% more range.
 :::
 
 **Stealth aircraft** have shapes and coatings that make $\sigma$ very small.
@@ -86,7 +100,11 @@ Use only the part of the speed along the line of sight: $v\cos\theta$.
 ::: example speeding car
 **Question.** A 10 GHz radar sees a car coming at 30 m/s. Find the Doppler shift.
 
-$\lambda=3$ cm. $f_d=2\times30/0.03=\mathbf{2\ kHz}$.
+**Step 1.** *Wavelength.* $\lambda=\dfrac{3\times10^8}{10\times10^9}=0.03$ m.
+
+**Step 2.** *Formula.* $f_d=\dfrac{2v}\lambda$.
+
+**Step 3.** *Put in.* $f_d=\dfrac{2\times30}{0.03}=2000$ Hz $=\mathbf{2\ kHz}$.
 :::
 
 **Tracking radar:** lobe switching, conical scan, **monopulse** (one pulse is enough).

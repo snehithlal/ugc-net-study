@@ -45,7 +45,15 @@ It is the partner of Gauss's law: easy when there is symmetry.
 ::: example field of a wire
 **Question.** 10 A flows in a long wire. Find H and B at 5 cm.
 
-$H=\dfrac{10}{2\pi\times0.05}=\mathbf{31.8\ A/m}$. $B=4\pi\times10^{-7}\times31.8=\mathbf{40\ \mu T}$, about as strong as the earth's field.
+**Step 1.** *Formula.* $H=\dfrac I{2\pi r}$.
+
+**Step 2.** *Units first.* 5 cm = 0.05 m.
+
+**Step 3.** *Put in.* $H=\dfrac{10}{2\pi\times0.05}=\dfrac{10}{0.314}=\mathbf{31.8\ A/m}$.
+
+**Step 4.** *From H to B.* $B=\mu_0H=4\pi\times10^{-7}\times31.8=4\times10^{-5}$ T $=\mathbf{40\ \mu T}$.
+
+**Compare.** About as strong as the field of the earth.
 :::
 
 ## Forces
@@ -84,7 +92,13 @@ Series coils: $L_1+L_2\pm2M$. **Energy:** $\frac12LI^2$, density $\frac12\mu H^2
 ::: example induced voltage
 **Question.** The flux in a 100-turn coil falls from 5 mWb to 1 mWb in 20 ms. Find the voltage.
 
-$e=100\times\dfrac{4\times10^{-3}}{20\times10^{-3}}=\mathbf{20\ V}$.
+**Step 1.** *Formula (Faraday).* $e=N\,\dfrac{\Delta\phi}{\Delta t}$.
+
+**Step 2.** *Change of the flux.* $5-1=4$ mWb $=4\times10^{-3}$ Wb.
+
+**Step 3.** *Time.* 20 ms $=20\times10^{-3}$ s.
+
+**Step 4.** *Put in.* $e=100\times\dfrac{4\times10^{-3}}{20\times10^{-3}}=100\times0.2=\mathbf{20\ V}$.
 :::
 
 ::: check Drop a strong magnet through a copper pipe. It falls slowly, although copper is not magnetic. Why?

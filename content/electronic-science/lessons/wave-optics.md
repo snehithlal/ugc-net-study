@@ -41,13 +41,23 @@ It is the **path traced by the tip of E** as time passes, seen at one place. Wit
 ::: example Brewster angle
 **Question.** Find the Brewster angle from air to glass ($n=1.5$).
 
-$\tan^{-1}(1.5)=\mathbf{56.3°}$.
+**Step 1.** *Formula.* $\tan\theta_B=\dfrac{n_2}{n_1}$.
+
+**Step 2.** *Put in.* $\dfrac{1.5}1=1.5$.
+
+**Step 3.** *Which angle has this tangent?* $\tan^{-1}(1.5)=\mathbf{56.3°}$.
 :::
 
 ::: example two polaroids
 **Question.** Unpolarised light of 100 W/m² passes two polaroids at 60°. What comes out?
 
-After the first: 50. After the second: $50\cos^260°=50\times0.25=\mathbf{12.5\ W/m^2}$.
+**Step 1.** *The first sheet* lets half of unpolarised light through: $100\div2=50$ W/m².
+
+**Step 2.** *The second sheet follows Malus:* $I=I_0\cos^2\theta$.
+
+**Step 3.** *Put in.* $\cos60°=0.5$, and its square is 0.25.
+
+**Step 4.** $50\times0.25=\mathbf{12.5\ W/m^2}$.
 :::
 
 ## Interference
@@ -69,7 +79,13 @@ $$I=I_1+I_2+2\sqrt{I_1I_2}\cos\phi$$
 ::: example double slit
 **Question.** $\lambda=600$ nm, slits 0.3 mm apart, screen at 1 m. Find the fringe width.
 
-$w=\dfrac{600\times10^{-9}\times1}{0.3\times10^{-3}}=\mathbf{2\ mm}$.
+**Step 1.** *Formula.* $w=\dfrac{\lambda D}d$.
+
+**Step 2.** *Everything in metres.* 600 nm = $600\times10^{-9}$ m, 0.3 mm = $0.3\times10^{-3}$ m, D = 1 m.
+
+**Step 3.** *Put in.* $w=\dfrac{600\times10^{-9}\times1}{0.3\times10^{-3}}=2\times10^{-3}$ m.
+
+**Step 4.** *Change m into mm.* $\mathbf{2\ mm}$.
 :::
 
 ## Coherence

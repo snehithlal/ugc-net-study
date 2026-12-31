@@ -36,7 +36,13 @@ $GH$ = loop gain; $1+GH=0$ = **characteristic equation**.
 ::: example closed loop
 **Question.** $G=\dfrac{10}{s+2}$, $H=1$. Find T.
 
-$\dfrac{10/(s+2)}{1+10/(s+2)}=\dfrac{\mathbf{10}}{\mathbf{s+12}}$. The time constant fell from 0.5 s to 0.083 s: feedback made it faster.
+**Step 1.** *Formula.* $T=\dfrac G{1+GH}$.
+
+**Step 2.** *Put in.* $T=\dfrac{10/(s+2)}{1+10/(s+2)}$.
+
+**Step 3.** *Multiply top and bottom by $(s+2)$.* $T=\dfrac{10}{s+2+10}=\mathbf{\dfrac{10}{s+12}}$.
+
+**What does it mean?** The time constant was $\frac12=0.5$ s and is now $\frac1{12}=0.083$ s. Feedback made it faster.
 :::
 
 **What feedback does:** gain ÷$(1+GH)$, **sensitivity** ÷$(1+GH)$, disturbances and distortion less, bandwidth more.
@@ -95,7 +101,15 @@ $$\omega_d=\omega_n\sqrt{1-\zeta^2}\qquad t_p=\frac\pi{\omega_d}\qquad M_p=e^{-\
 ::: example second order
 **Question.** $\dfrac{25}{s^2+6s+25}$. Find $\omega_n$, ζ and $M_p$.
 
-$\omega_n=\mathbf5$. $2\zeta\times5=6$, so $\zeta=\mathbf{0.6}$. $M_p=e^{-\pi\times0.75}=\mathbf{9.5\%}$.
+**Step 1.** *Compare with* $\dfrac{\omega_n^2}{s^2+2\zeta\omega_ns+\omega_n^2}$.
+
+**Step 2.** *Last number.* $\omega_n^2=25$, so $\omega_n=\mathbf5$ rad/s.
+
+**Step 3.** *Middle number.* $2\zeta\omega_n=6$, so $\zeta=\dfrac6{2\times5}=\mathbf{0.6}$.
+
+**Step 4.** *Overshoot.* $M_p=e^{-\pi\zeta/\sqrt{1-\zeta^2}}$. The root: $\sqrt{1-0.36}=0.8$, and $0.6/0.8=0.75$.
+
+**Step 5.** *Put in.* $e^{-3.14\times0.75}=e^{-2.36}=0.095=\mathbf{9.5\%}$.
 :::
 
 ::: check A traffic light changes every 60 seconds, whatever the traffic. Open or closed loop?

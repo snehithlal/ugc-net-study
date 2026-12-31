@@ -49,11 +49,17 @@ $$V_o=-\frac{R_f}{R_1}V_{in}$$
 The input resistance of this circuit is just $R_1$.
 
 ::: example inverting gain
-$R_1=10$ kΩ, $R_f=100$ kΩ, $V_{in}=0.2$ V.
+**Question.** Inverting amplifier: $R_1=10$ kΩ, $R_f=100$ kΩ, $V_{in}=0.2$ V. Find the output.
 
-Gain $=-100/10=-10$. So $V_o=-10\times0.2=\mathbf{-2\ V}$.
+**Step 1.** *Formula.* Gain $=-\dfrac{R_f}{R_1}$.
 
-If $V_{in}$ were 2 V, the formula says −20 V. With ±15 V supplies the output stops near −14 V. This is **saturation**. Always check it.
+**Step 2.** *Put in.* $-\dfrac{100}{10}=-10$.
+
+**Step 3.** *Output.* $V_o=-10\times0.2=\mathbf{-2\ V}$.
+
+**Step 4.** *Is it possible?* With ±15 V supplies the output can go to about ±14 V. −2 V is fine.
+
+**Trap.** With $V_{in}=2$ V the formula says −20 V. The op-amp stops near −14 V. This is **saturation**. Always check it.
 :::
 
 ## Non-inverting amplifier
@@ -67,7 +73,15 @@ $$V_o=\left(1+\frac{R_f}{R_1}\right)V_{in}$$
 - With $R_f=0$ and $R_1$ removed, the gain is exactly 1. This is the **voltage follower** or buffer. It lets a weak source drive a heavy load.
 
 ::: example both gains together
-With $R_f=90$ kΩ and $R_1=10$ kΩ, the inverting circuit gives −9 but the non-inverting one gives $1+9=\mathbf{10}$. Forgetting the 1 is the most common slip.
+**Question.** $R_f=90$ kΩ and $R_1=10$ kΩ. Find the gain of the inverting and of the non-inverting circuit.
+
+**Step 1.** *The fraction.* $\dfrac{R_f}{R_1}=\dfrac{90}{10}=9$.
+
+**Step 2.** *Inverting.* $-\dfrac{R_f}{R_1}=\mathbf{-9}$.
+
+**Step 3.** *Non-inverting.* $1+\dfrac{R_f}{R_1}=1+9=\mathbf{10}$.
+
+**Trap.** Forgetting the 1 is the most common slip.
 :::
 
 ## Doing maths with op-amps
@@ -79,9 +93,15 @@ With $R_f=90$ kΩ and $R_1=10$ kΩ, the inverting circuit gives −9 but the non
 - **Log amplifier:** a diode or transistor as feedback.
 
 ::: example summing amplifier
-$R_f=20$ kΩ, $R_1=10$ kΩ, $R_2=5$ kΩ, $V_1=1$ V, $V_2=0.5$ V.
+**Question.** Summing amplifier: $R_f=20$ kΩ, $R_1=10$ kΩ, $R_2=5$ kΩ, $V_1=1$ V, $V_2=0.5$ V. Find the output.
 
-$V_o=-20\left(\frac{1}{10}+\frac{0.5}{5}\right)=-20(0.2)=\mathbf{-4\ V}$.
+**Step 1.** *Formula.* $V_o=-R_f\left(\dfrac{V_1}{R_1}+\dfrac{V_2}{R_2}\right)$.
+
+**Step 2.** *First current.* $\dfrac1{10}=0.1$ mA.
+
+**Step 3.** *Second current.* $\dfrac{0.5}5=0.1$ mA.
+
+**Step 4.** *Add and multiply.* $V_o=-20\times(0.1+0.1)=\mathbf{-4\ V}$. (kΩ × mA = V.)
 :::
 
 ## Limits of a real op-amp
@@ -99,9 +119,15 @@ $$f_{max}=\frac{SR}{2\pi V_p}$$
 ::: example slew rate limit
 **Question.** SR = 0.5 V/µs and the output peak is 10 V. Highest clean frequency?
 
-$f_{max}=\dfrac{0.5\times10^6}{2\pi\times10}=\mathbf{7.96\ kHz}$.
+**Step 1.** *Formula.* $f_{max}=\dfrac{SR}{2\pi V_p}$.
 
-Note $0.5$ V/µs $=0.5\times10^6$ V/s. Halve the output and the limit doubles.
+**Step 2.** *Units first.* 0.5 V in one µs = $0.5\times10^6$ V in one second.
+
+**Step 3.** *Bottom.* $2\pi\times10=62.8$.
+
+**Step 4.** *Divide.* $\dfrac{500000}{62.8}=7960$ Hz $=\mathbf{7.96\ kHz}$.
+
+**Remember.** Halve the output, and the limit doubles.
 :::
 
 ## What the papers keep asking

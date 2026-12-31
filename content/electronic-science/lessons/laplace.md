@@ -54,7 +54,13 @@ $$\text{Initial: }f(0^+)=\lim_{s\to\infty}sF(s)\qquad\text{Final: }f(\infty)=\li
 ::: example first and last value
 **Question.** $F(s)=\dfrac{10}{s(s+2)}$. Find $f(0)$ and $f(\infty)$.
 
-$sF(s)=\dfrac{10}{s+2}$. As $s\to\infty$: $f(0)=\mathbf0$. As $s\to0$: $f(\infty)=\mathbf5$.
+**Step 1.** *First multiply by s.* $sF(s)=\dfrac{10s}{s(s+2)}=\dfrac{10}{s+2}$.
+
+**Step 2.** *Start ($t=0$): let s become very large.* $\dfrac{10}{\text{very large}}=0$. So $f(0)=\mathbf0$.
+
+**Step 3.** *End ($t=\infty$): put $s=0$.* $\dfrac{10}{0+2}=5$. So $f(\infty)=\mathbf5$.
+
+**Remember.** Start and end are turned round: $t\to0$ belongs to $s\to\infty$.
 :::
 
 ## Going back: partial fractions
@@ -102,7 +108,19 @@ The integral exists only for some values of $s$. For $e^{-at}u(t)$ the ROC is Re
 Then use Ohm's law, dividers, mesh and nodal exactly as for resistors.
 
 ::: example RC charging in three lines
-A step of $V$ drives R and C in series. $V_C=\dfrac Vs\cdot\dfrac{1/sC}{R+1/sC}=\dfrac{V}{s(1+sRC)}$. Partial fractions: $\dfrac Vs-\dfrac V{s+1/RC}$. So $v_C=V(1-e^{-t/RC})$.
+**Question.** A step of $V$ volts drives R and C in series. Find $v_C(t)$.
+
+**Step 1.** *Change the parts.* Source $\dfrac Vs$, resistor $R$, capacitor $\dfrac1{sC}$.
+
+**Step 2.** *Voltage divider.* $V_C=\dfrac Vs\cdot\dfrac{1/sC}{R+1/sC}$.
+
+**Step 3.** *Multiply top and bottom by $sC$.* $V_C=\dfrac V{s(1+sRC)}$.
+
+**Step 4.** *Split it.* $V_C=\dfrac Vs-\dfrac V{s+1/RC}$.
+
+**Step 5.** *Back to time, with the table.* $v_C=\mathbf{V(1-e^{-t/RC})}$.
+
+**Check.** At $t=0$: 0. At the end: V. Right.
 :::
 
 ::: check Can Laplace handle a circuit with a switch at t = 0 better than phasors can?

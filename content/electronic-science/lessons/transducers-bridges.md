@@ -52,9 +52,13 @@ Metal gauges have $G_f\approx2$. **Semiconductor gauges reach 100 or more**, but
 ::: example resistance change
 **Question.** $R=120$ Ω, $G_f=2$, strain = 500 microstrain. Find $\Delta R$.
 
-$\Delta R=G_f\,\varepsilon\,R=2\times500\times10^{-6}\times120=\mathbf{0.12\ \Omega}$.
+**Step 1.** *Formula.* $\Delta R=G_f\,\varepsilon\,R$.
 
-An ordinary ohmmeter would miss this. We need a bridge.
+**Step 2.** *Units first.* 500 microstrain = $500\times10^{-6}$ = 0.0005.
+
+**Step 3.** *Put in.* $\Delta R=2\times0.0005\times120=\mathbf{0.12\ \Omega}$.
+
+**What does it mean?** From 120 to 120.12 Ω. An ordinary ohmmeter would miss this. We need a bridge.
 :::
 
 ## Wheatstone bridge
@@ -68,7 +72,13 @@ $$\frac{R_1}{R_2}=\frac{R_3}{R_4}$$
 At balance the meter reads zero, and the supply voltage does **not** matter.
 
 ::: example find the unknown
-$R_1=100$ Ω, $R_2=250$ Ω, $R_3=40$ Ω. $R_4=R_3R_2/R_1=40\times250/100=\mathbf{100\ \Omega}$.
+**Question.** A bridge is balanced with $R_1=100$ Ω, $R_2=250$ Ω, $R_3=40$ Ω. Find $R_4$.
+
+**Step 1.** *Rule of balance.* $\dfrac{R_1}{R_2}=\dfrac{R_3}{R_4}$.
+
+**Step 2.** *Multiply crosswise.* $R_1R_4=R_2R_3$, so $R_4=\dfrac{R_2R_3}{R_1}$.
+
+**Step 3.** *Put in.* $\dfrac{250\times40}{100}=\mathbf{100\ \Omega}$.
 :::
 
 **Off balance**, with four equal arms and small changes:
@@ -82,11 +92,15 @@ $R_1=100$ Ω, $R_2=250$ Ω, $R_3=40$ Ω. $R_4=R_3R_2/R_1=40\times250/100=\mathbf
 In half and full bridges, gauges that stretch and gauges that shrink are put in neighbouring arms so that their effects add. Temperature affects all of them alike, so it **cancels**. A **dummy gauge** does the same job in a quarter bridge.
 
 ::: example bridge output
-$E=10$ V, $G_f=2$, $\varepsilon=1000$ microstrain, one active gauge.
+**Question.** A bridge with 10 V has one active strain gauge, $G_f=2$, strain 1000 microstrain. Find the output.
 
-$V_o=\frac{10}{4}\times2\times10^{-3}=\mathbf{5\ mV}$. With four active gauges it is 20 mV.
+**Step 1.** *Formula.* $V_o=\dfrac E4\,G_f\,\varepsilon$.
 
-An **instrumentation amplifier** then boosts it.
+**Step 2.** *Units first.* 1000 microstrain = $10^{-3}$.
+
+**Step 3.** *Put in.* $\dfrac{10}4\times2\times10^{-3}=5\times10^{-3}$ V $=\mathbf{5\ mV}$.
+
+**Remember.** With four active gauges it is 20 mV. An **instrumentation amplifier** then boosts it.
 :::
 
 ## LVDT
@@ -100,7 +114,11 @@ A **linear variable differential transformer** has one primary coil, two seconda
 - It needs AC and is affected by stray magnetic fields.
 
 ::: example LVDT sensitivity
-Output 6 V for a movement of 3 mm. Sensitivity $=6/3=\mathbf{2\ V/mm}$. A reading of 0.5 V means 0.25 mm.
+**Question.** An LVDT gives 6 V for a movement of 3 mm. Find the sensitivity. What movement gives 0.5 V?
+
+**Step 1.** *Sensitivity = output ÷ input.* $\dfrac63=\mathbf{2\ V/mm}$.
+
+**Step 2.** *Back from volts to mm.* $\dfrac{0.5}2=\mathbf{0.25\ mm}$.
 :::
 
 ## Temperature sensors
@@ -115,7 +133,13 @@ Output 6 V for a movement of 3 mm. Sensitivity $=6/3=\mathbf{2\ V/mm}$. A readin
 RTD: $R_T=R_0(1+\alpha T)$. **Pt100** is 100 Ω at 0 °C with $\alpha\approx0.00385$ per °C.
 
 ::: example Pt100
-At 50 °C: $R=100(1+0.00385\times50)=\mathbf{119.25\ \Omega}$.
+**Question.** What is the resistance of a Pt100 at 50 °C? (α = 0.00385)
+
+**Step 1.** *Formula.* $R=R_0(1+\alpha T)$, with $R_0=100$ Ω.
+
+**Step 2.** *The bracket.* $0.00385\times50=0.1925$, so 1.1925.
+
+**Step 3.** *Put in.* $100\times1.1925=\mathbf{119.25\ \Omega}$.
 :::
 
 ## What the papers keep asking

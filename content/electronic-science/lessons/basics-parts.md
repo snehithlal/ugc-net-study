@@ -58,9 +58,15 @@ A short flash, then darkness. The current flows only while the capacitor is fill
 ::: example energy in a camera flash
 **Question.** A 100 µF capacitor is charged to 300 V. Find its energy.
 
-$E=\frac12CV^2=\frac12\times100\times10^{-6}\times90000=\mathbf{4.5\ J}$.
+**Step 1.** *Formula.* Energy in a capacitor: $E=\frac12CV^2$.
 
-Released in 1 ms, this is a power of 4500 W. That is how a small battery makes a big flash.
+**Step 2.** *Units first.* 100 µF = $100\times10^{-6}$ F = $10^{-4}$ F.
+
+**Step 3.** *Square the voltage.* $300^2=90000$.
+
+**Step 4.** *Put in.* $E=\frac12\times10^{-4}\times90000=\mathbf{4.5\ J}$.
+
+**What does it mean?** The flash gives this energy away in 1 ms = 0.001 s. Power = energy ÷ time = $4.5\div0.001=4500$ W. That is how a small battery makes a big flash.
 :::
 
 ## Time constant: how long filling takes
@@ -89,7 +95,13 @@ A transistor does two jobs. As a **switch** it is fully on or fully off, as in c
 ::: example base current
 **Question.** A transistor has $\beta=100$ and $I_C=5$ mA. Find $I_B$ and $I_E$.
 
-$I_B=5/100=\mathbf{0.05\ mA}$, that is 50 µA. $I_E=I_C+I_B=\mathbf{5.05\ mA}$.
+**Step 1.** *Formula.* $I_C=\beta I_B$, so $I_B=\dfrac{I_C}\beta$.
+
+**Step 2.** *Put in.* $I_B=\dfrac5{100}=0.05$ mA.
+
+**Step 3.** *Change the unit.* 1 mA = 1000 µA, so $0.05\times1000=\mathbf{50\ \mu A}$.
+
+**Step 4.** *The emitter carries both.* $I_E=I_C+I_B=5+0.05=\mathbf{5.05\ mA}$.
 :::
 
 ::: exam

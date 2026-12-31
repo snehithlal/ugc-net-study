@@ -31,9 +31,15 @@ The available power does **not** depend on R. Resistors in series: add R. Voltag
 ::: example noise voltage
 **Question.** Find the noise voltage of 10 kΩ at 300 K in a bandwidth of 10 kHz.
 
-$$V=\sqrt{4\times1.38\times10^{-23}\times300\times10^4\times10^4}$$
+**Step 1.** *Formula.* $V=\sqrt{4kTRB}$.
 
-$$=\sqrt{1.656\times10^{-12}}=\mathbf{1.29\ \mu V}$$
+**Step 2.** *Everything in basic units.* $k=1.38\times10^{-23}$, $T=300$ K, $R=10^4$ Ω, $B=10^4$ Hz.
+
+**Step 3.** *Multiply the numbers.* $4\times1.38\times300=1656$.
+
+**Step 4.** *Add the powers of ten.* $10^{-23}\times10^4\times10^4=10^{-15}$. Together $1656\times10^{-15}=1.656\times10^{-12}$.
+
+**Step 5.** *Take the root.* $\sqrt{1.656\times10^{-12}}=1.29\times10^{-6}$ V $=\mathbf{1.29\ \mu V}$.
 :::
 
 ## Noise figure and noise temperature
@@ -67,7 +73,15 @@ $$F=F_1+\frac{F_2-1}{G_1}+\frac{F_3-1}{G_1G_2}+\dots\qquad T_e=T_1+\frac{T_2}{G_
 ::: example two stages
 **Question.** Stage 1: $F=2$, gain 10. Stage 2: $F=6$. Find the total.
 
-$F=2+\dfrac{5}{10}=\mathbf{2.5}$ (4 dB). In the reverse order (stage 2 also has gain 10): $6+\dfrac1{10}=6.1$. The quiet stage must be first.
+**Step 1.** *Formula (Friis).* $F=F_1+\dfrac{F_2-1}{G_1}$.
+
+**Step 2.** *Put in.* $F=2+\dfrac{6-1}{10}=2+0.5=\mathbf{2.5}$.
+
+**Step 3.** *In dB.* $10\log2.5=4$ dB.
+
+**Step 4.** *Turned round* (stage 2 first, also with gain 10): $6+\dfrac{2-1}{10}=6.1$. Much worse.
+
+**Remember.** The quiet stage must be first.
 :::
 
 A lossy cable of loss $L$ has $F=L$: a cable before the amplifier is very harmful.
@@ -135,7 +149,11 @@ The antenna has 50 K, the amplifier 75 K. The bandwidth is 1 MHz. Find the noise
 ::: try signal to noise ratio
 40 dB go into an amplifier with a noise figure of 6 dB. What comes out?
 ---
-Noise figure means exactly this: how many dB of quality are lost. $40-6=\mathbf{34\ dB}$. Signal and noise are both larger now, but the noise has grown more.
+**Step 1.** *Meaning.* The noise figure tells how many dB of quality are **lost**.
+
+**Step 2.** *Subtract.* $40-6=\mathbf{34\ dB}$.
+
+**Remember.** Signal and noise are both larger now, but the noise has grown more.
 :::
 
 ## Also asked in the exam

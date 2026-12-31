@@ -12,7 +12,7 @@ That is a semiconductor. The ground floor is the **valence band**, the upper flo
 
 An electron in a single atom can have only certain energies, like the steps of a ladder. These are **energy levels**.
 
-Bring two atoms close together. Each level splits into two slightly different levels, because no two electrons may be in exactly the same state (**Pauli's rule**). Bring $10^{22}$ atoms together and each level becomes so many levels that they form a continuous **band**.
+Bring two atoms close together. Each level splits into two slightly different levels, because of **Pauli's rule**: no two electrons may be in exactly the same state. Think of the seats in a cinema: one seat, one person. When a seat is taken, the next person needs another seat. So the levels must move a little apart. Bring $10^{22}$ atoms together and each level becomes so many levels that they form a continuous **band**.
 
 - **Valence band:** the highest band that is full at 0 K. These electrons hold the atoms together.
 - **Conduction band:** the next band above. Electrons here are free to move.
@@ -25,7 +25,7 @@ Bring two atoms close together. Each level splits into two slightly different le
 | Material | Gap | What happens |
 |---|---|---|
 | Conductor (copper) | none, bands overlap | always many free electrons |
-| Semiconductor (Si) | small, about 1 eV | a few electrons can jump |
+| Semiconductor (silicon, Si) | small, about 1 eV | a few electrons can jump |
 | Insulator (diamond, SiO₂) | large, above about 4 to 5 eV | almost none can jump |
 
 At 300 K the heat energy is only $kT=0.026$ eV. That is far less than 1.12 eV. But a very small fraction of electrons still get enough energy, and that fraction rises quickly with temperature.
@@ -36,7 +36,37 @@ So when temperature rises, a **semiconductor conducts better** and a **metal con
 A perfect **insulator**. The valence band is completely full and the conduction band is completely empty.
 :::
 
+## Direct and indirect gap
+
+**Momentum** is "how much movement" a thing has: mass × speed. A rolling lorry has much of it, a rolling ball little. An electron has energy **and** momentum. In the drawings energy goes up, and momentum goes to the right. For momentum we write the **wave number** $k$ (momentum is $\hbar k$).
+
+Think of a person who jumps from the upper floor to the ground floor:
+
+- **Direct:** the free place is exactly below. He just jumps down.
+- **Indirect:** the free place is below, but some steps to the side. He must also go sideways, and somebody must push him.
+
+- **Direct gap** (gallium arsenide **GaAs**, gallium nitride **GaN**): the lowest point of the conduction band is exactly above the highest point of the valence band. An electron can drop straight down and give out **light**.
+- **Indirect gap** (silicon **Si**, germanium **Ge**): the two points are at different $k$. The electron must also change momentum with the help of a lattice vibration (**phonon**). The energy mostly becomes **heat**.
+
+This one fact decides that LEDs and lasers are made from GaAs and GaN, and not from silicon.
+
+**A word that comes again and again: photon.** Light comes in small packets. One packet is a **photon**. When an electron falls down across the gap, its energy leaves as one photon.
+
 ## Band gaps to remember
+
+First the names. Most of these materials are two elements together, one from group III and one from group V of the periodic table.
+
+| Short | Full name | Made of |
+|---|---|---|
+| **InSb** | indium antimonide | indium + antimony (Sb) |
+| **Ge** | germanium | one element |
+| **Si** | silicon | one element |
+| **GaAs** | gallium arsenide | gallium + arsenic |
+| **SiC** | silicon carbide | silicon + carbon |
+| **ZnO** | zinc oxide | zinc + oxygen |
+| **GaN** | gallium nitride | gallium + nitrogen |
+
+*Direct* and *indirect* were explained in the part before this one.
 
 | Material | $E_g$ at 300 K (eV) | Type |
 |---|---|---|
@@ -53,18 +83,35 @@ When a crystal warms up, its atoms move a little further apart and the **gap bec
 
 $$E_g(T)=E_g(0)-\frac{\alpha T^2}{T+\beta}$$
 
-## Direct and indirect gap
+## Which light belongs to a gap?
 
-An electron has energy **and momentum**. We draw energy against the wave number $k$ (momentum is $\hbar k$).
+A large gap gives a photon with **much** energy. Much energy means a **short** wave. There is one small formula for it:
 
-- **Direct gap** (GaAs, GaN): the lowest point of the conduction band is exactly above the highest point of the valence band. An electron can drop straight down and give out **light**.
-- **Indirect gap** (Si, Ge): the two points are at different $k$. The electron must also change momentum with the help of a lattice vibration (**phonon**). The energy mostly becomes **heat**.
+$$\lambda(\mu m)=\frac{1.24}{E_g(eV)}$$
 
-This one fact decides that LEDs and lasers are made from GaAs and GaN, and not from silicon.
+The answer comes in **µm** (micrometres). Light is usually given in **nm** (nanometres). So there is always one more step: **µm × 1000 = nm**.
+
+{{fig:light-ranges}}
+
+| Wavelength | Kind of light | Can we see it? |
+|---|---|---|
+| **below 400 nm** | **ultraviolet** (UV) | no |
+| **400 to 700 nm** | **visible**: violet 400, blue 450, green 530, yellow 580, red 650 | yes |
+| **above 700 nm** | **infrared** (IR) | no, we feel it as warmth |
+
+::: idea
+Four steps, always the same: **1.** divide 1.24 by the gap, **2.** multiply by 1000, **3.** compare with 400 and 700, **4.** say the name.
+:::
+
+::: check An LED gives light of 550 nm. Which kind of light is it?
+550 lies between 400 and 700: **visible**. (It is green.)
+:::
+
+**One line for the exam:** *small gap → long wave → infrared. Large gap → short wave → ultraviolet.*
 
 ## Effective mass
 
-An electron inside a crystal is not alone. The atoms pull and push it all the time. Doing the maths for every atom is impossible. So we use a trick: keep Newton's law $F=ma$, but change the mass. This corrected mass is the **effective mass** $m^*$. It hides all the pushes of the crystal inside one number.
+An electron inside a crystal is not alone. The atoms pull and push it all the time. Doing the maths for every atom is impossible. So we use a trick: keep **Newton's law** $F=ma$ (force = mass × acceleration: a heavier thing needs a stronger push), but change the mass. This corrected mass is the **effective mass** $m^*$. It hides all the pushes of the crystal inside one number.
 
 $$m^*=\frac{\hbar^2}{d^2E/dk^2}$$
 
@@ -95,7 +142,17 @@ The step is so small that at room temperature nearly all dopants give up their c
 ::: example light from a gap
 **Question.** What wavelength of light has just enough energy to cross the gap of silicon?
 
-$\lambda=\dfrac{1.24}{E_g}=\dfrac{1.24}{1.12}=\mathbf{1.11\ \mu m}$, which is infrared. Shorter waves (visible light) are absorbed, which is why silicon looks dark and works as a solar cell.
+**Step 1.** *Formula.* $\lambda(\mu m)=\dfrac{1.24}{E_g(eV)}$.
+
+**Step 2.** *Given.* Silicon has $E_g=1.12$ eV.
+
+**Step 3.** *Put in.* $\lambda=\dfrac{1.24}{1.12}=1.11$ µm.
+
+**Step 4.** *Change µm into nm.* 1 µm = 1000 nm, so $1.11\times1000=1110$ nm.
+
+**Step 5.** *Compare.* 1110 nm is **more than 700 nm**. [[Infrared]]
+
+**What does it mean?** Visible light has shorter waves (400 to 700 nm), so it has **more** energy than the gap needs. Silicon takes it in. That is why silicon looks dark and works as a solar cell.
 :::
 
 ## What the papers keep asking
@@ -119,17 +176,31 @@ Mostly **"put in order"**. So learn the lines, not single numbers:
 ::: try which light?
 Which wavelength belongs to GaAs, and which to GaN? Can GaAs give visible light?
 ---
-**Step 1.** $\lambda=\dfrac{1.24}{E_g}$ µm.
+**Step 1.** *Formula.* $\lambda(\mu m)=\dfrac{1.24}{E_g(eV)}$.
 
-**Step 2.** GaAs: $1.24/1.42=\mathbf{0.87\ \mu m}$: infrared, **not** visible.
+**Step 2.** *GaAs.* Its gap is 1.42 eV: $\lambda=\dfrac{1.24}{1.42}=0.87$ µm.
 
-**Step 3.** GaN: $1.24/3.4=\mathbf{0.365\ \mu m}$: near ultraviolet. With some indium it becomes blue.
+**Step 3.** *Change µm into nm.* $0.87\times1000=870$ nm.
+
+**Step 4.** *Compare.* 870 nm is **more than 700 nm**. [[Infrared]] So GaAs gives **no** visible light.
+
+**Step 5.** *GaN.* Its gap is 3.4 eV: $\lambda=\dfrac{1.24}{3.4}=0.365$ µm.
+
+**Step 6.** *Change µm into nm.* $0.365\times1000=365$ nm.
+
+**Step 7.** *Compare.* 365 nm is **less than 400 nm**. [[Ultraviolet]]
+
+**Remember.** Small gap → long wave. Large gap → short wave. With some indium the gap of GaN becomes smaller, the wave longer (about 450 nm), and the light **blue**.
 :::
 
 ::: try mass from the band
 $E=\dfrac{\hbar^2k^2}{2m^*}$. Band A is curved twice as strongly as band B. In which one is the electron lighter?
 ---
-$m^*=\dfrac{\hbar^2}{d^2E/dk^2}$: a stronger curve means a **smaller** mass. So the electron in A has **half** the mass, and it is quicker in an electric field.
+**Step 1.** *Formula.* $m^*=\dfrac{\hbar^2}{d^2E/dk^2}$. The curvature stands at the **bottom**.
+
+**Step 2.** *Think.* The bottom number becomes twice as large, so the result becomes **half**.
+
+**Answer.** The electron in **A** is lighter: half the mass. It is quicker in an electric field.
 
 **At the top of a band** the curve bends downwards: the mass is **negative**. We call the empty place there a hole, with a positive mass.
 :::
@@ -137,9 +208,9 @@ $m^*=\dfrac{\hbar^2}{d^2E/dk^2}$: a stronger curve means a **smaller** mass. So 
 ::: try put in order without numbers
 Arrange by rising band gap: GaP, Ge, diamond, GaAs.
 ---
-**Step 1.** Find the ends: Ge is an old "small gap" friend, diamond is nearly an insulator.
+**Step 1.** *Find the ends.* Germanium has a small gap (0.66 eV). Diamond is nearly an insulator (5.5 eV).
 
-**Step 2.** GaAs is infrared (1.42), GaP makes green light (2.26), so GaP is larger.
+**Step 2.** *The two in the middle.* GaAs gives infrared light: long wave, small gap (1.42 eV). GaP gives green light: shorter wave, larger gap (2.26 eV).
 
 **Answer.** Ge < GaAs < GaP < diamond.
 :::

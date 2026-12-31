@@ -15,7 +15,13 @@ In 1965 Gordon Moore, later a founder of Intel, noticed that the number of trans
 ::: example doubling
 **Question.** A chip has 1 billion transistors. By Moore's law, how many after 10 years?
 
-$10/2=5$ doublings. $2^5=32$. So **32 billion**.
+**Step 1.** *Rule (Moore).* The number doubles about every 2 years.
+
+**Step 2.** *How many times does it double?* $10\div2=5$ times.
+
+**Step 3.** *Double 1 billion five times.* 2, 4, 8, 16, 32.
+
+**Answer.** **32 billion**.
 :::
 
 ## Constant field scaling (Dennard scaling)
@@ -91,7 +97,13 @@ Today a "3 nm" name is a brand of a generation. No part of the transistor is rea
 ::: example equivalent oxide thickness
 **Question.** A 5 nm HfO₂ layer has $k=19.5$. What is its EOT?
 
-$EOT=5\times3.9/19.5=\mathbf{1\ nm}$. It works like 1 nm of SiO₂ but leaks far less.
+**Step 1.** *Formula.* $EOT=t\times\dfrac{3.9}k$. (3.9 is the value of SiO₂.)
+
+**Step 2.** *Put in.* $EOT=5\times\dfrac{3.9}{19.5}$.
+
+**Step 3.** *Calculate.* $3.9\div19.5=0.2$, and $5\times0.2=\mathbf{1\ nm}$.
+
+**What does it mean?** It controls the channel like 1 nm of SiO₂, but it is 5 nm thick, so it leaks far less.
 :::
 
 India's SCL in Mohali makes chips mainly on a **180 nm** CMOS line, for space and strategic use.

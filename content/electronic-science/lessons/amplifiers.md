@@ -32,7 +32,15 @@ $$r_e=\frac{26\text{ mV}}{I_E}\qquad g_m=\frac{I_C}{V_T}=\frac1{r_e}\qquad r_\pi
 ::: example CE gain
 **Question.** $I_E=1.3$ mA, $R_C=4$ kΩ, no load, emitter bypassed. Find the gain.
 
-$r_e=26/1.3=20$ Ω. $A_v=-4000/20=\mathbf{-200}$.
+**Step 1.** *Small resistance of the emitter.* $r_e=\dfrac{26\text{ mV}}{I_E}=\dfrac{26}{1.3}=20$ Ω.
+
+**Step 2.** *Formula.* $A_v=-\dfrac{R_C}{r_e}$.
+
+**Step 3.** *Units first.* 4 kΩ = 4000 Ω.
+
+**Step 4.** *Put in.* $A_v=-\dfrac{4000}{20}=\mathbf{-200}$.
+
+**What does the minus mean?** The output is turned over by 180°.
 :::
 
 ## Several stages
@@ -87,7 +95,11 @@ The class says for how much of each cycle the transistor conducts.
 ::: example class B output
 **Question.** A push-pull class B amplifier has ±20 V supplies and an 8 Ω load. Find the maximum output and the heat rating of each transistor.
 
-$P_o=20^2/(2\times8)=\mathbf{25\ W}$. Each transistor: $0.2\times25=\mathbf{5\ W}$.
+**Step 1.** *Formula.* $P_o=\dfrac{V_{CC}^2}{2R_L}$.
+
+**Step 2.** *Put in.* $\dfrac{20^2}{2\times8}=\dfrac{400}{16}=\mathbf{25\ W}$.
+
+**Step 3.** *Heat rule.* Each transistor must bear 0.2 of it: $0.2\times25=\mathbf{5\ W}$.
 :::
 
 **Distortion:** harmonic (new frequencies that are multiples), intermodulation (sums and differences), phase, frequency. $THD=\sqrt{D_2^2+D_3^2+\dots}$.

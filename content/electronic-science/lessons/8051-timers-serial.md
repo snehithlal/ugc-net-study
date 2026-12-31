@@ -87,7 +87,15 @@ With 11.0592 MHz and SMOD = 0: $\text{Baud}=\dfrac{28800}{256-TH1}$.
 That is why 11.0592 MHz crystals are so popular: 28800 divides exactly.
 
 ::: example TH1 for 4800 baud
-$256-TH1=28800/4800=6$. $TH1=250=\mathbf{FAH}$.
+**Question.** Crystal 11.0592 MHz, SMOD = 0. Which TH1 gives 4800 baud?
+
+**Step 1.** *Rule.* Counts $=\dfrac{28800}{\text{baud rate}}$.
+
+**Step 2.** *Put in.* $\dfrac{28800}{4800}=6$.
+
+**Step 3.** *The timer counts up to 256.* $TH1=256-6=250$.
+
+**Step 4.** *In hexadecimal.* $250=15\times16+10=\mathbf{FAH}$.
 :::
 
 **RS232 levels:** 1 = −3 to −25 V, 0 = +3 to +25 V. TTL cannot be joined directly; the **MAX232** converts them.

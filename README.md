@@ -53,15 +53,16 @@ Nothing runs on a server. The build turns the text files into HTML, and the brow
 
 ### The content folder
 
-| File                                      | What                                                                 |
-| ----------------------------------------- | -------------------------------------------------------------------- |
-| `syllabus.txt`, `syllabus-official.txt`   | Units, topics and quick notes; the official lines with their lessons |
-| `lessons/<topic>.md`                      | Full lessons                                                         |
-| `questions/<topic>.txt`                   | Practice questions                                                   |
-| `papers/<id>.txt`, `papers.json`          | Solved past questions, and the list of papers                        |
-| `solutions.txt`                           | Step-by-step working for past questions                              |
-| `mock/`                                   | Facts for the mock exams, and reading passages                       |
-| `words.txt`, `formulas.txt`, `links.json` | Word list, formula sheets, videos and articles                       |
+| File                                      | What                                                                         |
+| ----------------------------------------- | ---------------------------------------------------------------------------- |
+| `syllabus.txt`, `syllabus-official.txt`   | Units, topics and quick notes; the official lines with their lessons         |
+| `lessons/<topic>.md`                      | Full lessons                                                                 |
+| `questions/<topic>.txt`                   | Practice questions                                                           |
+| `papers/<id>.txt`, `papers.json`          | Solved past questions, and the list of papers                                |
+| `solutions.txt`                           | Step-by-step working for past questions                                      |
+| `mock/`                                   | Facts for the mock exams, and reading passages                               |
+| `words.txt`, `formulas.txt`, `links.json` | Word list, formula sheets, videos and articles                               |
+| `symbols.txt`                             | What each letter in a formula means: for all lessons, one unit or one lesson |
 
 ## Working on the code
 

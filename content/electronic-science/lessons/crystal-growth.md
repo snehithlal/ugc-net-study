@@ -55,7 +55,13 @@ In **zone refining**, a molten zone is moved along the rod again and again. It s
 ::: example doping of the melt
 **Question.** We want $10^{16}$ boron atoms/cm³ in the crystal. $k_0=0.8$. What should the melt contain at the start?
 
-$C_L=C_S/k_0=10^{16}/0.8=\mathbf{1.25\times10^{16}}$ cm⁻³.
+**Step 1.** *Formula.* $k_0=\dfrac{C_S}{C_L}$: impurity in the solid ÷ impurity in the melt.
+
+**Step 2.** *We want the melt.* $C_L=\dfrac{C_S}{k_0}$.
+
+**Step 3.** *Put in.* $C_L=\dfrac{10^{16}}{0.8}=\mathbf{1.25\times10^{16}}$ cm⁻³.
+
+**Check.** The melt must hold **more** than the crystal, because boron likes the melt a little better.
 :::
 
 ## Wafers, planes and defects

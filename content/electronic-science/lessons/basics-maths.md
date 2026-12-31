@@ -97,7 +97,17 @@ An integral goes the other way. At a **maximum or minimum the slope is zero**. T
 ::: example current in a capacitor
 **Question.** $v=5\sin(1000t)$ V across 2 µF. Find the peak current.
 
-$i=C\,dv/dt=2\times10^{-6}\times5\times1000\cos(1000t)$. The peak is **10 mA**. It is a cosine, so it leads the voltage by 90°.
+**Step 1.** *Formula.* $i=C\,\dfrac{dv}{dt}$.
+
+**Step 2.** *How fast does the voltage change?* The slope of $5\sin(1000t)$ is $5\times1000\cos(1000t)=5000\cos(1000t)$ V/s.
+
+**Step 3.** *Units first.* 2 µF = $2\times10^{-6}$ F.
+
+**Step 4.** *Put in.* Peak: $2\times10^{-6}\times5000=0.01$ A.
+
+**Step 5.** *Change the unit.* 0.01 A = **10 mA**.
+
+**Remember.** The current is a cosine, so it is 90° ahead of the voltage.
 :::
 
 ## Complex numbers: arrows with an angle

@@ -23,7 +23,9 @@ This is the secret of the whole chapter: **force, speed, torque and acceleration
 ::: example LVDT
 **Question.** An LVDT gives 4 V for 5 mm. What is the output for 1.2 mm?
 
-Sensitivity $=0.8$ V/mm. $0.8\times1.2=\mathbf{0.96\ V}$.
+**Step 1.** *Sensitivity.* $\dfrac{4\text{ V}}{5\text{ mm}}=0.8$ V for each mm.
+
+**Step 2.** *Put in.* $0.8\times1.2=\mathbf{0.96\ V}$.
 :::
 
 **Encoders:** incremental (counts pulses; loses its place without power), **absolute** (each position has its own **Gray code**). Resolution $=360°/2^n$.
@@ -39,7 +41,11 @@ Sensitivity $=0.8$ V/mm. $0.8\times1.2=\mathbf{0.96\ V}$.
 ::: example toothed wheel
 **Question.** A wheel with 60 teeth gives 1200 pulses per second. Find the speed.
 
-$60\times1200/60=\mathbf{1200\ rpm}$. (With 60 teeth, hertz = rpm: that is why 60 is popular.)
+**Step 1.** *60 pulses are one turn.* $\dfrac{1200}{60}=20$ turns in one second.
+
+**Step 2.** *In one minute.* $20\times60=\mathbf{1200\ rpm}$.
+
+**Remember.** With 60 teeth, hertz = rpm. That is why 60 is popular.
 :::
 
 ## Acceleration
@@ -81,7 +87,11 @@ $$\theta=\frac{TL}{GJ}\qquad J=\frac{\pi d^4}{32}$$
 ::: example power of a shaft
 **Question.** 50 N·m at 1500 rpm. Find the power.
 
-$2\pi\times1500\times50/60=\mathbf{7.85\ kW}$.
+**Step 1.** *Formula.* $P=\dfrac{2\pi NT}{60}$. (60 changes minutes into seconds.)
+
+**Step 2.** *Put in.* $\dfrac{2\pi\times1500\times50}{60}=7850$ W.
+
+**Step 3.** *Change W into kW.* $\mathbf{7.85\ kW}$.
 :::
 
 ::: check Can a piezoelectric sensor be used in a bathroom scale where you stand still?

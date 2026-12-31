@@ -59,7 +59,15 @@ An **IMU** = 3-axis accelerometer + 3-axis gyroscope (6 axes); + magnetometer = 
 ::: example capacitive sensor
 **Question.** Plates of $1$ mm², gap 2 µm. Find C, and the change if the gap shrinks by 0.1 µm.
 
-$C=\dfrac{8.85\times10^{-12}\times10^{-6}}{2\times10^{-6}}=\mathbf{4.43\ pF}$. New: $4.43\times\dfrac2{1.9}=4.66$ pF: change **0.23 pF**.
+**Step 1.** *Formula.* $C=\dfrac{\varepsilon_0A}d$.
+
+**Step 2.** *Units first.* 1 mm² = $10^{-6}$ m², 2 µm = $2\times10^{-6}$ m.
+
+**Step 3.** *Put in.* $C=\dfrac{8.85\times10^{-12}\times10^{-6}}{2\times10^{-6}}=4.43\times10^{-12}$ F $=\mathbf{4.43\ pF}$.
+
+**Step 4.** *New gap.* $2-0.1=1.9$ µm. A smaller gap gives more capacitance: $4.43\times\dfrac2{1.9}=4.66$ pF.
+
+**Step 5.** *Change.* $4.66-4.43=\mathbf{0.23\ pF}$.
 :::
 
 ## Sensors for IoT

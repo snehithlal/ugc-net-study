@@ -80,7 +80,13 @@ This gives a rule that is asked again and again: **the depletion region spreads 
 ::: example which side is wider?
 **Question.** $N_A = 10^{18}$, $N_D = 10^{16}$ cm⁻³. How is the width shared?
 
-$x_n/x_p = N_A/N_D = 100$. So the N side holds about 99% of the width. The N side is the lightly doped one, so the rule works.
+**Step 1.** *Rule.* Both sides hold the same charge: $N_Ax_p=N_Dx_n$.
+
+**Step 2.** *Bring the widths together.* $\dfrac{x_n}{x_p}=\dfrac{N_A}{N_D}$.
+
+**Step 3.** *Put in.* $\dfrac{10^{18}}{10^{16}}=100$.
+
+**Answer.** The N side is 100 times wider: it holds about 99% of the whole width. It is the **weakly** doped side, so the rule is right.
 :::
 
 ## Forward and reverse bias
@@ -129,7 +135,13 @@ $$I = I_0\left(e^{V/\eta V_T}-1\right)$$
 $$r_d = \frac{\eta V_T}{I}$$
 
 ::: example dynamic resistance
-At $I=2$ mA with $\eta=1$: $r_d = 26\text{ mV}/2\text{ mA} = \mathbf{13\ \Omega}$. Double the current and the resistance halves.
+**Question.** A silicon diode carries 2 mA ($\eta=1$, 300 K). Find its dynamic resistance.
+
+**Step 1.** *Formula.* $r_d=\dfrac{\eta V_T}I$, with $V_T=26$ mV.
+
+**Step 2.** *Put in.* $r_d=\dfrac{26\text{ mV}}{2\text{ mA}}=\mathbf{13\ \Omega}$. (mV ÷ mA = Ω.)
+
+**Remember.** Double the current and the resistance halves.
 :::
 
 ## Two capacitances
@@ -187,7 +199,13 @@ A junction has 20 pF at zero bias and $V_{bi}=0.8$ V (abrupt). What is C at 7.2 
 ::: try heat
 $I_0=2$ nA at 27 °C. What is it at 77 °C?
 ---
-50 °C more = 5 doublings: $2\times2^5=\mathbf{64\ nA}$.
+**Step 1.** *Rule.* The leakage current doubles for each 10 °C.
+
+**Step 2.** *How many steps of 10 °C?* $77-27=50$ °C, so 5 steps.
+
+**Step 3.** *Double five times.* 2 → 4 → 8 → 16 → 32 → 64.
+
+**Answer.** $\mathbf{64\ nA}$.
 :::
 
 ::: try a diode in a circuit

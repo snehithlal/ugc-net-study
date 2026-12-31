@@ -47,7 +47,13 @@ Much above 1: **good conductor**. Much below 1: **good dielectric**. It depends 
 ::: example displacement current
 **Question.** The voltage on a 10 pF capacitor is $100\sin(10^7t)$ V. Find the peak displacement current.
 
-$I=C\,dV/dt=10^{-11}\times100\times10^7=\mathbf{10\ mA}$.
+**Step 1.** *Formula.* $I=C\,\dfrac{dV}{dt}$.
+
+**Step 2.** *Fastest change of the voltage.* Peak × ω: $100\times10^7=10^9$ V/s.
+
+**Step 3.** *Units first.* 10 pF = $10^{-11}$ F.
+
+**Step 4.** *Put in.* $I=10^{-11}\times10^9=0.01$ A $=\mathbf{10\ mA}$.
 :::
 
 ## The wave equation
@@ -77,7 +83,11 @@ Average for a sine wave: $S_{av}=\frac12\text{Re}(\vec E\times\vec H^*)=\dfrac{E
 ::: example power density
 **Question.** A wave in air has a peak E of 30 V/m. Find the average power density.
 
-$\dfrac{30^2}{2\times377}=\mathbf{1.19\ W/m^2}$.
+**Step 1.** *Formula.* $S=\dfrac{E_0^2}{2\eta}$, with $\eta=377$ Ω in air.
+
+**Step 2.** *Top.* $30^2=900$. **Bottom.** $2\times377=754$.
+
+**Step 3.** *Divide.* $S=\dfrac{900}{754}=\mathbf{1.19\ W/m^2}$.
 :::
 
 ::: check A battery feeds a lamp through two wires. Does the energy travel inside the copper?

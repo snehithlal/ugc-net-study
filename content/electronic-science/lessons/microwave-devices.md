@@ -52,7 +52,13 @@ Let the signal speed up some electrons and slow down others. After some distance
 ::: example Gunn diode
 **Question.** The active length is 10 µm. Find the frequency.
 
-$f=\dfrac{10^7}{10\times10^{-4}}=10^{10}$ Hz $=\mathbf{10\ GHz}$.
+**Step 1.** *Formula.* $f=\dfrac vL$, with $v=10^7$ cm/s.
+
+**Step 2.** *Units first.* 10 µm = $10\times10^{-4}$ cm = $10^{-3}$ cm.
+
+**Step 3.** *Put in.* $f=\dfrac{10^7}{10^{-3}}=10^{10}$ Hz.
+
+**Step 4.** *Change Hz into GHz.* $\mathbf{10\ GHz}$.
 :::
 
 ## Control and detection

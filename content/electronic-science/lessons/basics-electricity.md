@@ -70,9 +70,11 @@ $$P=VI=I^2R=\frac{V^2}{R}$$
 ::: example the room heater
 **Question.** A heater is marked 1000 W, 250 V. Find its current and resistance.
 
-**Step 1.** $I=P/V=1000/250=\mathbf{4\ A}$.
+**Step 1.** *Formula.* $P=VI$, so $I=\dfrac PV$.
 
-**Step 2.** $R=V/I=250/4=\mathbf{62.5\ \Omega}$.
+**Step 2.** *Put in.* $I=\dfrac{1000}{250}=\mathbf{4\ A}$.
+
+**Step 3.** *Ohm.* $R=\dfrac VI=\dfrac{250}4=\mathbf{62.5\ \Omega}$.
 :::
 
 ## Series and parallel
@@ -97,9 +99,15 @@ Your home is wired in parallel. Each lamp gets the full voltage, and switching o
 ::: example voltage divider
 **Question.** 12 V feeds 4 Ω and 8 Ω in series. What is the voltage across the 8 Ω?
 
-$$V=12\times\frac{8}{4+8}=\mathbf{8\ V}$$
+**Step 1.** *In series the resistances add.* $4+8=12$ Ω.
 
-The larger resistor always takes the larger share. You will meet this **voltage divider** in almost every topic.
+**Step 2.** *Current.* $I=\dfrac{12\text{ V}}{12\ \Omega}=1$ A. It is the same in both.
+
+**Step 3.** *Voltage on the 8 Ω.* $V=IR=1\times8=\mathbf{8\ V}$.
+
+**Check.** The 4 Ω gets 4 V, and $4+8=12$ V. Right.
+
+**The short way (voltage divider):** $V=12\times\dfrac8{4+8}=8$ V. The larger resistor always takes the larger share. You will meet it in almost every topic.
 :::
 
 ::: check Which is brighter in series, a 100 W bulb or a 60 W bulb of the same voltage rating?

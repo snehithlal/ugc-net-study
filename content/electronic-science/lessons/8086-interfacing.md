@@ -25,7 +25,13 @@ $$\text{Address of the vector}=\text{type}\times4$$
 ::: example vector address
 **Question.** Where is the vector of interrupt type 21H?
 
-$21H\times4=\mathbf{84H}$. IP is at 00084H and CS at 00086H.
+**Step 1.** *Rule.* Each vector has 4 bytes, so address = type × 4.
+
+**Step 2.** *In decimal.* 21H = $2\times16+1=33$, and $33\times4=132$.
+
+**Step 3.** *Back to hexadecimal.* $132=8\times16+4$, so **84H**.
+
+**Answer.** IP is at 00084H, CS at 00086H.
 :::
 
 | Type | Reason |

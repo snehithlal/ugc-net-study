@@ -86,7 +86,11 @@ For $\alpha>90°$ the last one becomes negative: **inverter** mode, power goes b
 ::: example half-wave control
 **Question.** $V_m=325$ V, α = 60°. Find the average output of a half-wave controlled rectifier.
 
-$\dfrac{325}{2\pi}(1+0.5)=\mathbf{77.6\ V}$.
+**Step 1.** *Formula.* $V_{dc}=\dfrac{V_m}{2\pi}(1+\cos\alpha)$.
+
+**Step 2.** *The angle.* $\cos60°=0.5$.
+
+**Step 3.** *Put in.* $\dfrac{325}{6.28}\times1.5=51.7\times1.5=\mathbf{77.6\ V}$.
 :::
 
 ::: check An SCR conducts 10 A. You disconnect the gate. What happens?

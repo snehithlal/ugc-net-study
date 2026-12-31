@@ -46,7 +46,13 @@ So two adjustments are needed. Detectors: headphones, tuned amplifier, CRO.
 ::: example Maxwell bridge
 **Question.** $R_1=10$ kΩ, $R_2=R_3=1$ kΩ, $C_1=0.1$ µF. Find $L_x$ and $R_x$.
 
-$L_x=10^3\times10^3\times10^{-7}=\mathbf{0.1\ H}$. $R_x=10^6/10^4=\mathbf{100\ \Omega}$.
+**Step 1.** *Formulas.* $L_x=R_2R_3C_1$ and $R_x=\dfrac{R_2R_3}{R_1}$.
+
+**Step 2.** *Units first.* 1 kΩ = $10^3$ Ω, 0.1 µF = $10^{-7}$ F.
+
+**Step 3.** *Coil.* $L_x=10^3\times10^3\times10^{-7}=\mathbf{0.1\ H}$.
+
+**Step 4.** *Its resistance.* $R_x=\dfrac{10^6}{10^4}=\mathbf{100\ \Omega}$.
 :::
 
 ## Kelvin double bridge: the small problem of wires

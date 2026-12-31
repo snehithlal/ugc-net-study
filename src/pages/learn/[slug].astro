@@ -73,6 +73,12 @@ const filters: [string, string][] = [
     </nav>
 
     <section id="lesson" class="prose" data-panel>
+      {lesson && topic.unit !== 'p1' && (
+        <p class="taptip">
+          <span class="wd-look">Dotted words</span> and formulas open when you tap them. You see what they
+          mean.
+        </p>
+      )}
       {lesson ? (
         lesson.parts.map((part) => (
           <div class="part" data-id={part.id} data-name={part.name} set:html={part.html} />

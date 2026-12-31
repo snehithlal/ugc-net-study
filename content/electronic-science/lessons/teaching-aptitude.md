@@ -14,6 +14,30 @@ Good teaching is not pouring water into a pot. It is more like **helping a plant
 Most Paper 1 questions test this one attitude. When two options look right, choose the one where the **learner is active**.
 :::
 
+## Let us begin in a kitchen
+
+Imagine that you teach a small girl to make tea.
+
+**Way 1.** You make the tea and she watches. Then you say: "Now you know it."
+
+**Way 2.** You tell her all the steps and she repeats them: water, leaves, milk, sugar.
+
+**Way 3.** You ask: "What do we need?" She thinks. She pours, you stand beside her. She puts in too much sugar, tastes it, and laughs. Tomorrow she makes it alone.
+
+In which way has she **learned**? In the third. Nothing else in this lesson is more important. *Learning means that something in the learner has changed and stays changed.* If nothing has changed in the learner, there was talking, but no teaching.
+
+::: check A teacher explained a chapter very well. Nobody asked anything, and next week nobody knows it. Was it good teaching?
+It was good **speaking**. Teaching is measured by what the **learner** can do afterwards.
+:::
+
+**The words of the exam for this scene:**
+
+- You decide and plan, so you are the **independent** variable (you do not depend on her).
+- She changes because of you, so she is the **dependent** variable.
+- The recipe, your method and her interest stand between you, so they are **intervening** variables. (*To intervene* = to come between.)
+
+**Before, during, after.** You buy the milk (before). You make tea together (during). In the evening you think: "Next time less sugar" (after). These are the three phases: **pre-active**, **interactive**, **post-active**.
+
 ## What teaching is
 
 Teaching is a **planned, two-way activity** that brings a lasting change in the learner's behaviour, meaning knowledge, skill or attitude.
@@ -32,6 +56,30 @@ It has three kinds of **variables**:
 ::: example spot the phase
 A teacher writes objectives on Sunday evening: **pre-active**. She asks questions in class on Monday: **interactive**. She studies the test results on Friday: **post-active**.
 :::
+
+## Memory, understanding, reflection: slowly
+
+Take one small poem and three teachers.
+
+**Teacher 1** says: "Learn it by heart. Tomorrow you recite it." The children can say every word. They may not know what it means. This is the **memory level**. It is not bad: tables, spellings and formulas need it. But it is only the ground floor.
+
+**Teacher 2** says: "What does the poet mean by *the road not taken*? Tell it in your own words." Now they must see the meaning. This is the **understanding level**.
+
+**Teacher 3** says: "Think of a choice in your own life. Was the poet right? Give reasons." There is no answer in the book. The children argue, and the teacher mostly listens. This is the **reflective level**.
+
+::: idea
+Go up the stairs and watch two people: the **teacher** speaks less and less, the **student** does more and more.
+:::
+
+**How to know the level in a question?** Ask: *Could the pupil answer without understanding?* Yes: memory. Must she explain? Understanding. Must she find something **new** or judge? Reflective.
+
+::: try three sentences, three levels
+(a) "Name the capital of Kerala." (b) "Why do people near the sea eat more fish?" (c) "The fish are becoming fewer. What should the village do?"
+---
+**(a)** Memory. **(b)** Understanding: she must see a relation. **(c)** Reflective: a problem without a ready answer.
+:::
+
+**Three names to hang on the stairs:** Herbart (memory), Morrison (understanding), Hunt (reflective). A line to remember: **H**ear it, **M**ean it, **H**unt for it.
 
 ## Three levels of teaching
 
@@ -52,6 +100,29 @@ Topic: Ohm's law.
 - **Reflective:** "This lamp does not obey Ohm's law. Find out why."
 :::
 
+## Bloom: six steps with one mango
+
+Bloom asked: what can a head do with a piece of knowledge? He found six steps. Let us climb them with a mango.
+
+| Step | The task |
+|---|---|
+| 1 **Remember** | What is the scientific name of the mango? |
+| 2 **Understand** | Explain why it becomes sweet when it is ripe. |
+| 3 **Apply** | Use this to ripen green mangoes at home. |
+| 4 **Analyse** | Compare two kinds. Which parts are different, and why? |
+| 5 **Evaluate** | Which kind is better for a farmer? Give reasons. |
+| 6 **Create** | Invent a new mango dish and write the recipe. |
+
+**The word in the task gives the step away:** *name, list, define* → remember. *Explain, describe* → understand. *Use, solve, calculate* → apply. *Compare, divide into parts* → analyse. *Judge, choose, defend* → evaluate. *Design, plan, compose* → create.
+
+And not all learning is in the head. When a child learns to **respect** trees, it is in the heart: **affective**. When she learns to **ride a bicycle**, it is in the hands: **psychomotor**.
+
+::: try head, heart or hand?
+(a) Solder a wire. (b) Solve an equation. (c) Listen to others with patience. (d) Play the tabla. (e) Enjoy reading.
+---
+**(a)** Hand (psychomotor). **(b)** Head (cognitive). **(c)** Heart (affective). **(d)** Hand. **(e)** Heart.
+:::
+
 ## Bloom's taxonomy
 
 Learning happens in three **domains**: **cognitive** (head), **affective** (heart), **psychomotor** (hand).
@@ -61,6 +132,20 @@ The cognitive levels (revised in 2001), from low to high:
 **Remember → Understand → Apply → Analyse → Evaluate → Create**
 
 In the original 1956 version, the top was *Evaluation*, just above *Synthesis*.
+
+## Children, teenagers and adults do not learn alike
+
+**The child** asks: "What is this?" She learns with things that she can touch.
+
+**The teenager** asks: "What do the others think of me?" She can think about ideas, but friends are more important than teachers. If you shame her in front of the class, you lose her.
+
+**The adult** asks: "Why do I need this?" Think of your mother learning to pay with her phone. She does not want the history of the telephone. She wants to pay for vegetables **today**. She brings experience ("this is like a bank book"), and she is ashamed of mistakes. This is **andragogy**, the teaching of adults (Malcolm Knowles).
+
+**Vygotsky and the bicycle.** A boy cannot ride alone, but he can ride while you hold the seat. This space between "alone" and "with help" is the **zone of proximal development**. Your hand on the seat is **scaffolding**. A good teacher does two things: she holds the seat, and she **lets go** at the right moment.
+
+::: check A girl can already do all sums on the page alone. Is this page in her zone of proximal development?
+No, it is too easy. Things she can never do, even with help, are also outside. The zone is in the middle: *hard, but possible with help*.
+:::
 
 ## Learners
 
@@ -75,6 +160,32 @@ In the original 1956 version, the top was *Evaluation*, just above *Synthesis*.
 **Individual differences** come from both heredity and environment. A good teacher varies the method instead of expecting everyone to learn alike.
 
 **Zone of proximal development** (Vygotsky): the gap between what a learner can do alone and what she can do with help. The help is **scaffolding**, and it is removed slowly.
+
+## Which method? Think of the room
+
+You need no list for this. Close your eyes and look at the room.
+
+**200 people, one hour, new facts.** You cannot talk with each one. You speak, they listen: **lecture**. Cheap and quick, but many are asleep after 20 minutes.
+
+**15 people, a question with many answers** ("Should homework end?"). Let them talk: **discussion**.
+
+**A skill** (how to use an oscilloscope). Nobody learns it from words. Show it, then let them do it: **demonstration** and practice.
+
+**A real job over three weeks** (build a rain gauge, measure, make a report): **project**. This is learning by doing.
+
+**You need many ideas** ("How can we save water in the hostel?"). Write down everything, also the crazy ideas, and judge later: **brainstorming**.
+
+::: idea
+In the first case the **teacher** does the work, so it is *teacher-centred*. In the others the **learners** do the work: *learner-centred*. When the exam asks "which method is better for thinking and lasting learning?", the answer is nearly always learner-centred.
+:::
+
+**Maxims of teaching** are old rules of good sense: go from what they know to what is new, from simple to complex, from the thing to the idea. You do not explain "current" with electrons first. You begin with water in a pipe.
+
+::: try choose the method
+(a) Pupils should feel how a judge and a thief think. (b) 40 pupils should learn to cut a frog's leaf section under the microscope. (c) A famous scientist visits for one hour. (d) Pupils watch the lesson at home and do exercises in class.
+---
+**(a)** Role play. **(b)** Demonstration, then laboratory work. **(c)** Lecture, with questions at the end. **(d)** Flipped classroom.
+:::
 
 ## Methods
 
@@ -126,6 +237,35 @@ Teacher (knowledge, attitude), learner (readiness, interest), support material, 
 
 **Learners differ in four ways:** *academic* (marks, study habits), *social* (family, friends, language), *emotional* (confidence, fear, control of feelings), *cognitive* (memory, attention, reasoning).
 
+## Tests: the cook and the guest
+
+A cook tastes the soup **while** it is cooking. Too little salt? She adds some. This is **formative** evaluation: it still can change something.
+
+The guest tastes the soup **at the table**. Now it is only judged: good or bad. This is **summative** evaluation.
+
+Two more scenes:
+
+- Before the course begins, you ask what the guests can eat: **placement**.
+- One guest is always ill after dinner. You search for the reason: **diagnostic**.
+
+::: check You give a small quiz in the middle of a chapter, only to see what to explain again. No marks. Which kind?
+**Formative**: the soup is still on the fire.
+:::
+
+**Two ways to give a mark.**
+
+*Race:* three girls run. First, second, third. It does not matter how fast they are, only who is **before whom**. This is **norm-referenced**. (UGC NET is a race: the best few per cent get JRF.)
+
+*Driving test:* you pass if you can drive. If all can drive, all pass. This is **criterion-referenced**: a fixed line, the *criterion*.
+
+**Valid and reliable: the bathroom scale.** Your scale shows 5 kg too much, every day the same. It is **reliable** (always the same) but not **valid** (not the true weight). A scale that shows 50 today and 58 tomorrow is not even reliable. *A good test hits the right place, and hits it every time.*
+
+::: try name it
+(a) A chapter test for the report card. (b) "You are better than 92% of the candidates." (c) A test to find out why Ravi mixes b and d. (d) A swimming badge for everybody who swims 25 metres.
+---
+**(a)** Summative. **(b)** Norm-referenced. **(c)** Diagnostic. **(d)** Criterion-referenced.
+:::
+
 ## Evaluation
 
 | Type | When | Why |
@@ -149,6 +289,44 @@ A test can be reliable without being valid. A clock that is always ten minutes f
 Course A: 4 credits, grade point 8. Course B: 2 credits, grade point 9. Course C: 4 credits, grade point 7.
 
 SGPA $=(4\times8+2\times9+4\times7)/10=78/10=\mathbf{7.8}$.
+:::
+
+## How to answer "What should the teacher do?"
+
+These questions look easy, and two options often look right. Use three filters:
+
+1. **Remove what hurts:** punish, shame in front of the class, send away, tell the parents at once, ignore.
+2. **Remove what does the work for the pupil:** "give her the answer".
+3. **Take what understands first and makes the pupil active:** talk alone, ask, give a chance, change the method.
+
+::: try four short scenes
+**1.** Two pupils always finish early and disturb the class. (a) Send them out. (b) Give them a harder, interesting task. (c) Let them sleep.
+
+**2.** A pupil gives a wrong answer. (a) "Wrong, sit down." (b) "How did you come to this?" (c) Say nothing.
+
+**3.** Half of the class failed. (a) They are lazy. (b) Think about your own teaching and explain again in another way. (c) Make the next test easier.
+
+**4.** A shy girl never speaks. (a) Leave her in peace. (b) Begin with small groups and easy questions. (c) Ask her first every day.
+---
+**1 b**: their energy gets work. **2 b**: her way of thinking shows you the mistake. **3 b**: if **half** the class fails, look at the teaching. **4 b**: small, safe steps.
+:::
+
+## Mind words with a small scene
+
+The papers like some words from psychology. Each is easy when you see it.
+
+- **Reflex:** you touch a hot pan and your hand jumps back. No thinking.
+- **Automaticity:** you ride a bicycle and talk at the same time. The skill runs by itself.
+- **Metacognition:** "I always forget names, so I will write them down." You think about your own thinking.
+- **Sensory memory:** a flash of lightning stays in the eye for a moment.
+- **Semantic memory:** you know that Delhi is the capital. **Episodic memory:** you remember your first day in Delhi.
+- **Proactive interference:** you write the **old** year in January. Old disturbs new.
+- **Retroactive interference:** you have a new phone number and forget the old one. New disturbs old.
+
+::: try which word?
+(a) A pupil knows the tables without thinking. (b) "When I read aloud I learn better, so I do it." (c) After learning Spanish, her French becomes worse.
+---
+**(a)** Automaticity. **(b)** Metacognition. **(c)** Retroactive interference: the new language disturbs the old one.
 :::
 
 ## What the papers keep asking
@@ -196,6 +374,8 @@ Planning (before class) → warm-up question → new content → practice → fe
 :::
 
 ## Also asked in the exam
+
+**This part is for your second reading. Skip it the first time.**
 
 **Freud's stages of development:** oral, anal, phallic, latency, genital.
 

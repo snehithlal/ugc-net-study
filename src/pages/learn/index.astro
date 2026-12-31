@@ -36,6 +36,11 @@ const isAskedOften = (slug: string, unit: string) => unit !== 'u0' && frequency(
         <small class="n"></small>
         <TopicMeter unit={unit} />
       </summary>
+      {unit.id === 'p1' && (
+        <p class="quick">
+          <a href={url('learn/paper1-start/')}>New to Paper 1? Begin here</a>
+        </p>
+      )}
       <ol class="topics">
         {unit.topics.map(({ slug, title, notes }) => {
           const { lesson, minutes, past } = topicBySlug[slug];

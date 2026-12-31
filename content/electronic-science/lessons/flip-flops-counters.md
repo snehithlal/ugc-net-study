@@ -70,7 +70,13 @@ Only the first flip-flop gets the clock. Each output clocks the next one. Every 
 $$f_{max}=\frac{1}{n\,t_{pd}}$$
 
 ::: example ripple counter speed
-Four flip-flops, each 25 ns. Total delay $=4\times25=100$ ns. $f_{max}=1/100\text{ ns}=\mathbf{10\ MHz}$.
+**Question.** A ripple counter has four flip-flops, each with 25 ns delay. Find the highest clock.
+
+**Step 1.** *In a ripple counter the delays add.* $4\times25=100$ ns.
+
+**Step 2.** *One clock must be at least this long.* $f_{max}=\dfrac1{100\text{ ns}}=\dfrac1{10^{-7}\text{ s}}=10^7$ Hz.
+
+**Step 3.** *Change the unit.* $10^7$ Hz $=\mathbf{10\ MHz}$.
 :::
 
 ## Synchronous counters
@@ -95,9 +101,15 @@ A **mod-N** counter has N states and divides the clock by N. It needs the smalle
 $$2^n\ge N$$
 
 ::: example how many flip-flops?
-For mod-10: $2^3=8$ is too few, $2^4=16$ is enough. So **4 flip-flops**, with 6 unused states.
+**Question.** How many flip-flops needs a mod-10 counter? What does it make of a 1 MHz clock?
 
-A 1 MHz clock into a mod-10 counter gives $\mathbf{100\ kHz}$. Two counters in a row, mod-10 and mod-6, divide by $10\times6=60$.
+**Step 1.** *Try powers of 2.* $2^3=8$: too few. $2^4=16$: enough. So **4 flip-flops**.
+
+**Step 2.** *Unused states.* $16-10=6$.
+
+**Step 3.** *Frequency.* A mod-10 counter divides by 10: $\dfrac{1\text{ MHz}}{10}=\mathbf{100\ kHz}$.
+
+**Step 4.** *Two counters in a row multiply.* Mod-10 and mod-6 divide by $10\times6=60$.
 :::
 
 **Shift register counters:** a **ring** counter with $n$ flip-flops has $n$ states. A **Johnson** (twisted ring) counter has $2n$.

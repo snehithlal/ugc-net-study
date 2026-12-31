@@ -67,7 +67,11 @@ PI raises the **type** of the system by one.
 ::: example controller output
 **Question.** A P controller has $K_p=4$ and a bias of 50%. The error is 3%. Find the output.
 
-$50+4\times3=\mathbf{62\%}$. Proportional band $=100/4=\mathbf{25\%}$.
+**Step 1.** *Formula.* Output = bias + $K_p$ × error.
+
+**Step 2.** *Put in.* $50+4\times3=\mathbf{62\%}$.
+
+**Step 3.** *Proportional band.* $\dfrac{100}{K_p}=\dfrac{100}4=\mathbf{25\%}$.
 :::
 
 ## With an op-amp

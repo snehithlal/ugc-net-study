@@ -2,6 +2,14 @@ import { num, f, p10, VT, type ProblemSet } from './kit.ts';
 const e = Math.exp,
   ln = Math.log,
   sq = Math.sqrt;
+/** Compares a wavelength in nm with the borders of visible light. */
+function lightOf(nm: number): string {
+  const size = `${f(nm, 0)} nm`;
+  if (nm < 400) return `${size} is less than 400 nm: ultraviolet.`;
+  if (nm > 700) return `${size} is more than 700 nm: infrared.`;
+  return `${size} lies between 400 and 700 nm: visible light.`;
+}
+
 export const problems: ProblemSet = {
   'energy-bands': [
     num(
@@ -22,7 +30,7 @@ export const problems: ProblemSet = {
         1.24 / m[1],
         'µm',
         [m[1] / 1.24, 1.24 * m[1], 12.4 / m[1]],
-        `A photon needs at least the gap energy.\nUse λ(µm) = 1.24/E<sub>g</sub>(eV).\n1.24/${m[1]} = @.`,
+        `A photon needs at least the gap energy.\nFormula: λ(µm) = 1.24/E<sub>g</sub>(eV).\nPut in the gap: 1.24/${m[1]} = @.\nChange µm into nm: × 1000 gives about ${f(1240 / m[1], 0)} nm.\n${lightOf(1240 / m[1])}`,
       ],
       { d: 3, n: 6 },
     ),
@@ -46,7 +54,7 @@ export const problems: ProblemSet = {
         1240 / l,
         'eV',
         [l / 1240, (1240 / l) * 2, 1240 / l / 1.6],
-        `Use E(eV) = 1240/λ(nm).\n1240/${l} = @.`,
+        `Formula: E(eV) = 1.24/λ(µm).\nChange nm into µm: ${l}/1000 = ${l / 1000} µm.\nPut it in: 1.24/${l / 1000} = @.\n${lightOf(l)}`,
       ],
       { d: 2 },
     ),
@@ -383,7 +391,7 @@ export const problems: ProblemSet = {
         1240 / e,
         'nm',
         [(e * 1240) / 4, (1240 / e) * 1.6, 1240 / (e + 1)],
-        `λ(nm) = 1240/E<sub>g</sub> = 1240/${e} = @.`,
+        `Formula: λ(µm) = 1.24/E<sub>g</sub>(eV).\nPut in the gap: 1.24/${e} = ${f(1.24 / e, 3)} µm.\nChange µm into nm: × 1000 gives @.\n${lightOf(1240 / e)}`,
       ],
       { d: 0 },
     ),

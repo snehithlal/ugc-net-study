@@ -12,6 +12,8 @@ basics-maths | The maths you will need
 - Powers of ten, logarithms, decibels, complex numbers, slope and area.
 how-to-solve | How to solve exam questions
 - Read, write what is given, choose the formula, units, estimate, check the options.
+paper1-start | Paper 1 from zero: what it is and how to begin
+- Ten small units, about five questions each, no negative marks. Begin with the easy ones.
 
 # u1 | 1 | 2 | Semiconductor devices
 energy-bands | Energy bands and effective mass

@@ -37,7 +37,13 @@ If $m>1$ the envelope folds over and the sound is distorted. This is **overmodul
 $$BW=2f_m$$
 
 ::: example index from a picture
-The envelope swings between 15 V and 5 V. $m=(15-5)/(15+5)=\mathbf{0.5}$. The carrier amplitude is the middle, 10 V.
+**Question.** The envelope of an AM wave swings between 15 V and 5 V. Find m and the carrier.
+
+**Step 1.** *Formula.* $m=\dfrac{V_{max}-V_{min}}{V_{max}+V_{min}}$.
+
+**Step 2.** *Put in.* $m=\dfrac{15-5}{15+5}=\dfrac{10}{20}=\mathbf{0.5}$.
+
+**Step 3.** *The carrier is the middle.* $\dfrac{15+5}2=\mathbf{10\ V}$.
 :::
 
 ## Power in AM
@@ -53,9 +59,15 @@ Even at $m=1$ this is only **33.3%**. Two thirds of the power goes into a carrie
 For several tones: $m_t=\sqrt{m_1^2+m_2^2+\dots}$.
 
 ::: example AM power
-$P_c=100$ W, $m=0.6$.
+**Question.** $P_c=100$ W, $m=0.6$. Find the total power and the power of each sideband.
 
-$P_t=100(1+0.36/2)=\mathbf{118\ W}$. Sidebands together have 18 W, so 9 W each.
+**Step 1.** *Formula.* $P_t=P_c\left(1+\dfrac{m^2}2\right)$.
+
+**Step 2.** *Square of m.* $0.6^2=0.36$, and half of it is 0.18.
+
+**Step 3.** *Put in.* $P_t=100\times1.18=\mathbf{118\ W}$.
+
+**Step 4.** *Sidebands.* $118-100=18$ W, so **9 W** each.
 :::
 
 ## The AM family
@@ -70,7 +82,15 @@ $P_t=100(1+0.36/2)=\mathbf{118\ W}$. Sidebands together have 18 W, so 9 W each.
 DSB-SC and SSB need **coherent detection**: the receiver must recreate the carrier in the right phase.
 
 ::: example SSB power saving
-With full modulation, AM sends 1.5 $P_c$. SSB sends one sideband, 0.25 $P_c$. The saving is $1.25/1.5=\mathbf{83.3\%}$.
+**Question.** How much power does SSB save, compared with AM at $m=1$?
+
+**Step 1.** *AM sends* carrier + two sidebands: $1+0.25+0.25=1.5\,P_c$.
+
+**Step 2.** *SSB sends* only one sideband: $0.25\,P_c$.
+
+**Step 3.** *Saved.* $1.5-0.25=1.25\,P_c$.
+
+**Step 4.** *In per cent.* $\dfrac{1.25}{1.5}\times100=\mathbf{83.3\%}$.
 :::
 
 ## Frequency modulation
@@ -89,9 +109,13 @@ $$BW=2(\Delta f+f_m)=2f_m(\beta+1)$$
 - **Wide band FM** ($\beta>1$): broadcast uses $\Delta f=75$ kHz.
 
 ::: example Carson's rule
-$\Delta f=75$ kHz, $f_m=15$ kHz.
+**Question.** FM with $\Delta f=75$ kHz and $f_m=15$ kHz. Find β and the bandwidth.
 
-$\beta=75/15=5$. $BW=2(75+15)=\mathbf{180\ kHz}$.
+**Step 1.** *Index.* $\beta=\dfrac{\Delta f}{f_m}=\dfrac{75}{15}=\mathbf5$.
+
+**Step 2.** *Carson's rule.* $BW=2(\Delta f+f_m)$.
+
+**Step 3.** *Put in.* $BW=2\times(75+15)=\mathbf{180\ kHz}$.
 :::
 
 ## FM and PM

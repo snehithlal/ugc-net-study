@@ -24,7 +24,9 @@ A chain of **D flip-flops** with one common clock. Each output goes to the next 
 ::: example time in a SISO
 **Question.** An 8-bit SISO register has a 2 MHz clock. How long is the data delayed?
 
-One clock = 0.5 µs. $8\times0.5=\mathbf{4\ \mu s}$.
+**Step 1.** *One clock.* $\dfrac1{2\text{ MHz}}=0.5$ µs.
+
+**Step 2.** *Each bit passes 8 stages.* $8\times0.5=\mathbf{4\ \mu s}$.
 :::
 
 ## Uses
@@ -65,7 +67,11 @@ Join the **inverted** last output back. 000 → 100 → 110 → 111 → 011 → 
 ::: example choose the counter
 **Question.** A mod-10 counter is needed. How many flip-flops for ring, Johnson and binary?
 
-Ring **10**, Johnson **5**, binary **4** ($2^4=16\ge10$).
+**Step 1.** *Ring:* one flip-flop for each state: **10**.
+
+**Step 2.** *Johnson:* each flip-flop gives two states: $10\div2=\mathbf5$.
+
+**Step 3.** *Binary:* $2^3=8$ is too small, $2^4=16$ is enough: **4**.
 :::
 
 ## LFSR: random-looking numbers

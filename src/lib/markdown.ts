@@ -33,6 +33,51 @@ function headingId(html: string): string {
     .replace(/^-|-$/g, '');
 }
 
+/** Cuts "a = b = c" at each = that is not inside a bracket. Null: too short, or not such a chain. */
+function chainOf(tex: string): string[] | null {
+  if (/\\begin|\\qquad|\\quad|&|\\text\{ (?:and|or) /.test(tex)) return null;
+  const parts = [''];
+  let depth = 0;
+  for (const piece of tex.match(/\\(?:left|right)\S|\\[a-zA-Z]+|\\.|[\s\S]/g) ?? []) {
+    if (/^(\{|\(|\[|\\left.)$/.test(piece)) depth++;
+    if (/^(\}|\)|\]|\\right.)$/.test(piece)) depth--;
+    if (depth === 0 && (piece === '=' || piece === '\\approx')) parts.push(piece);
+    else parts[parts.length - 1] += piece;
+  }
+  return parts.length > 2 && tex.length > 26 ? parts : null;
+}
+
+/** $...$ with the unit and the full stop behind it. Not in tables. */
+const UNIT =
+  '[kMGTmµnp]?(?:Ω|Hz|eV|bits?|bit/s|V|A|W|F|H|J|C|S|K|T|m|s|g|N|dB|dBm|cm|cm²|cm³|cm⁻³|°C|rad/s|V/m|V/cm|A/m|m/s|cm²/s|F/cm²|S/cm|%)';
+const CALCULATION = new RegExp(
+  `(?<!\\$)\\$([^$\\n]+?)\\$(?!\\$)( ${UNIT}(?![\\wµ²³/·⁻]))?([.,;:]?)(?![^\\n]*\\|$)`,
+  'gm',
+);
+
+/** A left side longer than this (in TeX) gets a line of its own. */
+const LONG_START = 24;
+
+/** In a worked solution every "=" of a longer calculation gets its own line. */
+function oneStepPerLine(source: string): string {
+  return source.replace(CALCULATION, (whole, tex: string, unit = '', sign = '') => {
+    const chain = chainOf(tex);
+    if (!chain) return whole;
+    const [first, ...rest] = chain;
+    const isLongStart = first.length > LONG_START;
+    const lines = rest.map((part, i) => {
+      const equals = part.startsWith('=') ? '=' : '\\approx';
+      return `${i || isLongStart ? '' : first}&${equals}${part.slice(equals.length)}`;
+    });
+    if (isLongStart) lines.unshift(`&${first}`);
+    const end = unit || sign ? `\\text{${unit.replace('%', '\\%')}${sign}}` : '';
+    return `<span class="chain">$\\begin{aligned}${lines.join('\\\\[4pt]')}${end}\\end{aligned}$</span>`;
+  });
+}
+
+/** [[Infrared]]: the result as a coloured tag. */
+const withTags = (source: string) => source.replace(/\[\[(.+?)\]\]/g, '<mark class="tag">$1</mark>');
+
 /** Takes the maths out before Markdown runs, because Markdown would change its signs, and puts it back after. */
 function withMaths(source: string, convert: (text: string) => string): string {
   const held: string[] = [];
@@ -82,11 +127,14 @@ function drawing(name: string): string {
 }
 
 /** One line of text, for example a question or an option. */
-export const inline = (text: string) => withMaths(String(text), parseInline);
+export const inline = (text: string) => withMaths(withTags(String(text)), parseInline);
+/** One step of a solution. */
+export const solutionStep = (text: string) => inline(oneStepPerLine(String(text)));
 
 /** A whole lesson. */
 export function markdown(source: string): string {
-  const html = withMaths(source, (text) =>
+  const stepByStep = withTags(source).replace(/^::: (?:example|try) [\s\S]*?\n:::[ \t]*$/gm, oneStepPerLine);
+  const html = withMaths(stepByStep, (text) =>
     parse(
       text
         .replace(/^::: (\w+)[ \t]*(.*)\n([\s\S]*?)\n:::[ \t]*$/gm, (_, kind, title, body) =>

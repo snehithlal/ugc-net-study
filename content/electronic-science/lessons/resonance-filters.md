@@ -34,11 +34,15 @@ At the **half-power (−3 dB)** frequencies the current is 0.707 of its maximum.
 ::: example a series circuit
 **Question.** R = 10 Ω, L = 1 mH, C = 1 nF. Find $f_0$, Q and bandwidth.
 
-**Step 1.** $LC=10^{-12}$, root $=10^{-6}$. $\omega_0=10^6$ rad/s, $f_0=\mathbf{159\ kHz}$.
+**Step 1.** *Units first.* L = 1 mH = $10^{-3}$ H, C = 1 nF = $10^{-9}$ F.
 
-**Step 2.** $Q=\omega_0L/R=10^6\times10^{-3}/10=\mathbf{100}$.
+**Step 2.** *Resonance.* $LC=10^{-12}$, its root is $10^{-6}$. So $\omega_0=\dfrac1{10^{-6}}=10^6$ rad/s.
 
-**Step 3.** $BW=159/100=\mathbf{1.59\ kHz}$.
+**Step 3.** *From ω to f.* $f_0=\dfrac{10^6}{2\pi}=159000$ Hz $=\mathbf{159\ kHz}$.
+
+**Step 4.** *Quality.* $Q=\dfrac{\omega_0L}R=\dfrac{10^6\times10^{-3}}{10}=\mathbf{100}$.
+
+**Step 5.** *Bandwidth.* $BW=\dfrac{f_0}Q=\dfrac{159}{100}=\mathbf{1.59\ kHz}$.
 :::
 
 ## Parallel resonance

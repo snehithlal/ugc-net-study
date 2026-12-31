@@ -41,7 +41,13 @@ $$\lambda=\frac{c}{f}\qquad c=3\times10^8\text{ m/s}$$
 ::: example radio wavelength
 **Question.** What is the wavelength of 100 MHz FM radio?
 
-$\lambda=3\times10^8/10^8=\mathbf{3\ m}$. A quarter of it is 75 cm, about the length of a car aerial.
+**Step 1.** *Formula.* $\lambda=\dfrac cf$, with $c=3\times10^8$ m/s.
+
+**Step 2.** *Units first.* 100 MHz = $100\times10^6$ Hz = $10^8$ Hz.
+
+**Step 3.** *Put in.* $\lambda=\dfrac{3\times10^8}{10^8}=\mathbf{3\ m}$.
+
+**What does it mean?** One wave is 3 m long. A quarter of it is 75 cm, about the length of a car aerial.
 :::
 
 ## Peak, peak-to-peak, average and RMS
@@ -58,7 +64,13 @@ RMS means *root of the mean of the square*. Do it backwards: square the wave, ta
 ::: example the wall socket
 **Question.** Indian mains is 230 V. What is its peak?
 
-"230 V" is the RMS value. $V_m=230\times1.414=\mathbf{325\ V}$. That is why parts in mains circuits need ratings well above 230 V.
+**Step 1.** *What is given?* "230 V" is the **RMS** value.
+
+**Step 2.** *Formula.* $V_m=\sqrt2\times V_{rms}$, and $\sqrt2=1.414$.
+
+**Step 3.** *Put in.* $V_m=1.414\times230=\mathbf{325\ V}$.
+
+**Remember.** Parts in mains circuits need ratings well above 230 V.
 :::
 
 ::: check What is the RMS value of a square wave that switches between +5 V and −5 V?
@@ -92,7 +104,13 @@ $$Z=\sqrt{R^2+(X_L-X_C)^2}$$
 ::: example 3, 4, 5 again
 **Question.** 30 Ω of resistance is in series with 40 Ω of inductive reactance. Find $Z$.
 
-$Z=\sqrt{30^2+40^2}=\mathbf{50\ \Omega}$, not 70 Ω.
+**Step 1.** *Formula.* $Z=\sqrt{R^2+X^2}$.
+
+**Step 2.** *Squares.* $30^2=900$ and $40^2=1600$.
+
+**Step 3.** *Add, then take the root.* $900+1600=2500$, and $\sqrt{2500}=\mathbf{50\ \Omega}$.
+
+**Trap.** It is not $30+40=70$ Ω, because R and X stand at a right angle to each other.
 :::
 
 ## Power in AC

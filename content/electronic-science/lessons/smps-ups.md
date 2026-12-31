@@ -41,7 +41,13 @@ No power is lost in the ideal case: $V_iI_i=V_oI_o$. So a boost converter gives 
 ::: example boost converter
 **Question.** 12 V must become 48 V. Find D.
 
-$1-D=12/48=0.25$, so $D=\mathbf{0.75}$.
+**Step 1.** *Formula.* $V_o=\dfrac{V_i}{1-D}$.
+
+**Step 2.** *Bring $1-D$ alone.* $1-D=\dfrac{V_i}{V_o}=\dfrac{12}{48}=0.25$.
+
+**Step 3.** *So* $D=1-0.25=\mathbf{0.75}$.
+
+**What does it mean?** The switch is on for 75% of the time.
 :::
 
 **Buck ripple:** $\Delta I=\dfrac{V_oD'}{Lf}$ with $D'=1-D$.
@@ -77,7 +83,11 @@ $$\text{Backup time}=\frac{\text{battery V}\times\text{Ah}\times\eta}{\text{load
 ::: example backup time
 **Question.** 12 V, 150 Ah, efficiency 0.8, load 300 W. How long?
 
-$\dfrac{12\times150\times0.8}{300}=\mathbf{4.8\ h}$.
+**Step 1.** *Energy in the battery.* $12\times150=1800$ Wh.
+
+**Step 2.** *What really comes out.* 80%: $1800\times0.8=1440$ Wh.
+
+**Step 3.** *Divide by the load.* $\dfrac{1440}{300}=\mathbf{4.8\text{ hours}}$.
 :::
 
 ::: check A buck converter has 20 V in and D = 0.25. What is the output?

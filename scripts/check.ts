@@ -1,6 +1,8 @@
 // Runs before every build and stops it when the content has a mistake:
 // broken maths, a wrong question format, double ids, unknown topics, or too few questions in a lesson.
 import {
+  explain,
+  lessonSource,
   officialSyllabus,
   pastQuestions,
   solvedIds,
@@ -12,6 +14,8 @@ import {
 import { MOCK_COUNT, mockQuestions, mocks } from '../src/data/mocks/index.ts';
 
 const MIN_PRACTICE = 30;
+/** Lessons about learning. They have no questions of their own. */
+const GUIDES = ['how-to-solve', 'paper1-start'];
 const problems: string[] = [];
 const report = (isWrong: boolean, message: string) => {
   if (isWrong) problems.push(message);
@@ -42,7 +46,7 @@ function checkPastPapers() {
 function checkLessons() {
   for (const { slug, practice } of topicsWithLesson)
     report(
-      practice.length < MIN_PRACTICE && slug !== 'how-to-solve',
+      practice.length < MIN_PRACTICE && !GUIDES.includes(slug),
       `${slug} has only ${practice.length} practice questions (${MIN_PRACTICE} needed)`,
     );
   const covered = new Set(officialSyllabus.flatMap((unit) => unit.lines.flatMap((line) => line.slugs)));
@@ -82,8 +86,20 @@ function checkMocks(): number {
   return seen.size;
 }
 
+/** Every letter in the formulas of a lesson needs a meaning in symbols.txt. */
+function checkSymbols() {
+  for (const { slug, unit } of topics) {
+    if (unit === 'p1') continue;
+    const unknown = new Set<string>();
+    for (const [, block, inLine] of lessonSource(slug).matchAll(/\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g))
+      for (const symbol of explain(block ?? inLine, slug).unknown) unknown.add(symbol);
+    if (unknown.size) console.log(`No meaning in symbols.txt, ${slug}: ${[...unknown].join(' ')}`);
+  }
+}
+
 checkQuestions();
 checkPastPapers();
+checkSymbols();
 checkLessons();
 const mockTotal = checkMocks();
 

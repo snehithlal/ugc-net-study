@@ -69,7 +69,11 @@ What follows from this:
 ::: example skin depth at another frequency
 **Question.** The skin depth is 66 µm at 1 MHz. What is it at 100 MHz?
 
-$\delta\propto1/\sqrt f$: $66/\sqrt{100}=\mathbf{6.6\ \mu m}$.
+**Step 1.** *Rule.* $\delta$ goes with $\dfrac1{\sqrt f}$.
+
+**Step 2.** *How much higher is the frequency?* $100\div1=100$ times. Root: 10.
+
+**Step 3.** *So the depth is 10 times smaller.* $\dfrac{66}{10}=\mathbf{6.6\ \mu m}$.
 :::
 
 ## Reflection at a boundary (straight on)
@@ -81,7 +85,15 @@ For two non-magnetic dielectrics: $\Gamma=\dfrac{\sqrt{\varepsilon_1}-\sqrt{\var
 ::: example air to glass
 **Question.** Light goes from air to glass with $\varepsilon_r=2.25$. How much power is reflected?
 
-$\Gamma=\dfrac{1-1.5}{1+1.5}=-0.2$. $|\Gamma|^2=\mathbf{4\%}$.
+**Step 1.** *Refractive index.* $n=\sqrt{\varepsilon_r}=\sqrt{2.25}=1.5$. Air has 1.
+
+**Step 2.** *Formula.* $\Gamma=\dfrac{n_1-n_2}{n_1+n_2}$.
+
+**Step 3.** *Put in.* $\Gamma=\dfrac{1-1.5}{1+1.5}=\dfrac{-0.5}{2.5}=-0.2$.
+
+**Step 4.** *Power is the square.* $0.2^2=0.04=\mathbf{4\%}$.
+
+**What does it mean?** 4% comes back. That is why you see yourself weakly in a window.
 :::
 
 ## Two speeds

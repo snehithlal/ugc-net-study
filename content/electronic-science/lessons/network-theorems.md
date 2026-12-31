@@ -88,9 +88,15 @@ $$P_{max}=\frac{V_{TH}^2}{4R_{TH}}$$
 At this point the **efficiency is only 50%**, because the source resistance wastes as much as the load gets. Radio and audio stages accept this. Power stations never do.
 
 ::: example maximum power
-For $V_{TH}=8$ V and $R_{TH}=2.4$ Ω: choose $R_L=2.4$ Ω and get $64/9.6=\mathbf{6.67\ W}$.
+**Question.** $V_{TH}=8$ V and $R_{TH}=2.4$ Ω. Which load gets the most power, and how much?
 
-**AC version.** If $Z_{TH}=3+j4$ Ω, choose $Z_L=3-j4$ Ω. If only a resistor is allowed, choose $|3+j4|=5$ Ω.
+**Step 1.** *Rule.* The load must be equal to $R_{TH}$: $R_L=2.4$ Ω.
+
+**Step 2.** *Formula.* $P_{max}=\dfrac{V_{TH}^2}{4R_{TH}}$.
+
+**Step 3.** *Put in.* $\dfrac{8^2}{4\times2.4}=\dfrac{64}{9.6}=\mathbf{6.67\ W}$.
+
+**With AC.** If $Z_{TH}=3+j4$ Ω, choose $Z_L=3-j4$ Ω. If only a resistor is allowed, choose its size: $\sqrt{3^2+4^2}=5$ Ω.
 :::
 
 ## Other theorems you should recognise
@@ -101,7 +107,15 @@ For $V_{TH}=8$ V and $R_{TH}=2.4$ Ω: choose $R_L=2.4$ Ω and get $64/9.6=\mathb
 - **Substitution:** a branch may be replaced by a source with the same voltage or current.
 
 ::: example Millman, the fast way
-The superposition example above: $V_X=\dfrac{12/4+6/2+0/4}{1/4+1/2+1/4}=\dfrac{6}{1}=\mathbf{6\ V}$. Same answer in one line.
+**Question.** The two-source example above once more, now in one line.
+
+**Step 1.** *Formula.* $V_X=\dfrac{\text{sum of }V/R}{\text{sum of }1/R}$.
+
+**Step 2.** *Top.* $\dfrac{12}4+\dfrac62+\dfrac04=3+3+0=6$.
+
+**Step 3.** *Bottom.* $\dfrac14+\dfrac12+\dfrac14=1$.
+
+**Step 4.** *Divide.* $V_X=\dfrac61=\mathbf{6\ V}$. The same answer.
 :::
 
 ## The method, slowly

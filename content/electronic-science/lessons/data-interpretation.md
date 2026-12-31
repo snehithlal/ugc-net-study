@@ -8,6 +8,41 @@ She could have sent a table with thousands of numbers to London. Nobody would ha
 
 DI gives **five questions from one table or chart**: ten marks that need only calm arithmetic.
 
+## From zero: what a table says
+
+Here is a tiny table. Do not calculate. Only **read** it.
+
+| Day | Tea (cups) | Coffee (cups) |
+|---|---|---|
+| Monday | 40 | 10 |
+| Tuesday | 50 | 25 |
+| Wednesday | 30 | 15 |
+
+- A **row** goes from left to right: one day. A **column** goes down: one drink.
+- "Coffee on Tuesday": go down to Tuesday, then right to coffee: **25**.
+- "All tea": add the column: $40+50+30=\mathbf{120}$.
+- "All drinks on Monday": add the row: $40+10=\mathbf{50}$.
+
+Now the same five calculations that every exam asks, with this tea shop.
+
+**1. Difference.** How many more cups of tea than coffee on Wednesday? $30-15=\mathbf{15}$.
+
+**2. Ratio.** Tea to coffee on Monday: $40:10=\mathbf{4:1}$.
+
+**3. Share in per cent.** What part of Tuesday's drinks was coffee? All drinks: 75. $\frac{25}{75}\times100=\mathbf{33.3\%}$.
+
+**4. Change in per cent.** Tea from Monday to Tuesday: from 40 to 50, so 10 more. 10 is what part of the **old** 40? $\frac{10}{40}\times100=\mathbf{25\%}$ more.
+
+**5. Average.** Coffee for each day: $\frac{10+25+15}3=\frac{50}3=\mathbf{16.7}$ cups.
+
+::: check Tea from Tuesday (50) to Wednesday (30): how many per cent less?
+20 less. The old value is **50**: $\frac{20}{50}\times100=\mathbf{40\%}$ less.
+:::
+
+::: idea
+**Old value at the bottom.** "Change", "more", "less", "growth", "fall": always divide by what was there **before**.
+:::
+
 ## Read before you calculate
 
 1. **Title:** what is it about?
@@ -49,6 +84,36 @@ $$\text{Change \%}=\frac{\text{new}-\text{old}}{\text{old}}\times100$$
 
 {{fig:di-table}}
 
+## A second set: per cent, total and ratio in one table
+
+This is the form of the last papers.
+
+| School | Appeared | Passed (%) | Passed boys : girls |
+|---|---|---|---|
+| P | 400 | 75 | 1 : 2 |
+| Q | 500 | 60 | 2 : 3 |
+| R | 300 | 80 | 5 : 3 |
+
+::: try make your own table first
+How many passed, boys and girls, in each school?
+---
+**P:** 75% of 400 = 300. Parts $1+2=3$, one part = 100. Boys **100**, girls **200**.
+
+**Q:** 60% of 500 = 300. Parts 5, one part = 60. Boys **120**, girls **180**.
+
+**R:** 80% of 300 = 240. Parts 8, one part = 30. Boys **150**, girls **90**.
+:::
+
+::: try now the questions are easy
+(a) How many failed in all? (b) Girls who passed in Q are how many per cent less than those in P? (c) Average number of boys who passed?
+---
+**(a)** P 100, Q 200, R 60: together **360**.
+
+**(b)** "Than P": divide by P. $\frac{200-180}{200}=\mathbf{10\%}$.
+
+**(c)** $\frac{100+120+150}3=\frac{370}3=\mathbf{123.3}$.
+:::
+
 ::: example five questions from one chart
 The chart shows the students of a college: 2021: 400, 2022: 500, 2023: 450, 2024: 600, 2025: 750.
 
@@ -63,6 +128,42 @@ The chart shows the students of a college: 2021: 400, 2022: 500, 2023: 450, 2024
 **5. Ratio 2021 : 2025?** $400:750=\mathbf{8:15}$.
 :::
 
+## Per cent quickly, without paper
+
+Many people fear this topic because of the dividing. You need only 10%, 5% and 1%.
+
+::: try 35% of 840
+Do it in your head.
+---
+**10%** of 840 is 84.
+
+**30%** is three times that: 252.
+
+**5%** is half of 84: 42.
+
+**35%** $=252+42=\mathbf{294}$.
+:::
+
+::: try which part is it?
+147 of 420 pupils come by bus. How many per cent?
+---
+**10%** of 420 is 42. **30%** is 126.
+
+$147-126=21$ is left, and 21 is **5%**.
+
+**Together:** $\mathbf{35\%}$.
+:::
+
+::: try numbers that are not nice
+About how many per cent is 198 of 612?
+---
+**Round:** 200 of 600 = one third = **33%**.
+
+The exact value is 32.4%. If the options are 22, 32, 42 and 52, you are ready in five seconds.
+:::
+
+**Lakh and crore:** 1 lakh = 1,00,000. 1 crore = 100 lakh. If the table says "in lakhs", 3.5 means 3,50,000.
+
 ## Pie charts
 
 ::: example money in a circle
@@ -70,6 +171,20 @@ A family spends ₹30,000: food 120°, rent 90°, school 60°, others 90°.
 
 - Food: $120/360=1/3$ → **₹10,000**.
 - Rent is what per cent more than school? $(90-60)/60=\mathbf{50\%}$. Angles can be compared directly, without rupees.
+:::
+
+::: try from degrees to per cent
+In a pie chart sport has an angle of 54°. How many per cent is it? The whole is 2000 pupils. How many are they?
+---
+**Step 1.** The full circle is 360°. $\frac{54}{360}=0.15=\mathbf{15\%}$.
+
+**Step 2.** 15% of 2000: 10% is 200, 5% is 100. Together **300 pupils**.
+:::
+
+::: try from per cent to degrees
+Rent is 40% of the money. Which angle is it?
+---
+1% is 3.6°. $40\times3.6=\mathbf{144°}$.
 :::
 
 ## Tricks that save time
@@ -82,6 +197,20 @@ A family spends ₹30,000: food 120°, rent 90°, school 60°, others 90°.
 
 ::: check Sales rise from 80 to 100 and later fall back to 80. Is the fall also 25%?
 No: $20/100=\mathbf{20\%}$. The base has changed.
+:::
+
+## Reading a line chart
+
+A line that goes **up**: more. **Flat**: no change. **Steep**: quick change. **Two lines that cross**: at this place both are equal.
+
+::: try "in which year was the growth largest?"
+Books sold: 2021: 200, 2022: 260, 2023: 330, 2024: 390.
+---
+**Trap:** the largest **jump** is not always the largest **per cent**.
+
+**2022:** $60/200=\mathbf{30\%}$. **2023:** $70/260=27\%$. **2024:** $60/330=18\%$.
+
+The largest jump is in 2023 (70 books), but the largest growth in **per cent** is in **2022**, because it began with less.
 :::
 
 ## What the papers keep asking

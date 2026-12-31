@@ -30,7 +30,9 @@ The number of twigs is called the **rank** of the graph. The number of links is 
 ::: example count them
 **Question.** A graph has 6 nodes and 10 branches. Find twigs and links.
 
-Twigs $=6-1=\mathbf5$. Links $=10-5=\mathbf5$.
+**Step 1.** *Rule.* A tree joins all nodes without a loop. It needs one branch less than nodes: $6-1=\mathbf5$ twigs.
+
+**Step 2.** *The rest are links.* $10-5=\mathbf5$ links.
 :::
 
 One graph has many trees. For a **complete graph** the number of trees is $N^{N-2}$ (Cayley). For 4 nodes: $4^2=16$.

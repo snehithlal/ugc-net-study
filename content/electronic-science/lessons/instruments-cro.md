@@ -18,7 +18,11 @@ Measures V, I, R. Everything is first turned into a **DC voltage**, then goes to
 ::: example accuracy of a DMM
 **Question.** ±(0.5% of reading + 1 digit); reading 5.00 V on a 10 V range of a 3-digit meter (1 digit = 0.01 V). Find the error.
 
-$0.025+0.01=\mathbf{0.035\ V}$.
+**Step 1.** *Part 1: 0.5% of the reading.* $0.005\times5=0.025$ V.
+
+**Step 2.** *Part 2: one digit.* 0.01 V.
+
+**Step 3.** *Add.* $0.025+0.01=\mathbf{0.035\ V}$.
 :::
 
 ## Cathode ray oscilloscope (CRO)
@@ -49,7 +53,15 @@ A 35 MHz scope cannot show edges faster than 10 ns. Measured: $t=\sqrt{t_{signal
 ::: example reading a screen
 **Question.** The wave is 6 divisions high at 2 V/div, and one cycle takes 4 divisions at 5 µs/div. Find $V_{pp}$, RMS and f.
 
-$V_{pp}=\mathbf{12\ V}$. RMS $=6/\sqrt2=\mathbf{4.24\ V}$. $T=20$ µs, $f=\mathbf{50\ kHz}$.
+**Step 1.** *Height.* $6\times2=12$ V: this is $V_{pp}$, from bottom to top.
+
+**Step 2.** *Peak.* Half of it: 6 V.
+
+**Step 3.** *RMS.* $\dfrac6{\sqrt2}=\mathbf{4.24\ V}$.
+
+**Step 4.** *Time of one cycle.* $4\times5=20$ µs.
+
+**Step 5.** *Frequency.* $f=\dfrac1{20\ \mu s}=\dfrac1{20\times10^{-6}}=50000$ Hz $=\mathbf{50\ kHz}$.
 :::
 
 ## Lissajous figures (X-Y mode)
@@ -119,9 +131,13 @@ A 100 MHz oscilloscope shows a rise time of 6 ns. What is the real one?
 ::: try frequency from a figure
 The horizontal plates get 1 kHz. The figure touches a horizontal line at 3 points and a vertical line at 2 points. What is the vertical frequency?
 ---
-$\dfrac{f_y}{f_x}=\dfrac32$, so $f_y=\mathbf{1.5\ kHz}$.
+**Step 1.** *Rule.* $\dfrac{f_y}{f_x}=\dfrac{\text{touches of the horizontal line}}{\text{touches of the vertical line}}$.
 
-**To remember:** a quicker vertical movement makes more tops, and tops touch the horizontal line.
+**Step 2.** *Put in.* $\dfrac{f_y}{f_x}=\dfrac32$.
+
+**Step 3.** $f_y=1.5\times1$ kHz $=\mathbf{1.5\ kHz}$.
+
+**Remember.** A quicker vertical movement makes more tops, and tops touch the horizontal line.
 :::
 
 ::: try digits

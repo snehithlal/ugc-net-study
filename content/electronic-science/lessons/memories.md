@@ -17,7 +17,11 @@ $n$ address lines, $m$ data lines. Remember: 10 lines = 1K, 11 = 2K, 12 = 4K, 13
 ::: example address lines
 **Question.** How many address and data lines has a 32K × 8 memory?
 
-$32K=2^5\times2^{10}=2^{15}$: **15** address lines and **8** data lines.
+**Step 1.** *Address lines.* 32K = $32\times1024$ places. $32=2^5$ and $1024=2^{10}$.
+
+**Step 2.** *Add the powers.* $2^5\times2^{10}=2^{15}$: **15** address lines.
+
+**Step 3.** *Data lines.* "× 8" means 8 bits in each place: **8** data lines.
 :::
 
 **Building bigger memories:** chips needed $=\dfrac{\text{wanted size}}{\text{chip size}}$. More bits per word: chips side by side. More words: chips one above the other with a **decoder** for chip select.
@@ -25,7 +29,13 @@ $32K=2^5\times2^{10}=2^{15}$: **15** address lines and **8** data lines.
 ::: example number of chips
 **Question.** Make 64K × 16 from 16K × 8 chips.
 
-$\dfrac{64\times16}{16\times8}=\mathbf{8}$ chips: 4 rows of 2. A 2-to-4 decoder selects the row.
+**Step 1.** *Longer?* $64K\div16K=4$ rows.
+
+**Step 2.** *Wider?* $16\div8=2$ chips in each row.
+
+**Step 3.** *Together.* $4\times2=\mathbf8$ chips.
+
+**Remember.** A 2-to-4 decoder chooses one of the 4 rows.
 :::
 
 ## RAM and ROM

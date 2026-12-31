@@ -18,7 +18,11 @@ $$\text{Step (LSB)}=\frac{V_{FS}}{2^n-1}\qquad\text{often taken as }\frac{V_{ref
 ::: example one step
 **Question.** A 10-bit converter has a reference of 5.12 V. How large is one step?
 
-$5.12/2^{10}=5.12/1024=\mathbf{5\ mV}$.
+**Step 1.** *How many steps?* $2^{10}=1024$.
+
+**Step 2.** *Formula.* One step = reference ÷ number of steps.
+
+**Step 3.** *Put in.* $\dfrac{5.12}{1024}=0.005$ V $=\mathbf{5\ mV}$.
 :::
 
 ## DAC
@@ -36,7 +40,9 @@ Shortcut: $V_o=\text{(number)}\times\text{(step)}$.
 ::: example DAC output
 **Question.** A 4-bit DAC has a step of 0.5 V. What does it give for 1011?
 
-The number is $1011_2=11$. So the output is $11\times0.5=\mathbf{5.5\ V}$.
+**Step 1.** *Change the number to decimal.* 1011 = $8+0+2+1=11$.
+
+**Step 2.** *Multiply by one step.* $11\times0.5=\mathbf{5.5\ V}$.
 :::
 
 Words: **settling time**, **monotonic** (output never goes down when the number goes up), **linearity**, **glitch** (a short wrong output when many bits change). IC: **DAC0808**.
@@ -111,13 +117,23 @@ A 4-bit SAR ADC with 0 to 16 V measures 10.4 V. Show its work.
 ::: try times compared
 10 bits, clock 1 MHz. How long do a counter ADC (longest case), a SAR and a flash ADC need?
 ---
-**Counter:** $2^{10}=1024$ clocks = $\mathbf{1.02\ ms}$. **SAR:** 10 clocks = $\mathbf{10\ \mu s}$. **Flash:** 1 clock = $\mathbf{1\ \mu s}$, but it needs 1023 comparators.
+**Step 1.** *One clock.* 1 MHz means 1 µs.
+
+**Step 2.** *Counter ADC.* It counts through all steps: $2^{10}=1024$ clocks = 1024 µs = $\mathbf{1.02\ ms}$.
+
+**Step 3.** *SAR.* One clock for each bit: 10 clocks = $\mathbf{10\ \mu s}$.
+
+**Step 4.** *Flash.* All at once: 1 clock = $\mathbf{1\ \mu s}$. But it needs $2^{10}-1=1023$ comparators.
 :::
 
 ::: try how many bits?
 A temperature from 0 to 100 °C must be measured in steps of 0.1 °C. How many bits?
 ---
-1000 steps. $2^9=512$ is too small, $2^{10}=1024$ is enough: $\mathbf{10}$ bits.
+**Step 1.** *How many steps?* $100\div0.1=1000$.
+
+**Step 2.** *Which power of 2 is enough?* $2^9=512$: too small. $2^{10}=1024$: enough.
+
+**Answer.** $\mathbf{10}$ bits.
 :::
 
 ## Also asked in the exam

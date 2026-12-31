@@ -91,7 +91,15 @@ Read the curve like a story:
 ::: example negative resistance
 **Question.** A tunnel diode has a peak of 10 mA at 50 mV and a valley of 1 mA at 350 mV. Find the average resistance between them.
 
-$R=\Delta V/\Delta I=(350-50)/(1-10)=300/(-9)=\mathbf{-33\ \Omega}$.
+**Step 1.** *Formula.* $R=\dfrac{\Delta V}{\Delta I}$: change of voltage ÷ change of current.
+
+**Step 2.** *Voltage.* From 50 to 350 mV: $+300$ mV.
+
+**Step 3.** *Current.* From 10 to 1 mA: $-9$ mA. It **falls**.
+
+**Step 4.** *Divide.* $\dfrac{300}{-9}=\mathbf{-33\ \Omega}$.
+
+**What does it mean?** More voltage, less current. That is what "negative resistance" says.
 :::
 
 ## Also asked in the exam

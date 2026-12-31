@@ -33,7 +33,15 @@ $$f_{c10}=\frac c{2a}\qquad\lambda_c=2a$$
 ::: example a common guide
 **Question.** An X-band guide has $a=2.286$ cm. Find $f_c$ of the TE₁₀ mode.
 
-$f_c=\dfrac{3\times10^8}{2\times0.02286}=\mathbf{6.56\ GHz}$. It is used from 8.2 to 12.4 GHz.
+**Step 1.** *Formula.* $f_c=\dfrac c{2a}$.
+
+**Step 2.** *Units first.* 2.286 cm = 0.02286 m.
+
+**Step 3.** *Put in.* $f_c=\dfrac{3\times10^8}{2\times0.02286}=6.56\times10^9$ Hz.
+
+**Step 4.** *Change Hz into GHz.* 1 GHz = $10^9$ Hz: $\mathbf{6.56\ GHz}$.
+
+**What does it mean?** Below 6.56 GHz nothing passes. The guide is used from 8.2 to 12.4 GHz.
 :::
 
 ## Speed and wavelength inside

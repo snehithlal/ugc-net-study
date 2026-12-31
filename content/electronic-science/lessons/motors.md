@@ -25,7 +25,15 @@ At start $N=0$, so $E_b=0$ and the current $V/R_a$ is huge: a **starter** (3-poi
 ::: example back EMF
 **Question.** 220 V, $R_a=0.5$ Ω, $I_a=20$ A. Find $E_b$ and the starting current without a starter.
 
-$E_b=220-10=\mathbf{210\ V}$. Starting: $220/0.5=\mathbf{440\ A}$.
+**Step 1.** *Formula.* $E_b=V-I_aR_a$.
+
+**Step 2.** *Drop in the armature.* $20\times0.5=10$ V.
+
+**Step 3.** *Put in.* $E_b=220-10=\mathbf{210\ V}$.
+
+**Step 4.** *At the start the motor stands still,* so $E_b=0$. Only $R_a$ limits: $\dfrac{220}{0.5}=\mathbf{440\ A}$.
+
+**Remember.** That is 22 times the normal current. So a starter is needed.
 :::
 
 | Type | Field | Behaviour | Use |

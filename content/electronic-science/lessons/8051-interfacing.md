@@ -13,7 +13,13 @@ An 8051 pin can **sink** current better than it can give it. So join the LED fro
 $$R=\frac{5-V_{LED}}{I}$$
 
 ::: example LED resistor
-2 V LED at 10 mA: $(5-2)/0.01=\mathbf{300\ \Omega}$; use 330 Ω.
+**Question.** An LED (2 V, 10 mA) at 5 V. Which resistor?
+
+**Step 1.** *Left for the resistor.* $5-2=3$ V.
+
+**Step 2.** *Units first.* 10 mA = 0.01 A.
+
+**Step 3.** *Ohm.* $R=\dfrac3{0.01}=\mathbf{300\ \Omega}$. In the shop take 330 Ω.
 :::
 
 **Seven segment display:** seven LEDs (a to g) and a dot. *Common anode*: 0 lights a segment. *Common cathode*: 1 lights it. For common cathode with a = D0: digit 0 = 3FH, 1 = 06H, 7 = 07H, 8 = 7FH. Several digits share lines by **multiplexing**: light each for a few ms in turn, faster than the eye can see.

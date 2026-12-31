@@ -91,7 +91,11 @@ $$T\ge t_{CQ}+t_{logic}+t_{setup}$$
 ::: example highest clock frequency
 **Question.** $t_{CQ}=5$ ns, logic 12 ns, setup 3 ns. Find the highest clock.
 
-$T=20$ ns, so $f=\mathbf{50\ MHz}$.
+**Step 1.** *Between two clocks* the data must leave (5 ns), pass the logic (12 ns) and be ready early (3 ns).
+
+**Step 2.** *Add.* $T=5+12+3=20$ ns.
+
+**Step 3.** *Turn round.* $f=\dfrac1{20\text{ ns}}=0.05$ GHz $=\mathbf{50\ MHz}$.
 :::
 
 ::: check A machine has 9 states. How many flip-flops for binary and for one-hot codes?

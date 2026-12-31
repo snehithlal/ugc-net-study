@@ -26,7 +26,15 @@ For **positive** feedback: $A_f=\dfrac A{1-A\beta}$. If $A\beta=1$, the gain is 
 ::: example gain with feedback
 **Question.** $A=1000$, $\beta=0.099$. Find $A_f$.
 
-$1+A\beta=1+99=100$. $A_f=1000/100=\mathbf{10}$. And $1/\beta=10.1$: almost the same.
+**Step 1.** *Formula.* $A_f=\dfrac A{1+A\beta}$.
+
+**Step 2.** *Loop gain.* $A\beta=1000\times0.099=99$.
+
+**Step 3.** *Bottom.* $1+99=100$.
+
+**Step 4.** *Divide.* $A_f=\dfrac{1000}{100}=\mathbf{10}$.
+
+**Remember.** $\dfrac1\beta=10.1$: almost the same. With a large loop gain only β counts.
 :::
 
 ## What negative feedback does
@@ -49,7 +57,9 @@ $$\frac{dA_f}{A_f}=\frac1{1+A\beta}\cdot\frac{dA}A$$
 ::: example steadiness
 **Question.** The gain of an amplifier changes by 20%. With $1+A\beta=50$, how much does the closed-loop gain change?
 
-$20/50=\mathbf{0.4\%}$.
+**Step 1.** *Rule.* Every change of the amplifier is divided by $1+A\beta$.
+
+**Step 2.** *Put in.* $\dfrac{20\%}{50}=\mathbf{0.4\%}$.
 :::
 
 ## Four types
