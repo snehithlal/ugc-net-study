@@ -6,10 +6,10 @@ import { inline, markdown } from './render.mjs';
 
 // One folder per subject. Build another subject with SUBJECT=<folder> npm run build.
 export const subject = process.env.SUBJECT || 'electronic-science';
-const root = path.join(process.cwd(), 'content', subject);
+export const root = path.join(process.cwd(), 'content', subject);
 export const subjects = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content', 'subjects.json'), 'utf8'));
-const { generators } = await import(/* @vite-ignore */ pathToFileURL(path.join(root, 'generators', 'index.mjs')).href);
-const read = (...p) => fs.readFileSync(path.join(root, ...p), 'utf8');
+export const { generators } = await import(/* @vite-ignore */ pathToFileURL(path.join(root, 'generators', 'index.mjs')).href);
+export const read = (...p) => fs.readFileSync(path.join(root, ...p), 'utf8');
 const has = (...p) => fs.existsSync(path.join(root, ...p));
 
 // syllabus.txt: "# id | number | paper | title" starts a unit, "slug | title" a topic, "- text" a note.
@@ -29,12 +29,12 @@ export const papers = JSON.parse(read('papers.json'));
 export const official = read('syllabus-official.txt').split(/^# /m).slice(1).map((b) => { const [id, ...l] = b.trim().split('\n'); return { id, lines: l.map((x) => { const [text, s] = x.split(' | '); return { text, slugs: s.split(', ') }; }) }; });
 const links = JSON.parse(read('links.json'));
 
-function hash(s) { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.codePointAt(0), 16777619); return (h >>> 0).toString(36); }
+export function hash(s) { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.codePointAt(0), 16777619); return (h >>> 0).toString(36); }
 export function rng(seed) {
   let a = parseInt(hash(seed), 36) >>> 0;
   return () => { a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 }
-function shuffled(list, seed) {
+export function shuffled(list, seed) {
   const r = rng(seed), o = list.map((x, i) => [x, i]);
   for (let i = o.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [o[i], o[j]] = [o[j], o[i]]; }
   return o;
@@ -95,7 +95,7 @@ function parsePaper(p) {
   });
 }
 
-const html = (x) => ({ ...x, q: inline(x.q), options: x.options.map(inline), hint: x.hint && inline(x.hint), sol: x.sol.split('\n').map((l) => l.trim()).filter(Boolean).map(inline) });
+export const html = (x) => ({ ...x, q: inline(x.q.replace(/\b([Aa]) (?=(8|11|18|80)\b)/g, '$1n ')), options: x.options.map(inline), hint: x.hint && inline(x.hint), sol: x.sol.split('\n').map((l) => l.trim()).filter(Boolean).map(inline) });
 // "(A) ... (B) ... (C) ..." reads badly in one block: put each on its own line, and matching lists side by side
 function labels(t, set) { const at = []; let from = 0; for (const c of set) { const m = new RegExp(`(^|\\s)\\(${c}\\)\\s`).exec(t.slice(from)); if (!m) break; at.push([from + m.index + m[1].length, m[0].length - m[1].length, c]); from += m.index + m[0].length - 1; } return at; }
 const cut = (t, at) => at.map(([i, n, c], k) => [c, t.slice(i + n, at[k + 1]?.[0]).trim().replace(/[,;]$/, '')]);

@@ -726,7 +726,7 @@ The time to form one layer of molecules is proportional to $N_s/P$. By rising ti
 4) A, B, C, D
 = 2 A, D, B, C. In ultra-high vacuum a surface stays clean for hours.
 
-Q95 | z-transform | M
+Q95 | sampling-dsp | M
 The DFT of {0, 1, 2, 3} has the values (A) 6 (B) −2 − 2j (C) −2 + 2j (D) −2. In the order k = 0, 1, 2, 3 they are
 1) A, B, C, D
 2) B, A, C, D
@@ -982,7 +982,7 @@ Match: (A) SEM (B) XRD (C) TEM (D) EDS with (I) crystal structure (II) surface o
 4) A-IV, B-III, C-I, D-II
 = 2 SEM: scanning the surface. XRD: diffraction from crystal planes.
 
-Q128 | z-transform | H
+Q128 | sampling-dsp | H
 Match the linear-phase FIR filter and the main part of its frequency response: (A) symmetric h[n], N odd (B) antisymmetric, N odd (C) symmetric, N even (D) antisymmetric, N even with (I) Σ a[n] cos(n − ½)ω (II) Σ a[n] cos nω (III) j Σ a[n] sin nω (IV) j Σ a[n] sin(n − ½)ω
 1) A-I, B-II, C-III, D-IV
 2) A-I, B-II, C-IV, D-III

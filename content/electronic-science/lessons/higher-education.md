@@ -64,6 +64,18 @@ About 1200 the university was destroyed. It is said that its library burned for 
 - Mother tongue at least to class 5; Indian Knowledge Systems; 6% of GDP; "light but tight" regulation.
 - Four-year integrated B.Ed.
 
+## Kinds of programmes
+
+- **Oriental learning:** old Indian and Asian subjects: Sanskrit, Pali, Persian, Arabic, Ayurveda, Vedic studies. Degrees such as *Shastri* (bachelor) and *Acharya* (master).
+- **Conventional:** regular classes at a college: BA, BSc, BCom.
+- **Non-conventional:** open and distance learning, online degrees, evening colleges, part-time courses. IGNOU is the largest open university.
+- **Professional and technical:** engineering, medicine, law, teaching, management.
+- **Skill based:** B.Voc., community colleges, ITI, apprenticeships. The **NSQF** gives levels to skills; the **National Credit Framework (NCrF)** lets school, college and skill credits be added together.
+- **Value education:** honesty, respect, responsibility. The teacher's own example is the strongest method.
+- **Environmental education:** the Supreme Court ordered it for all levels (M. C. Mehta case, 1991), and UGC gives a compulsory course for undergraduates. Aims: awareness, knowledge, attitude, skill, participation (**Tbilisi**, 1977).
+
+**Research after independence:** laboratories of **CSIR** (from 1942), DRDO 1958, ICSSR 1969, DST 1971, and now **ANRF** (2023), which gives money for research to universities as well.
+
 ## How it is governed
 
 - Education is on the **Concurrent List** (42nd Amendment, **1976**).

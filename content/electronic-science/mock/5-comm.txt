@@ -1,0 +1,122 @@
+@am-fm
++ In AM with m = 1 the sidebands have one third of the total power
++ FM bandwidth is $2(\Delta f+f_m)$ by Carson's rule
++ SSB needs half the bandwidth of DSB
++ An envelope detector needs m not above 1
++ PM and FM are both angle modulation
+- In AM the carrier carries the message :: the message is only in the sidebands
+- The modulation index of FM is $f_m/\Delta f$ :: it is $\Delta f/f_m$
+- In FM the amplitude changes with the message :: the amplitude stays constant
+- Pre-emphasis is done in the receiver :: it is done in the transmitter, de-emphasis in the receiver
+= Match the modulation and its bandwidth (message up to W) | AM ~ 2W | SSB ~ W | VSB ~ a little more than W | Wideband FM ~ 2(Δf + W) | Baseband signal ~ from 0 to W without a carrier
+> Arrange by falling power efficiency (sideband power to total power) | SSB or DSB-SC > AM with m = 1 > AM with m = 0.5 > AM with m = 0.1 :: 100%, 33%, 11% and 0.5%
+@receivers
++ The image frequency is $f_s+2f_{IF}$ for a local oscillator above the signal
++ Most of the gain and selectivity is in the IF stage
++ The AM radio IF is 455 kHz
++ AGC keeps the output nearly constant
+- The mixer gives only the sum frequency :: it gives sum and difference, the IF filter takes one
+- The image is removed by the IF filter :: it must be removed before the mixer, by the RF stage
+- Selectivity is the power to hear weak signals :: that is sensitivity, selectivity separates neighbours
+- The IF of FM radio is 455 kHz :: it is 10.7 MHz
+= Match the receiver word and its meaning | Sensitivity ~ weakest signal that can be received | Selectivity ~ separates neighbouring stations | Fidelity ~ equal response for all audio frequencies | Image rejection ~ keeps away $f_s+2f_{IF}$ | AGC ~ constant output for weak and strong stations
+> Arrange the blocks of a superheterodyne receiver | antenna > RF amplifier > mixer > IF amplifier > detector > audio amplifier :: the local oscillator feeds the mixer
+@noise
++ Thermal noise voltage is $\sqrt{4kTBR}$
++ The first stage decides the noise figure of a chain
++ Shot noise is $\sqrt{2qIB}$
++ An ideal amplifier has the noise factor 1
+- Thermal noise does not depend on temperature :: its power is kTB
+- A noise figure of 3 dB means a noise factor of 3 :: it means 2
+- Noise temperature is $T_0F$ :: it is $T_0(F-1)$
+- White noise is stronger at high frequencies :: its density is the same at all frequencies
+= Match the noise and its cause | Thermal noise ~ random motion of carriers in a resistor | Shot noise ~ carriers cross a junction one by one | Flicker noise ~ surface traps, 1/f | Partition noise ~ current divides between two electrodes | Transit time noise ~ carriers are too slow for the frequency
+> Arrange the stages of a satellite receiver for the lowest noise | antenna > low noise amplifier > cable > mixer > IF amplifier :: a good amplifier before the lossy cable
+@information-theory
++ Information is $\log_2(1/p)$ bits
++ Entropy is largest when all messages are equally likely
++ The channel capacity is $B\log_2(1+S/N)$
++ A Huffman code gives short words to likely symbols
+- A sure event gives much information :: it gives zero
+- With infinite bandwidth the capacity is infinite :: it goes to $1.44\,S/N_0$, because the noise grows too
+- The average length of a code can be below the entropy :: it can never be below
+- Doubling S/N doubles the capacity :: it only adds about B bits per second when S/N is large
+= Match the source and its entropy | One sure message ~ 0 bit | Fair coin ~ 1 bit | Four equal messages ~ 2 bits | Eight equal messages ~ 3 bits | Probabilities ½, ¼, ¼ ~ 1.5 bits
+> Arrange by rising information in the message | probability 1 > probability 1/2 > probability 1/4 > probability 1/16 :: 0, 1, 2 and 4 bits
+@error-coding
++ A single parity bit finds one wrong bit
++ To correct t errors the distance must be at least 2t + 1
++ The (7,4) Hamming code corrects one error
++ The CRC is the remainder of a division
+- Parity can correct a wrong bit :: it can only find it
+- The code (7,4) has 4 check bits :: it has 3 check bits and 4 data bits
+- The distance of 1010 and 0101 is 2 :: all four bits differ, so it is 4
+- A convolutional code has no memory :: it uses earlier bits too
+= Match the smallest distance and what the code can do | Distance 1 ~ nothing | Distance 2 ~ finds one error | Distance 3 ~ corrects one error | Distance 5 ~ corrects two errors | Distance 7 ~ corrects three errors
+> Arrange by rising code rate | repetition code (3,1) > convolutional code ½ > Hamming (7,4) > Hamming (15,11) > parity (8,7) :: 0.33, 0.5, 0.57, 0.73 and 0.875
+@digital-modulation
++ QPSK carries 2 bits in each symbol
++ PCM quality rises 6 dB for each bit
++ BPSK has the lowest error rate of ASK, FSK and PSK
++ Delta modulation sends one bit for each sample
+- 16-QAM carries 16 bits in each symbol :: it carries 4
+- Slope overload comes from a step that is too large :: it comes from a step that is too small
+- DPSK needs a perfect carrier in the receiver :: it compares with the symbol before
+- Companding makes the steps larger for weak signals :: it makes them smaller for weak signals
+= Match the modulation and the bits for each symbol | BPSK ~ 1 | QPSK ~ 2 | 8-PSK ~ 3 | 16-QAM ~ 4 | 64-QAM ~ 6 | 256-QAM ~ 8
+> Arrange the steps of PCM | low pass filter > sampling > quantising > encoding > line coding :: limit, sample, round, number, send
+@multiplexing
++ FDM needs guard bands
++ TDM needs synchronisation
++ CDMA users share the same band at the same time
++ The T1 system has 24 voice channels
+- The E1 system has 1.544 Mbit/s :: that is T1, E1 has 2.048 Mbit/s
+- FDM gives each user a time slot :: TDM does it, FDM gives a frequency band
+- In CDMA the users are separated by antennas :: they are separated by codes
+- Statistical TDM gives slots to silent users too :: it gives slots only to active ones
+= Match the method and how users are separated | FDMA ~ frequency | TDMA ~ time | CDMA ~ code | SDMA ~ place, beams | WDM ~ colour of the light
+> Arrange by rising bit rate | one voice channel (DS0) > T1 > E1 > E3 > STM-1 :: 64 kbit/s, 1.544, 2.048, 34 and 155 Mbit/s
+@data-communication
++ The bit rate is the baud rate times the bits in a symbol
++ RS-232 uses negative voltage for 1
++ A modem changes digital data for an analog line
++ ASCII uses 7 bits
+- Half duplex sends in both directions at the same time :: that is full duplex
+- Manchester code has no change in the middle of a bit :: it always has one, so the clock is easy to find
+- The network layer is the lowest OSI layer :: the physical layer is the lowest
+- A router works in the physical layer :: it works in the network layer
+= Match the OSI layer and its job | Physical ~ bits on the line | Data link ~ frames and error check | Network ~ addresses and routes | Transport ~ end to end delivery | Presentation ~ encryption and format | Application ~ mail, web
+> Arrange the OSI layers from bottom to top | physical > data link > network > transport > session > presentation > application :: seven layers
+@mobile-satellite
++ A geostationary satellite is about 36 000 km high
++ In GSM the TDMA frame has 8 slots
++ A smaller cluster gives more channels in each cell
++ The downlink has a lower frequency than the uplink
+- A geostationary satellite can be over any city :: it can only be over the equator
+- Hand-off means changing the phone :: it means passing a call to the next cell
+- The path loss is smaller at higher frequency :: it is larger
+- LEO satellites have a longer delay than GEO satellites :: they are nearer, so the delay is shorter
+= Match the orbit or band and its number | LEO ~ about 500 to 1500 km high | GPS satellites ~ about 20 200 km high | GEO ~ about 35 800 km high | C band ~ 6/4 GHz | Ku band ~ 14/12 GHz
+> Arrange by generation | AMPS (analog) > GSM > UMTS > LTE > NR (5G) :: 1G, 2G, 3G, 4G and 5G
+@optical
++ Fibre has the lowest loss near 1550 nm
++ $NA=\sqrt{n_1^2-n_2^2}$
++ An APD has gain inside, a PIN diode has not
++ A single mode fibre has no intermodal dispersion
+- The core has a smaller refractive index than the cladding :: it has a larger one
+- Rayleigh scattering is stronger for long waves :: it goes as $1/\lambda^4$, so it is weaker
+- An LED is better than a laser for long distances :: a laser has a narrow line and more power
+- 3 dB of loss means that 3% of the power is left :: 50% is left
+= Match the part and its feature | Laser diode ~ coherent, narrow line | LED ~ cheap, wide line | PIN photodiode ~ no gain inside | APD ~ avalanche gain | EDFA ~ optical amplifier at 1550 nm | WDM ~ many colours in one fibre
+> Arrange by falling loss in a silica fibre | 850 nm > 1310 nm > 1550 nm :: about 2.5, 0.4 and 0.2 dB/km
+@iot
++ MQTT uses publish and subscribe with a broker
++ CoAP runs over UDP
++ LoRa has a long range and a low data rate
++ ZigBee stands on IEEE 802.15.4
+- MQTT is made for sending large videos :: it is for small messages
+- NFC works over 100 metres :: it works over a few centimetres
+- A gateway only stores energy :: it joins the sensor network to the internet
+- 6LoWPAN carries IPv4 with long headers :: it carries IPv6 with short, compressed headers
+= Match the IoT technology and its range or feature | NFC ~ some centimetres | Bluetooth Low Energy ~ some ten metres, very low power | ZigBee ~ mesh network, 250 kbit/s | LoRa ~ some kilometres | RFID ~ tag without a battery
+> Arrange the layers of an IoT system from bottom to top | sensors > gateway > network > cloud > application :: from the thing to the person

@@ -222,3 +222,19 @@ But steady results alone do not make it valid.
 ~ What was the homework?
 = Students meet the content at home through video or reading.
 Class time is for using it.
+? E Which is a learner-centred online method?
++ group work in a shared file with a discussion forum
+- a recorded lecture
+- a TV lecture
+- reading notes aloud in a webinar
+~ Who is active?
+= In group work and a forum the learners do the work.
+In the other three the teacher speaks and the learners only listen.
+? M Light, silence and freedom from fear in the class belong to which factor of teaching?
++ learning environment
+- support material
+- institution's rules
+- learner's cognitive level
+~ It is about what surrounds the learner.
+= The syllabus lists teacher, learner, support material, facilities, learning environment and institution.
+The mood and conditions of the room are the learning environment.

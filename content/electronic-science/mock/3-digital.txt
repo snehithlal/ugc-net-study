@@ -1,0 +1,191 @@
+@logic-families
++ ECL is the fastest of the old families, because it does not saturate
++ CMOS has the lowest static power
++ Fan-out is the number of gates that one output can drive
++ Open collector outputs can be joined for a wired AND
++ NAND and NOR are universal gates
+- An unconnected TTL input acts as 0 :: it acts as 1
+- CMOS inputs may be left open :: an open CMOS input floats and can be damaged
+- The noise margin of CMOS is smaller than that of TTL :: it is larger, near 45% of the supply
+- TTL uses a supply of 12 V :: it uses 5 V
+= Match the logic family and its feature | ECL ~ fastest, not saturated | CMOS ~ least static power | Standard TTL ~ totem-pole output, 5 V | Schottky TTL ~ clamp diode stops saturation | RTL ~ old, small fan-out | I²L ~ very dense bipolar logic
+> Arrange by rising static power for each gate | CMOS > low-power Schottky TTL > standard TTL > ECL :: about 0.01, 2, 10 and 25 mW
+@boolean-kmap
++ $A+\bar AB=A+B$
++ In a K-map neighbouring cells differ in one variable
++ A group of 4 cells removes two variables
++ XOR is 1 for an odd number of ones
++ The 2's complement of 0110 is 1010
+- $\overline{A+B}=\bar A+\bar B$ :: De Morgan gives $\bar A\cdot\bar B$
+- A group in a K-map may have 6 cells :: only 1, 2, 4, 8 or 16 cells
+- Don't care cells must always be taken as 1 :: take them as 1 only if they make a group larger
+- An 8-bit 2's complement number goes from −127 to +128 :: it goes from −128 to +127
+= Match the number and its value in decimal | $(1010)_2$ ~ 10 | $(17)_8$ ~ 15 | $(1F)_{16}$ ~ 31 | $(0010\,0100)_{BCD}$ ~ 24 | $(11111111)$ in 2's complement ~ −1
+> Arrange by rising value | $(1001)_2$ > $(13)_8$ > $(14)_{10}$ > $(1A)_{16}$ > $(0011\,0000)_{BCD}$ :: 9, 11, 14, 26 and 30
+@combinational
++ A multiplexer chooses one of many inputs
++ A decoder with n inputs has up to $2^n$ outputs
++ A 4-to-1 multiplexer has two select lines
++ A look-ahead carry adder is faster than a ripple adder
+- A half adder has three inputs :: it has two, a full adder has three
+- The sum of a full adder is the majority of its inputs :: the carry is the majority, the sum is the XOR
+- A priority encoder answers the input with the lowest number of ones :: it answers the active input with the highest priority
+- A demultiplexer has many data inputs and one output :: it has one input and many outputs
+= Match the circuit and its function | Multiplexer ~ many inputs to one output | Demultiplexer ~ one input to many outputs | Encoder ~ active line to a code | Decoder ~ code to an active line | Comparator ~ tells which number is larger | Parity generator ~ XOR of all bits
+> Arrange by rising number of select lines | 2-to-1 MUX > 4-to-1 MUX > 8-to-1 MUX > 16-to-1 MUX > 32-to-1 MUX :: 1, 2, 3, 4 and 5
+@flip-flops-counters
++ A JK flip-flop changes its state for J = K = 1
++ A T flip-flop divides the clock by 2
++ In a synchronous counter all flip-flops get the same clock
++ A master-slave flip-flop stops the race-around problem
+- S = R = 1 is the best state of a NOR latch :: it is not allowed
+- A ripple counter is faster than a synchronous counter :: its delays add, so it is slower
+- A mod-10 counter needs 3 flip-flops :: it needs 4, because 2³ = 8 is too few
+- Setup time is the time after the clock edge :: it is before the edge, hold time is after it
+= Match the flip-flop and its equation for the next state | D ~ D | T ~ $T\oplus Q$ | JK ~ $J\bar Q+\bar KQ$ | SR ~ $S+\bar RQ$
+> Arrange by rising number of flip-flops needed | mod-3 counter > mod-6 counter > mod-12 counter > mod-30 counter > mod-60 counter :: 2, 3, 4, 5 and 6
+@shift-registers
++ A shift left by one place multiplies a binary number by 2
++ A ring counter with n flip-flops has n states
++ A Johnson counter with n flip-flops has 2n states
++ A SISO register can be used as a delay
+- An 8-bit PISO register needs only one clock pulse to send all bits out :: one to load, then it shifts bit by bit
+- A ring counter starts correctly by itself every time :: one flip-flop must be set to 1 first
+- A Johnson counter feeds Q of the last stage back :: it feeds back the inverted output
+- A universal register can only shift right :: it shifts both ways and loads in parallel
+= Match the register and its use | SISO ~ time delay | SIPO ~ serial to parallel | PISO ~ parallel to serial | PIPO ~ simple storage | Universal register ~ both directions and parallel load
+> Arrange by rising number of states with 4 flip-flops | ring counter > Johnson counter > decade counter > longest LFSR sequence > binary counter :: 4, 8, 10, 15 and 16
+@memories
++ DRAM must be refreshed
++ SRAM stores a bit in a flip-flop
++ Flash memory is erased in blocks
++ A 1K × 8 memory needs 10 address lines
+- SRAM is denser than DRAM :: a DRAM cell needs one transistor and one capacitor, SRAM needs six transistors
+- ROM loses its data without power :: ROM keeps it, RAM loses it
+- EPROM is erased with an electrical pulse on one byte :: it is erased with UV light, all together
+- Cache is made of DRAM :: it is made of SRAM
+= Match the memory and its feature | SRAM ~ six transistors, used in cache | DRAM ~ one capacitor, refresh | EPROM ~ erased with UV light | EEPROM ~ single bytes erased electrically | Flash ~ blocks erased electrically | Mask ROM ~ written in the factory
+> Arrange by rising access time | processor register > SRAM cache > DRAM > solid state disk > hard disk :: from below 1 ns to some milliseconds
+@adc-dac
++ A flash ADC with n bits needs $2^n-1$ comparators
++ A successive approximation ADC needs n clock pulses for n bits
++ An R-2R ladder needs only two resistor values
++ The largest quantisation error is ½ LSB
+- A dual slope ADC is the fastest type :: it is slow but exact
+- The binary weighted DAC needs only one resistor value :: it needs a different one for each bit
+- More bits make the step larger :: the step becomes smaller, $V/2^n$
+- A signal of 10 kHz can be sampled at 15 kHz without aliasing :: at least 20 kHz is needed
+= Match the converter and its feature | Flash ADC ~ fastest, many comparators | Successive approximation ~ one bit for each clock | Dual slope ~ exact, removes hum | Counter ramp ~ slow, up to $2^n$ clocks | Sigma-delta ~ oversampling, high resolution
+> Arrange by falling speed for the same number of bits | flash > pipeline > successive approximation > dual slope :: one step, some steps, n steps, thousands of steps
+@state-machines
++ In a Moore machine the output depends only on the state
++ A Mealy machine often needs fewer states
++ In fundamental mode only one input changes at a time
++ n states need at least $\log_2n$ flip-flops
+- In a Mealy machine the output depends only on the state :: it depends on the state and the input
+- A race occurs when only one state variable changes :: it needs two or more changing together
+- An asynchronous circuit has a common clock :: it has no clock
+- State reduction adds new states :: it joins equal states
+= Match the word and its meaning | Moore ~ output from the state only | Mealy ~ output from state and input | Race ~ two state variables change together | Static hazard ~ short wrong pulse | Critical race ~ the end state depends on the order
+> Arrange the design steps of a state machine | state diagram > state table > state reduction > state assignment > flip-flop equations > circuit :: from the drawing to the gates
+@pld-fpga
++ In a PAL only the AND array is programmable
++ In a PLA both arrays are programmable
++ An FPGA uses look-up tables
++ An FPGA with SRAM cells loses its program without power
+- A PROM has a programmable AND array :: its AND array is fixed, the OR array is programmable
+- A CPLD has more logic than a large FPGA :: FPGAs are much larger
+- The timing of a CPLD is hard to predict :: it is easy to predict, that of an FPGA depends on the wiring
+- A 4-input look-up table stores 4 bits :: it stores $2^4=16$ bits
+= Match the device and its structure | PROM ~ fixed AND, programmable OR | PAL ~ programmable AND, fixed OR | PLA ~ both programmable | CPLD ~ many PAL blocks with a central switch | FPGA ~ look-up tables with programmable wiring
+> Arrange the design flow of an FPGA | write HDL > simulate > synthesise > place and route > load the bit file :: check before you build
+@hdl
++ In VHDL the entity gives the ports
++ The architecture tells what the circuit does
++ In Verilog `<=` inside an always block is non-blocking
++ Structural style joins ready components
+- HDL lines always run one after the other like C :: concurrent statements work at the same time
+- A signal in a VHDL process changes at once :: it changes at the end of the process, a variable changes at once
+- `assign` in Verilog is used inside an always block for flip-flops :: it is for continuous assignment of wires
+- A test bench is made into hardware :: it is only for simulation
+= Match the Verilog and VHDL words | module ~ entity with architecture | always ~ process | wire ~ signal between gates | `posedge clk` ~ `rising_edge(clk)` | instance of a module ~ port map
+> Arrange the levels of description from high to low | behavioural > register transfer > gate > transistor (switch) :: from the idea to the parts
+@8086-architecture
++ The 8086 has a 20-bit address bus
++ The queue of the 8086 has 6 bytes
++ Physical address = segment × 10H + offset
++ The BIU fetches the instructions
++ A segment can be 64 KB long
+- BP uses the data segment by default :: BP and SP use the stack segment
+- The 8086 has an 8-bit data bus :: it has 16 bits, the 8088 has 8 outside
+- The direction flag stops maskable interrupts :: the IF flag does it, DF is for strings
+- Segments may never overlap :: they may overlap
+= Match the register and its usual work | AX ~ accumulator | BX ~ base address | CX ~ counter | DX ~ I/O address and long multiplication | SP ~ top of the stack | IP ~ offset of the next instruction
+> Arrange the way of an instruction in the 8086 | address goes out of the BIU > bytes come into the queue > EU decodes > operands are read > ALU works > result is written :: fetch and execute overlap
+@8086-instructions
++ `LEA` loads an offset, not the data
++ `XOR AX,AX` makes AX zero
++ `LOOP` uses CX as a counter
++ `PUSH` lowers SP by 2
+- `MOV` changes the zero flag :: MOV changes no flags
+- `CMP` stores the difference in the destination :: it only sets the flags
+- `MUL BL` leaves the result in BX :: AL × BL goes to AX
+- `MOV DS,1000H` is a correct instruction :: a segment register cannot take a number directly
+= Match the instruction and its kind of addressing | MOV AX,1234H ~ immediate | MOV AX,BX ~ register | MOV AX,[1234H] ~ direct | MOV AX,[BX] ~ register indirect | MOV AX,[BX+SI] ~ based indexed | MOV AX,[SI+10H] ~ indexed with displacement
+> Arrange the steps of CALL and RET (near) | IP of the next instruction is pushed > IP gets the address of the procedure > the procedure runs > RET pops IP > the main program goes on :: the stack keeps the way back
+@8086-interfacing
++ The 8086 has 256 interrupt types
++ The vector of type n is at address 4n
++ NMI cannot be masked
++ The 8255 has 24 I/O lines
+- INTR is an interrupt of type 2 :: NMI is type 2, INTR gets its type from the device
+- The vector table takes 256 bytes :: it takes 1 KB, 4 bytes for each type
+- With memory-mapped I/O the IN and OUT instructions are used :: normal memory instructions are used
+- ALE shows that data are on the bus :: it shows that an address is on it
+= Match the chip and its job | 8255 ~ parallel ports | 8259 ~ interrupt controller | 8237 ~ DMA controller | 8251 ~ serial communication | 8253 ~ timers | 8279 ~ keyboard and display
+> Arrange by falling priority | divide error and INT n > NMI > INTR > single step :: inner interrupts come first
+@8051-architecture
++ The 8051 has 128 bytes of RAM inside
++ After reset SP is 07H
++ The 8051 has four register banks
++ A machine cycle has 12 clocks
++ The 8051 has two 16-bit timers
+- The program counter of the 8051 has 8 bits :: it has 16 bits
+- PSW bits RS1 and RS0 choose the memory page :: they choose the register bank
+- The stack of the 8051 grows downwards :: it grows upwards
+- Port 1 also carries the low address byte :: port 0 does it, port 2 carries the high byte
+= Match the 8051 part and its size | RAM inside ~ 128 bytes | ROM inside ~ 4 KB | External data memory ~ 64 KB at most | Bit-addressable RAM ~ 16 bytes | Register banks together ~ 32 bytes | Data pointer ~ 2 bytes
+> Arrange the inner RAM from low to high address | bank 0 > bank 3 > bit-addressable area > general area > special function registers :: 00H, 18H, 20H, 30H and 80H
+@8051-instructions
++ `MOVX` works with external data memory
++ `MOVC` reads from program memory
++ `DJNZ` lowers a register and jumps if it is not zero
++ `SJMP` reaches −128 to +127 bytes
+- `ADD A,#25` adds the content of address 25 :: # means the number itself
+- `MUL AB` leaves the high byte in A :: the low byte is in A, the high byte in B
+- `MOV A,@R5` is a correct instruction :: only R0 and R1 can hold an address
+- `PUSH` first writes and then raises SP :: SP rises first
+= Match the instruction and its addressing mode | MOV A,#30H ~ immediate | MOV A,R3 ~ register | MOV A,30H ~ direct | MOV A,@R0 ~ register indirect | MOVC A,@A+DPTR ~ indexed
+> Arrange by rising reach of the jump | SJMP > AJMP > LJMP :: 256 bytes, 2 KB and 64 KB
+@8051-timers-serial
++ Timer mode 1 is a 16-bit timer
++ Timer mode 2 reloads itself
++ Serial mode 1 sends 10 bits for each byte
++ For 9600 baud with 11.0592 MHz TH1 is FDH
+- The TF flag is set when the timer starts :: it is set at overflow
+- Timer mode 2 counts with 16 bits :: it counts with 8 bits
+- RI and TI clear themselves :: the program must clear them
+- The serial interrupt has the highest priority after reset :: it has the lowest
+= Match the interrupt and its vector address | INT0 ~ 0003H | Timer 0 ~ 000BH | INT1 ~ 0013H | Timer 1 ~ 001BH | Serial ~ 0023H
+> Arrange the steps to send a byte by serial port | set timer 1 in mode 2 > load TH1 for the baud rate > write SCON > start timer 1 > write the byte to SBUF > wait for TI :: speed first, then data
+@8051-interfacing
++ In a common anode display a segment lights with a 0
++ A key must be debounced
++ RS of an LCD is 1 for data and 0 for a command
++ A 4 × 4 keyboard needs 8 lines
+- A port pin of the 8051 can drive a motor directly :: a driver such as ULN2003 is needed
+- The LCD command 01H moves the cursor to the second line :: it clears the display, C0H goes to the second line
+- A stepper motor of 1.8° needs 100 steps for a turn :: it needs 200
+- LEDs need no series resistor :: the resistor limits the current
+= Match the LCD command and what it does | 01H ~ clear the display | 38H ~ two lines, 5 × 7 dots | 0EH ~ display and cursor on | 80H ~ start of line 1 | C0H ~ start of line 2
+> Arrange the steps to read a key in a matrix keyboard | wait until all keys are open > find that a key is pressed > wait 20 ms > ground one row at a time > read the columns > find the key in a table :: debounce before you scan

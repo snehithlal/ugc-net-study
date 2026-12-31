@@ -1,0 +1,166 @@
+@power-devices
++ An SCR stays on after the gate pulse has ended
++ An SCR turns off when the current falls below the holding current
++ A TRIAC conducts in both directions
++ An IGBT has a MOS gate and a bipolar output
++ The latching current is larger than the holding current
+- A DIAC has a gate :: it has only two terminals
+- A power MOSFET is controlled by current :: it is controlled by voltage
+- An SCR has two p-n junctions :: it has three
+- A larger gate current raises the breakover voltage :: it lowers it
+= Match the device and its feature | SCR ~ four layers, one direction | TRIAC ~ both directions with a gate | DIAC ~ both directions without a gate | GTO ~ can be turned off by the gate | IGBT ~ MOS gate with bipolar output | UJT ~ relaxation oscillator for triggering
+> Arrange by rising switching speed | TRIAC > power BJT > IGBT > power MOSFET :: about 400 Hz, some kHz, tens of kHz, hundreds of kHz
+@scr-triggering
++ Gate triggering is the usual way to turn on an SCR
++ An RC snubber limits dv/dt
++ A coil in series limits di/dt
++ An SCR on AC turns off by itself at the current zero (natural commutation)
+- A snubber is connected in series with the SCR :: it is in parallel
+- RC triggering can only delay the firing up to 90° :: R triggering ends at 90°, RC goes nearly to 180°
+- A heat sink raises the thermal resistance :: it lowers it
+- dv/dt triggering is a good method for daily use :: it is false triggering and must be avoided
+= Match the danger and its protection | High dv/dt ~ RC snubber | High di/dt ~ series inductor | Over-current ~ fast fuse | Over-voltage ~ varistor | Heat ~ heat sink | Gate noise ~ screened leads and a resistor from gate to cathode
+> Arrange the turn-on of an SCR | gate pulse > delay time > rise time > spread time > full conduction :: the current starts near the gate and spreads
+@motors
++ The speed of a DC motor rises when its field becomes weaker
++ The synchronous speed is 120f/P
++ An induction motor turns a little slower than its field
++ A DC series motor has a high starting torque
+- A DC series motor may be started without load :: without load its speed becomes dangerous
+- The back EMF is largest at the start :: it is zero at the start, so a starter is needed
+- A synchronous motor starts by itself :: it needs help, such as damper windings
+- At synchronous speed the slip is 1 :: it is 0, at standstill it is 1
+= Match the motor and its use | DC series motor ~ trains and cranes | DC shunt motor ~ constant speed, lathes | Stepper motor ~ exact position | Three-phase induction motor ~ pumps and general industry | Synchronous motor ~ power factor correction
+> Arrange by rising slip | synchronous motor > induction motor at full load > induction motor at largest torque > induction motor at standstill :: 0, about 0.04, about 0.2 and 1
+@smps-ups
++ A buck converter gives $V_o=DV_{in}$
++ A boost converter gives $V_{in}/(1-D)$
++ An SMPS is smaller, because its transformer works at high frequency
++ An online UPS has no change-over time
+- A buck converter raises the voltage :: it lowers it, the boost converter raises it
+- An SMPS has less noise than a linear supply :: the fast switching makes more noise
+- The efficiency of a linear supply is higher than that of an SMPS :: it is lower, the transistor wastes heat
+- An offline UPS always runs through the inverter :: the online UPS does this
+= Match the converter and its output voltage | Buck ~ $DV_{in}$ | Boost ~ $V_{in}/(1-D)$ | Buck-boost ~ $-DV_{in}/(1-D)$ | Flyback ~ $(N_2/N_1)DV_{in}/(1-D)$ | Forward ~ $(N_2/N_1)DV_{in}$
+> Arrange the blocks of an online UPS | mains > rectifier and charger > battery > inverter > filter > load :: AC to DC, store, DC to AC
+@block-diagrams
++ A closed loop with negative feedback has G/(1 + GH)
++ Blocks in series are multiplied
++ Mason's formula works on a signal flow graph
++ Feedback makes a system less sensitive to changes of G
+- Blocks in parallel are multiplied :: they are added
+- An open loop system corrects its own errors :: it does not see its output
+- With positive feedback the formula is G/(1 + GH) :: it is G/(1 − GH)
+- Moving a take-off point behind a block multiplies by G :: the branch must get 1/G
+= Match the system and its kind | Room heater with a thermostat ~ closed loop, on-off | Bread toaster with a timer ~ open loop | Driver steering a car ~ closed loop, human in the loop | Traffic light with fixed times ~ open loop without a sensor
+> Arrange the steps of Mason's rule | find the forward paths > find the loops > find the loops that do not touch > write Δ > write Δk for each path > put them in the formula :: count first, then calculate
+@control-stability
++ All closed loop poles must be in the left half plane
++ Each sign change in the first Routh column is a pole on the right
++ A root on the jω axis makes a steady oscillation
++ The Nyquist rule is Z = N + P
+- The Routh test gives the exact place of the roots :: it gives only their number on the right
+- A missing coefficient shows a stable system :: it shows that the system is not strictly stable
+- A larger gain always makes a system more stable :: it often makes it unstable
+- A type 1 system has an endless error for a step :: its step error is zero
+= Match the system type and what it follows without error | Type 0 ~ nothing, the step has a fixed error | Type 1 ~ step | Type 2 ~ step and ramp | Type 3 ~ step, ramp and parabola
+> Arrange by rising overshoot | ζ = 1 > ζ = 0.7 > ζ = 0.5 > ζ = 0.2 > ζ = 0 :: 0%, 5%, 16%, 53% and 100%
+@pid
++ Integral action removes the steady error
++ Derivative action gives damping
++ Derivative action makes noise larger
++ On-off control swings around the set value
+- Proportional control alone always removes the offset :: a P controller leaves an offset
+- Integral action makes the system more stable :: it can make it slower and less stable
+- D control can be used alone :: it does not see a constant error
+- A larger proportional band means a larger gain :: gain = 100/PB, so it means a smaller gain
+= Match the action and its answer to the error | P ~ the error now | I ~ the errors of the past | D ~ how fast the error changes | On-off ~ only two outputs
+> Arrange the steps of the Ziegler-Nichols closed loop method | switch off I and D > raise the gain slowly > find steady oscillation > note the gain and the period > calculate the PID values :: $K_u$ and $P_u$ give everything
+@transducers-bridges
++ An LVDT gives zero output in the middle position
++ A thermocouple makes its own voltage
++ A thermistor (NTC) loses resistance with heat
++ The gauge factor of a metal strain gauge is about 2
+- A piezoelectric sensor is good for a static force :: its charge leaks away, so it is for changing forces
+- A semiconductor strain gauge has a smaller gauge factor than a metal one :: it is much larger, above 100
+- The Hall voltage does not depend on the magnetic field :: it is proportional to it
+- A full bridge gives one quarter of the output of a quarter bridge :: it gives four times as much
+= Match the transducer and its principle | Strain gauge ~ change of resistance | LVDT ~ change of mutual inductance | Quartz crystal ~ piezoelectric effect | Thermocouple ~ Seebeck effect | Photodiode ~ light makes carriers | Hall probe ~ force on moving charges in a magnetic field
+> Arrange by rising temperature sensitivity of the output for each °C (relative change) | strain gauge alloy (constantan) > platinum RTD > thermistor :: near 0, 0.39% and 4%
+@motion-force
++ A load cell uses strain gauges
++ Acceleration can be measured with a mass on a spring
++ A tachogenerator gives a voltage proportional to speed
++ An optical encoder gives pulses for the angle
+- A stroboscope must touch the shaft :: it works with flashes of light, no contact
+- An absolute encoder loses its position without power :: it always knows it, the incremental one loses it
+- A seismic accelerometer works above its natural frequency :: it works far below it
+- Integrating displacement gives velocity :: differentiating displacement gives velocity
+= Match the quantity and the sensor | Displacement ~ LVDT | Force ~ load cell | Speed of rotation ~ tachogenerator | Acceleration ~ piezoelectric sensor with a mass | Torque ~ strain gauges at 45° on a shaft
+> Arrange so that each quantity is the derivative of the one before | displacement > velocity > acceleration > jerk :: differentiate step by step
+@process-measurement
++ A Pirani gauge measures low pressure
++ An orifice plate measures flow with a pressure difference
++ A pH of 7 is neutral
++ A psychrometer measures humidity with two thermometers
+- A thermocouple needs no reference junction :: the reference temperature must be known
+- In a venturi the flow is proportional to the pressure difference :: it is proportional to its square root
+- An RTD is made of a semiconductor with falling resistance :: it is a metal, usually platinum, with rising resistance
+- A Bourdon tube measures temperature with light :: it measures pressure, it straightens
+= Match the instrument and the quantity | Bourdon tube ~ pressure | Rotameter ~ flow | Hygrometer ~ humidity | Pyrometer ~ very high temperature | Glass electrode ~ pH | Ionisation gauge ~ ultra low pressure
+> Arrange by rising upper temperature | thermistor > platinum RTD > K-type thermocouple > S-type thermocouple > optical pyrometer :: about 150, 650, 1200, 1700 and 3000 °C
+@ac-bridges
++ A Schering bridge measures capacitance and loss
++ A Hay bridge is for coils with high Q
++ A Wien bridge can measure frequency
++ A Kelvin double bridge measures very small resistance
+- A Maxwell bridge needs a standard inductor in all forms :: the Maxwell-Wien form uses a capacitor
+- AC bridges need only one balance condition :: size and phase must both balance
+- A Wheatstone bridge is best for 0.001 Ω :: the Kelvin double bridge is
+- The balance of a Maxwell-Wien bridge depends on frequency :: its balance does not contain the frequency
+= Match the bridge and what it measures | Wheatstone ~ medium resistance | Kelvin ~ very small resistance | Maxwell ~ inductance with medium Q | Hay ~ inductance with high Q | Schering ~ capacitance and loss angle | Wien ~ frequency
+> Arrange by rising resistance that the method is made for | Kelvin double bridge > Wheatstone bridge > megger (insulation tester) :: below 1 Ω, 1 Ω to 100 kΩ, megohms
+@electrical-measurement
++ An ammeter has a small resistance and is in series
++ A shunt makes the range of an ammeter larger
++ The two wattmeter method measures three-phase power
++ Precision means that repeated readings are close to each other
+- A PMMC meter reads AC directly :: its mean force for AC is zero, it needs a rectifier
+- A voltmeter should have a small resistance :: it should have a very high one
+- A precise instrument is always accurate :: it can repeat the same wrong value
+- A systematic error disappears by taking the average :: averaging helps only against random errors
+= Match the instrument and where it is used | PMMC ~ DC only | Moving iron ~ AC and DC, cheap | Electrodynamometer ~ power, AC and DC | Induction type ~ energy meter, AC only | Electrostatic ~ high voltage
+> Arrange by rising accuracy class number (falling accuracy) | standard cell comparison > class 0.1 laboratory meter > class 0.5 meter > class 1.5 panel meter :: a small class number is better
+@instruments-cro
++ In X-Y mode a CRO shows Lissajous figures
++ A digital storage oscilloscope can show what happened before the trigger
++ A spectrum analyser shows amplitude against frequency
++ A 10:1 probe loads the circuit less
+- The time base of a CRO is a sine wave :: it is a sawtooth
+- A CRO measures current directly at its input :: it shows voltage, current needs a small resistor
+- A circle in X-Y mode means a phase of 0° :: it means 90° with equal sizes, 0° gives a line
+- Chop mode is best for very high frequencies :: alternate mode is, chop mode is for low frequencies
+= Match the instrument and what it shows | CRO ~ voltage against time | Spectrum analyser ~ amplitude against frequency | Logic analyser ~ many digital lines at once | Network analyser ~ S-parameters | Q-meter ~ quality of a coil
+> Arrange the parts of a cathode ray tube from back to front | heater > cathode > control grid > accelerating and focusing anodes > deflection plates > screen :: make, control, speed up, bend, show
+@biomedical
++ The R wave of the ECG is the largest
++ The EEG is about 1 to 100 µV on the scalp
++ An instrumentation amplifier is used for the ECG
++ The Einthoven triangle has three limb leads
+- The ECG has a peak of about 1 V on the skin :: it is about 1 mV
+- The P wave shows the ventricles :: it shows the atria, the QRS shows the ventricles
+- The EMG comes from the brain :: it comes from the muscles, the EEG from the brain
+- Alpha waves are the fastest EEG waves :: they have 8 to 13 Hz, beta waves are faster
+= Match the signal and its source | ECG ~ heart | EEG ~ brain | EMG ~ muscles | ERG ~ retina of the eye | EOG ~ movement of the eyes
+> Arrange the EEG waves by rising frequency | delta > theta > alpha > beta > gamma :: up to 4, 4 to 8, 8 to 13, 13 to 30 and above 30 Hz
+@mems-iot
++ MEMS put mechanical parts and electronics on silicon
++ Surface micromachining uses sacrificial layers
++ The accelerometer of a phone is a MEMS device
++ LIGA makes tall structures with X-rays
+- Bulk micromachining only adds layers on the surface :: it cuts into the silicon
+- MEMS sensors need much power and space :: they are small and need little power
+- DHT11 measures distance :: it measures temperature and humidity, the ultrasonic HC-SR04 measures distance
+- A MEMS gyroscope has a turning wheel :: it uses a vibrating mass and the Coriolis force
+= Match the sensor and what it measures | Accelerometer ~ acceleration and tilt | Gyroscope ~ speed of turning | PIR sensor ~ movement of warm bodies | DHT11 ~ temperature and humidity | LDR ~ light | MQ-2 ~ gas and smoke
+> Arrange the steps of surface micromachining | put down the sacrificial oxide > open the anchor > put down polysilicon > shape the polysilicon > remove the oxide :: at the end the part hangs free

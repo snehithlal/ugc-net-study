@@ -1,0 +1,24 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { mocks, COUNT } from '../lib/mocks.mjs';
+import { url } from '../lib/url.mjs';
+---
+<Layout title="Mock exams" page="practice">
+  <p class="crumb"><a href={url('practice/')}>Practice</a></p>
+  <h1>{COUNT} full mock exams</h1>
+  <p class="lede">Each one is like the real day: Paper 1 with 50 questions, then Paper 2 with 100, ten from every unit. The kinds of questions are mixed as in the last three real papers.</p>
+  <p id="mocksum" class="fine" hidden></p>
+  <ol class="mocks">{mocks.map((m) => <li data-mock={m.no}>
+    <h2>Mock exam {m.no}</h2><p class="state">Not taken yet</p>
+    <div class="row"><a class="btn" href={url(`practice/#mock=${m.no}&part=full`)}>Full exam<small>150 questions, 3 hours</small></a><a class="btn quiet" href={url(`practice/#mock=${m.no}&part=1`)}>Paper 1<small>50 questions, 1 hour</small></a><a class="btn quiet" href={url(`practice/#mock=${m.no}&part=2`)}>Paper 2<small>100 questions, 2 hours</small></a></div>
+    <p class="see" hidden></p></li>)}</ol>
+  <h2>How to use them</h2>
+  <ul>
+    <li>Take the first one when about half of the lessons are finished. Keep at least four for the last month.</li>
+    <li>Sit without notes and answer every question. A wrong answer costs nothing.</li>
+    <li>After you submit, you see your marks, the right answers and every explanation. Read them all, also for the questions you got right by guessing.</li>
+    <li>Write one line of your own under each question you got wrong. Your lines are collected in <a href={url('notes/')}>My notes</a>.</li>
+    <li>Wrong answers also go to <a href={url('revise/')}>Revise</a> by themselves.</li>
+  </ul>
+  <div class="note"><h3>What is a good score?</h3><p>In June 2026 the cut-off in Electronic Science for the unreserved category was 178 of 300 for JRF, 158 for Assistant Professor and 142 for PhD only. The cut-off changes every time and is lower for reserved categories, so aim above it.</p><p>The mock questions are written for this site. They are not from NTA.</p></div>
+</Layout>

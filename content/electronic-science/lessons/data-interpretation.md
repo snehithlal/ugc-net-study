@@ -21,11 +21,18 @@ DI gives **five questions from one table or chart**: ten marks that need only ca
 - **Primary** or **secondary**. **Big data:** volume, velocity, variety (veracity, value).
 - **Data and governance:** data help to plan (census, dashboards); open data: *data.gov.in*. Privacy: **Digital Personal Data Protection Act, 2023**.
 
+**Sources of data.** *Primary*: you collect them yourself by survey, interview, observation or experiment. *Secondary*: somebody else collected them (census, AISHE, NFHS, NSO reports, journals). Primary data fit your question better; secondary data are cheaper and quicker.
+
+**Classification of data** puts them in groups: by **place** (geographical), by **time** (chronological), by **quality** (gender, religion), by **size** (class intervals 0 to 10, 10 to 20).
+
+**Mapping of data** links data to places or to other data: a map with darker colours for more people (**choropleth**), or a table that says which field of one file belongs to which field of another.
+
 | Chart | Good for |
 |---|---|
 | **Bar** | comparing categories |
 | **Histogram** | **continuous** data; bars **touch** |
-| **Line** | change with time |
+| **Line chart** | change with time |
+| **Table chart** | exact values; many rows and columns |
 | **Pie** | parts of a whole; **1% = 3.6°** |
 | **Scatter** | relation of two variables |
 | **Frequency polygon, ogive** | distributions; ogive (cumulative) gives the **median** |

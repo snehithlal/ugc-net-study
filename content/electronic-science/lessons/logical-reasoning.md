@@ -23,6 +23,8 @@ This little talk is about two thousand years old. It is the favourite example of
 
 **Abductive:** the best explanation (a doctor's diagnosis). **Analogical:** similar in some ways, so similar in others.
 
+**Analogy** compares two pairs: *bird : nest = bee : hive*. First say the relation in a short sentence ("a bird lives in a nest"), then look for the option with the same sentence. Common relations: worker and tool, part and whole, cause and effect, opposite, degree (warm : hot).
+
 ## Categorical statements
 
 | Type | Form | Quantity, quality | Distributes |
@@ -68,6 +70,21 @@ Two premises, a **middle term** that appears in both, a conclusion.
 
 The red part of tools may lie outside pens. **No.** (The middle term "tools" is not distributed.)
 :::
+
+**Mood and figure.** The **mood** is the list of the three statement types, for example AAA or EIO. The **figure** says where the middle term M stands:
+
+| Figure | First premise | Second premise |
+|---|---|---|
+| 1 | M – P | S – M |
+| 2 | P – M | S – M |
+| 3 | M – P | M – S |
+| 4 | P – M | M – S |
+
+There are $4\times4\times4=64$ moods and 4 figures, so 256 forms. Only a few are valid. The four famous ones of figure 1 are **Barbara** (AAA), **Celarent** (EAE), **Darii** (AII) and **Ferio** (EIO): the vowels give the mood.
+
+**Formal and informal fallacies.** A **formal** fallacy has a wrong *form*; the words do not matter. Examples: **undistributed middle** ("All cats are animals, all dogs are animals, so all dogs are cats"), **illicit major or minor** (a term says more in the conclusion than in the premise), **affirming the consequent** ("If it rains, the road is wet. The road is wet. So it rained."), **denying the antecedent**. An **informal** fallacy has a wrong *content*; the table below lists them.
+
+**Uses of language:** *informative* (tells facts), *expressive* (shows feeling), *directive* (asks or orders).
 
 ## Common mistakes in arguments (fallacies)
 

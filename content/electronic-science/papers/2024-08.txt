@@ -758,7 +758,7 @@ x[1] = 1, x[2] = 2, x[3] = 3, x[4] = 3, all others 0. Which values belong to x[�
 4) values 3, 3, 2, 1 at n = −2, −1, 0, 1
 = 4 So 3, 3, 2, 1 at −2, −1, 0, 1.
 
-Q148 | z-transform | E
+Q148 | sampling-dsp | E
 To recover a sequence of length N from equally spaced samples of its Fourier transform, one needs at least
 1) N samples
 2) N/2 samples

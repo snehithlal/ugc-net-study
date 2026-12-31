@@ -219,3 +219,34 @@ Turning it round: some readers are teachers: II follows.
 ~ Contradictory.
 = The false A makes O true.
 The others may or may not be true.
+? H "All poets are dreamers. All children are dreamers. So all children are poets." This is the fallacy of
++ undistributed middle
+- illicit major
+- ad hominem
+- false dilemma
+~ Look at the word that appears in both premises.
+= The middle term is "dreamers". In both premises it stands at the end of an A statement.
+There it is not distributed, so it joins nothing. This is a formal fallacy.
+? M In the first figure of a syllogism the middle term is
++ subject of the first premise and predicate of the second
+- predicate of both premises
+- subject of both premises
+- predicate of the first and subject of the second premise
+~ Write it: M – P, S – M.
+= Figure 1: M – P and S – M.
+So M is subject first, predicate second. Figure 2 has it as predicate twice, figure 3 as subject twice.
+? M "If the fuse is blown, the lamp is off. The lamp is off. So the fuse is blown." This is
++ affirming the consequent
+- a valid argument
+- denying the antecedent
+- begging the question
+~ Can the lamp be off for another reason?
+= The second part (the consequent) is stated as true, and the first part is concluded.
+The lamp may be off for other reasons, so the form is wrong.
+? E "Please close the door" uses language in which way?
++ directive
+- informative
+- expressive
+- logical
+~ Does it tell, feel or ask?
+= It wants somebody to act. This is the directive use.

@@ -24,14 +24,16 @@ In 1964 two engineers, Penzias and Wilson, had a horn antenna with a strange his
 
 $$P_n=kTB\qquad V_n=\sqrt{4kTRB}$$
 
-$k=1.38\times10^{-23}$ J/K, $T$ in **kelvin**, $B$ in Hz. At 290 K, $kT=4\times10^{-21}$ W/Hz $=\mathbf{-174\ dBm/Hz}$.
+$k=1.38\times10^{-23}$ J/K, $T$ in **kelvin**, $B$ in Hz. At 290 K, $kT=4\times10^{-21}$ W/Hz. That is **−174 dBm/Hz**.
 
 The available power does **not** depend on R. Resistors in series: add R. Voltages of independent noise: $V=\sqrt{V_1^2+V_2^2}$.
 
 ::: example noise voltage
 **Question.** Find the noise voltage of 10 kΩ at 300 K in a bandwidth of 10 kHz.
 
-$\sqrt{4\times1.38\times10^{-23}\times300\times10^4\times10^4}=\sqrt{1.656\times10^{-12}}=\mathbf{1.29\ \mu V}$.
+$$V=\sqrt{4\times1.38\times10^{-23}\times300\times10^4\times10^4}$$
+
+$$=\sqrt{1.656\times10^{-12}}=\mathbf{1.29\ \mu V}$$
 :::
 
 ## Noise figure and noise temperature

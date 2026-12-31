@@ -88,3 +88,43 @@ The last day is the same weekday as the first.
 - 45°
 ~ The hour hand has also moved.
 = $|30\times6-5.5\times30|=|180-165|=15°$.
+? E ₹8000 is lent at 5% simple interest a year. The interest after 3 years is
++ ₹1200
+- ₹400
+- ₹1261
+- ₹12,000
+~ Simple interest is the same every year.
+= $SI=\dfrac{Prt}{100}=\dfrac{8000\times5\times3}{100}$.
+$=₹1200$.
+? M ₹5000 at 20% compound interest for 2 years grows to
++ ₹7200
+- ₹7000
+- ₹6000
+- ₹7500
+~ Multiply by 1.2 for each year.
+= After one year: $5000\times1.2=6000$.
+After two years: $6000\times1.2=₹7200$.
+? M Two discounts, 20% and then 10%, are the same as one discount of
++ 28%
+- 30%
+- 15%
+- 25%
+~ The second discount is taken on the smaller price.
+= Start with 100. After 20% off: 80. After 10% off: $80\times0.9=72$.
+$100-72=28\%$.
+? H The difference between compound and simple interest on a sum for 2 years at 10% is ₹50. The sum is
++ ₹5000
+- ₹500
+- ₹2500
+- ₹10,000
+~ For two years the difference is $P(r/100)^2$.
+= $P\times0.1^2=50$, so $0.01P=50$.
+$P=₹5000$.
+? M Pointing to a man, Meena says: "His mother is the only daughter of my mother." Meena is his
++ mother
+- sister
+- aunt
+- grandmother
+~ Who is the only daughter of Meena's mother?
+= The only daughter of Meena's mother is Meena herself.
+So the man's mother is Meena.

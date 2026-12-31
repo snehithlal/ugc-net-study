@@ -63,7 +63,7 @@ A Bode plot is **not** used to find
 4) transient behaviour
 = 4 It shows the steady response to sine waves. Rise time or overshoot are seen in the time response.
 
-Q60 | z-transform | M
+Q60 | sampling-dsp | M
 Which method is **not** used to design an IIR filter?
 1) Approximation of derivatives
 2) Impulse invariance

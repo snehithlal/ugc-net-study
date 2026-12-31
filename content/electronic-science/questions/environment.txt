@@ -215,3 +215,26 @@ Two equal atoms do not absorb infrared.
 = Near the ground ozone irritates lungs: true.
 High up it protects: true.
 But the second does not explain the first.
+? M In which bin do used needles and blades of a hospital go?
++ white
+- yellow
+- red
+- blue
+~ Yellow is for body parts and old medicines.
+= Biomedical waste rules, 2016: white is for sharp things such as needles and blades.
+Red: plastic. Blue: glass and metal implants.
+? E How many Millennium Development Goals were there?
++ 8
+- 17
+- 10
+- 15
+~ The SDGs are more than double.
+= MDGs: 8 goals, 2000 to 2015.
+SDGs: 17 goals, 2015 to 2030.
+? E "Anthropogenic" change means a change caused by
++ people
+- volcanoes
+- the sun
+- animals
+~ "Anthropos" is the Greek word for man.
+= Burning coal, cutting forests and farming are anthropogenic: made by people.

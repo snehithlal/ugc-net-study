@@ -29,7 +29,9 @@ The short form is $x(t)=\sum c_ne^{jn\omega_0t}$. Its spectrum is a set of separ
 | Odd | $x(-t)=-x(t)$ | only sines, no DC |
 | Half-wave | $x(t+T/2)=-x(t)$ | only **odd** harmonics, no DC |
 
-**Square wave** ($\pm A$, odd): $\dfrac{4A}\pi\left(\sin\omega_0t+\frac13\sin3\omega_0t+\frac15\sin5\omega_0t+\dots\right)$. Harmonics fall as $1/n$.
+**Square wave** ($\pm A$, odd): harmonics fall as $1/n$.
+
+$$\frac{4A}\pi\left(\sin\omega_0t+\frac13\sin3\omega_0t+\frac15\sin5\omega_0t+\dots\right)$$
 
 **Triangular wave:** harmonics fall as $1/n^2$. It is smoother, so it needs fewer high frequencies.
 
@@ -82,7 +84,9 @@ $$X(\omega)=\int_{-\infty}^\infty x(t)e^{-j\omega t}dt\qquad x(t)=\frac1{2\pi}\i
 
 $$\int|x(t)|^2dt=\frac1{2\pi}\int|X(\omega)|^2d\omega$$
 
-For a periodic signal, power $=a_0^2+\frac12\sum(a_n^2+b_n^2)$.
+For a periodic signal, the power is
+
+$$P=a_0^2+\frac12\sum(a_n^2+b_n^2)$$
 
 ## Which tool for which signal?
 

@@ -218,3 +218,11 @@ The web (from about 1990) is a system of linked pages on it.
 - .xlsx
 ~ .jpg and .gif belong to the same family.
 = .mp3 is sound, .exe a program, .xlsx a spreadsheet.
+? E For video conferencing, which one is not needed?
++ a scanner
+- a camera
+- a microphone
+- a network connection
+~ People must see and hear each other.
+= Camera for the picture, microphone for the voice, network to send both.
+A scanner copies paper. It is not needed.

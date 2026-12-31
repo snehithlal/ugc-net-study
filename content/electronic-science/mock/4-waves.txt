@@ -1,0 +1,111 @@
+@electrostatics
++ The electric field is the negative gradient of the potential
++ The field inside a conductor is zero
++ Divergence gives a scalar, curl gives a vector
++ The curl of an electrostatic field is zero
++ Gauss's law is $\nabla\cdot\vec D=\rho_v$
+- Poisson's equation holds only where there is no charge :: that is Laplace's equation, $\nabla^2V=0$
+- The field of a long line charge falls as $1/r^2$ :: it falls as 1/r
+- A dielectric makes the capacitance smaller :: it makes it larger, by $\varepsilon_r$
+- The tangential part of D is always continuous :: the tangential part of E is continuous
+= Match the charge and how its field changes with distance | Point charge ~ $1/r^2$ | Line charge ~ 1/r | Infinite sheet ~ constant | Dipole ~ $1/r^3$
+> Arrange by faster and faster fall of the potential or field with distance | field of an infinite sheet > potential of a point charge > field of a point charge > field of a dipole :: r⁰, 1/r, 1/r² and 1/r³
+@magnetostatics
++ The divergence of B is always zero
++ The field of a long wire falls as 1/r
++ Lenz's law comes from the conservation of energy
++ Ampere's law is $\oint\vec H\cdot d\vec l=I$
+- The field inside a long solenoid depends on its radius :: B = μnI, the radius does not matter
+- Two wires with currents in the same direction push each other away :: they pull each other
+- A magnetic field does work on a moving charge :: the force is at right angles to the motion, so no work is done
+- A larger number of turns lowers the inductance :: $L\propto N^2$
+= Match the law and its content | Biot-Savart ~ field of a small piece of current | Ampere ~ line integral of H gives the current | Faraday ~ changing flux makes a voltage | Lenz ~ the induced current works against the change | Lorentz ~ force on a moving charge
+> Arrange by rising relative permeability | copper (diamagnetic) > vacuum > aluminium (paramagnetic) > ferrite > soft iron :: a little below 1, 1, a little above 1, about 10³, about 5 × 10³
+@maxwell
++ The displacement current is $\partial\vec D/\partial t$
++ The Poynting vector is $\vec E\times\vec H$
++ Light in free space has the speed $1/\sqrt{\mu_0\varepsilon_0}$
++ A changing magnetic field makes an electric field
+- $\nabla\cdot\vec B=\rho$ :: it is zero, there are no magnetic charges
+- The displacement current flows only in wires :: it exists where the electric field changes, for example in a capacitor
+- The average power of a wave is $E_0H_0$ :: for a sine wave it is $\frac12E_0H_0$
+- Maxwell's equations hold only for static fields :: they hold also for changing fields
+= Match the equation and the law | $\nabla\cdot\vec D=\rho$ ~ Gauss, electric | $\nabla\cdot\vec B=0$ ~ no magnetic charges | $\nabla\times\vec E=-\partial\vec B/\partial t$ ~ Faraday | $\nabla\times\vec H=\vec J+\partial\vec D/\partial t$ ~ Ampere with Maxwell's term
+> Arrange by rising frequency | radio waves > microwaves > infrared > visible light > X-rays > gamma rays :: the wavelength falls in the same order
+@plane-waves
++ In free space η is 377 Ω
++ In a good conductor E is 45° ahead of H
++ The skin depth falls when the frequency rises
++ E, H and the direction of travel are at right angles to each other
+- In a dielectric with $\varepsilon_r=4$ the wave has the speed c/4 :: it is c/√4 = c/2
+- The skin depth is larger in a better conductor :: it is smaller
+- In a lossless medium the wave becomes weaker :: α = 0, its size stays
+- A linearly polarised wave needs a phase difference of 90° :: that gives circular polarisation (with equal sizes)
+= Match the two parts of E and the polarisation | Same phase ~ linear | Equal sizes, 90° apart ~ circular | Different sizes, 90° apart ~ elliptical | Only one part ~ linear, along one axis
+> Arrange by falling skin depth in copper | 50 Hz > 1 kHz > 1 MHz > 1 GHz :: 9 mm, 2 mm, 66 µm and 2 µm
+@wave-optics
++ At the Brewster angle the reflected light is fully polarised
++ Total reflection needs light going from a denser to a thinner medium
++ In Young's experiment the fringe width is λD/d
++ Coherent sources have a constant phase difference
+- The colour of the sky comes from diffraction :: it comes from Rayleigh scattering
+- Interference makes new energy at the bright places :: energy is only moved from the dark to the bright places
+- A finer grating (more lines) spreads the colours less :: it spreads them more
+- Sound waves can be polarised :: only transverse waves can, sound is longitudinal
+= Match the effect and an example | Interference ~ colours of a soap film | Diffraction ~ colours of a CD | Scattering ~ blue sky | Total reflection ~ optical fibre | Polarisation ~ sunglasses against glare | Refraction ~ lens
+> Arrange by rising refractive index | vacuum > water > crown glass > flint glass > diamond :: 1, 1.33, 1.52, 1.65 and 2.42
+@transmission-lines
++ A matched line has VSWR = 1
++ A λ/4 line changes a short into an open
++ $Z_0=\sqrt{L/C}$ for a lossless line
++ An open end has Γ = +1
+- A VSWR can be 0.5 :: it is never below 1
+- A λ/2 line changes the load to its inverse :: it repeats the load, the λ/4 line inverts it
+- A short circuit absorbs all the power :: it reflects all of it, Γ = −1
+- The condition for no distortion is RC = LG with R = 0 only :: it is R/L = G/C, losses are allowed
+= Match the load and the VSWR on a 50 Ω line | 50 Ω ~ 1 | 100 Ω ~ 2 | 12.5 Ω ~ 4 | 150 Ω ~ 3 | Short circuit ~ infinite
+> Arrange by rising size of the reflection coefficient on a 50 Ω line | 50 Ω > 75 Ω > 100 Ω > 200 Ω > open end :: 0, 0.2, 0.33, 0.6 and 1
+@waveguides
++ TE₁₀ is the dominant mode of a rectangular guide with a > b
++ A hollow guide cannot carry a TEM wave
++ The guide wavelength is longer than the free space wavelength
++ $v_pv_g=c^2$ in an air-filled guide
+- Below the cut-off frequency the wave travels without loss :: it dies out, it does not travel
+- The lowest TM mode is TM₁₀ :: it is TM₁₁
+- The group velocity is larger than c :: the phase velocity is larger, the group velocity is smaller
+- The cut-off wavelength of TE₁₀ is a :: it is 2a
+= Match the mode of a guide with a = 2b and its cut-off frequency (times c/2a) | TE₁₀ ~ 1 | TE₂₀ ~ 2, the same as TE₀₁ | TE₁₁ ~ √5 = 2.24 | TE₃₀ ~ 3 | TE₂₁ ~ √8 = 2.83
+> Arrange by rising cut-off frequency for a = 2b | TE₁₀ > TE₂₀ > TE₁₁ > TE₂₁ > TE₃₀ :: 1, 2, 2.24, 2.83 and 3 times c/2a
+@antennas
++ The half-wave dipole has 73 Ω
++ The directivity of a Hertzian dipole is 1.5
++ $A_e=G\lambda^2/4\pi$
++ The far field falls as 1/r
+- A half-wave dipole radiates most along its own line :: it radiates nothing along its line, most at right angles
+- An isotropic antenna is easy to build :: it is only an idea for comparison
+- The Friis equation has $r^4$ :: it has $r^2$, the radar equation has $r^4$
+- A larger dish has a wider beam :: its beam is narrower, about 70λ/D
+= Match the antenna and its directivity or gain | Isotropic ~ 1 (0 dB) | Hertzian dipole ~ 1.5 (1.76 dB) | Half-wave dipole ~ 1.64 (2.15 dB) | Quarter-wave monopole on ground ~ 3.28 (5.15 dB) | Large dish ~ $\eta(\pi D/\lambda)^2$
+> Arrange by rising directivity | isotropic > Hertzian dipole > half-wave dipole > Yagi antenna > large dish :: 1, 1.5, 1.64, about 10, thousands
+@microwave-devices
++ The Gunn diode uses electrons moving between two valleys
++ IMPATT means avalanche and transit time
++ The magnetron uses crossed electric and magnetic fields
++ The TWT has a wide bandwidth, because its slow wave structure is not resonant
+- A Gunn diode has a p-n junction :: it is only n-type material
+- Silicon is used for Gunn diodes :: silicon does not have the right second valley, GaAs and InP are used
+- The IMPATT diode has very low noise :: the avalanche makes it noisy
+- The reflex klystron has many cavities :: it has one cavity and a repeller
+= Match the device and its idea | Klystron ~ velocity modulation | Magnetron ~ crossed fields | TWT ~ slow wave on a helix | Gunn diode ~ transferred electrons | IMPATT ~ avalanche and transit time | PIN diode ~ switch and attenuator
+> Arrange by rising output power (pulsed or typical) | Gunn diode > IMPATT diode > TWT > large magnetron :: about 0.1 W, some watts, kilowatts, megawatts
+@radar
++ An echo after 1 ms means a distance of 150 km
++ The range goes as the fourth root of the power
++ MTI removes echoes that do not move
++ A shorter pulse gives a better range resolution
+- To double the range the power must be doubled :: it must be 16 times larger
+- A high pulse repetition frequency raises the largest clear range :: it lowers it, $R=c/2f_r$
+- The Doppler shift is largest for a target that moves across the beam :: it is zero then, it is largest for motion along the beam
+- CW radar without modulation measures the distance :: it measures only speed
+= Match the radar and its use | Pulse radar ~ distance from the time of the echo | CW Doppler radar ~ speed | FM-CW radar ~ height above ground | MTI radar ~ moving targets among fixed ones | Tracking radar ~ follows one target
+> Arrange the way of a radar pulse | trigger > modulator > transmitter > duplexer > antenna > echo back to the receiver > display :: the duplexer lets one antenna do both jobs

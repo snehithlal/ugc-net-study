@@ -36,6 +36,8 @@ Induction and radiation fields are equal at $r=\lambda/2\pi\approx\lambda/6$. Th
 
 {{fig:dipole-pattern}}
 
+**Reading an antenna pattern.** The pattern is a drawing of the strength in every direction. The largest leaf is the **main lobe**. The small ones are **side lobes**, and the one behind is the **back lobe**. Directions with nothing are **nulls**. The **E-plane** contains the electric field, the **H-plane** the magnetic field. *Omnidirectional*: equal in all directions of one plane, like a vertical dipole.
+
 ## Basic antennas
 
 | Antenna | $R_r$ | Directivity |

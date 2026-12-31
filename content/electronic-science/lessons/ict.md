@@ -42,6 +42,10 @@ In 1991 the first website was public. In 1993 CERN did something even greater: i
 
 **New words:** **AI**, **machine learning**, **generative AI**, **cloud** (SaaS, PaaS, IaaS), **IoT**, **blockchain**, **big data**, **VR / AR**.
 
+**Conferencing.** **Audio conferencing:** three or more people talk by telephone or internet; no picture, needs little speed. **Video conferencing:** people see and hear each other live (Google Meet, Zoom, Teams, Webex); it needs camera, microphone and a quick line. A **webinar** is a seminar on the web with many listeners. **Teleconferencing** is the name for all of these.
+
+**Email words:** *inbox, outbox, draft, attachment, spam, reply all, forward, signature*. An address has two parts: name **@** domain.
+
 ## Safety
 
 | Danger | What it is |
@@ -75,6 +79,8 @@ Protection: strong password, two-factor login, updates, backup, antivirus. **Coo
 | **SATHEE** | help for entrance exams |
 
 **MOOC** = Massive Open Online Course. **LMS** = learning management system (Moodle). **Blended:** online + classroom. **Flipped classroom:** watch at home, practise in class. **Synchronous:** live (Zoom, Meet); **asynchronous:** any time (recording, forum). **OER** = open educational resources.
+
+**NMEICT** = National Mission on Education through ICT (2009). It is the roof over SWAYAM, NDLI, Virtual Labs, e-Yantra, FOSSEE, Spoken Tutorial and others.
 
 ## E-governance
 

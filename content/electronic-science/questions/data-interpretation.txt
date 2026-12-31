@@ -56,3 +56,18 @@ As a relative change it is 10/40 = 25 per cent.
 ~ 10 pupils and 100 pupils.
 = The simple average is right only for equal classes.
 So the assertion is false, and the reason tells why.
+? E Census data used by a student in her thesis are
++ secondary data
+- primary data
+- experimental data
+- not data, but opinions
+~ Did she collect them herself?
+= Somebody else, the census office, collected them.
+For the student they are secondary.
+? M Grouping students by state is which kind of classification?
++ geographical
+- chronological
+- qualitative by gender
+- by class intervals
+~ A state is a place.
+= By place: geographical. By time: chronological.

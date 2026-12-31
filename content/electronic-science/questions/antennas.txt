@@ -112,3 +112,11 @@ Most of the power is then lost as heat in the wire.
 ~ **Bal**anced to **un**balanced.
 = A dipole is balanced and a coaxial cable is not.
 A balun stops current from flowing on the outside of the cable.
+? E In an antenna pattern, a direction in which nothing is radiated is called a
++ null
+- side lobe
+- main lobe
+- back lobe
+~ "Nothing" in one word.
+= Main lobe: strongest direction. Side and back lobes: small leaks.
+Null: zero radiation, such as along the wire of a dipole.

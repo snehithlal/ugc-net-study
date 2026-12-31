@@ -1,0 +1,239 @@
+@teaching-aptitude
++ Teaching at the reflective level is centred on problems
++ Formative assessment happens during learning
++ Summative assessment happens at the end of a course
++ A norm-referenced test compares pupils with each other
++ A criterion-referenced test compares a pupil with a fixed standard
++ Micro-teaching practises one skill at a time
++ In a flipped classroom pupils see the lecture at home and practise in class
++ The zone of proximal development comes from Vygotsky
++ Intrinsic motivation comes from the joy of the work itself
++ Adolescents want respect, freedom and the opinion of their friends
++ A diagnostic test finds the cause of a difficulty
++ Good questions make pupils think, not only remember
++ Constructivism says that learners build their own knowledge
++ Team teaching uses the strong sides of several teachers
++ Classroom noise is less when pupils have interesting work
+- Teaching at the memory level needs the most thinking :: the reflective level does, memory level only repeats
+- Summative assessment helps to correct teaching during the lesson :: formative assessment does that
+- The lecture method is the best way to learn a practical skill :: demonstration and practice are better
+- Punishment is the best motivation in the long run :: praise and interest work longer
+- All pupils of one class learn at the same speed :: pupils are different, so methods must be different
+- In Bloom's taxonomy "remember" is the highest level :: it is the lowest, "create" is the highest
+- The affective domain is about hand skills :: it is about feelings and values, the psychomotor domain is about skills
+- A good teacher never changes the plan :: a good teacher changes it when pupils do not understand
+- Audio-visual aids replace the teacher :: they only support the teacher
+- A test is valid when it gives the same result again :: that is reliability, a valid test measures what it should
+= Match the thinker and the idea | Bloom ~ taxonomy of learning goals | Vygotsky ~ zone of proximal development | Piaget ~ stages of mental growth | Skinner ~ operant conditioning | Bandura ~ learning by watching | Gardner ~ multiple intelligences
+= Match the method and its feature | Lecture ~ many pupils, one speaker | Demonstration ~ the teacher shows, the pupils watch | Project method ~ learning by doing real work | Brainstorming ~ many ideas without criticism | Role play ~ pupils act a situation | Tutorial ~ small group with personal help
+= Match the assessment and its purpose | Placement test ~ level before the course | Formative ~ feedback during the course | Diagnostic ~ cause of a difficulty | Summative ~ grade at the end | Portfolio ~ collected work over time
+= Match the domain or level and an example | Cognitive ~ solving a problem | Affective ~ respecting others | Psychomotor ~ soldering a circuit | Metacognitive ~ planning one's own study | Social ~ working in a team
+= Match the level of teaching and its leader | Memory level ~ Herbart | Understanding level ~ Morrison | Reflective level ~ Hunt | Programmed learning ~ Skinner | Mastery learning ~ Bloom
+> Arrange Bloom's revised levels from low to high | remember > understand > apply > analyse > evaluate > create :: from recall to making something new
+> Arrange the steps of a lesson by Herbart | preparation > presentation > comparison > generalisation > application :: known first, then new, then use
+> Arrange the needs of Maslow from the base | body needs > safety > love and belonging > esteem > self-actualisation :: lower needs come first
+> Arrange the steps of micro-teaching | plan > teach > feedback > re-plan > re-teach > re-feedback :: one skill, tried twice
+> Arrange the stages of Piaget | sensorimotor > pre-operational > concrete operational > formal operational :: 0 to 2, 2 to 7, 7 to 11 and above 11 years
+> Arrange the steps of planning a course | find the needs of the learners > write the goals > choose the content > choose the methods > teach > evaluate :: goals before content
+@research-aptitude
++ A null hypothesis says that there is no difference
++ Random sampling gives each person an equal chance
++ Stratified sampling divides the population into groups first
++ Validity means that a tool measures what it should measure
++ Reliability means that a tool gives the same result again
++ Qualitative research works with words and meanings
++ Ex post facto research looks for causes after the event
++ Plagiarism is using the work of others without naming them
++ Applied research solves a practical problem
++ An independent variable is changed by the researcher
++ A pilot study tests the tools on a few people
++ Ethnography studies a group by living with it
++ A literature review shows the gap that is still open
++ The median is not disturbed much by extreme values
++ Informed consent is needed before people are studied
+- Snowball sampling is a probability method :: it is a non-probability method
+- A correlation of 0.9 proves a cause :: it shows only that both change together
+- A type II error rejects a true null hypothesis :: that is type I, type II accepts a false one
+- Primary data are taken from old books :: primary data are collected fresh by the researcher
+- A hypothesis is written after the data are analysed :: it is written before
+- Fundamental research is always done for profit :: it is done to add knowledge
+- Triangulation means asking exactly three persons :: it means using several methods or sources
+- The abstract of a thesis is longer than its chapters :: it is a short summary
+- The standard deviation can be negative :: it is never below zero
+- In experimental research nothing is controlled :: the other variables are controlled
+= Match the research type and its question | Historical ~ what was | Descriptive ~ what is | Experimental ~ what happens if I change this | Action research ~ how can I improve my own practice | Exploratory ~ what could be interesting here | Case study ~ what is special in this one case
+= Match the scale and an example | Nominal ~ blood group | Ordinal ~ rank in a race | Interval ~ temperature in °C | Ratio ~ weight in kg
+= Match the test or tool and its use | t-test ~ compares two means | ANOVA ~ compares three or more means | Chi-square ~ counts in categories | Pearson's r ~ relation of two variables | Regression ~ prediction of a value
+= Match the sampling and its description | Simple random ~ lottery | Systematic ~ every tenth name | Stratified ~ part of each group | Cluster ~ whole schools chosen by chance | Quota ~ fixed numbers, chosen by convenience | Snowball ~ one person names the next
+= Match the part of a thesis and its content | Introduction ~ problem and goals | Review of literature ~ earlier studies | Methodology ~ how the study was done | Results ~ what was found | Bibliography ~ list of sources | Appendix ~ questionnaires and long tables
+> Arrange the steps of research | choose the problem > review the literature > make a hypothesis > plan the design > collect data > analyse and test > write the report :: plan before data
+> Arrange the scales from least to most information | nominal > ordinal > interval > ratio :: names, order, equal steps, true zero
+> Arrange the parts of a thesis | title page > abstract > introduction > review of literature > methodology > results > conclusion > references :: the references come at the end
+> Arrange the steps of testing a hypothesis | write H₀ and H₁ > choose the level of significance > choose the test > calculate the value > compare with the critical value > decide :: the level is chosen before the calculation
+> Arrange the steps of making a questionnaire | write the goals > write the questions > ask experts > pilot study > correct it > final form :: try it on a few before you ask many
+@communication-skills
++ Feedback turns one-way communication into two-way communication
++ Noise is anything that disturbs the message
++ Body language is non-verbal communication
++ Grapevine is informal communication
++ Active listening means hearing, understanding and answering
++ Encoding is done by the sender
++ Intrapersonal communication is talking with oneself
++ A good classroom voice changes in speed and loudness
++ Jargon can be a barrier
++ Proxemics is about distance between people
++ Upward communication goes from workers to managers
++ Mass media reach a large and mixed audience
++ Eye contact shows interest and confidence
++ Empathy helps in communication
++ Gatekeeping means choosing which news goes to the public
+- Listening and hearing are the same :: hearing is done by the ear, listening needs attention
+- Written communication gives the quickest feedback :: face to face communication does
+- Semantic noise is a loud machine near the class :: that is physical noise, semantic noise is about word meanings
+- Kinesics is the study of time :: it is about body movement, chronemics is about time
+- More information is always better communication :: too much information is a barrier
+- Horizontal communication goes from the head to the staff :: it goes between people of the same level
+- In the classroom only the teacher communicates :: pupils communicate too, with words and faces
+- Radio is a print medium :: it is an audio medium
+- Rumours always travel by official letters :: they travel by the grapevine
+- A one-way lecture guarantees understanding :: without feedback the teacher cannot know
+= Match the word and what it studies | Kinesics ~ body movement | Proxemics ~ distance | Haptics ~ touch | Chronemics ~ time | Paralanguage ~ tone and speed of the voice | Oculesics ~ eyes
+= Match the barrier and an example | Physical ~ noise from the road | Semantic ~ a word with two meanings | Psychological ~ fear or anger | Cultural ~ a gesture that means something else elsewhere | Organisational ~ too many levels in an office
+= Match the communication and its partners | Intrapersonal ~ one person alone | Interpersonal ~ two persons | Group ~ members of a committee | Mass ~ newspaper and its readers | Extrapersonal ~ human and animal
+= Match the model or theory and its person | Who says what to whom ~ Lasswell | Mathematical model with noise ~ Shannon and Weaver | The medium is the message ~ McLuhan | SMCR model ~ Berlo | Two-step flow ~ Katz and Lazarsfeld
+= Match the medium and its kind | Newspaper ~ print | Radio ~ audio only | Television ~ audio and video, one way | Blog with comments ~ digital, two way | Puppet show ~ traditional folk medium
+> Arrange the communication process | idea > encoding > channel > decoding > feedback :: the sender encodes, the receiver decodes
+> Arrange by rising distance between people (Hall) | intimate > personal > social > public :: up to 0.45, 1.2, 3.6 m and more
+> Arrange by rising size of the audience | intrapersonal > interpersonal > small group > public speech > mass communication :: from one person to millions
+> Arrange the invention of the media | printing press > telegraph > radio > television > internet :: about 1440, 1837, 1895, 1927 and 1969
+> Arrange the steps of active listening | attend > understand > remember > judge > respond :: judge only after you have understood
+@ict
++ RAM loses its content without power
++ The brain of a computer is the CPU
++ A URL is the address of a page on the web
++ HTTPS sends data in encrypted form
++ Phishing tries to steal passwords with false messages
++ 1 byte has 8 bits
++ An operating system is system software
++ Bcc hides the other receivers of an e-mail
++ Cloud storage keeps files on servers of a provider
++ SWAYAM offers free online courses
++ A firewall watches the traffic of a network
++ LAN covers a small area such as a building
++ DigiLocker keeps official documents in digital form
++ e-PG Pathshala offers material for post-graduate courses
++ A search engine finds pages for a query
+- A modem stores files permanently :: it changes signals for the line
+- MS Word is an operating system :: it is application software
+- 1 KB is larger than 1 MB :: 1 MB = 1024 KB
+- An IP address of version 4 has 128 bits :: it has 32 bits, version 6 has 128
+- A virus is a hardware fault :: it is a harmful program
+- The web and the internet are the same thing :: the web is one service on the internet
+- Spam is a useful official e-mail :: it is unwanted mass mail
+- Asynchronous learning needs all learners online at the same time :: synchronous learning needs that
+- A pixel is a unit of sound :: it is one point of a picture
+- SWAYAM Prabha is a group of websites :: it is a group of educational TV channels by satellite
+= Match the short form and the full form | HTTP ~ HyperText Transfer Protocol | URL ~ Uniform Resource Locator | PDF ~ Portable Document Format | LAN ~ Local Area Network | USB ~ Universal Serial Bus | GUI ~ Graphical User Interface
+= Match the device and its kind | Keyboard ~ input | Printer ~ output | Hard disk ~ storage | CPU ~ processing | Router ~ network device
+= Match the Indian programme and its purpose | SWAYAM ~ online courses | SWAYAM Prabha ~ educational TV channels | National Digital Library ~ digital books and papers | DIKSHA ~ material for schools and teachers | ShodhGanga ~ store of Indian theses | e-Yantra ~ robotics in colleges
+= Match the file ending and its kind | .jpg ~ picture | .mp3 ~ sound | .mp4 ~ video | .xlsx ~ spreadsheet | .exe ~ program | .html ~ web page
+= Match the threat and what it does | Virus ~ joins itself to files | Worm ~ spreads alone in a network | Trojan ~ looks useful | Ransomware ~ locks files and wants money | Spyware ~ watches the user | Phishing ~ false message to steal data
+> Arrange by rising size | bit > nibble > byte > kilobyte > megabyte > gigabyte :: 1, 4, 8 bits, then steps of 1024
+> Arrange by rising area | PAN > LAN > MAN > WAN :: person, building, city, world
+> Arrange by falling speed | CPU register > cache > RAM > SSD > hard disk :: nearer to the processor is faster
+> Arrange the generations of computers by their parts | vacuum tubes > transistors > integrated circuits > microprocessors > artificial intelligence :: first to fifth generation
+> Arrange the start of the services | e-mail > World Wide Web > Google search > YouTube > WhatsApp :: 1971, 1991, 1998, 2005 and 2009
+@environment
++ Carbon dioxide is a greenhouse gas
++ Ozone in the stratosphere protects from ultraviolet rays
++ BOD is high in dirty water
++ The Kyoto Protocol is about greenhouse gases
++ The Montreal Protocol is about the ozone layer
++ There are 17 Sustainable Development Goals
++ Solar and wind energy are renewable
++ Noise is measured in decibels
++ Fluoride in high amounts harms teeth and bones
++ An earthquake is a natural disaster
++ The Paris Agreement wants to keep warming well below 2 °C
++ Biodiversity is highest near the equator
++ Particles below 2.5 micrometres go deep into the lungs
++ Coal is a fossil fuel
++ The Environment Protection Act of India is from 1986
+- Oxygen is the largest part of the air :: nitrogen has 78%, oxygen 21%
+- Acid rain comes from carbon monoxide :: it comes from SO₂ and NOx
+- The Sustainable Development Goals should be reached by 2050 :: the target year is 2030
+- Nuclear energy uses burning of uranium with oxygen :: it uses fission of the nucleus
+- Eutrophication means a lake with too little plant food :: it means too many nutrients
+- Methane is a weaker greenhouse gas than CO₂ for the same mass :: it is much stronger
+- Minamata disease comes from lead :: it comes from mercury
+- Biogas is mostly oxygen :: it is mostly methane
+- Ozone near the ground is good for health :: it harms the lungs
+- The Chipko movement was against a dam in Gujarat :: it protected trees in Uttarakhand, the Narmada movement was against dams
+= Match the pollutant and its harm | Mercury ~ Minamata disease | Cadmium ~ Itai-itai disease | Nitrate ~ blue baby syndrome | Arsenic ~ black foot disease | Fluoride ~ damage of teeth and bones | Carbon monoxide ~ blood carries less oxygen
+= Match the agreement and its subject | Montreal Protocol ~ ozone layer | Kyoto Protocol ~ greenhouse gases of rich countries | Basel Convention ~ dangerous waste over borders | Ramsar Convention ~ wetlands | CITES ~ trade in wild species | Stockholm Convention ~ long-living organic poisons
+= Match the energy and its source | Solar ~ light of the sun | Geothermal ~ heat inside the earth | Tidal ~ pull of the moon | Biogas ~ waste of plants and animals | Hydro ~ falling water | Nuclear ~ fission of uranium
+= Match the goal and its number | No poverty ~ SDG 1 | Quality education ~ SDG 4 | Clean water ~ SDG 6 | Climate action ~ SDG 13 | Life below water ~ SDG 14 | Partnerships ~ SDG 17
+= Match the disaster and the words that belong to it | Earthquake ~ Richter scale | Cyclone ~ Saffir-Simpson scale | Drought ~ lack of rain | Tsunami ~ earthquake under the sea | Landslide ~ steep slopes with heavy rain
+> Arrange the layers of the atmosphere from the ground | troposphere > stratosphere > mesosphere > thermosphere > exosphere :: up to 12, 50, 85, 600 km and beyond
+> Arrange the gases in dry air by falling part | nitrogen > oxygen > argon > carbon dioxide > neon :: 78, 21, 0.93, 0.04 and 0.002%
+> Arrange the events in time | Stockholm conference > Montreal Protocol > Rio Earth Summit > Kyoto Protocol > Paris Agreement :: 1972, 1987, 1992, 1997 and 2015
+> Arrange by rising sound level | whisper > normal talk > busy road > rock concert > jet engine near by :: about 30, 60, 80, 110 and 140 dB
+> Arrange the Indian laws in time | Wildlife Protection Act > Water Act > Forest Conservation Act > Air Act > Environment Protection Act :: 1972, 1974, 1980, 1981 and 1986
+@higher-education
++ Nalanda was a famous centre of Buddhist learning
++ The UGC was made a statutory body in 1956
++ NAAC checks the quality of universities and colleges
++ The first three modern Indian universities were founded in 1857
++ NEP 2020 allows leaving with a certificate after one year
++ IGNOU is an open university
++ The Kothari Commission worked from 1964 to 1966
++ AICTE looks after technical education
++ Value education helps to form character
++ The Academic Bank of Credits stores credits in digital form
++ Autonomous colleges make their own courses and examinations
++ NEP 2020 wants 50% gross enrolment in higher education by 2035
++ In a central university the President of India is the Visitor
++ The Radhakrishnan Commission was the first on universities in free India
++ NIRF ranks Indian institutions
+- NEP 2020 keeps the 10 + 2 structure :: it brings 5 + 3 + 3 + 4
+- The UGC gives degrees to students :: only universities and similar institutions give degrees
+- Takshashila was in the south of India :: it was in the north-west, now in Pakistan
+- NAAC is a body for admission to medical colleges :: it gives accreditation
+- NEP 2020 brought the M.Phil. as a must :: it ended the M.Phil.
+- State private universities are made by an Act of Parliament :: they are made by an Act of the state
+- Distance education needs daily presence :: it needs no daily presence
+- Macaulay's Minute of 1835 supported teaching in Sanskrit :: it supported English and western knowledge
+- Vikramashila was founded in the time of the British :: it was founded by King Dharmapala, about 800
+- The Wood's Despatch is from 1954 :: it is from 1854
+= Match the body and its field | UGC ~ universities, standards and grants | AICTE ~ technical education | NCTE ~ teacher education | NAAC ~ accreditation | ICAR ~ agriculture | NMC ~ medical education
+= Match the ancient centre and its place today | Nalanda ~ Bihar, near Rajgir | Takshashila ~ Pakistan, near Rawalpindi | Vikramashila ~ Bihar, near Bhagalpur | Vallabhi ~ Gujarat | Odantapuri ~ Bihar Sharif
+= Match the commission and its year | Hunter Commission ~ 1882 | Sadler Commission ~ 1917 | Radhakrishnan Commission ~ 1948 | Mudaliar Commission ~ 1952 | Kothari Commission ~ 1964
+= Match the feature of NEP 2020 and its meaning | Multiple entry and exit ~ leave with a certificate and come back | ABC ~ bank for credits | HECI ~ one regulator for higher education | NRF ~ money for research | NTA ~ common entrance tests | NETF ~ technology in education
+= Match the university kind and an example | Central university ~ Delhi University | Open university ~ IGNOU | Deemed university ~ BITS Pilani | State university ~ University of Kerala | Institute of national importance ~ IIT Madras
+> Arrange the steps of modern Indian education | Macaulay's Minute > Wood's Despatch > Hunter Commission > Indian Universities Act > Sadler Commission :: 1835, 1854, 1882, 1904 and 1917
+> Arrange the founding | UGC Act > IGNOU > NAAC > NTA > NEP 2020 :: 1956, 1985, 1994, 2017 and 2020
+> Arrange the way out of a four-year degree by NEP 2020 | certificate > diploma > bachelor's degree > bachelor's degree with research :: after 1, 2, 3 and 4 years
+> Arrange the ancient centres by age | Takshashila > Nalanda > Vikramashila :: before 500 BCE, 5th century, about 800 CE
+> Arrange the policies and commissions | Radhakrishnan Commission > Mudaliar Commission > Kothari Commission > National Policy 1986 > NEP 2020 :: 1948, 1952, 1964, 1986 and 2020
+@logical-reasoning
++ The premises support the conclusion of an argument
++ "All S are P" and "Some S are not P" are contradictory
++ A deductive argument can be valid with false premises
++ An inductive argument gives only a probable conclusion
++ In Nyaya, perception is called pratyaksha
++ "No S is P" can be turned round to "No P is S"
++ Ad hominem attacks the person and not the argument
++ Vyapti is the constant relation of middle and major term
++ Two contraries cannot both be true
+- "Some S are P" and "Some S are not P" cannot both be true :: both can be true, but not both false
+- "All S are P" can be turned round to "All P are S" :: it only gives "Some P are S"
+- Upamana is knowledge by inference :: it is knowledge by comparison, anumana is inference
+- Shabda means the sound of nature :: it means the word of a reliable person
+- A strawman argument answers the real point exactly :: it answers a changed, weaker point
+- An argument with true premises is always valid :: the conclusion must also follow from them
+- In a Venn diagram a shaded area means that something is there :: shading means that it is empty
+= Match the statement and its type | All S are P ~ A | No S is P ~ E | Some S are P ~ I | Some S are not P ~ O
+= Match the pramana and its meaning | Pratyaksha ~ perception | Anumana ~ inference | Upamana ~ comparison | Shabda ~ word of a reliable person | Arthapatti ~ postulation | Anupalabdhi ~ non-perception
+= Match the fallacy and an example | Hasty generalisation ~ two students were late, so all students are lazy | Slippery slope ~ one small step will surely end in disaster | False cause ~ the cock crows, so the sun rises | Appeal to popularity ~ everybody buys it, so it is good | Ad hominem ~ he is young, so his argument is wrong
+> Arrange the five members of the Nyaya inference | pratijna > hetu > udaharana > upanaya > nigamana :: claim, reason, example, application, conclusion
+> Arrange from the claim to the conclusion: smoke on the hill | the hill has fire > because it has smoke > where there is smoke there is fire, as in a kitchen > this hill has smoke > so the hill has fire :: the same five members as an example

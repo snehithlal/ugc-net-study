@@ -27,8 +27,11 @@ Superposition, Thevenin, Norton and maximum power transfer theorems | network-th
 Network elements, nodal and mesh analysis | mesh-nodal
 Network graphs | network-graphs
 Laplace transform | laplace
-Fourier transform, signal representation | fourier
+Fourier series, Fourier transform, signal representation | fourier
 Z-transform | z-transform
+Continuous and discrete time signals, sampling theorem and its applications | sampling-dsp
+Discrete Fourier transform (DFT), fast Fourier transform (FFT), basics of digital signal processing | sampling-dsp
+Digital filters: IIR and FIR | sampling-dsp, z-transform
 Time and frequency response, AC and transient analysis | transient
 Passive filters | resonance-filters
 Two-port parameters: Z, Y, ABCD and h | two-port

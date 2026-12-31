@@ -1,0 +1,271 @@
+@network-theorems
++ Superposition works only for linear networks
++ Thevenin and Norton resistances are equal
++ Maximum power goes to a load that is equal to the source resistance
++ At maximum power transfer the efficiency is 50%
+- Superposition can be used directly for power :: power is not linear, add currents first
+- To find $R_{TH}$ the current sources are shorted :: current sources are opened, voltage sources are shorted
+- For an AC source the load for maximum power is $Z_s$ itself :: it is the complex conjugate of $Z_s$
+- Reciprocity holds for circuits with dependent sources in all cases :: it holds for linear, bilateral passive networks
+= Match the theorem and its idea | Superposition ~ one source at a time | Thevenin ~ voltage source with series resistance | Norton ~ current source with parallel resistance | Maximum power transfer ~ load equal to source resistance | Reciprocity ~ source and meter may change places | Millman ~ parallel voltage sources joined to one
+> Arrange the steps to use Thevenin's theorem | remove the load > find the open circuit voltage > switch off the sources > find the resistance > connect the load again :: voltage first, then resistance, then the load
+@mesh-nodal
++ Nodal analysis uses Kirchhoff's current law
++ Mesh analysis uses Kirchhoff's voltage law
++ A supernode is used for a voltage source between two nodes
++ Mesh analysis works only for planar circuits
+- A circuit with n nodes needs n node equations :: it needs n − 1
+- A supermesh is used for a shared voltage source :: it is used for a shared current source
+- Kirchhoff's current law comes from the conservation of energy :: it comes from the conservation of charge
+- An ideal voltage source has infinite inner resistance :: it is zero
+= Match the law and its base | Kirchhoff's current law ~ conservation of charge | Kirchhoff's voltage law ~ conservation of energy | Supernode ~ voltage source between nodes | Supermesh ~ current source shared by meshes
+> Arrange the steps of nodal analysis | choose the reference node > name the other node voltages > write the current law at each node > solve the equations > find the branch currents :: currents are found last
+@network-graphs
++ A tree joins all nodes without a closed loop
++ A graph with n nodes has n − 1 tree branches
++ A basic loop has only one link
++ A basic cut set has only one tree branch
+- The number of links is n − 1 :: it is b − n + 1
+- A tree may have one closed loop :: a tree has no loop
+- Each column of the full incidence matrix adds to 1 :: it adds to 0, one +1 and one −1
+- The number of trees is $\det(AA^T)-1$ :: it is $\det(AA^T)$ for the reduced matrix
+= Match the graph word and its number (b branches, n nodes) | Tree branches ~ n − 1 | Links ~ b − n + 1 | Branches in a complete graph ~ n(n − 1)/2 | Trees of a complete graph ~ $n^{n-2}$
+> Arrange by rising number in a connected graph with 4 nodes and 6 branches | separate parts > tree branches > nodes > branches :: 1, 3, 4 and 6
+@laplace
++ The transform of $e^{-at}$ is $1/(s+a)$
++ The final value theorem needs all poles of sF(s) on the left
++ Differentiation in time becomes multiplication by s
++ A delay T becomes $e^{-sT}$
+- The transform of a unit step is 1 :: it is 1/s, the impulse has 1
+- A coil becomes the impedance 1/sL :: it becomes sL, the capacitor becomes 1/sC
+- The initial value theorem uses s going to 0 :: it uses s going to infinity
+- Convolution in time becomes convolution in s :: it becomes a product
+= Match the signal and its Laplace transform | Impulse ~ 1 | Step ~ 1/s | Ramp ~ $1/s^2$ | $e^{-at}$ ~ $1/(s+a)$ | sin ωt ~ $\omega/(s^2+\omega^2)$ | cos ωt ~ $s/(s^2+\omega^2)$
+> Arrange the steps to solve a circuit with the Laplace transform | write the circuit in s with starting values > write the equations > solve for the wanted quantity > make partial fractions > go back to time :: go to s, do algebra, come back
+@fourier
++ An even function has only cosine terms
++ Half-wave symmetry leaves only odd harmonics
++ A short pulse in time has a wide spectrum
++ Convolution in time is a product in frequency
+- The spectrum of a periodic signal is continuous :: it has separate lines
+- The Fourier transform of a rectangle is a triangle :: it is a sinc
+- Parseval's theorem says that the phase is the same in both domains :: it says that the energy is the same
+- A constant 1 has the transform 1 :: it has $2\pi\delta(\omega)$, the impulse has 1
+= Match the signal and its Fourier transform | δ(t) ~ 1 | 1 ~ $2\pi\delta(\omega)$ | Rectangular pulse ~ sinc | $e^{-at}u(t)$ ~ $1/(a+j\omega)$ | Gaussian ~ Gaussian | cos ω₀t ~ two impulses at ±ω₀
+> Arrange by faster and faster fall of the harmonics | impulse train > square wave > triangular wave > sine wave :: constant, 1/n, 1/n² and no harmonics
+@sampling-dsp
++ A signal can be recovered from its samples if the rate is at least twice its highest frequency
++ The FFT gives the same values as the DFT
++ An FIR filter is always stable
++ A symmetric FIR filter has exact linear phase
++ The anti-aliasing filter stands before the sampler
++ The bilinear transformation has no aliasing
+- The FFT is more exact than the DFT :: both give the same numbers, the FFT is only quicker
+- An IIR filter uses only inputs, no old outputs :: that is an FIR filter; IIR has feedback
+- The Nyquist rate equals the highest frequency of the signal :: it is twice the highest frequency
+- Impulse invariance is free of aliasing :: it samples the impulse response, so the copies of the spectrum can overlap
+- The window method designs IIR filters :: windows cut a response to a finite length, so they give FIR filters
+- X[0] of the DFT is the first sample :: it is the sum of all samples
+= Match the term with its meaning | aliasing ~ copies of the spectrum overlap | warping ~ the frequency scale is bent | twiddle factor ~ $e^{-j2\pi/N}$ | limit cycle ~ small swinging of an IIR filter without input | zero padding ~ zeros added at the end of a list
+= Match the method with its use | window ~ FIR design | bilinear ~ IIR design without aliasing | butterfly ~ basic step of the FFT | zero-order hold ~ stairs at the output of a DAC | anti-aliasing filter ~ low-pass before the sampler
+> Arrange by falling height of the first side lobe | rectangular window > Hanning window > Hamming window > Blackman window :: −13, −31, −41 and −57 dB
+> Arrange the parts of a digital processing chain | anti-aliasing filter > sample and hold > ADC > processor > DAC > reconstruction filter :: first clean, then sample, count, calculate, go back and smooth
+@z-transform
++ The transform of $u[n]$ is $z/(z-1)$
++ A causal system is stable if all poles are inside the unit circle
++ A delay by one sample is $z^{-1}$
++ The ROC never contains a pole
+- The left half of the s-plane goes outside the unit circle :: it goes inside
+- The ROC of a right-sided signal is inside a circle :: it is outside the largest pole
+- The jω axis goes to the real axis of the z-plane :: it goes to the unit circle
+- An FIR filter has poles anywhere in the plane :: all its poles are at z = 0, so it is always stable
+= Match the sequence and its z-transform | δ[n] ~ 1 | u[n] ~ $z/(z-1)$ | $a^nu[n]$ ~ $z/(z-a)$ | n u[n] ~ $z/(z-1)^2$ | δ[n − 1] ~ $z^{-1}$
+> Arrange the steps from an analog signal to a digital filter output | anti-alias filter > sampling > quantising > difference equation > D/A converter :: filter first, or aliasing cannot be removed
+@transient
++ The current in a coil cannot jump
++ The voltage on a capacitor cannot jump
++ After one time constant a capacitor reaches 63% of the final voltage
++ A series RLC circuit is critically damped for $R=2\sqrt{L/C}$
+- The time constant of an RL circuit is RL :: it is L/R
+- In the DC steady state a capacitor is a short circuit :: it is open, the coil is a short
+- With less resistance a series RLC circuit is more damped :: less resistance means less damping
+- After one time constant a discharge is complete :: 37% is left, five time constants are needed
+= Match the element and its behaviour | Coil at t = 0⁺ ~ open circuit (no stored current) | Coil in the DC steady state ~ short circuit | Capacitor at t = 0⁺ ~ short circuit (not charged) | Capacitor in the DC steady state ~ open circuit
+> Arrange by rising part of the final value after a step (time constant τ) | t = 0.5τ > t = τ > t = 2τ > t = 3τ > t = 5τ :: 39%, 63%, 86%, 95% and 99.3%
+@resonance-filters
++ At series resonance the impedance is smallest
++ At series resonance the power factor is 1
++ $Q=f_0/BW$
++ At the cut-off frequency the output power is one half
+- At parallel resonance the impedance is smallest :: it is largest
+- A larger resistance makes a series circuit more selective :: it lowers Q, so the curve is wider
+- Below series resonance the circuit is inductive :: it is capacitive
+- A constant-k filter has the same impedance at all frequencies :: only $Z_1Z_2$ is constant, so the m-derived section is added
+= Match the filter and what it passes | Low pass ~ from 0 to $f_c$ | High pass ~ above $f_c$ | Band pass ~ between $f_1$ and $f_2$ | Band stop ~ all but a middle band | All pass ~ everything, only the phase changes
+> Arrange the behaviour of a series RLC circuit as the frequency rises | open circuit at DC > capacitive > purely resistive > inductive > nearly open again :: the capacitor rules first, the coil at the end
+@two-port
++ Z parameters are found with open ports
++ For a reciprocal network $AD-BC=1$
++ In a cascade the ABCD matrices are multiplied
++ For two-ports in parallel the Y matrices are added
+- For a reciprocal network $h_{12}=h_{21}$ :: it is $h_{12}=-h_{21}$
+- For a symmetrical network A = −D :: it is A = D
+- $h_{11}$ is a pure number :: it is an impedance, $h_{12}$ and $h_{21}$ are pure numbers
+- For two-ports in series the ABCD matrices are added :: the Z matrices are added
+= Match the connection and what is added or multiplied | Series-series ~ Z matrices added | Parallel-parallel ~ Y matrices added | Series-parallel ~ h matrices added | Cascade ~ ABCD matrices multiplied
+> Arrange the steps to find Z₁₁ and Z₂₁ | open port 2 > feed a current into port 1 > measure V₁ > measure V₂ > divide both by I₁ :: with port 2 open, I₂ = 0
+@bode
++ A pole changes the slope by −20 dB/decade
++ A zero gives up to +90° of phase
++ The gain margin is read where the phase is −180°
++ 20 dB/decade is the same as 6 dB/octave
+- The phase margin is read where the phase is −180° :: it is read where the gain is 0 dB
+- At the corner frequency the true curve is 6 dB below the lines :: it is 3 dB for a simple pole
+- A constant K changes the phase plot :: a positive K only lifts the gain curve
+- Two poles at the origin give −20 dB/decade :: they give −40 dB/decade
+= Match the factor and its slope at high frequency | Constant K ~ 0 dB/decade | 1/s ~ −20 dB/decade | $1/s^2$ ~ −40 dB/decade | (1 + sT) ~ +20 dB/decade | $1/(1+sT)^3$ ~ −60 dB/decade
+> Arrange the steps to draw a Bode plot | write G(jω) with time constants > find the corner frequencies > draw the first line from K and the poles at 0 > change the slope at each corner > correct 3 dB at the corners :: from left to right
+@state-variables
++ The state equation is $\dot x=Ax+Bu$
++ The eigenvalues of A are the poles of the system
++ Usual state variables are capacitor voltages and coil currents
++ The transfer function is $C(sI-A)^{-1}B+D$
+- The state variables of a system are always unique :: many choices are possible, only their number is fixed
+- The state method works only for linear systems with one input :: it also works for many inputs and non-linear systems
+- The state transition matrix at t = 0 is zero :: it is the unit matrix
+- The number of state variables is the number of resistors :: it is the number of independent storage elements
+= Match the matrix and its name | A ~ system matrix | B ~ input matrix | C ~ output matrix | D ~ direct transmission matrix | $e^{At}$ ~ state transition matrix
+> Arrange the steps to write state equations of a circuit | choose capacitor voltages and coil currents > write the laws > express everything with the states and inputs > write one first-order equation for each state > put them in matrix form :: the matrix comes last
+@rectifiers-regulators
++ The ripple factor of a full-wave rectifier is 0.48
++ The output frequency of a full-wave rectifier is 2f
++ In a bridge rectifier each diode has the PIV $V_m$
++ The 7812 gives +12 V
+- The best efficiency of a half-wave rectifier is 81.2% :: it is 40.6%, full-wave has 81.2%
+- A larger filter capacitor gives more ripple :: it gives less, $V_r=I/fC$
+- The 7905 gives +5 V :: the 79 series is negative, −5 V
+- In a series regulator the transistor is parallel to the load :: it is in series, that is why it is called so
+= Match the rectifier quantity and its value | Ripple factor, half wave ~ 1.21 | Ripple factor, full wave ~ 0.48 | Average, half wave ~ $V_m/\pi$ | Average, full wave ~ $2V_m/\pi$ | PIV with a centre tap ~ $2V_m$
+> Arrange the blocks of a regulated power supply | transformer > rectifier > filter > regulator > load :: change, turn round, smooth, hold
+@bjt-biasing
++ Voltage divider bias is the most stable common circuit
++ In the active region the base-emitter junction is forward biased
++ $\beta=\alpha/(1-\alpha)$
++ Thermal runaway comes from the rising leakage current
+- Fixed bias does not depend on β :: $I_C=\beta I_B$, it depends fully on β
+- In saturation both junctions are reverse biased :: both are forward biased
+- A stability factor of 1 is the worst case :: it is the best case, 1 + β is the worst
+- $V_{BE}$ rises by 2 mV for each °C :: it falls by about 2 mV
+= Match the region of a BJT and its junctions | Active ~ BE forward, BC reverse | Saturation ~ both forward | Cut-off ~ both reverse | Inverse active ~ BE reverse, BC forward
+> Arrange by better and better bias stability | fixed bias > collector feedback bias > emitter bias > voltage divider bias :: the stability factor goes from 1 + β towards 1
+@amplifiers
++ Class A conducts for 360°
++ Class B has cross-over distortion
++ The common collector stage has a voltage gain near 1
++ The best efficiency of class B is 78.5%
+- Class C is used for audio with low distortion :: it is used for tuned radio amplifiers
+- The common base stage has a high current gain :: its current gain is a little below 1
+- When stages are cascaded the bandwidth becomes larger :: it becomes smaller
+- The Miller effect makes the input capacitance smaller :: it makes it larger, by 1 + A
+= Match the class and its conduction angle | Class A ~ 360° | Class AB ~ between 180° and 360° | Class B ~ 180° | Class C ~ less than 180° | Class D ~ only switching, on or off
+> Arrange by rising best efficiency | class A with series load > class A with transformer > class B > class C > class D :: 25%, 50%, 78.5%, about 90% and near 100%
+@feedback
++ Negative feedback makes the gain more stable
++ Negative feedback makes the bandwidth larger
++ Voltage sampling lowers the output resistance
++ Series mixing raises the input resistance
+- Negative feedback raises the gain :: the gain falls by 1 + Aβ
+- Current sampling lowers the output resistance :: it raises it
+- An emitter follower has no feedback :: it has 100% voltage series feedback
+- Shunt mixing raises the input resistance :: it lowers it
+= Match the feedback and an example | Voltage series ~ emitter follower | Current series ~ CE stage with an unbypassed emitter resistor | Voltage shunt ~ CE stage with a resistor from collector to base | Current shunt ~ two-stage pair with current feedback to the first base
+> Arrange by falling closed loop gain for A = 1000 | β = 0 > β = 0.001 > β = 0.01 > β = 0.1 :: 1000, 500, 91 and 9.9
+@oscillators
++ The loop gain must be 1 and the loop phase 0° or 360°
++ A crystal oscillator has the best frequency stability
++ The Wien bridge oscillator needs a gain of 3
++ The Colpitts oscillator uses a divided capacitor
+- An oscillator needs an input signal :: noise starts it, positive feedback keeps it
+- The Hartley oscillator uses two capacitors and one coil :: it uses two coils (or a tapped coil) and one capacitor
+- An RC phase shift oscillator is best at 100 MHz :: RC types are for audio, LC types for radio
+- The transistor phase shift oscillator needs a gain of 3 :: with an op-amp it needs 29
+= Match the oscillator and its frequency | Wien bridge ~ $1/2\pi RC$ | RC phase shift ~ $1/2\pi RC\sqrt6$ | Colpitts ~ $1/2\pi\sqrt{LC_1C_2/(C_1+C_2)}$ | Hartley ~ $1/2\pi\sqrt{(L_1+L_2)C}$
+> Arrange by rising gain that the amplifier needs | Colpitts with C₁ = C₂ > Wien bridge > RC phase shift with an op-amp :: 1, 3 and 29
+@op-amps
++ The ideal op-amp has infinite gain and input resistance
++ The virtual ground needs negative feedback
++ The slew rate limits large signals at high frequency
++ The integrator has a capacitor in the feedback
++ Gain times bandwidth is constant for a compensated op-amp
+- The ideal output resistance is infinite :: it is zero
+- A non-inverting amplifier can have a gain of 0.5 :: its gain 1 + Rf/R1 is never below 1
+- The CMRR should be as small as possible :: it should be very large
+- A differentiator is better than an integrator against noise :: it makes high frequency noise larger
+= Match the op-amp quantity and its ideal value | Open loop gain ~ infinite | Output resistance ~ zero | Offset voltage ~ zero volt at the input | CMRR ~ infinite, common signals vanish | Slew rate ~ infinite, no speed limit
+> Arrange by falling absolute gain | non-inverting, Rf/R1 = 10 > inverting, Rf/R1 = 10 > inverting, Rf/R1 = 5 > voltage follower > inverting, Rf/R1 = 0.5 :: 11, 10, 5, 1 and 0.5
+@comparators-schmitt
++ A comparator works without negative feedback
++ A Schmitt trigger uses positive feedback
++ Hysteresis protects against noise
++ A Schmitt trigger turns a sine wave into a square wave
+- A zero crossing detector gives a sine wave :: it gives a square wave
+- The hysteresis is the sum of the two thresholds :: it is their difference
+- More hysteresis makes the circuit more sensitive to noise :: it makes it less sensitive
+- The output of a comparator is linear :: it has only two levels
+= Match the circuit and its use | Zero crossing detector ~ finds the moment when a wave is 0 | Window comparator ~ checks if a voltage is between two limits | Schmitt trigger ~ cleans a noisy slow signal | Peak detector ~ keeps the largest value
+> Arrange the working of an inverting Schmitt trigger for a rising and falling input | output is high > input passes the upper threshold > output goes low > input falls below the lower threshold > output goes high again :: two thresholds, one after the other
+@instrumentation-amp
++ The three op-amp type has the gain $1+2R/R_G$ (with a unity gain second stage)
++ It has a very high input resistance at both inputs
++ It has a high CMRR
++ The gain is set with one resistor
+- It is used to amplify common-mode signals :: it amplifies the difference and rejects the common part
+- A larger $R_G$ gives a larger gain :: the gain falls when $R_G$ grows
+- It has a high output resistance :: it is low
+- The input stage has a common-mode gain of 1000 :: the common-mode gain of the first stage is 1
+= Match the part of the three op-amp circuit and its job | Two input op-amps ~ high input resistance and gain | $R_G$ ~ sets the gain | Third op-amp ~ subtracts the two signals | Matched resistors ~ give a high CMRR
+> Arrange the way of the signal in a strain gauge system | strain > change of resistance > bridge voltage > instrumentation amplifier > filter > A/D converter :: amplify before you convert
+@multivibrators
++ An astable has no stable state
++ A monostable gives one pulse for each trigger
++ The 555 monostable pulse is 1.1RC
++ A clipper cuts off a part of a wave
+- A bistable has one stable state :: it has two, it is a flip-flop
+- The duty cycle of the simple 555 astable is below 50% :: it is above 50%, because charging goes through both resistors
+- A clamper changes the shape of the wave :: it only shifts the DC level
+- The 555 has comparators at 1/2 and 3/4 of the supply :: they are at 1/3 and 2/3
+= Match the circuit and its number of stable states or use | Astable ~ no stable state, clock generator | Monostable ~ one stable state, time delay | Bistable ~ two stable states, memory | Clamper ~ shifts the DC level | Clipper ~ cuts a part of the wave
+> Arrange the cycle of a 555 astable | capacitor charges > it reaches 2/3 of the supply > output goes low > capacitor discharges > it reaches 1/3 of the supply > output goes high :: it swings between the two comparators
+@pll
++ In lock the VCO frequency is equal to the input frequency
++ The lock range is larger than the capture range
++ A divider in the loop multiplies the frequency
++ A PLL can demodulate FM
+- The loop filter is a high pass filter :: it is a low pass filter
+- The phase detector gives a voltage that depends on the amplitude only :: it depends on the phase difference
+- In lock there is never a phase difference :: a small constant phase error can stay
+- The free-running frequency is the largest frequency of the VCO :: it is the frequency without a control voltage
+= Match the block of the PLL and its job | Phase detector ~ compares two phases | Low pass filter ~ keeps the slow error voltage | VCO ~ turns voltage into frequency | Divider by N ~ makes the output N times the input
+> Arrange the states of a PLL when a signal comes | free running > capture > pull-in > phase lock > tracking :: then it follows the input inside the lock range
+@active-filters
++ Each order adds 20 dB/decade of slope
++ A Butterworth filter is flat in the pass band
++ A Chebyshev filter has ripple but a steeper slope
++ An active filter needs no coil
+- An active filter can never have gain :: the op-amp can give gain
+- A second-order low pass falls with 20 dB/decade :: it falls with 40
+- A Butterworth filter of second order needs the gain 3 in the equal component Sallen-Key circuit :: it needs 1.586, 3 would oscillate
+- A notch filter passes only one frequency :: it stops one frequency
+= Match the filter and its feature | Butterworth ~ flat pass band | Chebyshev ~ ripple in the pass band | Bessel ~ best (linear) phase | Elliptic ~ ripple in both bands, steepest | All pass ~ changes only the phase
+> Arrange by steeper and steeper slope for the same order | Bessel > Butterworth > Chebyshev > elliptic :: flat phase is paid with a slow slope
+@vf-converters
++ In a V/F converter the output frequency is proportional to the input voltage
++ A V/F converter with a counter makes a simple A/D converter
++ Frequency signals can travel far without much error
++ An F/V converter can measure the speed of a motor
+- The output of a V/F converter is an analog voltage :: it is a train of pulses
+- An F/V converter needs no filter :: the pulses must be averaged
+- Noise on the amplitude destroys a frequency signal :: only the number of pulses counts
+- A charge balance converter gives more charge for each pulse when the input rises :: each pulse has the same charge, only their number rises
+= Match the circuit and an example of use | V/F converter ~ telemetry over a long line | F/V converter ~ tachometer | V/I converter ~ 4 to 20 mA loop | I/V converter ~ photodiode amplifier
+> Arrange the working of an F/V converter | input wave > comparator > one pulse of fixed size for each cycle > average with RC > DC voltage :: fixed pulses make the mean proportional to f

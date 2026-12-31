@@ -103,3 +103,11 @@ Alternate mode suits high frequencies.
 - spectrum analyser
 ~ Ones and zeros of a bus.
 = It records 16 or more channels as logic levels against time.
+? M The accelerating voltage of a CRO is doubled. The deflection sensitivity
++ becomes half
+- doubles
+- stays the same
+- becomes four times larger
+~ Faster electrons spend less time between the plates.
+= $S=\dfrac{L\,l_d}{2dE_a}$, so S is proportional to $1/E_a$.
+Double $E_a$ gives half the sensitivity (but a brighter spot).

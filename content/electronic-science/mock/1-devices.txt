@@ -1,0 +1,236 @@
+@energy-bands
++ In a direct gap semiconductor the top of the valence band and the bottom of the conduction band have the same k
++ Effective mass is inversely proportional to the curvature of the E-k curve
++ The band gap of silicon becomes smaller when the temperature rises
++ At 0 K an intrinsic semiconductor behaves like an insulator
++ GaAs is a direct gap material
+- Silicon is a direct gap material :: silicon has an indirect gap, so it gives almost no light
+- A sharply curved band gives a heavy electron :: a sharp curve means a small effective mass, a light electron
+- In a metal there is a wide gap between the filled and the empty states :: in a metal the bands overlap or are half filled
+- The band gap of GaAs is smaller than that of silicon :: GaAs has 1.42 eV and Si 1.12 eV
+= Match the material and its band gap at 300 K | Ge ~ 0.67 eV | Si ~ 1.12 eV | GaAs ~ 1.42 eV | GaP ~ 2.26 eV | GaN ~ 3.4 eV | InSb ~ 0.17 eV
+> Arrange by rising band gap | InSb > Ge > Si > GaAs > GaP > GaN :: 0.17, 0.67, 1.12, 1.42, 2.26 and 3.4 eV
+@fermi-carriers
++ At the Fermi level the probability of occupation is 1/2 for any temperature above 0 K
++ In equilibrium the product np is equal to $n_i^2$ also in doped material
++ The Fermi level of an n-type semiconductor lies above the middle of the gap
++ The Einstein relation is $D/\mu=kT/q$
++ With very heavy doping the Fermi level can enter the band, and the material is degenerate
+- Donors move the Fermi level towards the valence band :: donors move it up, towards the conduction band
+- In intrinsic silicon n is larger than p :: in intrinsic material n = p
+- The mobility rises when the doping rises :: more impurity atoms scatter the carriers, so the mobility falls
+- Drift current needs a concentration gradient :: drift needs an electric field, diffusion needs a gradient
+= Match the quantity and its expression | n ~ $N_ce^{-(E_c-E_F)/kT}$ | Conductivity ~ $q(n\mu_n+p\mu_p)$ | Drift current of electrons ~ $qn\mu_n\mathcal E$ | Diffusion current of electrons ~ $qD_n\,dn/dx$ | Hall coefficient of p-type ~ $1/qp$ | Diffusion length ~ $\sqrt{D\tau}$
+> Arrange by rising electron mobility at 300 K | Si > Ge > GaAs > InAs > InSb :: about 1400, 3900, 8500, 33000 and 78000 cm²/V·s
+@pn-junction
++ The depletion layer is wider on the lightly doped side
++ Reverse bias makes the depletion layer wider
++ The reverse saturation current about doubles for each 10 °C
++ Diffusion capacitance is important in forward bias
++ The built-in potential rises with doping
+- Forward bias raises the potential barrier :: forward bias lowers the barrier
+- The junction capacitance rises when the reverse voltage rises :: the layer becomes wider, so the capacitance falls
+- The dynamic resistance of a diode rises with the forward current :: $r_d=\eta V_T/I$ falls with the current
+- In equilibrium the Fermi level changes across the junction :: in equilibrium the Fermi level is flat everywhere
+= Match the part of a p-n junction and its formula | Built-in potential ~ $V_T\ln(N_AN_D/n_i^2)$ | Dynamic resistance ~ $\eta V_T/I$ | Junction capacitance ~ $\varepsilon A/W$ | Diffusion capacitance ~ $\tau I/\eta V_T$ | Diode current ~ $I_0(e^{V/\eta V_T}-1)$
+> Arrange the steps that form a junction | p and n regions touch > carriers diffuse across > ions are left without cover > an electric field grows > drift balances diffusion :: diffusion starts it, and the field of the ions stops it
+@zener-tunnel
++ Zener breakdown happens in heavily doped junctions
++ Avalanche breakdown has a positive temperature coefficient
++ A tunnel diode has a region of negative resistance
++ A Zener diode is used in reverse bias as a voltage reference
+- Zener breakdown has a positive temperature coefficient :: it is negative, because the gap becomes smaller with heat
+- Avalanche breakdown needs a very thin depletion layer :: it needs a wide layer, where carriers can gain energy
+- A tunnel diode has light doping on both sides :: both sides are very heavily doped
+- A diode is destroyed each time it goes into breakdown :: it is safe while the current is limited
+= Match the diode and its main use | Zener diode ~ voltage regulation | Tunnel diode ~ very fast switching and oscillators | Varactor ~ electronic tuning | Schottky diode ~ fast rectifier with low drop | PIN diode ~ microwave switch | LED ~ light source
+> Arrange the points of a tunnel diode curve as the forward voltage rises | origin > peak point > negative resistance region > valley point > normal diode current :: tunnelling grows, then falls, then diffusion takes over
+@metal-semiconductor
++ A Schottky diode is a majority carrier device
++ A Schottky diode has a lower forward drop than a silicon p-n diode
++ An ohmic contact has a linear I-V curve in both directions
++ Heavy doping under the metal gives an ohmic contact by tunnelling
+- A Schottky diode stores many minority carriers :: it has almost no minority storage, so it is fast
+- For an n-type semiconductor a metal with a smaller work function gives a rectifying contact :: $\phi_m<\phi_s$ gives an ohmic contact on n-type
+- The reverse leakage of a Schottky diode is smaller than that of a p-n diode :: it is larger
+- An ohmic contact must have a high barrier :: it needs a very low or very thin barrier
+= Match the contact property and its expression | Schottky barrier on n-type ~ $\phi_m-\chi$ | Built-in potential ~ $\phi_m-\phi_s$ | Thermionic current ~ $A^*T^2e^{-\phi_B/kT}$ | Image force lowering ~ $\sqrt{q\mathcal E/4\pi\varepsilon}$ | Specific contact resistance ~ $(dJ/dV)^{-1}$ at V = 0
+> Arrange by rising forward voltage at the same current | Germanium Schottky contact > silicon Schottky diode > silicon p-n diode > GaAs LED (infrared) > blue GaN LED :: about 0.15, 0.3, 0.7, 1.2 and 3 V
+@jfet
++ A JFET is a voltage controlled device
++ A JFET works with majority carriers only
++ The gate junction of a JFET is reverse biased
++ $I_D=I_{DSS}(1-V_{GS}/V_P)^2$ holds in saturation
+- A JFET is normally off :: with $V_{GS}=0$ it conducts $I_{DSS}$, it is normally on
+- The input resistance of a JFET is lower than that of a BJT :: it is much higher, because the gate junction is reverse biased
+- At pinch-off the drain current becomes zero :: the current stays nearly constant
+- $g_m$ is largest near the pinch-off gate voltage :: it is largest at $V_{GS}=0$
+= Match the JFET quantity and its expression | Transconductance ~ $g_{m0}(1-V_{GS}/V_P)$ | $g_{m0}$ ~ $2I_{DSS}/\lvert V_P\rvert$ | Amplification factor ~ $g_mr_d$ | Gain of the common source stage ~ $-g_mR_D$ | Pinch-off voltage ~ $qN_Da^2/2\varepsilon$
+> Arrange by rising input resistance | common base BJT > common emitter BJT > emitter follower > JFET > MOSFET :: some ohms, kilo-ohms, hundreds of kilo-ohms, 10⁹ and more than 10¹² Ω
+@mosfet-basics
++ An enhancement MOSFET has no channel at zero gate voltage
++ In saturation the drain current of a long channel device depends on $(V_{GS}-V_T)^2$
++ The body effect raises the threshold voltage of an nMOS
++ The gate current is almost zero, because of the oxide
++ In the triode region a MOSFET can work as a voltage controlled resistor
+- An nMOS is made in an n-type substrate :: it needs a p-type substrate
+- A MOSFET is in saturation when $V_{DS}$ is smaller than $V_{GS}-V_T$ :: that is the triode region
+- A thicker oxide gives a larger $C_{ox}$ :: $C_{ox}=\varepsilon/t$, so a thicker oxide gives less
+- A depletion MOSFET can work only with a positive gate voltage :: it works with both signs
+= Match the MOS condition and the surface of a p-type substrate | Negative gate voltage ~ accumulation of holes | Small positive gate voltage ~ depletion | Gate voltage above threshold ~ inversion layer of electrons | Flat-band voltage ~ no band bending
+> Arrange the states of a p-type MOS capacitor as the gate voltage rises | accumulation > flat band > depletion > weak inversion > strong inversion :: holes come, then leave, then electrons collect
+@low-dimensional
++ In a quantum well the carriers are free in two directions
++ In a quantum dot the density of states is a set of separate lines
++ In a HEMT the electrons are kept away from their donors
++ The energy of a level in a well is proportional to $1/L^2$
+- A quantum wire confines the carriers in one direction :: it confines them in two directions, they are free in one
+- The density of states of a quantum well is a parabola :: it is a staircase, bulk material has the parabola
+- A smaller quantum dot emits light of a longer wavelength :: a smaller dot has a larger gap, so the light is bluer
+- A HEMT uses the junction of two pieces of the same material :: it uses a heterojunction such as AlGaAs/GaAs
+= Match the structure and its density of states | Bulk ~ rises as $\sqrt E$ | Quantum well ~ staircase | Quantum wire ~ falls as $1/\sqrt E$ after each level | Quantum dot ~ separate lines
+> Arrange by falling number of free directions of the carriers | bulk crystal > quantum well > quantum wire > quantum dot :: 3, 2, 1 and 0
+@solar-cell
++ The fill factor is $V_mI_m/V_{oc}I_{sc}$
++ $V_{oc}$ falls when the temperature rises
++ $I_{sc}$ is nearly proportional to the light
++ A small series resistance is good for the fill factor
+- A small shunt resistance is good for a solar cell :: the shunt resistance should be very high
+- The fill factor of a good cell is above 1 :: it is always less than 1, about 0.7 to 0.85
+- $V_{oc}$ is proportional to the light :: it rises only with the logarithm of the light
+- A solar cell works in the first quadrant :: it works in the fourth quadrant, because it gives power
+= Match the solar cell quantity and its meaning | $V_{oc}$ ~ voltage with no load | $I_{sc}$ ~ current with zero voltage | Fill factor ~ how square the I-V curve is | Efficiency ~ $V_{oc}I_{sc}FF/P_{in}$ | Series resistance ~ loss in contacts and bulk
+> Arrange the events in a solar cell | light enters > electron-hole pairs are made > carriers reach the junction > the field separates them > current flows in the load :: generation, collection, separation, then use
+@led-lcd
++ An LED emits light by recombination of injected carriers
++ An LCD does not make light, it controls light
++ The wavelength of an LED is about 1.24/Eg µm, with Eg in eV
++ An LCD needs very little power
+- An LED works in reverse bias :: it works in forward bias
+- An LCD should be driven with DC :: DC damages the liquid crystal, so AC is used
+- Silicon is the usual material of LEDs :: silicon has an indirect gap
+- An LED gives coherent light :: LED light is incoherent, a laser is coherent
+= Match the LED material and the colour | GaAs ~ infrared | GaAsP ~ red | GaP ~ green | InGaN ~ blue | AlGaN ~ ultraviolet
+> Arrange by rising wavelength | AlGaN ultraviolet LED > InGaN blue LED > GaP green LED > GaAsP red LED > GaAs infrared LED :: about 350, 460, 560, 650 and 870 nm
+@emerging-materials
++ Graphene is one layer of carbon atoms in a honeycomb lattice
++ Pure graphene has zero band gap
++ A carbon nanotube can be a metal or a semiconductor, depending on how it is rolled
++ SiC is used for high voltage and high temperature devices
++ ZnO has a wide gap of about 3.3 eV and is piezoelectric
+- Graphene has a wide band gap :: its gap is zero
+- SiC has a smaller band gap than silicon :: it is about 3.2 eV for 4H-SiC, much larger
+- An armchair nanotube is a semiconductor with a wide gap :: armchair tubes are metallic
+- The heat conductivity of SiC is lower than that of silicon :: it is about three times higher
+= Match the material and its special property | Graphene ~ very high mobility and zero gap | Carbon nanotube ~ rolled sheet of carbon | ZnO ~ transparent and piezoelectric | SiC ~ high breakdown field | GaN ~ blue light and power switches
+> Arrange by rising band gap | graphene > silicon > 4H-SiC > ZnO > GaN :: 0, 1.12, 3.26, 3.3 and 3.4 eV
+@crystal-growth
++ In the Czochralski method a seed is pulled from the melt
++ The float zone method gives purer silicon, because there is no crucible
++ Epitaxy is the growth of a crystal layer on a crystal
++ MBE works in ultra high vacuum
+- Czochralski silicon has less oxygen than float zone silicon :: the quartz crucible gives it more oxygen
+- In homoepitaxy the layer and the substrate are different materials :: that is heteroepitaxy
+- MBE grows layers faster than vapour phase epitaxy :: MBE is very slow, about 1 µm an hour
+- An impurity with a segregation coefficient below 1 collects in the solid :: it stays in the melt
+= Match the growth method and its feature | Czochralski ~ pulling from a crucible | Float zone ~ moving a molten zone, no crucible | Bridgman ~ slow cooling in a boat | MBE ~ atomic beams in high vacuum | MOCVD ~ metal-organic gases
+> Arrange the way from sand to wafer | quartz sand > metallurgical silicon > trichlorosilane > electronic grade polysilicon > single crystal ingot > polished wafer :: purify as a gas, then grow, then cut
+@oxidation-lithography
++ Dry oxidation gives a denser oxide than wet oxidation
++ Wet oxidation is faster than dry oxidation
++ A positive resist becomes soluble where light hits it
++ A shorter wavelength prints smaller lines
+- For a thick oxide the growth is linear in time :: it is parabolic, thickness goes as $\sqrt t$
+- The oxide growth uses no silicon :: about 0.44 of the oxide thickness of silicon is used
+- Contact printing keeps the mask clean for a long time :: the contact damages the mask
+- Electron beam lithography is the fastest method for mass production :: it writes point by point, so it is slow
+= Match the lithography source and its wavelength | Hg g-line ~ 436 nm | Hg i-line ~ 365 nm | KrF laser ~ 248 nm | ArF laser ~ 193 nm | EUV ~ 13.5 nm
+> Arrange the steps of photolithography | clean the wafer > coat the resist > soft bake > expose through the mask > develop > hard bake :: bake once before the light and once after the developer
+@doping-etching
++ Ion implantation controls the dose very exactly
++ After implantation the wafer must be annealed
++ Wet etching is usually isotropic
++ Plasma etching with ions can give vertical walls
+- Constant source diffusion gives a Gaussian profile :: it gives a complementary error function
+- Diffusion needs a lower temperature than implantation :: diffusion needs about 1000 °C, implantation works near room temperature
+- Heavier ions go deeper at the same energy :: heavier ions stop earlier
+- KOH etches all silicon planes at the same speed :: it is very slow on (111) planes
+= Match the etchant and what it removes | HF ~ SiO₂ | Hot phosphoric acid ~ Si₃N₄ | KOH ~ silicon, along crystal planes | Oxygen plasma ~ photoresist | Chlorine plasma ~ aluminium
+> Arrange the steps of ion implantation | ionise the gas > extract the ions > select the mass > accelerate > scan the wafer > anneal :: the magnet picks the right ion before the full energy
+@metallization
++ Aluminium sticks well to SiO₂
++ Copper has a lower resistance than aluminium
++ Electromigration is the movement of metal atoms by the current
++ LOCOS makes a thick field oxide between devices
+- Trench isolation needs more area than LOCOS :: trenches need less area, there is no bird's beak
+- Aluminium with 1% silicon causes more spikes :: the silicon stops aluminium spikes
+- Copper lines are made by plasma etching :: copper is hard to etch, so the damascene method is used
+- Gold is used for the field oxide :: gold is used for bonding wires
+= Match the method and its purpose | LOCOS ~ isolation by local oxide | Damascene ~ copper lines | Sputtering ~ metal deposition | Thermosonic bonding ~ gold wire to pad | Silicide ~ low resistance of gate and source
+> Arrange the last steps of making a chip | metallisation > passivation > wafer test > dicing > die attach > wire bonding > packaging :: test first, so bad chips are not packed
+@thin-films
++ Sputtering uses heavy ions that knock atoms out of a target
++ CVD makes the film by a chemical reaction on the wafer
++ In vacuum evaporation the mean free path must be long
++ LPCVD gives good step coverage
+- Thermal evaporation is good for metals with a very high melting point :: they need an electron beam
+- Sputtering works in ultra high vacuum without gas :: it needs argon gas
+- PECVD needs a higher temperature than LPCVD :: the plasma allows a lower temperature
+- Thin film transistors need a crystal wafer :: they are made on glass
+= Match the film and its use | Polysilicon ~ MOS gate | Si₃N₄ ~ mask against oxidation, passivation | SiO₂ ~ insulator between metals | ITO ~ transparent electrode | Amorphous silicon ~ transistors of a display
+> Arrange by falling working pressure | atmospheric CVD > LPCVD > sputtering > thermal evaporation > MBE :: 760 torr, about 1, 10⁻², 10⁻⁶ and 10⁻¹⁰ torr
+@characterization
++ XRD uses Bragg's law $2d\sin\theta=n\lambda$
++ SEM shows the surface with secondary electrons
++ TEM needs a very thin sample
++ EDX tells which elements are present
+- XRD shows a photograph of the surface :: it shows the crystal structure
+- SEM has a better resolution than TEM :: TEM is better, below 0.1 nm
+- EDX is best for hydrogen :: it cannot see the lightest elements
+- The peaks of XRD become narrower for very small crystals :: they become wider (Scherrer)
+= Match the tool and what it tells | XRD ~ crystal structure and lattice constant | SEM ~ shape of the surface | TEM ~ atoms inside a thin slice | EDX ~ elements in the sample | Four-point probe ~ sheet resistance | Hall effect ~ carrier type and mobility
+> Arrange by better and better resolution | eye > optical microscope > SEM > TEM :: about 0.1 mm, 200 nm, 1 nm and 0.05 nm
+@mos-inverter
++ A CMOS inverter uses almost no static power
++ The CMOS output swings from 0 to $V_{DD}$
++ In the middle of the curve both transistors are saturated
++ The pMOS is made wider, because holes are slower
+- In a CMOS inverter the nMOS connects the output to $V_{DD}$ :: the pMOS connects it to $V_{DD}$, the nMOS to ground
+- Dynamic power does not depend on frequency :: $P=\alpha CV^2f$
+- The noise margin for high is $V_{IL}-V_{OL}$ :: that is the low one, $NM_H=V_{OH}-V_{IH}$
+- An nMOS passes a strong 1 :: it passes a strong 0 and a weak 1
+= Match the inverter input and the state of the two transistors | $V_{in}=0$ ~ nMOS off, pMOS linear | $V_{in}$ a little above $V_{Tn}$ ~ nMOS saturated, pMOS linear | $V_{in}=V_{DD}/2$ ~ both saturated | $V_{in}$ near $V_{DD}-\lvert V_{Tp}\rvert$ ~ nMOS linear, pMOS saturated | $V_{in}=V_{DD}$ ~ nMOS linear, pMOS off
+> Arrange the steps of an n-well CMOS process | n-well > field oxide > gate oxide > polysilicon gate > source and drain implants > contacts and metal :: the gate comes before the source and drain, so it lines up by itself
+@mos-scaling
++ In constant field scaling the power density stays the same
++ In constant field scaling the delay becomes smaller by 1/S
++ DIBL lowers the threshold when the drain voltage rises
++ High-k gate materials reduce the tunnel current
+- In constant field scaling the doping falls by 1/S :: the doping rises by S
+- In constant voltage scaling the power density falls :: it rises by $S^3$
+- A FinFET has a gate on one side only :: the gate goes around three sides of the fin
+- The subthreshold swing can be 20 mV/decade in a normal MOSFET at 300 K :: the limit is 60 mV/decade
+= Match the quantity and its factor in constant field scaling | Length, width, oxide thickness ~ 1/S | Doping ~ S | Power for each gate ~ $1/S^2$ | Power density ~ 1 | Number of devices in the same area ~ $S^2$
+> Arrange by falling channel length (technology in time) | 10 µm > 1 µm > 180 nm > 45 nm > 7 nm :: 1971, about 1985, 1999, 2007 and 2018
+@ccd
++ A CCD stores charge in potential wells under MOS gates
++ The charge moves when the voltages of neighbouring gates change
++ A CCD works in deep depletion
++ The transfer efficiency must be very near 1
+- A CCD can hold its charge for hours :: thermal carriers fill the wells within seconds
+- A CCD reads all pixels at the same moment through own amplifiers :: that is a CMOS sensor, a CCD shifts to one amplifier
+- A buried channel CCD is slower than a surface channel CCD :: it is faster, there are no surface traps
+- One clock voltage is enough for a simple CCD with symmetric gates :: it needs at least three phases
+= Match the CCD word and its meaning | Potential well ~ place under a gate that holds charge | Transfer efficiency ~ part of the charge that moves on | Dark current ~ charge made by heat | Three-phase clock ~ gives the direction of the shift | Buried channel ~ charge moves below the surface
+> Arrange the working of a CCD camera | light makes electrons > wells collect them > rows shift down > the last row shifts sideways > an amplifier gives a voltage :: collect, shift, read
+@vlsi-layout
++ In a stick diagram red over green makes a transistor
++ Lambda rules can be scaled to a new technology
++ Design rules give the smallest widths and spaces
++ In CMOS the pull-up and pull-down networks are duals of each other
+- Micron rules are the same for all technologies :: they are absolute values for one process
+- Metal is drawn in green :: metal 1 is blue, n-diffusion is green
+- A 2-input CMOS NAND has two nMOS in parallel :: they are in series, the pMOS are in parallel
+- A full-custom design is the quickest to finish :: it takes the longest, but gives the smallest chip
+= Match the layer and its usual colour | n-diffusion ~ green | Polysilicon ~ red | Metal 1 ~ blue | Contact ~ black | p-diffusion ~ yellow or brown
+> Arrange by falling design effort | full custom > standard cell > gate array > FPGA :: each step uses more ready-made parts

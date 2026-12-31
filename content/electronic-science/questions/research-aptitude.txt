@@ -242,3 +242,11 @@ A smaller value means more consistent marks.
 - simple random sampling of students
 ~ Whole groups are taken.
 = Schools are clusters. The clusters are chosen at random and everybody in them is studied.
+? M Which view belongs to post-positivism?
++ reality exists, but we can know it only partly and must keep testing
+- there is no reality, only opinions
+- one careful measurement proves a theory for ever
+- research needs no evidence
+~ It is a more careful form of positivism.
+= Positivism: one reality that can be measured without influence.
+Post-positivism keeps the reality but accepts that every observer can be wrong, so theories stay open to tests.

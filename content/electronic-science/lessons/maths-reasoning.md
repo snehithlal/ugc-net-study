@@ -61,6 +61,45 @@ The average of 5 numbers is 20. One more number makes the average 22. Find it.
 New total $=6\times22=132$. Old total $=100$. The number is $\mathbf{32}$.
 :::
 
+## Interest and discount
+
+$P$ = principal (the money given), $r$ = rate in % a year, $t$ = years.
+
+**Simple interest** is always counted on the first amount:
+
+$$SI=\frac{P\,r\,t}{100}$$
+
+**Compound interest** is counted on the amount **with** the earlier interest:
+
+$$A=P\left(1+\frac r{100}\right)^t\qquad CI=A-P$$
+
+- For two years: $CI-SI=P\left(\dfrac r{100}\right)^2$.
+- Half-yearly: use $r/2$ and $2t$.
+- **Doubling:** with simple interest $t=100/r$ years. With compound interest about $72/r$ years.
+
+::: example simple and compound
+**Question.** ₹10,000 for 2 years at 10%. Find both kinds of interest.
+
+**Simple:** $\dfrac{10000\times10\times2}{100}=\mathbf{₹2000}$.
+
+**Compound:** $10000\times1.1\times1.1=12100$, so the interest is $\mathbf{₹2100}$.
+
+The difference, ₹100, is the interest on the first year's interest.
+:::
+
+**Discount** is counted on the **marked price** (the price on the label). Profit is counted on the cost price.
+
+- Selling price $=$ marked price $\times\left(1-\dfrac d{100}\right)$.
+- Two discounts of $a\%$ and $b\%$ together: $a+b-\dfrac{ab}{100}$. So 20% and 10% are **28%**, not 30%.
+
+::: example marked price
+**Question.** A shop marks a book 40% above cost and gives 20% discount. Find the profit.
+
+Let the cost be 100. Marked price 140. Selling price $140\times0.8=112$. Profit $\mathbf{12\%}$.
+:::
+
+**Fractions and proportion:** to compare two fractions, multiply crosswise: $\frac37$ or $\frac49$? $3\times9=27$, $4\times7=28$, so $\frac49$ is larger. In a proportion $a:b=c:d$ we have $ad=bc$. **Direct:** more goods, more cost. **Inverse:** more workers, fewer days.
+
 ## Time, work and speed
 
 **Work:** if A takes $a$ days and B takes $b$ days, together they take
@@ -78,6 +117,22 @@ Go at 40 km/h and return at 60 km/h. $\frac{2\times40\times60}{100}=\mathbf{48\ 
 ::: example trains
 A 150 m train at 54 km/h passes a pole. $54\times5/18=15$ m/s. Time $=150/15=\mathbf{10\ s}$. To pass a 150 m platform it must cover 300 m: 20 s.
 :::
+
+## Relationships
+
+Draw a small family tree: men as squares, women as circles, a line down for each child. Start from the person who is **speaking**.
+
+::: example who is she?
+**Question.** Pointing to a girl, Ravi says: "She is the only daughter of my mother's father's son." How is she related to Ravi?
+
+**Step 1.** My mother's father = my grandfather.
+
+**Step 2.** His son = my mother's brother = my uncle.
+
+**Step 3.** His daughter = my **cousin**.
+:::
+
+Words to know: *maternal* = from the mother's side, *paternal* = from the father's side, *sibling* = brother or sister, *spouse* = husband or wife.
 
 ## Directions, clocks and calendars
 

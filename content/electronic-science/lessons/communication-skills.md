@@ -48,6 +48,12 @@ Linear: no feedback. Interactive: feedback. Transactional: both at once.
 
 **In organisations:** **downward** (boss → staff), **upward** (reports), **horizontal** (same level), **diagonal**. **Formal** follows the lines; **informal = grapevine**: quick, often wrong in part.
 
+**Inter-cultural communication** is between people of different cultures. The same thumb or nod can mean something else. **High-context** cultures (India, Japan) say much between the lines; **low-context** cultures (Germany, USA) say it directly (Edward Hall). **Ethnocentrism**, judging others by our own customs, is the largest barrier. What helps: ask, listen, avoid slang, do not judge quickly.
+
+**Group communication** happens in a small group with one purpose: a committee, a seminar, a project team. It gives more ideas and shared decisions. Its dangers are **groupthink** (nobody dares to disagree) and **social loafing** (some let the others work).
+
+**Characteristics of communication:** it needs at least two sides, it is a process that goes on, it has a purpose, it can be with or without words, and it cannot be taken back.
+
 ## What stands in the way
 
 | Barrier | Example |

@@ -94,11 +94,37 @@ In the original 1956 version, the top was *Evaluation*, just above *Synthesis*.
 Class of 200, one hour, a new theory: **lecture**, with questions. Class of 15, a topic with many opinions: **discussion**. A skill such as soldering: **demonstration, then practice**.
 :::
 
+**Offline and online methods**
+
+| | Offline (in the room) | Online |
+|---|---|---|
+| Teacher-centred | lecture, demonstration | recorded lecture, webinar |
+| Learner-centred | discussion, seminar, laboratory, field trip | forum, group work in a shared file, self-paced course |
+| Good for | contact, practical work | any place, any time, very many learners |
+| Weak point | place and time are fixed | needs network and self-discipline |
+
+**SWAYAM** has free courses, **SWAYAM PRABHA** has TV channels for places with weak internet, and a **MOOC** is an online course open to everybody.
+
 ## What affects teaching
 
 Teacher (knowledge, attitude), learner (readiness, interest), support material, facilities, environment and institution. The most important single need for learning is a learner who is **motivated and ready**.
 
 **Teaching aids** help when they are simple, relevant and used at the right moment. **Edgar Dale's cone of experience** puts direct, purposeful experience at the base and words at the top.
+
+**Factors affecting teaching** (the syllabus names six groups):
+
+| Factor | Example |
+|---|---|
+| **Teacher** | knowledge, clear speech, fairness |
+| **Learner** | readiness, interest, earlier knowledge |
+| **Support material** | books, models, charts, videos |
+| **Instructional facilities** | laboratory, library, projector |
+| **Learning environment** | light, silence, friendly mood, no fear |
+| **Institution** | timetable, rules, support of the head |
+
+**Teaching support system:** *traditional* (blackboard, chart, model, textbook), *modern* (projector, film, language laboratory), *ICT based* (smart board, LMS, simulation, virtual lab).
+
+**Learners differ in four ways:** *academic* (marks, study habits), *social* (family, friends, language), *emotional* (confidence, fear, control of feelings), *cognitive* (memory, attention, reasoning).
 
 ## Evaluation
 

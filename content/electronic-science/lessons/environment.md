@@ -21,29 +21,57 @@ In March 1973, workers came to a mountain village in what is now Uttarakhand to 
 | 2021 | Glasgow: India's net zero by **2070** |
 | 2022 | Montreal: protect 30% of land and sea by 2030 |
 
+**The 8 MDGs (Millennium Development Goals, 2000 to 2015):** 1 poverty and hunger, 2 primary education, 3 gender equality, 4 child mortality, 5 health of mothers, 6 HIV/AIDS, malaria and other diseases, 7 environment, 8 global partnership.
+
 **The 17 SDGs in order:** 1 no poverty, 2 zero hunger, 3 health, 4 **quality education**, 5 gender equality, 6 water, 7 clean energy, 8 work and growth, 9 industry and innovation, 10 less inequality, 11 cities, 12 responsible consumption, 13 **climate action**, 14 life below water, 15 life on land, 16 peace and justice, 17 partnerships.
+
+**Anthropogenic** = caused by people: burning coal, cutting forests, farming with much fertiliser, mining, building cities. **Problems by size:** *local* (waste, noise, dirty river), *regional* (acid rain, smoke from burning fields), *global* (climate change, ozone hole, loss of species).
 
 **Approaches:** *anthropocentric* (man first), *ecocentric* (nature first). **Ecological footprint:** land needed for our way of life. **Carbon footprint:** greenhouse gases we cause.
 
 ## Pollution
 
-**Air**
+**Air pollution**
 
 - **Primary** pollutants come directly: CO, SO₂, NO, dust. **Secondary** form in the air: **ozone**, PAN, acid rain, smog.
 - **PM2.5**: smaller than 2.5 µm; goes deep into the lungs. **CO** binds to haemoglobin. **SO₂, NOₓ → acid rain** (pH below 5.6).
 - **Photochemical smog** (Los Angeles): NOₓ + hydrocarbons + sunlight. **Classical smog** (London): smoke + fog + SO₂.
 - **AQI India** has 8 pollutants: PM10, PM2.5, NO₂, SO₂, CO, O₃, NH₃, Pb. 0 to 50 good; 401 to 500 severe.
 
-**Water**
+**Water pollution**
 
 - **BOD** (biochemical oxygen demand): high BOD = dirty. **DO** = dissolved oxygen: high = clean.
 - **Eutrophication:** fertiliser → algae → no oxygen → dead fish.
 - Mercury → **Minamata**; cadmium → **Itai-itai**; arsenic → black foot; fluoride → teeth and bones; nitrate → blue baby.
 - **Biomagnification:** DDT grows along the food chain.
 
-**Noise** (dB): day limits: industry 75, commercial 65, homes **55**, silence zone 50; night 45 for homes.
+**Noise pollution** (dB): day limits: industry 75, commercial 65, homes **55**, silence zone 50; night 45 for homes.
 
-**Solid waste:** reduce, reuse, recycle. E-waste: lead, mercury, cadmium. **Radioactive** waste.
+**Soil pollution:** pesticides, too much fertiliser, plastic, heavy metals, salt from too much watering. The soil loses life and harvest. Cure: organic farming, crop rotation, **bioremediation** (microbes or plants clean the soil).
+
+**Kinds of waste**
+
+| Waste | Example | What to do |
+|---|---|---|
+| **Solid** | paper, plastic, food | reduce, reuse, recycle; compost; landfill last |
+| **Liquid** | sewage, factory water | treatment plant (STP, ETP) before the river |
+| **Biomedical** | needles, blood, expired medicine | separate by colour, burn or sterilise (Rules of 2016) |
+| **Hazardous** | acids, solvents, batteries | special sealed sites |
+| **E-waste** | phones, computers (lead, mercury, cadmium) | the producer must take back (**EPR**) |
+| **Radioactive** | from reactors and hospitals | seal and store for very long |
+
+**Colours for biomedical waste:** **yellow**: body parts, dressings with blood, old medicines. **Red**: plastic such as tubes and syringes without needles. **White**: needles and blades. **Blue**: glass and metal implants.
+
+**Pollution and health**
+
+| Pollutant | Harms |
+|---|---|
+| PM2.5 | lungs and heart |
+| CO | blood cannot carry oxygen |
+| SO₂, NO₂, ozone | asthma, cough |
+| Lead | brain, above all of children |
+| Noise | hearing, sleep, blood pressure |
+| Germs in water | cholera, typhoid, hepatitis A |
 
 ## Climate change
 
@@ -65,11 +93,17 @@ In March 1973, workers came to a mountain village in what is now Uttarakhand to 
 
 In November 2026, about **56%** of India's installed power capacity was non-fossil (solar the largest, about 180 GW), but coal still produces most of the electricity. **International Solar Alliance:** India and France, 2015; seat in Gurugram.
 
+**Each source in one line:** **Solar:** clean, only by day. **Wind:** good on coasts (Tamil Nadu, Gujarat). **Hydro:** cheap and quick to start, but large dams move people. **Geothermal:** heat from the earth (Puga valley, Ladakh). **Biomass:** wood, dung, crop waste; biogas is mostly **methane**. **Nuclear:** little CO₂, but dangerous waste.
+
+**Soil and forests are resources too.** One centimetre of soil needs hundreds of years to form. Forests hold soil and water and store carbon. India's forest and tree cover is about **25%** of the land (India State of Forest Report 2023); the aim of the forest policy is 33%.
+
+**Climate change is not only a matter of nature.** *Economic side:* lost harvests, damaged houses. *Social side:* the poor cause the least and suffer the most. *Political side:* rich countries have polluted longest, so they should do and pay more: **common but differentiated responsibilities** (Rio 1992).
+
 ## Life and disasters
 
 - **Biodiversity hotspots in India:** Himalaya, Western Ghats, Indo-Burma, Sundaland (Nicobar).
 - *In situ:* national parks, biosphere reserves. *Ex situ:* zoos, seed banks.
-- **Natural disasters:** earthquake (Richter, magnitude), cyclone, flood, drought, tsunami, landslide. Cycle: prevention → preparedness → response → recovery. **NDMA** (Disaster Management Act, **2005**; chair: Prime Minister).
+- **Natural disasters:** earthquake (Richter, magnitude), cyclone, flood, drought, tsunami, landslide. Cycle: prevention → preparedness → response → recovery. **Mitigation** makes the damage smaller **before** it happens: strong buildings for earthquakes, warning systems and shelters for cyclones, mangroves for tsunamis, dams and drains for floods, trees on slopes for landslides. **NDMA** (Disaster Management Act, **2005**; chair: Prime Minister).
 
 **Laws:** Wildlife 1972, Water 1974, Air 1981, **Environment (Protection) Act 1986** (after Bhopal, 1984), Biodiversity 2002, **National Green Tribunal 2010**. **EIA** = environmental impact assessment, before large projects. **National Action Plan on Climate Change** 2008: 8 missions.
 

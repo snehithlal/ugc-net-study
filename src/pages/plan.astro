@@ -6,13 +6,13 @@ import { url } from '../lib/url.mjs';
 const order = ['u0', 'u1', 'u2', 'u3', 'u4', 'u5', 'u6', 'u7', 'u8', 'u9', 'u10'];
 const p2 = order.flatMap((id) => units.find((u) => u.id === id).topics), p1 = units.find((u) => u.paper === 1).topics;
 const weeks = Array.from({ length: 20 }, (_, i) => [...p2.slice(Math.round(i * p2.length / 20), Math.round((i + 1) * p2.length / 20)), ...(i % 2 ? [p1[(i - 1) / 2]] : [])]);
-const last = ['Revise units 1 to 5 from the one-minute sheets. One Paper 1 mock.', 'Revise units 6 to 10. One Paper 2 mock.', 'Two full exams of 3 hours. Redo every question you got wrong.', 'Light revision, formulas and rest.'];
+const last = ['Revise units 1 to 5 from the one-minute sheets. Mock exams 4 and 5.', 'Revise units 6 to 10. Mock exams 6 and 7.', 'Mock exams 8 and 9. Redo every question you got wrong.', 'Mock exam 10 at the start of the week. Then light revision, formulas and rest.'], mid = { 10: 1, 14: 2, 18: 3 };
 ---
 <Layout title="Study plan" page="plan">
   <h1>A 24-week plan</h1>
   <p class="lede">It takes about 90 minutes a day, five days a week. Keep the weekend for revision and rest. Change the start date and the weeks move with it.</p>
   <label class="find">Start date<input id="start" type="date" /></label>
   <p class="fine">The June 2027 exam dates are not announced. Last year the June exam began on 22 June.</p>
-  <ol class="weeks">{weeks.map((w, i) => <li data-week={i}><h2>Week {i + 1}<small></small></h2><ul>{w.map((t) => <li><a href={url(`learn/${t.slug}/`)} data-topic={t.slug}>{t.title}</a></li>)}</ul></li>)}
-    {last.map((s, i) => <li data-week={20 + i}><h2>Week {21 + i}<small></small></h2><p>{s}</p></li>)}</ol>
+  <ol class="weeks">{weeks.map((w, i) => <li data-week={i}><h2>Week {i + 1}<small></small></h2><ul>{w.map((t) => <li><a href={url(`learn/${t.slug}/`)} data-topic={t.slug}>{t.title}</a></li>)}{mid[i + 1] && <li><a href={url('mock/')}><b>Mock exam {mid[i + 1]}</b></a></li>}</ul></li>)}
+    {last.map((s, i) => <li data-week={20 + i}><h2>Week {21 + i}<small></small></h2><p>{s} {<a href={url('mock/')}>Open the mock exams</a>}</p></li>)}</ol>
 </Layout>

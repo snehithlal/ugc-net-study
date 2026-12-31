@@ -43,6 +43,10 @@ That is research: not to believe, not to laugh, but to **test fairly**. The "sup
 | large random sample | small, chosen sample |
 | **positivism**: one reality, objective | **interpretivism**: many realities |
 
+**Positivism and post-positivism.** A positivist says: there is one reality, and the researcher can measure it without any influence. A **post-positivist** (Popper, Kuhn) is more careful: there is a reality, but we see it only **partly**, because every observer has a point of view. So we never prove a theory for ever. We test it again and again, use several methods, and accept it only **for now**.
+
+**Research has these characteristics:** systematic, objective, logical, based on evidence (**empirical**), can be repeated (**replicable**), open to criticism.
+
 **Mixed methods** use both. **Triangulation:** checking one result with several methods or sources.
 
 **Three words from philosophy:** **ontology** = what is real? **Epistemology** = how do we know it? **Axiology** = what are the values?

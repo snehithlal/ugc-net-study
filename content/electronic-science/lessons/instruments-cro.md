@@ -34,6 +34,8 @@ $$\text{Deflection }D=\frac{L\,l_d\,E_d}{2\,d\,E_a}$$
 - **Vertical channel:** attenuator, amplifier, **delay line** (so that the start of the wave is seen).
 - **Horizontal:** **sawtooth** time base; **trigger** starts it always at the same point, so the picture stands still.
 
+**Deflection sensitivity** $S=\dfrac D{E_d}=\dfrac{L\,l_d}{2\,d\,E_a}$ (metres per volt): how far one volt moves the spot. A higher accelerating voltage gives a **brighter** spot but **less** sensitivity. The **deflection factor** is $1/S$ (volts per metre).
+
 **Reading:** voltage = divisions × V/div. Period = divisions × time/div.
 
 $$t_r\times BW=0.35$$

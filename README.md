@@ -32,6 +32,8 @@ Progress belongs to one web address. If you ever change the address, use **My pr
 | `content/electronic-science/papers/<id>.txt` | Solved past questions |
 | `content/electronic-science/papers.json`, `links.json` | Paper PDFs, videos and articles |
 | `content/electronic-science/solutions.txt` | Step-by-step working for past questions |
+| `content/electronic-science/mock/` | Facts for the mock exams: true and false statements, pairs and orders for each topic, and reading passages |
+| `src/lib/mocks.mjs` | Builds the 10 mock exams (50 + 100 questions each) in the pattern of the real papers |
 | `content/subjects.json` | The subjects on the first screen |
 | `src/lib/figures.mjs` | Diagrams |
 
@@ -53,6 +55,16 @@ Second step
 ```
 
 `E`, `M` and `H` mean easy, medium and hard.
+
+**Facts for the mock exams:** in `content/electronic-science/mock/<number>-<name>.txt`. Changing them changes the exams, so do it before somebody starts them, not in the middle.
+
+```
+@topic
++ a true statement
+- a false statement :: what is right
+= Match title | left ~ right | left ~ right | left ~ right | left ~ right
+> Arrange title | first > second > third > fourth :: how to remember it
+```
 
 **A past paper:** add it to `papers.json`, then create `content/electronic-science/papers/<id>.txt`. Keep the original option order. The number after `=` is the right option.
 

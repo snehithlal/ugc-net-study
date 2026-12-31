@@ -222,6 +222,12 @@ export const figures = {};
   const b = ln('M20 88H350') + ln(curve(sum(1), 0, 12.57, map), 'dash') + ln(curve(sum(5), 0, 12.57, map), 'c2') + ln(curve(sum(29), 0, 12.57, map, 700), 'c1') + t(26, 14, 'dashed: 1 sine') + t(130, 14, 'orange: 3 sines') + t(246, 14, 'blue: 15 sines');
   figures['square-build'] = fig(360, 162, b, 'Add more odd harmonics and the sum comes closer to a square wave. The small spikes at the edges stay.');
 }
+{ // Aliasing: 9 samples of a fast wave also fit a slow one
+  const map = (x, y) => [20 + x * 320, 70 - y * 42], F = 7, S = 8;
+  let b = ln('M20 70H346') + ln(curve((x) => Math.sin(2 * Math.PI * F * x), 0, 1, map, 600), 'w') + ln(curve((x) => -Math.sin(2 * Math.PI * (S - F) * x), 0, 1, map), 'c1');
+  for (let k = 0; k <= S; k++) { const [x, y] = map(k / S, Math.sin(2 * Math.PI * F * k / S)); b += dot(x, y); }
+  figures.aliasing = fig(360, 130, b, 'Seven fast waves, but only eight samples (dots). The slow blue wave passes through the same dots, so the computer believes it is the slow one.');
+}
 { // s-plane to z-plane
   let b = '<rect class="nside" x="20" y="20" width="60" height="120" opacity=".7"/>' + ln('M20 80H150M80 16V146') + t(50, 84, 'stable', mid) + t(80, 160, 's-plane', mid) + ln('M166 80H200M193 74l7 6-7 6', 'arrow') + t(183, 66, 'z = e<tspan dy="-4" font-size="9">sT</tspan>', mid);
   b += '<circle class="nside" cx="280" cy="80" r="46" opacity=".7"/>' + ln('M220 80H345M280 16V146') + '<circle cx="280" cy="80" r="46" class="c1"/>' + t(280, 100, 'stable', mid) + t(330, 74, '1', mid) + t(280, 160, 'z-plane', mid);

@@ -218,3 +218,11 @@ Until it is passed, these bodies continue.
 - driving tests
 ~ You are preparing for it.
 = NTA was set up in 2017 and also conducts JEE Main, NEET UG and CUET.
+? M The degree "Shastri" belongs to
++ oriental learning
+- technical education
+- distance education only
+- skill education
+~ The word is Sanskrit.
+= Oriental learning covers Sanskrit and other old subjects.
+Shastri is the bachelor level, Acharya the master level.

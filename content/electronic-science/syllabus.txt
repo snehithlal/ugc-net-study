@@ -125,6 +125,10 @@ z-transform | Z-transform
 - $X(z)=\sum x[n]z^{-n}$, and $a^nu[n]\to z/(z-a)$ for $|z|>|a|$.
 - It does for sampled signals what Laplace does for continuous ones: $z=e^{sT}$.
 - A causal system is stable if all poles lie inside the unit circle.
+sampling-dsp | Sampling, DFT and digital filters
+- Sampling theorem: $f_s\ge2f_m$. Below that, high frequencies appear as false low ones (aliasing): $|f-kf_s|$.
+- DFT: $X[k]=\sum x[n]e^{-j2\pi kn/N}$. The FFT gives the same numbers with only $\frac N2\log_2N$ multiplications.
+- FIR: no feedback, always stable, linear phase possible. IIR: feedback, lower order, must be checked for stability.
 transient | AC and transient analysis
 - Time constants: $\tau=RC$ and $\tau = L/R$. After $5\tau$ the change is over 99% done.
 - $x(t)=x(\infty)+[x(0)-x(\infty)]e^{-t/\tau}$.

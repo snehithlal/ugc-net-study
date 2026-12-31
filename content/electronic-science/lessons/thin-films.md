@@ -93,6 +93,8 @@ Squares $=200/10=20$. $R=50\times20=\mathbf{1\ k\Omega}$.
 
 Thickness is measured with a quartz crystal monitor (its frequency falls as mass is added), ellipsometer, stylus profiler or interference.
 
+**A thin-film device is active or passive.** *Active:* thin-film transistor, thin-film solar cell. *Passive:* **thin-film resistor**, thin-film capacitor, thin-film inductor (a flat spiral, only small values), and the conducting lines between them.
+
 ## Also asked in the exam
 
 **Time for one monolayer:** it is proportional to $N_s/P$ (places on the surface divided by pressure). At 10⁻⁶ torr it is about 1 second.
