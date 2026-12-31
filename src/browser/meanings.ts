@@ -130,7 +130,7 @@ export function setUpMeanings() {
     const word = closest(event, '.wd');
     if (word) return word;
     const formula = closest(event, '.katex-display') ?? closest(event, '.katex');
-    return formula?.closest('button, summary, a, #wordbox, .covered') ? null : formula;
+    return formula?.closest('button, summary, a, #wordbox, .covered, .plain') ? null : formula;
   }
 
   document.addEventListener('click', (event) => {
@@ -147,7 +147,7 @@ export function setUpMeanings() {
     event.preventDefault();
     toggle(element);
   });
-  for (const formula of $$('.prose .katex-display')) {
+  for (const formula of $$('.prose .katex-display:not(.plain)')) {
     formula.tabIndex = 0;
     formula.setAttribute('role', 'button');
   }

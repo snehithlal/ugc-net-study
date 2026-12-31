@@ -1,5 +1,5 @@
 // Puts everything of a topic together: lesson, questions, past papers and links.
-import { inline, markdown } from '../lib/markdown.ts';
+import { inline, markdown, withoutQuestionMark } from '../lib/markdown.ts';
 import { exists, read, readJson } from './files.ts';
 import { pastQuestions } from './papers.ts';
 import { practiceFor } from './questions.ts';
@@ -40,7 +40,10 @@ export const lessonSource = (slug: string) =>
 
 function loadLesson(slug: string): Lesson | null {
   if (!exists('lessons', `${slug}.md`)) return null;
-  const html = markWords(markdown(read('lessons', `${slug}.md`), explainIn(slug)), slug);
+  const html = markWords(
+    withoutQuestionMark(markdown(read('lessons', `${slug}.md`), explainIn(slug)), explainIn(slug)),
+    slug,
+  );
   return { html, parts: splitIntoParts(html) };
 }
 

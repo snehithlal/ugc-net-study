@@ -59,14 +59,18 @@
 }
 .katex-display.on,
 .katex.on,
-.prose .katex-display:hover {
+.prose .katex-display:not(.plain):hover {
   background: var(--wash);
   border-radius: 8px;
+}
+.prose .plain,
+.prose .plain .katex {
+  cursor: auto;
 }
 .prose .katex-display {
   position: relative;
 }
-.prose .katex-display > .katex::after {
+.prose .katex-display:not(.plain) > .katex::after {
   content: '?';
   display: inline-block;
   width: 1.35em;

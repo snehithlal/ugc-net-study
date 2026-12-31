@@ -26,6 +26,9 @@ Rules: when you **multiply, add** the powers. When you **divide, subtract** them
 
 $$10^5\times10^{-3}=10^2\qquad\frac{10^4}{10^{-6}}=10^{10}$$
 
+- **Multiply:** the powers are 5 and −3. Add them: $5+(-3)=2$. Check: $100000\times0.001=100$.
+- **Divide:** the powers are 4 and −6. Subtract the lower one: $4-(-6)=4+6=10$. Minus and minus become plus.
+
 ::: example quick time constant
 **Question.** R = 10 kΩ and C = 100 nF. Find τ = RC.
 

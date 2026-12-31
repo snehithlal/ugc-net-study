@@ -187,6 +187,16 @@ export const inline = (text: string) => withMaths(withTags(String(text)), parseI
 export const solutionStep = (text: string) => inline(oneStepPerLine(String(text)));
 
 /** A whole lesson. */
+/** A formula with numbers only has no letters to explain, so it gets no "?". */
+export const withoutQuestionMark = (html: string, explain: Explain) =>
+  html.replace(
+    /<span class="katex-display">(?=[\s\S]*?<annotation[^>]*>([\s\S]*?)<\/annotation>)/g,
+    (start: string, tex: string) => {
+      const plainTex = tex.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+      return explain(plainTex).length ? start : '<span class="katex-display plain">';
+    },
+  );
+
 export function markdown(source: string, explain?: Explain): string {
   const letters: string[] = [];
   const prepared = withTags(source)
