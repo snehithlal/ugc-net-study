@@ -16,6 +16,10 @@ const escapeAttribute = (text: string) =>
   text.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const escapeRegExp = (text: string) => text.replace(/[-.*+?^${}()|[\]\\/]/g, '\\$&');
 
+/** In HTML an apostrophe can be written in three ways. */
+const APOSTROPHE = "(?:'|’|&#39;)";
+const plain = (text: string) => text.replace(/&#39;|’/g, "'");
+
 /** Words are never marked inside links, headings, code, drawings, tables heads or maths. */
 const isClosedTo = (tag: string) =>
   /^<(a|h[1-6]|code|pre|svg|figure|summary|button|th|annotation)\b/.test(tag) ||
@@ -46,10 +50,12 @@ export function makeWordMarker(words: Word[], unitIds: Record<string, string>) {
     const byForm: Finder['byForm'] = new Map();
     for (const word of words.filter((entry) => mayMark(entry, slug)))
       for (const form of word.forms) {
-        const key = form.toLowerCase();
+        const key = plain(form).toLowerCase();
         byForm.set(key, [...(byForm.get(key) ?? []), { word, form }]);
       }
-    const longestFirst = [...byForm.keys()].sort((a, b) => b.length - a.length).map(escapeRegExp);
+    const longestFirst = [...byForm.keys()]
+      .sort((a, b) => b.length - a.length)
+      .map((form) => escapeRegExp(form).replace(/'/g, APOSTROPHE));
     return { byForm, anyWord: new RegExp(`(?<![\\w₀-₉-])(${longestFirst.join('|')})(?![\\w₀-₉-])`, 'gi') };
   }
 
@@ -72,8 +78,8 @@ export function makeWordMarker(words: Word[], unitIds: Record<string, string>) {
       if (closed) return piece;
       return piece.replace(anyWord, (found) => {
         const fits = byForm
-          .get(found.toLowerCase())!
-          .find(({ form }) => !isShortForm(form) || found === form);
+          .get(plain(found).toLowerCase())!
+          .find(({ form }) => !isShortForm(form) || plain(found) === form);
         if (!fits || marked.has(fits.word)) return found;
         const { word } = fits;
         marked.add(word);
