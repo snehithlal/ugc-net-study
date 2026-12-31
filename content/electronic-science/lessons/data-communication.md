@@ -74,6 +74,8 @@ $6\times5/2=\mathbf{15}$.
 
 **SONET OC-1:** 51.84 Mbps in total. 3 of every 90 columns are overhead, so $51.84\times87/90=50.112$ Mbps is left for the **payload** (with its path overhead).
 
+**What a modem really does.** The name comes from **mo**dulation and **dem**odulation. It joins digital computers with analog lines. When it sends, it changes digital into analog, so its sender works like a **DAC**, and its receiver like an **ADC**. Its output on the line is an **analog** signal that carries digital information.
+
 ::: exam
 Matching OSI layer with job or device, ASCII bits, duplex types, baud and bits, OC rates.
 :::

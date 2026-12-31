@@ -151,6 +151,8 @@ A motor runs at 950 rpm on 50 Hz. How many poles does it have, what is the slip,
 
 **Single-quadrant chopper:** reverse the *field* to reverse the motor. **Linear speed of the field:** $v=2\tau f$ (τ = pole pitch).
 
+**Continuous or discontinuous current?** With one-phase SCR drives the current starts at the firing angle **α** and ends at the **extinction angle β**. It flows for β − α. In a two-pulse circuit a new pulse comes every 180°. So the current is **continuous** when β − α reaches **180°**, and discontinuous (with gaps) when it is less. Gaps make the speed fall more with load. A larger inductance in series helps.
+
 ::: exam
 $N_s$ and slip, which motor for which job, speed control below and above rated speed, role of commutator and starter.
 :::

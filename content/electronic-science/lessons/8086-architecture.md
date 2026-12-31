@@ -169,6 +169,10 @@ The physical address is 12345H. The segment register holds 1200H. What is the of
 
 **Queue:** the 8086 fetches again when *two* bytes are empty, the 8088 when one is. **Pins:** AD₀ 16, INTR 18, LOCK 29, MN/MX 33.
 
+**Which addressing mode for what?** Immediate: constants. Indirect: pointers. Base register: programs that can be moved in memory (relocatable). Indexed: arrays.
+
+**Segment override prefix:** `MOV AX, ES:[BX]` uses ES in place of the usual DS. It works for data. It does **not** work for jumps (always CS), for PUSH and POP (always SS) and for the destination of string instructions (always ES).
+
 ::: mistake
 - **"The queue is 8 bytes."** It is 6 in the 8086 and 4 in the 8088.
 - **Multiplying the segment by 10 decimal.** It is 10H, which is 16.

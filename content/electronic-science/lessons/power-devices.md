@@ -193,6 +193,12 @@ One full cycle needs at least $4+96=100$ µs. $f=1/100\ \mu s=\mathbf{10\ kHz}$.
 
 **Dual converter, circulating current:** $\dfrac{2V_m}{\omega L}(1-\cos\alpha_1)$ at its peak.
 
+**Symbols.** *DIAC:* two triangles in opposite directions, **no** gate. *TRIAC:* the same **with** a gate, ends MT1 and MT2. *SCR:* a diode with a gate at the cathode. *LASCR:* an SCR with arrows of light. *ASCR* (asymmetric): one half of the triangle is filled.
+
+**Safe operating area (SOA).** A map in the data sheet, with voltage on one axis and current on the other. The working point of a power transistor must **always** stay inside. Four walls limit it: the largest current, the largest power (heat), **second breakdown** (only in a BJT) and the largest voltage. For short pulses the area is larger, because there is less time to heat up.
+
+**Second breakdown:** the current crowds into one small spot of the BJT. This hot spot takes still more current, and the transistor burns. A MOSFET does not have this problem, because a hot spot there gets more resistance and pushes the current away.
+
 ::: exam
 Layers and junctions, latching or holding, which device is bidirectional, IGBT = MOSFET + BJT, which junction blocks.
 :::

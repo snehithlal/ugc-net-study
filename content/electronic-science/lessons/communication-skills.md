@@ -180,6 +180,14 @@ The **voice and face**. When words and body disagree, people trust the body.
 
 **Dadasaheb Phalke Award:** B. N. Reddy (for 1974), L. V. Prasad (for 1982).
 
+**Environmental communication** is about how people speak of nature and show it. It uses all ways: mass media, but also schools, theatre, village meetings and social media.
+
+**Text and discourse.** A *text* is the single message (small). A *discourse* is the larger exchange in society to which it belongs.
+
+**Empathy**, seeing with the eyes of the other, builds openness, trust and the sharing of information. It is the opposite of rigid behaviour and secrecy.
+
+**The meaning of a picture** depends on the person who looks, on the society, and on what the picture stands for.
+
 ::: exam
 Match type and definition (kinesics, proxemics), models and names, barrier from a short story, media theories, the order of the parts.
 :::

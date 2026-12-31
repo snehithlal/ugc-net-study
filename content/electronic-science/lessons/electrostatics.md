@@ -187,6 +187,8 @@ $V=3x^2y$ volts. Find $\vec E$ at (1, 2, 0).
 
 **Line charge:** $E=\dfrac{\rho_L}{2\pi\varepsilon_0\rho}$. **Sphere with** $\rho=\rho_0r/r_1$: $Q=\pi\rho_0r_1^3$.
 
+**Uniqueness and images.** If a solution of Laplace's or Poisson's equation fits all the boundaries, it is the **only** one. So a lucky guess is allowed. That is why the **method of images** works: a charge $q$ at height $h$ above a large earthed metal plate behaves as if there were a charge $-q$ at depth $h$ below it. The plate **attracts** the charge with $F=\dfrac{q^2}{4\pi\varepsilon_0(2h)^2}$.
+
 ::: exam
 Gradient or divergence of a given function, unit of D, how fields fall with distance, Poisson and Laplace, force between plates.
 :::

@@ -222,6 +222,12 @@ Which goal: (a) every girl goes to school, (b) solar pumps for farmers, (c) less
 
 **Hydrogen:** a fuel cell uses it better than an engine that burns it.
 
+**Cleaning ground water for a town, in order:** **aeration** (air drives out gases and makes iron settle) → **softening** (takes out calcium and magnesium) → **filtration** (takes out what floats) → **disinfection** (chlorine, ozone or UV kills germs; always the last step).
+
+**Hybrid or electric car?** A hybrid has an engine **and** a motor. It saves fuel, but it still burns some, so an electric car is cheaper to run.
+
+**Environmental ethics** is the task of everybody: parents, teachers, artists, engineers and lawyers.
+
 ::: exam
 Years and agreements in order, SDG number, pollutant and illness, PM2.5, primary or secondary pollutant, India's targets. Check the newest numbers a week before the exam.
 :::

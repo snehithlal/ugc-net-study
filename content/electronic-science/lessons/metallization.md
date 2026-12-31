@@ -120,6 +120,8 @@ Choose for: (a) an old bipolar IC, (b) a 1 µm CMOS chip, (c) a 65 nm CMOS chip,
 
 **Isolation walls** between the islands of an IC are p⁺: more doping keeps the depletion regions thin, so two islands never touch. **Interconnections** need low resistivity and low stress.
 
+**Glass that flows.** Before the metal, a layer of oxide with phosphorus is laid down: **phosphosilicate glass (PSG)**. Heated to about 1000 °C it becomes soft and rounds off sharp steps (**reflow**), so the thin aluminium does not break at an edge. Phosphorus also **catches sodium ions**, which would shift the threshold voltage. With boron added (BPSG) it flows at a lower temperature.
+
 ::: exam
 "Bird's beak goes with LOCOS", copper against aluminium, electromigration, matching isolation methods, and the order of self-aligned gate steps.
 :::

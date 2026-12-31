@@ -82,6 +82,14 @@ $L=\dfrac V{di/dt}=\dfrac{300}{50\times10^6}=\mathbf{6\ \mu H}$.
 A **snubber**: sudden voltage steps (dv/dt) are turning it on.
 :::
 
+## Also asked in the exam
+
+**Cosine firing (inverse cosine control).** The mains voltage is shifted by 90°, so it becomes a cosine. A comparator compares it with the control voltage. Where they cross, a pulse is made, a flip-flop sends it to the right SCR, and a pulse transformer isolates it. The good thing: the average output is then **in straight proportion** to the control voltage.
+
+**Facts about the gate.** A resistor from gate to cathode takes away leakage current. So it **raises** the dv/dt that the SCR can bear, and it makes turn-off quicker. A small **negative** gate voltage makes false triggering **less** likely. The *gate non-trigger voltage* is the largest voltage between gate and **cathode** at which the SCR surely stays off.
+
+**Making an SCR turn off faster.** The stored carriers must disappear by recombination. Atoms such as **gold** or platinum create **deep levels** in the middle of the band gap. There electrons and holes meet more easily. So the carrier lifetime and the turn-off time become shorter. The price: a higher voltage drop when it conducts.
+
 ::: exam
 Which part protects against what, firing range of R and RC circuits, UJT period, pulse train for inductive loads.
 :::

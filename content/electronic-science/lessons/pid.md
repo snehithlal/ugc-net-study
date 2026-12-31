@@ -101,6 +101,8 @@ Use only P. Raise the gain until the output swings steadily: note the **ultimate
 | PI | 0.9 T/L | L/0.3 | |
 | PID | 1.2 T/L | 2L | 0.5L |
 
+**Simple to complex:** P → PD (or PI) → PID. A **rate controller** is another name for derivative control: it answers to the speed of the error and adds damping. In proportional control the output is always in proportion to the **error**.
+
 ::: exam
 Match P, I, D to effects; which removes offset; which amplifies noise; the table of effects; PI = lag, PD = lead.
 :::

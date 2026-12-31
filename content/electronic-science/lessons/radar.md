@@ -103,6 +103,8 @@ It is a **CW** radar. The wave has no beginning or end, so there is nothing to m
 
 **Smallest signal:** $P_{min}=kTB(F-1)$. **Doppler shift:** $f_d=2v/\lambda$. To measure it without confusion: PRF at least $2f_d$.
 
+**How often must a Doppler radar send?** The Doppler shift is sampled by the pulses. So the sampling theorem holds: $PRF\ge2f_d$, with $f_d=\dfrac{2v}\lambda$. *Example:* 10 GHz (λ = 3 cm), wind of 60 m/s: $f_d=4$ kHz, so PRF at least 8 kHz.
+
 ::: exam
 $R=ct/2$, fourth-power law, unambiguous range, duty cycle, and what the duplexer and MTI do.
 :::

@@ -163,6 +163,12 @@ Make a half-wave dipole for FM radio at 100 MHz.
 
 **Ionosphere:** $n=\sqrt{1-81N/f^2}$ and $v_gv_p=c^2$. n = 0 gives the critical frequency. Density of the air, small to large: F₂, F₁, E, D.
 
+**Friis equation with areas:** $P_r=P_t\dfrac{A_{et}A_{er}}{r^2\lambda^2}$. It is the same equation, with $G=4\pi A_e/\lambda^2$ put in.
+
+**Directivity, small to large:** isotropic 1 → short dipole 1.5 → half-wave dipole 1.64 → half-sphere radiator 2 → λ/4 monopole 3.28 → λ/2 monopole 4.8.
+
+**Beyond the horizon:** *super-refraction (ducting)*: a warm layer of air guides the wave far along the earth. *Troposcatter*: a strong signal is scattered by the lower air, 300 to 500 km, and only a little arrives.
+
 ::: exam
 Directivities in dB or as ratio, folded dipole $n^2$, line of sight, order of ionosphere layers, which antenna is wide or narrow band.
 :::

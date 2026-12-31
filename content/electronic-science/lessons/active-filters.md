@@ -93,6 +93,8 @@ $C=1$ pF, $f_{clk}=100$ kHz: $R=\dfrac1{10^5\times10^{-12}}=\mathbf{10\ M\Omega}
 
 **Band pass:** multiple feedback for Q ≤ 10, state variable for Q > 10.
 
+**Band pass and Q.** The middle frequency is the **geometric** mean of the two cut-off frequencies: $f_c=\sqrt{f_Lf_H}$, and $Q=\dfrac{f_c}{f_H-f_L}$. Only for large Q does it nearly equal the ordinary average. Larger Q = narrower band = more selective. For Q up to 10 the multiple feedback circuit is good. Above that, take the state variable filter.
+
 ::: exam
 Slope per order, matching each type with its quality, advantages over passive filters, and $f_c$.
 :::

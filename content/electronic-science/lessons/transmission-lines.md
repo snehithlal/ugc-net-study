@@ -170,6 +170,17 @@ A line shows 100 Ω with an open end and 25 Ω with a shorted end. Find $Z_0$. A
 
 **Open end:** Γ = +1. A pulse from a gate gives overshoot and ringing. A matching resistor stops it.
 
+**Coaxial cable, inner radius $a$, outer radius $b$** (per metre):
+
+| Quantity | Formula |
+|---|---|
+| Capacitance $C$ | $\dfrac{2\pi\varepsilon}{\ln(b/a)}$ |
+| Inductance $L$ | $\dfrac{\mu}{2\pi}\ln\dfrac ba$ |
+| Leakage $G$ | $\dfrac{2\pi\sigma}{\ln(b/a)}$ |
+| Impedance $Z_0$ | $\dfrac1{2\pi}\sqrt{\dfrac\mu\varepsilon}\ln\dfrac ba=\dfrac{138}{\sqrt{\varepsilon_r}}\log\dfrac ba$ |
+
+**How to remember:** C and G look alike (ε and σ on top, ln below). L is the other way round. For a two-wire line with distance $d$ and wire radius $r$: $Z_0=\dfrac{276}{\sqrt{\varepsilon_r}}\log\dfrac dr$.
+
 ::: mistake
 - **Swapping the terms in $\Gamma$.** The load comes first: $Z_L-Z_0$.
 - **Using $\Gamma$ for power.** Power needs $|\Gamma|^2$.

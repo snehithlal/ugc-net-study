@@ -221,6 +221,19 @@ Takshashila, Nalanda, Vikramashila, Vallabhi with: Gujarat; Kumaragupta; Dharmap
 
 **Global Citizenship Education** (UNESCO): understand the problems of the world and work for peaceful societies.
 
+**Guiding principles of today's policy:** **access** (everybody can enter), **equity** (fair chances for all groups), **quality**, **affordability** and **accountability** (answering for results and money). These are the pillars of NEP 2020.
+
+**Women in science:** the reasons for low numbers are stereotypes, few role models and social pressure, **not** a lack of ability.
+
+**Who teaches or trains what**
+
+| Institute | For |
+|---|---|
+| **LBSNAA**, Mussoorie | training of IAS officers |
+| **SVPNPA**, Hyderabad | training of IPS officers |
+| **IIMC**, New Delhi | mass communication (not management) |
+| **Polytechnics** | diploma in engineering (not MBBS) |
+
 ::: exam
 Order of commissions, body and task, ancient centre and founder, NEP numbers, articles of the Constitution. **Look at the news once more in the last week.**
 :::

@@ -213,6 +213,16 @@ A1 = 4, A2 = 9, A3 = 6 and B1 = 10, B2 = 20, B3 = 30. What does `=SUMIF(A1:A3,">
 
 **Order of Intel processors:** 8085, 80486, Pentium III, Dual Core. **Founders:** Apple: Steve Jobs. Microsoft: Bill Gates. Infosys: N. R. Narayana Murthy. Airtel: Sunil Bharti Mittal.
 
+**Malware** is the word for **all** harmful programs: virus, worm, Trojan, spyware, ransomware, bot.
+
+**ICT in business:** customer data help a firm to send the right offer to the right person (targeted marketing) and so to keep good relations with customers (CRM).
+
+**SWAYAM PRABHA:** each channel has a subject and a name. Asked once: channel 03, *Prabodh*, is for social and behavioural sciences.
+
+**Denial of service (DoS)** is the full name: a site is flooded with useless traffic until it stops. **Phishing** uses a false *mail*, **pharming** a false *address*.
+
+**Small facts:** a USB drive is also called a **flash drive** or pen drive. Banks read the numbers at the bottom of a cheque with **MICR** (magnetic ink).
+
 ::: exam
 Full forms, unit order (KB to YB), RAM and ROM, which protocol sends mail, scheme and purpose, virus or worm.
 :::

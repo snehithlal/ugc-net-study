@@ -187,6 +187,16 @@ Ask: "Does it give a voltage with no battery?"
 
 **Ionisation chamber:** $I_s=N_0SLPe$. **Capacitor microphone:** good frequency response, linear, large range.
 
+**Three light sensors compared**
+
+| | Works by | Speed | Current |
+|---|---|---|---|
+| **LDR** | light makes carriers, so the resistance **falls** (photoconductive) | slow | changes much |
+| **Photodiode** | carriers made in a reverse-biased junction | **fastest** | small (µA) |
+| **Phototransistor** | the same, then multiplied by β | slower than the photodiode | large (mA) |
+
+A photodiode has two ways of working: **photoconductive** (reverse bias, fast) and **photovoltaic** (no bias, like a solar cell).
+
 ::: mistake
 - **Calling a strain gauge active.** It needs a supply, so it is passive.
 - **Forgetting that microstrain is $10^{-6}$.**

@@ -270,6 +270,8 @@ In the middle part: shaded means **No S are P** (E), × means **Some S are P** (
 
 **Abhava (absence), four kinds:** *pragabhava* before a thing is made, *pradhvamsabhava* after it is destroyed, *atyantabhava* never at any time, *anyonyabhava* one thing is not the other.
 
+**Irrelevant conclusion** (ignoratio elenchi): the argument may be good, but it proves **something else**. *"We must buy this software. Education is important."* Do not mix it up with *petitio principii*, where the conclusion is already hidden in a premise. **Division** is the opposite of composition: what is true of the whole is said of each part.
+
 ::: exam
 A, E, I, O and their contradiction; two-statement syllogisms; name of a pramana from an example; number of pramanas by school; order of the five steps; fallacies.
 :::

@@ -82,6 +82,8 @@ Other names you may meet: **MoS₂** (2D, gap 1.8 eV as a single layer, direct),
 
 **Density of states by dimension:** 3D: $\sqrt E$. 2D (well): steps. 1D (wire): $1/\sqrt E$ peaks. 0D (dot): sharp lines. **Hybridisation:** graphene is sp², diamond is sp³.
 
+**Band gaps from small to large:** Ge 0.66 → Si 1.12 → GaAs 1.42 → SiC about 3 → GaN 3.4 → diamond 5.5 → AlN about 6.2 eV. A gap above about 3 eV is called **wide**: good for high voltage, high temperature and UV light.
+
 ::: exam
 Band gap order (Ge, Si, GaAs, SiC, GaN, ZnO, diamond), "graphene has zero gap", the $(n-m)/3$ rule, and which material suits high power.
 :::

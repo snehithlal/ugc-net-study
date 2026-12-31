@@ -146,6 +146,8 @@ $e=Blv$, with $l$ = the diameter. $v=\dfrac{0.005}{0.05\times0.1}=\mathbf{1\ m/s
 
 **Korotkoff sounds** are heard between systolic and diastolic pressure. A **chromatograph** finds the parts of a gas.
 
+**Dead-weight tester.** The usual instrument for **calibrating** pressure gauges. Known weights stand on a piston of known area, and oil passes the pressure on to the gauge: $P=\dfrac{W}{A}=\dfrac{mg}{A}$. *Example:* 10 kg on 1 cm²: $98.1/10^{-4}=9.81\times10^5$ Pa, nearly 10 bar. It is a primary standard, because only mass, area and $g$ are needed. For vacuum the McLeod gauge does this job.
+
 ::: exam
 Matching sensor with quantity and range; $Q\propto\sqrt{\Delta P}$; vacuum gauges; 59 mV per pH; which temperature sensor is active.
 :::

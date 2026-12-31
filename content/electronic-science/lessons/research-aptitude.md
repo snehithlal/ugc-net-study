@@ -231,6 +231,12 @@ Problem → review → hypothesis → design → data → analysis → conclusio
 
 **Tools:** Turnitin, Urkund (now Ouriginal) and Quetext check plagiarism. **Scopus** (Elsevier) is a database of abstracts and citations. SPSS and EViews are for statistics.
 
+**Feminist research** asks whose voice was left out, and looks at power between men and women (for example Claire Wallace). **Interdisciplinary research** joins the knowledge of two or more subjects. It is harder, but it can solve problems which one subject alone cannot.
+
+**Research is never finished:** each result opens new questions, and the method becomes finer.
+
+**Field stimulation** (Bryman's word; the 2026 paper printed "simulation"): the researcher does something in a **natural** place and watches what follows. *Example:* sending the same job application under two different names. In a **field experiment** things are controlled more strictly. In plain observation the researcher changes nothing.
+
 ::: exam
 Paper 1 usually has about five questions on research: sampling type from a short story, error types, scales, test selection, order of steps, qualitative against quantitative.
 :::

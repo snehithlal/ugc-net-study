@@ -176,6 +176,21 @@ $G(s)=\dfrac{20}{s+4}$ with unity feedback and a unit step. Find the steady-stat
 
 **Signal flow graph:** signals go only with the arrow. A node adds the signals that *enter* and sends the sum into the branches that *leave*.
 
+**Four kinds of damping**
+
+| ζ | Name | Poles | Step response |
+|---|---|---|---|
+| 0 | **undamped** | $\pm j\omega_n$ | swings for ever, never settles |
+| 0 to 1 | **underdamped** | complex pair | overshoots, then settles |
+| 1 | **critically damped** | two equal, real | quickest without overshoot |
+| above 1 | **overdamped** | two different, real | slow, no overshoot |
+
+ζ below 0 means unstable. **From the equation** $s^2+a_1s+a_2=0$: compare $a_1^2$ with $4a_2$. Larger: overdamped. Equal: critical. Smaller: underdamped.
+
+**Adding a pole** in the forward path makes the system slower and usually **raises the overshoot**. **Adding a zero** on the left makes it quicker and steadier.
+
+**Order and type are different things.** **Order** = the highest power of $s$ in the denominator of the **closed loop** = number of poles. **Type** = the number of poles at $s=0$ of the **open loop** $G(s)H(s)$. *Example:* $GH=\dfrac{10}{s(s+2)}$ is type 1, and its closed loop $s^2+2s+10$ is of order 2.
+
 ::: exam
 Closed loop T, Mason with two loops, comparison of ζ with 1, open or closed loop examples.
 :::

@@ -78,6 +78,8 @@ Reference: $10/100=0.1$ MHz. Output: $947\times0.1=\mathbf{94.7\ MHz}$. Step: **
 
 The **lock range** is always larger than the **capture range**. A log amplifier compresses a signal, an antilog amplifier expands it.
 
+**Multiplier as a demodulator:** a balanced modulator (multiplier) with the right carrier also works as a **balanced demodulator**. **Compressor:** a log amplifier makes the range of a signal smaller. **Expander:** an antilog amplifier makes it larger again.
+
 ::: exam
 Blocks of a PLL, lock range not smaller than capture range, uses, and $f_{out}=Nf_{in}$.
 :::

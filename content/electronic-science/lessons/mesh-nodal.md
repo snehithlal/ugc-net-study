@@ -175,6 +175,10 @@ Mesh 1 has 20 V and 4 Ω. Mesh 2 has 6 Ω. Between them is a 2 A current source,
 **Remember.** A dependent source is not frightening. Write it down with its letter, and it joins the other terms.
 :::
 
+## Also asked in the exam
+
+**Ideal sources in a graph** with the current upwards and the voltage to the right: an ideal **voltage** source is a **vertical** line (the voltage is fixed, the current may be anything). An ideal **current** source is a **horizontal** line.
+
 ::: exam
 The number of equations, supernode and supermesh, star-delta of equal resistors, and short node-voltage problems.
 :::

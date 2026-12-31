@@ -75,6 +75,8 @@ Stray capacitance, leakage, magnetic pick-up. **Wagner earth connection** brings
 
 **Which bridge?** Maxwell: medium Q (1 to 10). Hay: high Q. Anderson: low Q, a changed Maxwell bridge, more complex. Schering: capacitance, dielectric loss, insulation. Owen: inductance. Wien: frequency, oscillators, and a *notch* filter.
 
+**Why is the wire of a potentiometer long?** The same voltage is spread over more centimetres. So there are fewer millivolts for each centimetre, and a small voltage moves the balance point further. **Longer wire = more sensitive and more exact.**
+
 ::: exam
 Matching bridge with use is almost sure to come. Also both balance conditions, and formulas of Maxwell and Wien.
 :::

@@ -221,6 +221,10 @@ Planning (before class) → warm-up question → new content → practice → fe
 
 **Methods:** problem-based learning and guided discovery are learner-centred. In guided discovery the teacher still helps with questions. A pupil who gets angry easily needs a respectful, short and firm message.
 
+**Diversity in the class.** Pupils differ in language, culture, ability and home. **Inclusive** teaching uses it as a strength: different examples, mixed groups, respect for all cultures. **Digital divide:** some have devices and internet, others have not.
+
+**Asking questions** should be encouraged: questions wake curiosity. Steady criticism does the opposite.
+
 ::: mistake
 - **Formative and summative swapped.** *Formative* forms the learner, while it is still going on.
 - **Choosing punishment, scolding or ignoring** in classroom situation questions. Choose understanding, talking or changing the method.

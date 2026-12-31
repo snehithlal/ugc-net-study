@@ -86,6 +86,8 @@ A **k-input LUT** is a small memory of $2^k$ bits that holds a truth table. So i
 
 **Steps for a PLA:** program table, AND matrix, OR matrix, invert or non-invert.
 
+**From simple to complex:** PAL → SPLD → CPLD → FPGA. SPLD is the family name for small devices (PROM, PLA, PAL, GAL). A CPLD joins several of them on one chip. An FPGA has thousands of small logic blocks.
+
 ::: exam
 "Which array is fixed", LUT size, FPGA against CPLD, and volatile or not.
 :::

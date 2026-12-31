@@ -199,6 +199,12 @@ A pulse is 5 V high from $t=0$ to $t=2$ s and zero after that. Find its transfor
 **Answer.** $F(s)=\mathbf{\dfrac5s\left(1-e^{-2s}\right)}$.
 :::
 
+## Also asked in the exam
+
+**Systems in a chain (cascade).** All linear → the whole is linear. All causal → causal. All time invariant → time invariant. But "all non-linear → non-linear" is **not** always true: the second one may undo the first (square, then root).
+
+**The impulse $\delta(t-t_0)$** is zero everywhere except at $t=t_0$. There it is infinitely high, and its **area** is 1 (not its height).
+
 ::: exam
 Partial fractions with a quick check, the two value theorems and when the final one fails, matching pairs with their ROC.
 :::

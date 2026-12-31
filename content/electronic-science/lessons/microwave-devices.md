@@ -135,6 +135,8 @@ Which one for: (a) a microwave oven, (b) a satellite amplifier with a wide band,
 
 **Planar inductors:** wire: $5.08l[\ln(l/d)+0.386]$. Circular spiral: $31.25N^2D$. Square spiral: $8.5\sqrt AN^{5/3}$.
 
+**One more fact about the reflex klystron:** the simple theory **leaves out space charge**, the push of the electrons on each other.
+
 ::: exam
 Match each device with its principle or job: magnetron (M-type, high power oscillator), TWT (wide band), Gunn (no junction), IMPATT (noisy), PIN (switch).
 :::

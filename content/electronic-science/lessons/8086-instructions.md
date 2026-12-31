@@ -224,6 +224,17 @@ What happened?
 
 **Passing values to a procedure:** in registers, in named memory places, on the stack.
 
+**Correcting BCD and ASCII results**
+
+| After | Packed BCD (two digits in a byte) | Unpacked or ASCII digits |
+|---|---|---|
+| addition | **DAA** | **AAA** |
+| subtraction | **DAS** | **AAS** |
+| multiplication | none | **AAM** (after MUL) |
+| division | none | **AAD** (**before** DIV) |
+
+DAA and DAS work on **AL**, so they are 8-bit instructions.
+
 ::: exam
 Follow short programs, results of MUL and DIV, `DAA`, what CALL and RET do, and flags after an ADD.
 :::

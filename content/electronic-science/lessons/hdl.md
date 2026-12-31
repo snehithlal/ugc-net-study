@@ -106,6 +106,12 @@ always @(posedge clk or posedge rst)
 Two XOR gates: the **sum output of a full adder**.
 :::
 
+## Also asked in the exam
+
+**Algorithms need only three building blocks:** **sequence** (one after the other), **selection** (if, case) and **repetition** (loops). Such programs are easy to read, to test and to change. They do **not** automatically need less memory.
+
+**What an HDL is for:** VHDL and Verilog describe **digital** circuits. Both are IEEE standards. The style of Verilog is near to C, that of VHDL near to Ada.
+
 ::: exam
 Entity against architecture, signal against variable, blocking against non-blocking, modelling styles, and reading a small piece of code.
 :::

@@ -158,6 +158,10 @@ A wave falls straight on a material with $\varepsilon_r=4$. Find Γ, the reflect
 
 A **perfect dielectric** is lossless, isotropic and homogeneous.
 
+**The electromagnetic spectrum, long waves to short waves:** radio → microwave → infrared → visible (red to violet, 700 to 400 nm) → ultraviolet → X-rays → gamma rays. Frequency and photon energy rise in the same order.
+
+**Helmholtz equation:** the wave equation for one frequency, $\nabla^2\vec E+k^2\vec E=0$.
+
 ::: exam
 Free-space impedance, skin depth and its $1/\sqrt f$ rule, matching $\beta$ for each medium, conductor or dielectric test.
 :::
