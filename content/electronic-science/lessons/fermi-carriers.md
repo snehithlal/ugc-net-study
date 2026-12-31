@@ -173,6 +173,8 @@ Electrons fall from $10^{16}$ cm⁻³ to zero over 1 µm in a straight line. $\m
 
 **Ionised acceptors:** $\dfrac{N_A}{1+4e^{(E_A-E_F)/kT}}$ (4 for acceptors, 2 for donors).
 
+**Resistivity and heat.** Metals: rises. Semiconductors **and insulators**: falls, because heat lifts more electrons over the gap. Heat also makes the atoms vibrate more and lowers the mobility, but the extra carriers win.
+
 ::: exam
 This topic gives questions in almost every paper: the Einstein relation, drift time, mass action, position of $E_F$, and "which statements about mobility are right". The four formulas $\mu E$, $qD\,dn/dx$, $\sqrt{D\tau}$ and $D/\mu=kT/q$ are often asked as a match.
 :::

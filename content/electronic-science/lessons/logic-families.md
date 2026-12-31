@@ -167,6 +167,8 @@ $2\times9=18$ pJ. $10\times3=30$ pJ. The **first** one is better: less energy fo
 
 **Levels, high to low:** $V_{OH}>V_{IH}>V_{IL}>V_{OL}$. For TTL: 2.4, 2.0, 0.8, 0.4 V.
 
+**Which device is not used in digital ICs?** The **JFET**. At zero gate voltage it is on, and it needs a voltage of the opposite sign to switch off. **Highest packing density:** NMOS among TTL, ECL, NMOS and CMOS.
+
 ::: exam
 "Fastest, slowest, lowest power", the reason why ECL and Schottky TTL are fast, order by power, matching special features, and gate numbers: 7400 NAND, 7402 NOR, 7404 NOT, 7408 AND, 7432 OR, 7486 XOR.
 :::

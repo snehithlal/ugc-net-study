@@ -146,6 +146,16 @@ Noise figure means exactly this: how many dB of quality are lost. $40-6=\mathbf{
 
 **Popcorn (burst) noise** comes from imperfect material. **Flicker noise** is large at *low* frequency.
 
+**More kinds of noise by name**
+
+| Noise | Comes from | Remember |
+|---|---|---|
+| **Impulse** (industrial) | motors, switches, car ignition | its voltage **grows with the bandwidth** |
+| **Atmospheric** | lightning | weak above 30 MHz |
+| **Transit-time** | the travel time of electrons in the device | important at **very high** frequencies |
+
+**To compare receivers** use noise figure, noise temperature or **equivalent noise resistance** (the resistor at the input that would make the same noise). The input noise *voltage* alone is not useful, because it depends on bandwidth and source. A **mixer** is noisier than an amplifier.
+
 ::: exam
 $\sqrt{4kTRB}$, NF ↔ $T_e$, Friis for two stages, and the PSD-autocorrelation pair.
 :::

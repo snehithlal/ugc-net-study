@@ -82,16 +82,16 @@ const steps = Object.fromEntries((has('solutions.txt') ? read('solutions.txt') :
 }));
 
 // Paper file format: blocks separated by blank lines
-//   Q4 | topic-slug | M
+//   Q4 | topic-slug | M          (add " | old" when it is outside the syllabus of 2019)
 //   question
 //   1) option ... 4) option
 //   = 3 explanation
 function parsePaper(p) {
   if (!has('papers', p.id + '.txt')) return [];
   return read('papers', p.id + '.txt').trim().split(/\n\s*\n/).map((b) => {
-    const m = b.match(/^Q(\d+) \| ([\w-]+) \| ([EMH])\n([\s\S]*?)\n1\) (.*)\n2\) (.*)\n3\) (.*)\n4\) (.*)\n= ([1-4]) ([\s\S]*)$/);
+    const m = b.match(/^Q(\d+) \| ([\w-]+) \| ([EMH])( \| old)?\n([\s\S]*?)\n1\) (.*)\n2\) (.*)\n3\) (.*)\n4\) (.*)\n= ([1-4]) ([\s\S]*)$/);
     if (!m) throw new Error(`Bad question in paper ${p.id}: ${b.slice(0, 90)}`);
-    return { id: `${p.id}-q${m[1]}`, no: +m[1], paper: p.id, source: `${p.title}, Q${m[1]}`, topic: m[2], level: m[3], q: m[4], options: m.slice(5, 9), answer: +m[9] - 1, ...(steps[`${p.id}-q${m[1]}`] || { sol: m[10].trim() }) };
+    return { id: `${p.id}-q${m[1]}`, no: +m[1], paper: p.id, source: `${p.title}, Q${m[1]}`, topic: m[2], level: m[3], old: !!m[4], q: m[5], options: m.slice(6, 10), answer: +m[10] - 1, ...(steps[`${p.id}-q${m[1]}`] || { sol: m[11].trim() }) };
   });
 }
 
@@ -154,7 +154,7 @@ export const topics = units.flatMap((u) => u.topics.map((t) => {
   const first = lesson && lesson.html.match(/<section class="note (?:story|idea)">[\s\S]*?<p>([\s\S]*?)<\/p>/);
   const excerpt = first ? first[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : '';
   return { ...t, recap, minutes: Math.max(1, Math.round(count / 160)), excerpt, unit: u.id, unitNo: u.no, unitTitle: u.title, unitLabel: unitLabel(u), paper: u.paper, lesson, practice, links: links[t.slug] || [],
-    notes: t.notes.map(inline), past: pastQuestions.filter((q) => q.topic === t.slug) };
+    notes: t.notes.map(inline), past: pastQuestions.filter((q) => q.topic === t.slug && !q.old) };
 }));
 export const bySlug = Object.fromEntries(topics.map((t) => [t.slug, t]));
 export const ready = topics.filter((t) => t.lesson);

@@ -179,6 +179,8 @@ A material takes in one photon of 150 nm and gives out two photons. One has 250 
 
 **Source:** narrow line, linear, able to follow the signal. **Single mode fibre:** core 8 to 10 µm, cladding 125 µm.
 
+**Semiconductor lasers work at room temperature.** They do not need cooling with liquid gas. Laser light has little noise, because stimulated emission gives one phase and nearly one colour. **Loss or data rate?** Rayleigh scattering makes light *weaker* (limits the distance). **Dispersion** widens the pulses (limits the data rate).
+
 ::: exam
 NA and V, the two windows, LED versus laser, PIN versus APD, scattering $1/\lambda^4$, type of dispersion in each fibre.
 :::

@@ -1,0 +1,399 @@
+Q1 | zener-tunnel | M
+The depletion layer of a tunnel diode has a width of the order of
+1) 10 µm
+2) 1 µm
+3) 0.1 µm
+4) 1 Å
+= 3 1 Å is smaller than one atom, so it is impossible. The nearest option is 0.1 µm.
+
+Q2 | mosfet-basics | E
+The main component of a MOS IC is the
+1) BJT
+2) JFET
+3) MOSFET
+4) SCR
+= 3 In a MOS IC the MOSFET is the switch, and it is also used as the load and as a capacitor.
+
+Q3 | mesh-nodal | E
+A network with one or more sources of e.m.f. is
+1) an active network
+2) a passive network
+3) an electric network
+4) a non-linear network
+= 1 Linear or non-linear is another question; it depends on the parts.
+
+Q4 | network-theorems | E
+Norton's theorem gives
+1) a current source with an impedance in parallel
+2) a voltage source with an impedance in series
+3) only a voltage source
+4) only a current source
+= 1 Thevenin: $V_{th}$ = open-circuit voltage, with the same impedance in series (option 2).
+
+Q5 | op-amps | M | old
+The IC op-amp of the first generation was
+1) Fairchild µA709
+2) TI SN72709
+3) Motorola MC1709
+4) National LM709
+= 1 The µA741 (1968) came next: it has the compensation capacitor inside and is protected against short circuits.
+
+Q6 | rectifiers-regulators | E
+How many diodes does a bridge rectifier need?
+1) 1
+2) 2
+3) 4
+4) 8
+= 3 A centre-tap rectifier needs only two, but a special transformer.
+
+Q7 | boolean-kmap | E
+The excess-3 code of decimal 19 is
+1) 0100 1100
+2) 10011
+3) 10100
+4) 10101
+= 1 Together 0100 1100. (10011 is ordinary binary 19.)
+
+Q8 | logic-families | E
+Which of these is **not** used in digital ICs?
+1) p-channel MOSFET
+2) n-channel MOSFET
+3) JFET
+4) n-p-n transistor
+= 3 The JFET is always on at zero gate voltage and needs a voltage of the opposite sign to switch off. That is bad for logic.
+
+Q9 | memories | E
+The CPU uses an address to point to a place in the
+1) flag
+2) accumulator
+3) memory
+4) stack pointer
+= 3 Flags, accumulator and stack pointer are registers inside the CPU. They have names, not addresses.
+
+Q10 | memories | E
+A 2 × 8 RAM stores
+1) 8 words of 2 bits
+2) 2 words of 8 bits
+3) 16 words of 1 bit
+4) 1 word of 16 bits
+= 2 2 words of 8 bits, together 16 bits.
+
+Q11 | 8086-architecture | M
+An 8-bit computer has 8 KB of RAM. How long must its stack pointer be, to reach all of it?
+1) 5 bits
+2) 8 bits
+3) 11 bits
+4) 13 bits
+= 4 (A real 8085 has a stack pointer of 16 bits, because it can reach 64 KB.)
+
+Q12 | 8086-interfacing | M | old
+What happens when an 8085 executes HLT?
+1) It is disconnected from the bus
+2) It enters the halt state, and its buses are tri-stated
+3) It stops and goes back to a stop state
+4) It loads the program again from 0024H
+= 2 It wakes up with an interrupt or a reset.
+
+Q13 | antennas | E
+The input impedance of a folded dipole is about
+1) 100 Ω
+2) 220 Ω
+3) 377 Ω
+4) 280 Ω
+= 4 4 × 73 = 292 Ω. The nearest value is 280 Ω. It fits well to a 300 Ω line.
+
+Q14 | microwave-devices | E
+A PIN diode is
+1) a point contact of metal and semiconductor
+2) a mixer diode
+3) often used as a detector
+4) good as a microwave switch
+= 4 Detectors and mixers are Schottky or point contact diodes.
+
+Q15 | am-fm | E
+A de-emphasis circuit is
+1) a high pass filter in the transmitter
+2) a low pass filter in the transmitter
+3) a high pass filter in the receiver
+4) a low pass filter in the receiver
+= 4 De-emphasis lowers them again: low pass, in the **receiver**. Time constant 75 µs or 50 µs.
+
+Q16 | digital-modulation | E
+A chip with an A/D converter, a D/A converter, comparators and a parallel to serial converter is called a
+1) CODEC
+2) modem
+3) data converter
+4) data discriminator
+= 1 A modem puts bits on a carrier and takes them off again.
+
+Q17 | power-devices | M
+The PUT (programmable unijunction transistor) is
+1) not a thyristor
+2) like the UJT
+3) not a four-layer device
+4) switched on and off by the gate to anode voltage
+= 2 In a circuit it behaves like a UJT, but two resistors set η.
+
+Q18 | scr-triggering | E
+The intrinsic stand-off ratio of a UJT is
+1) more than 1
+2) less than 1
+3) equal to 1
+4) 0
+= 2 So it is always below 1, typically 0.5 to 0.8.
+
+Q19 | block-diagrams | M
+With feedback, the transient response
+1) dies out quickly
+2) rises slowly
+3) rises quickly
+4) dies out slowly
+= 1 A smaller time constant: the transient part $e^{-t/\tau}$ dies out faster.
+
+Q20 | block-diagrams | M
+Electronic control systems have the problem of
+1) difficult operation
+2) sensitivity to temperature
+3) low reliability
+4) high reliability
+= 2 Hydraulic and pneumatic systems suffer less from temperature drift, but they are bulky.
+
+Q21 | transducers-bridges | E
+Assertion: A strain gauge is an active transducer. Reason: A strain gauge changes a mechanical displacement into a change of resistance.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 4 Active ones make their own voltage: thermocouple, piezo crystal, photovoltaic cell.
+
+Q22 | oscillators | M
+Assertion: At resonance the phase shift between output and input of a quartz crystal is zero. Reason: Crystal oscillators give a very stable and exact frequency.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 2 Both are true, but stability is not the reason for zero phase.
+
+Q23 | pid | H
+Assertion: A stable second-order system with a PID controller in the forward path could become unstable. Reason: The PID controller raises the order of the system to three.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 1 So the higher order is the reason.
+
+Q24 | hdl | E | old
+Assertion: The do-while statement is used less often than the while statement. Reason: In most cases it is more natural to test at the beginning of the loop than at its end.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 1 Mostly we want to test first. So R is the reason for A.
+
+Q25 | bode | M
+Assertion: The phase plot of a Bode diagram does not change when the gain changes. Reason: A change of the gain has no effect on the phase margin.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 3 The phase margin is read at that crossover, so it **does** change: R is wrong.
+
+Q26 | multivibrators | M
+Assertion: A monostable multivibrator can change the width of the pulses in a pulse train. Reason: It has a single stable state.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 2 It has one stable state: R is right. But the width comes from the RC time, not from the number of stable states.
+
+Q27 | optical | M
+Assertion: Optical fibres have a larger bandwidth than copper cables. Reason: The capacity of a fibre is limited by dispersion.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 2 Both are true, but a limit does not explain why the bandwidth is large.
+
+Q28 | logic-families | E
+Assertion: The XOR gate is not a universal gate. Reason: Not every Boolean function can be built with XOR gates alone.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 1 So R is exactly the reason.
+
+Q29 | fermi-carriers | M
+Assertion: Semiconductors have a negative temperature coefficient of resistivity. Reason: Insulators also have a negative one.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 2 But a fact about insulators does not explain semiconductors.
+
+Q30 | receivers | M
+Assertion: Radio and television receivers are generally superheterodyne. Reason: Wireless signals can be received with superheterodyne receivers.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 2 R says only that it works, not why it is preferred.
+
+Q31 | amplifiers | H
+The input resistance of a CE stage can be raised by (i) leaving the emitter resistor unbypassed (ii) bootstrapping (iii) biasing at a low current (iv) using compound transistors (Darlington). Order them from the strongest to the weakest effect.
+1) ii, iv, i, iii
+2) iv, iii, ii, i
+3) ii, iv, iii, i
+4) iv, ii, iii, i
+= 1 Low current: only $r_\pi=\beta V_T/I_C$ rises, by a few times: weakest.
+
+Q32 | metal-semiconductor | M
+Order by rising forward voltage drop: (i) Ge diode (ii) Si diode (iii) tunnel diode (iv) Schottky diode
+1) i, iii, iv, ii
+2) i, ii, iii, iv
+3) iii, iv, ii, i
+4) iii, i, iv, ii
+= 4 iii, i, iv, ii.
+
+Q33 | 8086-architecture | E | old
+Order by rising speed: (i) 8086 (ii) Pentium II (iii) Pentium III (iv) 8085
+1) i, ii, iii, iv
+2) iv, i, ii, iii
+3) ii, iii, iv, i
+4) iii, iv, i, ii
+= 2 Pentium II (1997, about 300 MHz), Pentium III (1999, 500 MHz and more).
+
+Q34 | plane-waves | E
+Order these systems by rising frequency: (i) FM radio (ii) AM radio (iii) microwave link (iv) optical link
+1) i, ii, iii, iv
+2) iv, ii, i, iii
+3) ii, i, iii, iv
+4) i, iii, iv, ii
+= 3 Microwave: 1 GHz and above. Optical: about 2 × 10¹⁴ Hz.
+
+Q35 | memories | M | old
+Order by falling capacity: (i) magnetic tape (ii) floppy disk (iii) RAM (iv) hard disk
+1) iv, iii, i, ii
+2) i, iv, iii, ii
+3) i, ii, iv, iii
+4) ii, i, iii, iv
+= 2 The floppy with 1.44 MB is the smallest.
+
+Q36 | power-devices | E
+Match: (a) Zener diode (b) SCR (c) FET (d) tunnel diode with (i) voltage stabiliser (ii) pinch-off (iii) controlled rectifier (iv) microwave oscillator
+1) a-i, b-iii, c-ii, d-iv
+2) a-i, b-ii, c-iii, d-iv
+3) a-iii, b-i, c-iv, d-ii
+4) a-iv, b-i, c-iii, d-ii
+= 1 Tunnel diode: its negative resistance makes a microwave oscillator.
+
+Q37 | network-theorems | M
+Match: (a) Thevenin's theorem (b) Norton's theorem (c) Laplace transform of an impulse (d) diode with (i) open circuit (ii) unity (iii) passive circuit (iv) closed (short) circuit
+1) a-iv, b-ii, c-i, d-iii
+2) a-i, b-iv, c-ii, d-iii
+3) a-ii, b-i, c-iii, d-iv
+4) a-i, b-ii, c-iii, d-iv
+= 2 A diode cannot give energy, so it is passive: d-iii.
+
+Q38 | amplifiers | M
+Match: (a) Darlington amplifier (b) cascode amplifier (c) common gate amplifier (d) differential amplifier with (i) low input impedance (ii) low output impedance (iii) low input capacitance, high input resistance (iv) large CMRR
+1) a-i, b-ii, c-iii, d-iv
+2) a-i, b-ii, c-iv, d-iii
+3) a-ii, b-i, c-iii, d-iv
+4) a-ii, b-iii, c-i, d-iv
+= 4 Darlington as an emitter follower: low output impedance, a-ii.
+
+Q39 | logic-families | E
+Match: (a) TTL (b) ECL (c) NMOS (d) CMOS with (i) largest power (ii) highest packing density (iii) smallest power (iv) saturated logic
+1) a-i, b-iv, c-ii, d-iii
+2) a-iv, b-i, c-ii, d-iii
+3) a-i, b-iv, c-iii, d-ii
+4) a-iv, b-i, c-iii, d-ii
+= 2 NMOS: small transistors of one kind only: highest density, c-ii.
+
+Q40 | 8086-architecture | H | old
+Match the flags of the 8085 with their place, counted from 1 on the right: (a) sign (b) zero (c) parity (d) carry with (i) 7th bit (ii) 8th bit (iii) 1st bit (iv) 3rd bit
+1) a-ii, b-i, c-iv, d-iii
+2) a-i, b-ii, c-iii, d-iv
+3) a-iv, b-ii, c-i, d-iii
+4) a-iii, b-iv, c-i, d-ii
+= 1 P is D2, the 3rd bit. CY is D0, the 1st bit.
+
+Q41 | am-fm | E
+Match: (a) FM (b) DSB-SC (c) PCM (d) AM with (i) envelope detector (ii) companding (iii) balanced modulator (iv) pre-emphasis and de-emphasis
+1) a-i, b-ii, c-iii, d-iv
+2) a-i, b-ii, c-iv, d-iii
+3) a-iv, b-iii, c-i, d-ii
+4) a-iv, b-iii, c-ii, d-i
+= 4 DSB-SC: balanced modulator, b-iii. FM: pre-emphasis, a-iv.
+
+Q42 | microwave-devices | M
+Match: (a) reflex klystron (b) magnetron (c) klystron (d) tunnel diode with (i) low power oscillator (ii) high power oscillator (iii) low power amplifier (iv) high power amplifier
+1) a-ii, b-i, c-iii, d-iv
+2) a-i, b-ii, c-iv, d-iii
+3) a-iv, b-iii, c-i, d-ii
+4) a-iii, b-iv, c-ii, d-i
+= 2 Klystron with several cavities: high power amplifier, c-iv. Tunnel diode: low power amplifier, d-iii.
+
+Q43 | led-lcd | E
+Match: (a) laser (b) solar cell (c) LED (d) photodiode with (i) spontaneous emission (ii) stimulated emission (iii) gives power to a load (iv) detects light
+1) a-i, b-ii, c-iii, d-iv
+2) a-ii, b-iii, c-i, d-iv
+3) a-iii, b-iv, c-i, d-ii
+4) a-iv, b-i, c-ii, d-iii
+= 2 Solar cell: gives power to a load. Photodiode: detects light.
+
+Q44 | transducers-bridges | E
+Match: (a) LVDT (b) Bourdon tube (c) strain gauge (d) thermistor with (i) pressure (ii) temperature (iii) displacement (iv) stress
+1) a-i, b-iii, c-iv, d-ii
+2) a-ii, b-i, c-iv, d-iii
+3) a-iii, b-i, c-iv, d-ii
+4) a-iv, b-iii, c-i, d-ii
+= 3 Bourdon tube: pressure. Strain gauge: strain, and so stress. Thermistor: temperature.
+
+Q45 | combinational | E
+Match: (a) multiplexer (b) demultiplexer (c) shift register (d) encoder with (i) sequential memory (ii) decimal to binary (iii) data selector (iv) one input led to many outputs
+1) a-iii, b-iv, c-i, d-ii
+2) a-iv, b-iii, c-i, d-ii
+3) a-iii, b-iv, c-ii, d-i
+4) a-i, b-ii, c-iii, d-iv
+= 1 Shift register: flip-flops, so sequential, c-i. Encoder: decimal to binary, d-ii.
+
+Q46 | noise | E
+Why is noise so important in telecommunication?
+1) Some noise does not make unwanted signals
+2) Noise adds unwanted signals at the receiver
+3) Noise raises the frequency of the receiver
+4) Noise lowers the amplitude of the pulses
+= 2 The receiver cannot separate them. So noise sets the weakest signal that can still be received.
+
+Q47 | radar | M
+Because of noise, the bandwidth of a radar receiver must often be
+1) made larger
+2) made smaller
+3) kept, but its temperature falls
+4) kept, but the amplitude of the signal falls
+= 2 The price: pulses are less sharp, so the range resolution is poorer. Usual choice: $B\approx1/\tau$.
+
+Q48 | noise | M
+Which noise becomes important at very high frequencies?
+1) Shot noise
+2) Random noise
+3) Impulse noise
+4) Transit-time noise
+= 4 Shot noise is nearly the same at all frequencies.
+
+Q49 | noise | M
+Which quantity is **not** useful for comparing the noise of two receivers?
+1) Input noise voltage
+2) Equivalent noise resistance
+3) Noise temperature
+4) Noise figure
+= 1 Noise figure, noise temperature and equivalent noise resistance describe the receiver, so they can be compared.
+
+Q50 | noise | H
+Which statement is **false**?
+1) HF mixers are usually noisier than HF amplifiers
+2) The voltage of impulse noise does not depend on the bandwidth
+3) Thermal noise does not depend on the frequency at which it is measured
+4) Industrial noise is usually of the impulse type
+= 2 Mixers have less gain and more noise than amplifiers: 1 is true.

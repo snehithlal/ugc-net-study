@@ -115,7 +115,7 @@ These are orders to the **assembler**, not to the processor: `DB` (byte), `DW` (
 
 **Assembler** → object file → **linker** → exe. **MACRO** or **procedure**? A macro is copied each time (faster, longer code). A procedure is stored once and called (shorter, a little slower).
 
-::: recall the 8085, often asked in older papers
+::: recall Old syllabus: the 8085 (you can skip this)
 8-bit processor, 16-bit address. Flags S, Z, AC, P, CY. `MVI A,55H` loads a number. JMP and CALL are 3 bytes. `DAA` works as above. ALE catches the low address from AD0 to AD7. SP and PC are 16 bits.
 :::
 
@@ -234,6 +234,10 @@ What happened?
 | division | none | **AAD** (**before** DIV) |
 
 DAA and DAS work on **AL**, so they are 8-bit instructions.
+
+**One line of assembly has four fields:** `NEXT: MOV AX,BX ; copy` = **label**, **mnemonic**, **operand**, **comment**, in this order.
+
+**Kinds of assembler:** *resident* (self) assembler: makes code for the computer it runs on. *Cross assembler:* runs on one computer and makes code for another, for example a PC for the 8051. *One-pass:* reads the program once. *Two-pass:* first collects all labels, then writes the code. Assembly runs faster than the same job in a high level language.
 
 ::: exam
 Follow short programs, results of MUL and DIV, `DAA`, what CALL and RET do, and flags after an ADD.

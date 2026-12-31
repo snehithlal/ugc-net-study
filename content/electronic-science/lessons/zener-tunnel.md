@@ -102,6 +102,8 @@ $R=\Delta V/\Delta I=(350-50)/(1-10)=300/(-9)=\mathbf{-33\ \Omega}$.
 
 **Bar of the symbol:** p-n: straight. Zener: like a Z. Schottky: like an S. Tunnel: like a bracket.
 
+**Width of the depletion layer:** ordinary diode about 1 µm, tunnel diode about 0.01 µm (100 Å). If the options offer only 0.1 µm, take it as the nearest.
+
 ::: exam
 Assertion and reason questions love this topic. Typical traps: the tunnel diode's negative resistance comes from fewer matching states, **not** from the rise after the valley. A Zener has no negative resistance.
 :::

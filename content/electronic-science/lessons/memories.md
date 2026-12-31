@@ -93,6 +93,8 @@ $2^{13}=8192$: **8 KB**.
 
 **EPROM:** UV light erases everything. **E²PROM:** single bytes can be changed. **DRAM:** must be refreshed, and during the refresh it is busy.
 
+**Fast to slow:** registers → cache (SRAM) → main memory (DRAM) → SSD → hard disk. **1 MB** = $2^{20}$ = 1048576 bytes. **M × N memory:** M words of N bits.
+
 ::: exam
 Address and data lines, number of chips, "which needs refresh", how EPROM and EEPROM are erased, and squares with a ROM.
 :::

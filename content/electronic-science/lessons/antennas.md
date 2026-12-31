@@ -169,6 +169,10 @@ Make a half-wave dipole for FM radio at 100 MHz.
 
 **Beyond the horizon:** *super-refraction (ducting)*: a warm layer of air guides the wave far along the earth. *Troposcatter*: a strong signal is scattered by the lower air, 300 to 500 km, and only a little arrives.
 
+**Resonant or not?** A **resonant** antenna (dipole, folded dipole) has a standing wave and sends in two directions. A **non-resonant** (travelling wave) antenna ends in a resistor, so nothing comes back: it sends in **one** direction and is wide-band. The usual example is the **rhombic** antenna, for HF.
+
+**Shape given by angles = many bands:** discone (all directions, low gain, UHF) and biconical. **Horn:** the natural end of a waveguide. **A small loop** is linearly polarised, though it is round; for circular polarisation take the helix.
+
 ::: exam
 Directivities in dB or as ratio, folded dipole $n^2$, line of sight, order of ionosphere layers, which antenna is wide or narrow band.
 :::

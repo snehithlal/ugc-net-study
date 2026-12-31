@@ -178,6 +178,8 @@ $I_{DSS}=8$ mA, $V_P=-4$ V, $R_S=1$ kΩ, the gate is at 0 V. Find $I_D$.
 
 **Quiescent:** bias, but no signal.
 
+**Punch-through** (reach-through) in a BJT: a large $V_{CB}$ makes the depletion layer of the collector so wide that it reaches the emitter. The base is gone, and a large current flows. **Pinch-off** belongs to the FET, **negative resistance** to the tunnel diode.
+
 ::: exam
 Region from bias of the two junctions, α and β, values with β "very large", S of fixed bias, and what happens when hot.
 :::

@@ -137,6 +137,12 @@ Which one for: (a) a microwave oven, (b) a satellite amplifier with a wide band,
 
 **One more fact about the reflex klystron:** the simple theory **leaves out space charge**, the push of the electrons on each other.
 
+**How high can they go? (about)** Silicon BJT 10 GHz → GaAs FET some tens of GHz → tunnel diode 100 GHz → IMPATT 300 GHz.
+
+**Why magnets around the tube?** Electrons repel each other, so a long beam spreads. A **focusing** magnetic field keeps it thin. A TWT needs it. A reflex klystron is so short that it does not. The hot **cathode** makes the electrons, the collector takes them in at the end.
+
+**Order of events in a klystron:** velocity modulation in the gap of the cavity → bunching (density modulation) in the space after it.
+
 ::: exam
 Match each device with its principle or job: magnetron (M-type, high power oscillator), TWT (wide band), Gunn (no junction), IMPATT (noisy), PIN (switch).
 :::

@@ -122,6 +122,10 @@ Choose for: (a) an old bipolar IC, (b) a 1 µm CMOS chip, (c) a 65 nm CMOS chip,
 
 **Glass that flows.** Before the metal, a layer of oxide with phosphorus is laid down: **phosphosilicate glass (PSG)**. Heated to about 1000 °C it becomes soft and rounds off sharp steps (**reflow**), so the thin aluminium does not break at an edge. Phosphorus also **catches sodium ions**, which would shift the threshold voltage. With boron added (BPSG) it flows at a lower temperature.
 
+**How a transistor is made in an IC:** the epitaxial n-layer is the collector. A P-type diffusion into it makes the **base**, and an N-type diffusion into the base makes the **emitter**. So it is *one diffusion after another*.
+
+**Packages:** **DIL** or DIP (dual in line: two rows of pins, the most popular one in older papers), **TO-5** (round metal can), **flat pack** (thin, military use). Today: surface-mount packages and BGA (balls below the chip).
+
 ::: exam
 "Bird's beak goes with LOCOS", copper against aluminium, electromigration, matching isolation methods, and the order of self-aligned gate steps.
 :::

@@ -105,6 +105,8 @@ Aluminium is a good example. On p-type or n⁺ silicon it makes an ohmic contact
 
 **Cut-off frequency of a Schottky diode:** $f_{co}=\dfrac{1}{2\pi R_FC_F}$.
 
+**Forward voltage from small to large:** tunnel diode (peak near 0.1 V) → germanium about 0.2 V → Schottky about 0.3 V → silicon 0.7 V.
+
 ::: exam
 Asked again and again: the $1/C^2$ plot, which contact forms for a given work function, and why Schottky diodes are fast.
 :::

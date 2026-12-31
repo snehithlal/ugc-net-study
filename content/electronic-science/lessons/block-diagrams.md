@@ -191,6 +191,8 @@ $G(s)=\dfrac{20}{s+4}$ with unity feedback and a unit step. Find the steady-stat
 
 **Order and type are different things.** **Order** = the highest power of $s$ in the denominator of the **closed loop** = number of poles. **Type** = the number of poles at $s=0$ of the **open loop** $G(s)H(s)$. *Example:* $GH=\dfrac{10}{s(s+2)}$ is type 1, and its closed loop $s^2+2s+10$ is of order 2.
 
+**A closed loop is a low pass filter.** Machines have mass and friction, so they follow slow commands and lose very quick ones. **Feedback makes the time constant smaller:** $\dfrac K{1+sT}$ becomes a system with $\dfrac T{1+K}$. So the transient dies out faster. **Weak point of electronic control:** its parts drift with temperature.
+
 ::: exam
 Closed loop T, Mason with two loops, comparison of ζ with 1, open or closed loop examples.
 :::

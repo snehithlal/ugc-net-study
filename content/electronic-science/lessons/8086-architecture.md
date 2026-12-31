@@ -173,6 +173,8 @@ The physical address is 12345H. The segment register holds 1200H. What is the of
 
 **Segment override prefix:** `MOV AX, ES:[BX]` uses ES in place of the usual DS. It works for data. It does **not** work for jumps (always CS), for PUSH and POP (always SS) and for the destination of string instructions (always ES).
 
+**Two registers that are mixed up:** the **program counter** (in the 8086: IP) holds the *address* of the next instruction. The **instruction register** holds the *binary code* of the instruction that is being carried out.
+
 ::: mistake
 - **"The queue is 8 bytes."** It is 6 in the 8086 and 4 in the 8088.
 - **Multiplying the segment by 10 decimal.** It is 10H, which is 16.

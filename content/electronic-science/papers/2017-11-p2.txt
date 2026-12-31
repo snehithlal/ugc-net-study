@@ -56,7 +56,7 @@ Which are correct? (a) Tellegen's theorem fits any lumped network. (b) Reciproci
 4) b, c and d
 = 3 All are standard statements of the theorems.
 
-Q14 | 8086-instructions | E
+Q14 | 8086-instructions | E | old
 Which are 16-bit registers in the 8085? (a) SP (b) PC (c) Accumulator (d) W
 1) a and b
 2) c and d

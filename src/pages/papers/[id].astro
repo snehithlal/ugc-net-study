@@ -14,5 +14,6 @@ const { p, qs } = Astro.props;
   <p class="row"><a class="btn" href={url('practice/') + `#paper=${p.id}`}>Take it as a timed test</a></p>
   <p class="fine">{Math.round(qs.length * 1.2)} minutes, at exam speed. Or solve the questions one by one below.</p>
   <Key />
+  {qs.some((q) => q.old) && <div class="note"><h3>Some questions are out of date</h3><p>The syllabus changed in 2019. {qs.filter((q) => q.old).length} questions here are about things that are no longer in it, such as the 8085 processor or the C language. They are marked <b>Old syllabus</b>. You can skip them: they are not in your lessons, tests or practice.</p></div>}
   {qs.map((q) => <><Fragment set:html={questionCard({ ...q, source: '', tag: bySlug[q.topic].title }, q.no)} /></>)}
 </Layout>

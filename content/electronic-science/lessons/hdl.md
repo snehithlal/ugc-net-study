@@ -112,6 +112,8 @@ Two XOR gates: the **sum output of a full adder**.
 
 **What an HDL is for:** VHDL and Verilog describe **digital** circuits. Both are IEEE standards. The style of Verilog is near to C, that of VHDL near to Ada.
 
+**Top-down:** begin with the whole job and cut it into smaller jobs until each one is simple. **Bottom-up:** begin with small ready blocks and join them.
+
 ::: exam
 Entity against architecture, signal against variable, blocking against non-blocking, modelling styles, and reading a small piece of code.
 :::

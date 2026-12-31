@@ -77,6 +77,8 @@ Stray capacitance, leakage, magnetic pick-up. **Wagner earth connection** brings
 
 **Why is the wire of a potentiometer long?** The same voltage is spread over more centimetres. So there are fewer millivolts for each centimetre, and a small voltage moves the balance point further. **Longer wire = more sensitive and more exact.**
 
+**Power factor of a coil:** $\cos\varphi=\dfrac rZ\approx\dfrac r{\omega L}=\dfrac1Q$. So a good coil has a large Q and a small power factor. The inductance grows with the **square** of the number of turns.
+
 ::: exam
 Matching bridge with use is almost sure to come. Also both balance conditions, and formulas of Maxwell and Wien.
 :::

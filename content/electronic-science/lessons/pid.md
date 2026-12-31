@@ -103,6 +103,8 @@ Use only P. Raise the gain until the output swings steadily: note the **ultimate
 
 **Simple to complex:** P → PD (or PI) → PID. A **rate controller** is another name for derivative control: it answers to the speed of the error and adds damping. In proportional control the output is always in proportion to the **error**.
 
+**Can a PID controller make a stable system unstable?** Yes. The I-part adds a pole at $s=0$, so a second-order system becomes **third** order. A second-order system with positive coefficients is always stable; a third-order one must also pass Routh's test.
+
 ::: exam
 Match P, I, D to effects; which removes offset; which amplifies noise; the table of effects; PI = lag, PD = lead.
 :::

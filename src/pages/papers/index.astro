@@ -17,5 +17,5 @@ const groups = [['Paper 2, asked very often', group('high', 2), true], ['Paper 2
   {groups.map(([name, l, open]) => <details class="sheet" open={open}><summary>{name} ({l.length} topics)</summary><ul class="asked">{l.map(({ t, a }) => <li><a href={url(`learn/${t.slug}/`)} data-topic={t.slug}>{t.title}</a><small>{a.n} question{a.n !== 1 && 's'}, {a.papers} of {a.of} papers</small></li>)}</ul></details>)}
   <p class="fine">In Paper 1 every topic brings about 5 questions each time, so all ten are equally important.</p>
   <Key />
-  <div class="note"><h3>Older papers</h3><p>The syllabus changed in June 2019. Older papers also ask about the 8085, C and FORTRAN. We left out C and FORTRAN questions.</p></div>
+  <div class="note"><h3>Older papers</h3><p>The syllabus changed in June 2019. Older papers also ask about the 8085, C and FORTRAN. Questions about these are left out or marked <b>Old syllabus</b>, and you can skip them. The papers of 2007 and 2008 are much older and easier: 50 short questions each. Use them as a warm-up.</p></div>
 </Layout>

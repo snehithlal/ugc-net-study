@@ -93,6 +93,10 @@ Peak to peak stays 20 V. The top is at 0, so the wave goes from **0 to −20 V**
 A **monostable**. With a 555: $1.1RC=30$ s, for example 270 kΩ and 100 µF.
 :::
 
+## Also asked in the exam
+
+**Commutating (speed-up) capacitors** lie across the cross-coupling resistors of a bistable. At the jump they pass the change at once and pull the stored charge out of the base, so the circuit switches **faster**. **Relaxation oscillator:** any oscillator that charges and discharges a capacitor between two levels and gives a wave that is **not** a sine. **Free-running** = astable.
+
 ::: exam
 Number of stable states, 555 formulas, the duty cycle being above 50%, spikes from a differentiator, and clipper or clamper.
 :::

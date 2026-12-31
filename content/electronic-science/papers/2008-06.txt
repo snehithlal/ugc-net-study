@@ -1,0 +1,399 @@
+Q1 | pn-junction | E
+Which capacitance does a reverse biased PN junction show?
+1) Transition capacitance
+2) Diffusion capacitance
+3) Space charge capacitance
+4) Drift capacitance
+= 1 "Space charge capacitance" is another name for the same thing, but the usual book name is transition capacitance.
+
+Q2 | energy-bands | E
+Electrons and holes recombine when
+1) an electron falls from the conduction band into a hole of the valence band
+2) a positive and a negative ion join
+3) an avalanche electron becomes a conduction electron
+4) an atom is formed
+= 1 A conduction electron falls into it: both carriers are gone, and the energy leaves as heat or light.
+
+Q3 | basics-electricity | E
+The reactance $X_L$ of a coil grows
+1) with the frequency
+2) with the inductance
+3) with both frequency and inductance
+4) with neither
+= 3 1 and 2 are each only half of the truth, so 3 is the best answer.
+
+Q4 | basics-electricity | E
+In a pure inductance
+1) the voltage lags the current by 90°
+2) the current lags the voltage by 90°
+3) they are in phase
+4) they are only "not in phase"
+= 2 The current lags by 90°. Statement 4 is true but not exact.
+
+Q5 | digital-modulation | H
+PPM is changed into PDM (pulse width modulation) with a
+1) monostable multivibrator
+2) astable multivibrator
+3) bistable multivibrator
+4) any of them
+= 3 The other way, PDM to PPM, uses a **monostable** started by the falling edge.
+
+Q6 | op-amps | E
+The CMRR of a differential amplifier should be
+1) zero
+2) one
+3) small
+4) large
+= 4 The difference should be amplified, the common part (hum) not. So $A_c$ should be small and CMRR large, for example 90 dB.
+
+Q7 | flip-flops-counters | E
+Toggling is done
+1) with a gate
+2) with a flip-flop
+3) without a flip-flop
+4) with none of these
+= 2 So the circuit must remember its state: a flip-flop (T, or JK with J = K = 1).
+
+Q8 | multivibrators | M
+Commutating (speed-up) capacitors in a bistable multivibrator
+1) raise the charge stored in the base
+2) couple AC
+3) make the switching faster
+4) change the output frequency
+= 3 So the transistors switch faster. This is why they are called speed-up capacitors.
+
+Q9 | 8086-architecture | E | old
+In the 8085 the highest bit of a result (after an arithmetic or logic instruction) is copied into the
+1) carry flag
+2) auxiliary carry flag
+3) sign flag
+4) zero flag
+= 3 The sign flag is a copy of D7. The zero flag is set only when the whole result is 0.
+
+Q10 | 8086-interfacing | E
+Which chip connects a 16-bit ADC to an 8086?
+1) 8259
+2) 8255
+3) 8253
+4) 8251
+= 2 8259: interrupts. 8253: timer. 8251: serial.
+
+Q11 | 8086-instructions | M
+Which are right? (i) An assembly program runs faster than the same job in a high level language (ii) A resident assembler runs on the computer for which it makes code (iii) A cross assembler runs on another computer (iv) A one-pass assembler reads the program only once
+1) i, ii and iii
+2) ii, iii and iv
+3) i and iv
+4) i, ii, iii and iv
+= 4 (iv) One pass: reads once. A two-pass assembler first collects the labels, then writes the code. Right.
+
+Q12 | 8086-interfacing | E
+An interrupt where the device sends its address together with the request is called
+1) vectored
+2) maskable
+3) polled
+4) non-maskable
+= 1 Polled: the CPU has to ask the devices one after another.
+
+Q13 | am-fm | E
+Modulation means
+1) reducing distortion
+2) improving thermal stability
+3) combining audio and radio waves in the transmitter
+4) generating waves of constant frequency
+= 3 This happens in the transmitter.
+
+Q14 | antennas | E
+Microwave links on land work by
+1) reflection from the ionosphere
+2) line of sight
+3) reflection from the ground
+4) diffraction in the stratosphere
+= 2 So the towers must see each other, about 50 km apart because the earth is curved.
+
+Q15 | pid | E
+Which are right? (i) Derivative control makes the overshoot smaller (ii) Derivative control makes the steady-state error smaller (iii) Integral control makes the steady-state error smaller (iv) Integral control has no effect on stability
+1) i and iii
+2) i and ii
+3) ii and iv
+4) ii and iii
+= 1 I adds a pole at zero and makes the system less stable: (iv) is wrong.
+
+Q16 | digital-modulation | M
+For the same data rate, M-ary transmission needs a smaller bandwidth than binary transmission, by the factor
+1) $\log_2m$
+2) $\dfrac{\log_2m}m$
+3) $\dfrac2{\log_2m}$
+4) $\dfrac{\log_2m}2$
+= 1 Example: 16 levels carry 4 bits: a quarter of the bandwidth.
+
+Q17 | multivibrators | E
+A relaxation oscillator
+1) oscillates continuously
+2) has two stable states
+3) relaxes for ever
+4) gives a wave which is not a sine
+= 4 Every oscillator runs continuously, so 1 does not describe this type.
+
+Q18 | plane-waves | E
+For a plane wave in free space: (i) E is perpendicular to the direction of travel (ii) H is perpendicular to the direction of travel (iii) E is perpendicular to H. Right are
+1) i and ii
+2) ii and iii
+3) i and iii
+4) i, ii and iii
+= 4 $\vec E\times\vec H$ points in the direction of travel.
+
+Q19 | optical | E
+The highest data speed is given by
+1) a coaxial cable
+2) a microwave link
+3) a microwave satellite link
+4) an optical fibre
+= 4 So a fibre carries terabits per second.
+
+Q20 | digital-modulation | E
+Quantising noise appears in
+1) time division multiplexing
+2) frequency division multiplexing
+3) pulse code modulation
+4) pulse width modulation
+= 3 PWM keeps the exact value in the width, so there is no rounding.
+
+Q21 | fermi-carriers | E
+Assertion: At room temperature the Fermi level is near the valence band in P-type and near the conduction band in N-type material. Reason: P-type is rich in holes, N-type is rich in electrons.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 1 So the number of carriers is the reason.
+
+Q22 | network-theorems | M
+Assertion: Superposition can be used for the output of a full-wave rectifier fed by two sine sources of different frequencies in series. Reason: Superposition holds for all linear systems.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 4 A diode is not linear: $|a+b|$ is not $|a|+|b|$. So A is wrong.
+
+Q23 | adc-dac | H
+Assertion: An R-2R ladder DAC converts faster than a weighted resistor DAC. Reason: The R-2R ladder needs fewer components.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 3 The ladder has only the small values R and 2R, so it settles faster: A is right.
+
+Q24 | hdl | E | old
+Assertion: do-while is used less often than while. Reason: It is usually more natural to test the condition at the beginning of the loop.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 1 Testing first fits most jobs, so R explains A.
+
+Q25 | block-diagrams | H
+Assertion: The transient performance of a control system is normally studied with a unit step at the input. Reason: The unit step is the input that is found most often in practice.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 3 (This one can be argued about: whoever accepts R as true would take option 1.)
+
+Q26 | power-devices | M
+Assertion: Thyristors are preferred to power diodes in rectifiers with variable output. Reason: Thyristors give controlled rectification, and they also lose less power than power diodes.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 3 One half is false, so R is wrong as a whole.
+
+Q27 | optical | M
+Assertion: Stimulated emission is the key to a laser. Reason: Laser light is coherent: its phases at different places and times are linked.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 2 But coherence is the **result** of stimulated emission, not its reason.
+
+Q28 | combinational | E
+Assertion: A half adder is faster than a full adder. Reason: A half adder has only one output, a full adder two.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 3 Both adders have two outputs, sum and carry. They differ in the **inputs**: two and three. R is wrong.
+
+Q29 | optical | M
+Assertion: Optical fibres have a larger bandwidth than copper cables. Reason: The capacity of a fibre is limited by Rayleigh scattering.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 3 The data rate is limited by **dispersion**: R is wrong. (In December 2007 the reason said "dispersion", and there it was true.)
+
+Q30 | transducers-bridges | H
+Assertion: With an electric field E along a semiconductor and a magnetic field B across it, carriers are driven at right angles to both B and E. Reason: The Hall coefficient is proportional to the mobility of the carriers.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 3 The mobility is found with a second measurement: $\mu=\sigma|R_H|$.
+
+Q31 | oxidation-lithography | E
+A wafer is coated with photoresist. Put the next steps in order: (i) etching (ii) exposure to UV (iii) stripping (iv) developing
+1) ii, iv, iii, i
+2) ii, iv, i, iii
+3) iv, ii, i, iii
+4) iii, ii, iv, i
+= 2 Then the open oxide is etched. At last the rest of the resist is stripped.
+
+Q32 | 8086-architecture | E | old
+Order by rising speed: (i) 8085 (ii) 80286 (iii) 8086 (iv) 80486
+1) i, ii, iii, iv
+2) i, iii, ii, iv
+3) ii, iv, i, iii
+4) iv, i, iii, ii
+= 2 Each one is faster than the one before.
+
+Q33 | 8086-instructions | E
+A line of an assembly program has the fields (i) label (ii) mnemonic (iii) operand (iv) comment. Their order is
+1) i, ii, iii, iv
+2) i, ii, iv, iii
+3) ii, i, iii, iv
+4) ii, i, iv, iii
+= 1 Label and comment may be left out.
+
+Q34 | adc-dac | M
+Order by rising speed: (i) successive approximation (ii) dual slope (iii) counter type (iv) simultaneous (flash)
+1) i, ii, iv, iii
+2) ii, i, iii, iv
+3) iv, ii, i, iii
+4) iii, ii, i, iv
+= 4 Counter type (up to $2^N$ steps) and dual slope (up to $2^{N+1}$ steps) are both slow. Strictly, the dual slope is the slowest, but no option says so.
+
+Q35 | amplifiers | E
+Order by rising input impedance: (i) BJT in CB (ii) BJT in CE (iii) JFET (iv) MOSFET
+1) i, ii, iii, iv
+2) ii, i, iii, iv
+3) ii, i, iv, iii
+4) i, iii, ii, iv
+= 1 JFET: a reverse biased junction, about 10⁹ Ω. MOSFET: an oxide layer, 10¹² Ω and more.
+
+Q36 | transducers-bridges | E
+Match: (a) LVDT (b) Bourdon gauge (c) strain gauge (d) thermistor with (i) pressure (ii) temperature (iii) displacement (iv) stress
+1) a-iv, b-iii, c-ii, d-i
+2) a-iii, b-ii, c-i, d-iv
+3) a-iv, b-i, c-iii, d-ii
+4) a-iii, b-i, c-iv, d-ii
+= 4 Strain gauge: stress (through strain). Thermistor: temperature.
+
+Q37 | flip-flops-counters | M
+Match: (a) used as a latch (b) used for delay (c) has no race problem (d) used in shift registers with (i) D flip-flop (ii) master-slave (iii) JK (iv) RS
+1) a-iv, b-i, c-ii, d-iii
+2) a-ii, b-iv, c-i, d-iii
+3) a-i, b-iii, c-ii, d-iv
+4) a-iii, b-i, c-iv, d-ii
+= 1 JK is left for shift registers, d-iii. (D flip-flops are the more usual choice there.)
+
+Q38 | zener-tunnel | E
+Match: (a) BJT (b) FET (c) SCR (d) tunnel diode with (i) pinch-off (ii) controlled rectification (iii) negative resistance (iv) punch-through
+1) a-iv, b-iii, c-ii, d-i
+2) a-iii, b-ii, c-i, d-iv
+3) a-iv, b-i, c-ii, d-iii
+4) a-iii, b-i, c-iv, d-ii
+= 3 Tunnel diode: negative resistance, d-iii. BJT: punch-through, a-iv.
+
+Q39 | 8086-interfacing | M | old
+Match the 8085 pins: (a) SID, SOD (b) READY (c) TRAP (d) ALE with (i) wait state (ii) interrupt (iii) serial data (iv) latching the address
+1) a-iii, b-i, c-iv, d-ii
+2) a-iii, b-i, c-ii, d-iv
+3) a-iv, b-iii, c-ii, d-i
+4) a-iv, b-iii, c-i, d-ii
+= 2 TRAP: the interrupt that cannot be masked. ALE: address latch enable.
+
+Q40 | adc-dac | M
+Match: (a) parallel comparator ADC (b) successive approximation (c) dual slope (d) counter type with (i) null balancing (ii) fastest (iii) time depends on the voltage (iv) integrating
+1) a-ii, b-i, c-iii, d-iv
+2) a-ii, b-i, c-iv, d-iii
+3) a-i, b-ii, c-iv, d-iii
+4) a-i, b-ii, c-iii, d-iv
+= 2 Successive approximation compares and makes the difference zero, like a balance with weights: null balancing, b-i.
+
+Q41 | am-fm | E
+Match: (a) FM (b) DSB-SC (c) PCM (d) AM with (i) envelope detection (ii) companding (iii) balanced modulator (iv) pre-emphasis and de-emphasis
+1) a-i, b-ii, c-iii, d-iv
+2) a-i, b-ii, c-iv, d-iii
+3) a-iv, b-iii, c-i, d-ii
+4) a-iv, b-iii, c-ii, d-i
+= 4 PCM: companding. AM: envelope detection.
+
+Q42 | led-lcd | E
+Match: (a) solar cell (b) laser (c) photodiode (d) LED with (i) gives power to a load (ii) spontaneous emission (iii) detects light (iv) stimulated emission
+1) a-iv, b-ii, c-i, d-iii
+2) a-ii, b-i, c-iv, d-iii
+3) a-i, b-iv, c-iii, d-ii
+4) a-ii, b-iii, c-i, d-iv
+= 3 Photodiode: c-iii. LED: d-ii.
+
+Q43 | 8086-architecture | E
+Match: (a) 8086 (b) 8085 (c) 8255 (d) 80486 with (i) 8-bit processor (ii) interface chip (iii) 16-bit processor (iv) 64-bit processor
+1) a-iii, b-i, c-ii, d-iv
+2) a-i, b-ii, c-iii, d-iv
+3) a-iv, b-i, c-ii, d-iii
+4) a-ii, b-i, c-iv, d-iii
+= 1 The 80486 is really a 32-bit processor. The paper calls it 64-bit, and only option 1 fits.
+
+Q44 | multivibrators | E
+Match: (a) monostable (b) astable (c) free-running multivibrator (d) bistable with (i) no stable state (ii) one stable state (iii) two stable states (iv) output alternates between high and low
+1) a-i, b-ii, c-iii, d-iv
+2) a-ii, b-i, c-iv, d-iii
+3) a-i, b-iii, c-ii, d-iv
+4) a-iii, b-iv, c-ii, d-i
+= 2 Free-running is another name of the astable: it changes between high and low by itself, c-iv.
+
+Q45 | optical | M
+Match: (a) single mode fibre (b) multimode (step index) fibre (c) graded index fibre (d) plain glass rod with (i) lowest data rate (ii) highest data rate (iii) medium data rate (iv) no data transfer
+1) a-i, b-ii, c-iii, d-iv
+2) a-iii, b-ii, c-i, d-iv
+3) a-iv, b-i, c-ii, d-iii
+4) a-ii, b-i, c-iii, d-iv
+= 4 A plain rod has no cladding and is not made for guiding data.
+
+Q46 | antennas | M
+Which antenna is non-resonant?
+1) Rhombic antenna
+2) Folded dipole
+3) End-fire array
+4) Broadside array
+= 1 The dipole and the usual arrays of dipoles carry standing waves: resonant.
+
+Q47 | antennas | E
+Which antenna gives circular polarisation?
+1) Helical
+2) Small circular loop
+3) Parabolic reflector
+4) Yagi-Uda
+= 1 Use: satellites, because the ionosphere turns the direction of the field.
+
+Q48 | antennas | M
+Which term does **not** fit a Yagi-Uda antenna?
+1) Good bandwidth
+2) Parasitic element
+3) Folded dipole
+4) High gain
+= 1 But the lengths fit only one narrow band of frequencies. So its bandwidth is small.
+
+Q49 | antennas | M
+Which antenna is very useful for receiving several UHF bands?
+1) Discone
+2) Folded dipole
+3) Log periodic
+4) Square loop
+= 1 The log periodic antenna is also wide-band, but it looks in one direction. The passage in the paper names the discone.
+
+Q50 | antennas | E
+Which antenna is best fed from a waveguide?
+1) Biconical
+2) Horn
+3) Helical
+4) Discone
+= 2 So the wave passes from the guide to free space with little reflection.

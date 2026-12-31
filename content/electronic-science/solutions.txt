@@ -5966,3 +5966,702 @@ So the old magnitude plot stays, and it is easy: R explains A.
 ~ $S=\frac{1}{1+GH}$
 $S=\frac{s(s+2)}{s^2+2s+6.25}$, with s = j: $\frac{-1+2j}{5.25+2j}$.
 $\frac{\sqrt5}{\sqrt{27.6+4}}=\frac{2.236}{5.618}=0.398$.
+@2008-06-q1
+~ Reverse: transition. Forward: diffusion.
+In reverse bias the depletion layer is like the insulator between two plates: transition capacitance $C_T=\varepsilon A/W$.
+In forward bias stored minority carriers give the larger diffusion capacitance.
+"Space charge capacitance" is another name for the same thing, but the usual book name is transition capacitance.
+@2008-06-q2
+~ An empty place is filled.
+A hole is an empty place in the valence band.
+A conduction electron falls into it: both carriers are gone, and the energy leaves as heat or light.
+@2008-06-q3
+~ $X_L=2\pi fL$.
+$X_L=\omega L=2\pi fL$: both f and L are on top.
+1 and 2 are each only half of the truth, so 3 is the best answer.
+@2008-06-q4
+~ CIVIL: in L, V comes before I.
+$v=L\,di/dt$: the coil resists change, so the current comes later.
+The current lags by 90°. Statement 4 is true but not exact.
+@2008-06-q5
+~ One pulse must switch on, another must switch off.
+In PPM the message is in the **position** of a short pulse.
+A bistable (flip-flop) is set by a clock pulse at the start of each period, and reset by the PPM pulse.
+So the output stays high for a time equal to the position: that is a width.
+The other way, PDM to PPM, uses a **monostable** started by the falling edge.
+@2008-06-q6
+~ Wanted gain divided by unwanted gain.
+$CMRR=A_d/A_c$.
+The difference should be amplified, the common part (hum) not. So $A_c$ should be small and CMRR large, for example 90 dB.
+@2008-06-q7
+~ To change to the opposite, one must know the present state.
+Toggle: the output becomes the opposite of what it was.
+So the circuit must remember its state: a flip-flop (T, or JK with J = K = 1).
+@2008-06-q8
+~ They lie across the cross-coupling resistors.
+At the moment of switching the capacitor lets the jump pass at once.
+It pushes extra charge into one base and pulls the stored charge out of the other.
+So the transistors switch faster. This is why they are called speed-up capacitors.
+@2008-06-q9
+~ In signed numbers the first bit tells + or −.
+D7 = 1 means negative in two's complement.
+The sign flag is a copy of D7. The zero flag is set only when the whole result is 0.
+@2008-06-q10
+~ We need parallel ports.
+8255: three parallel ports of 8 bits. Ports A and B together take 16 bits, and port C gives start and end of conversion.
+8259: interrupts. 8253: timer. 8251: serial.
+@2008-06-q11
+~ Take the names word by word.
+(i) Assembly is short and close to the machine: right.
+(ii) Resident (self) assembler: makes code for its own computer: right.
+(iii) Cross assembler: for example a PC that makes code for an 8051: right.
+(iv) One pass: reads once. A two-pass assembler first collects the labels, then writes the code. Right.
+@2008-06-q12
+~ The address tells where to jump: it is a vector.
+Vectored: the CPU learns at once which device it is and where its routine starts.
+Polled: the CPU has to ask the devices one after another.
+@2008-06-q13
+~ A rider (the message) sits on a horse (the carrier).
+The slow message changes the amplitude, frequency or phase of the fast carrier.
+This happens in the transmitter.
+@2008-06-q14
+~ The towers must see each other.
+Microwaves go straight and pass through the ionosphere.
+So the towers must see each other, about 50 km apart because the earth is curved.
+@2008-06-q15
+~ D looks at the speed, I at the past.
+D adds damping: less overshoot. A constant error has the derivative 0, so D cannot remove it: (ii) is wrong.
+I adds up the error until it is zero: (iii) is right.
+I adds a pole at zero and makes the system less stable: (iv) is wrong.
+@2008-06-q16
+~ How many bits does one symbol carry?
+One symbol carries $\log_2m$ bits.
+So the symbol rate is $\log_2m$ times lower, and the bandwidth goes with the symbol rate.
+Example: 16 levels carry 4 bits: a quarter of the bandwidth.
+@2008-06-q17
+~ A capacitor charges slowly and discharges quickly.
+Relaxation oscillators charge and discharge a capacitor between two levels: square, triangular or saw-tooth waves.
+Examples: astable multivibrator, UJT oscillator.
+Every oscillator runs continuously, so 1 does not describe this type.
+@2008-06-q18
+~ TEM: transverse electric **and** magnetic.
+E, H and the direction of travel are perpendicular to each other, like the three edges at the corner of a box.
+$\vec E\times\vec H$ points in the direction of travel.
+@2008-06-q19
+~ The higher the carrier, the more room for data.
+Light has a frequency of about 10¹⁴ Hz, microwaves about 10¹⁰ Hz.
+So a fibre carries terabits per second.
+@2008-06-q20
+~ Where is a value rounded to a fixed level?
+PCM rounds each sample to the nearest level. The rounding error is the quantising noise.
+PWM keeps the exact value in the width, so there is no rounding.
+@2008-06-q21
+~ The Fermi level tells how full the bands are.
+Many electrons in the conduction band: $E_F$ is near it. $n=N_ce^{-(E_c-E_F)/kT}$.
+Many holes: $E_F$ is near the valence band.
+So the number of carriers is the reason.
+@2008-06-q22
+~ Is a rectifier linear?
+Superposition holds only for linear circuits: R is right.
+A diode is not linear: $|a+b|$ is not $|a|+|b|$. So A is wrong.
+@2008-06-q23
+~ Count the resistors for N bits.
+Weighted type: N resistors. R-2R ladder: about 2N. So R is wrong.
+The weighted type needs very large resistors for the low bits. With stray capacitance they are slow.
+The ladder has only the small values R and 2R, so it settles faster: A is right.
+@2008-06-q24
+~ The same question came in December 2007.
+`while`: test first, the loop may run zero times. `do-while`: test last, it runs at least once.
+Testing first fits most jobs, so R explains A.
+@2008-06-q25
+~ Is the step chosen because it is common, or because it is a hard and simple test?
+Rise time, overshoot and settling time are all defined with a step: A is right.
+The step is chosen because it is easy to make and easy to calculate, and because its sudden jump shows how quick and how steady the system is.
+Real inputs are mostly not known before and are seldom perfect steps: R is wrong.
+(This one can be argued about: whoever accepts R as true would take option 1.)
+@2008-06-q26
+~ The reason has two halves. Both must be true.
+Control through the firing angle: true, and it is the reason for A.
+But an SCR drops 1 to 2 V, a power diode about 1 V. So the SCR loses **more** power.
+One half is false, so R is wrong as a whole.
+@2008-06-q27
+~ Which one is the cause, which one the result?
+Stimulated emission makes copies of a photon with the same phase and direction: A is right.
+Coherence is right as well.
+But coherence is the **result** of stimulated emission, not its reason.
+@2008-06-q28
+~ Sum and carry: how many outputs is that?
+A half adder has fewer gates in a row, so it is faster: A is right.
+Both adders have two outputs, sum and carry. They differ in the **inputs**: two and three. R is wrong.
+@2008-06-q29
+~ Loss limits the distance. What limits the data rate?
+The bandwidth of a fibre is very large: A is right.
+Rayleigh scattering makes light **weaker**: it limits the distance.
+The data rate is limited by **dispersion**: R is wrong. (In December 2007 the reason said "dispersion", and there it was true.)
+@2008-06-q30
+~ Write the formula of the Hall coefficient.
+The magnetic force $q\,\vec v\times\vec B$ is at right angles to both: A is right. This is the Hall effect.
+$R_H=\dfrac1{nq}$: it depends on the **number** of carriers, not on their mobility. R is wrong.
+The mobility is found with a second measurement: $\mu=\sigma|R_H|$.
+@2008-06-q31
+~ Like a photograph: expose, then develop.
+UV light through the mask changes the resist. The developer washes the soft parts away.
+Then the open oxide is etched. At last the rest of the resist is stripped.
+@2008-06-q32
+~ The order of birth again.
+8085 (1976), 8086 (1978), 80286 (1982), 80486 (1989).
+Each one is faster than the one before.
+@2008-06-q33
+~ Look at one line: `NEXT: MOV AX,BX ; copy`.
+`NEXT:` label, `MOV` mnemonic (the operation), `AX,BX` operands, `; copy` comment.
+Label and comment may be left out.
+@2008-06-q34
+~ Find the two fastest first.
+Flash is the fastest: all comparators at once. Successive approximation is second: N steps.
+So the order must end with i, iv: only option 4.
+Counter type (up to $2^N$ steps) and dual slope (up to $2^{N+1}$ steps) are both slow. Strictly, the dual slope is the slowest, but no option says so.
+@2008-06-q35
+~ From some ohms to some million million ohms.
+CB: about 25 Ω. CE: about 1 to 2 kΩ.
+JFET: a reverse biased junction, about 10⁹ Ω. MOSFET: an oxide layer, 10¹² Ω and more.
+@2008-06-q36
+~ The same match as in December 2007.
+LVDT: displacement. Bourdon: pressure.
+Strain gauge: stress (through strain). Thermistor: temperature.
+@2008-06-q37
+~ D stands for delay (or data).
+RS: the basic latch, a-iv. D: delays by one clock, b-i.
+Master-slave: cures the race-around of the JK, c-ii.
+JK is left for shift registers, d-iii. (D flip-flops are the more usual choice there.)
+@2008-06-q38
+~ SCR: silicon controlled rectifier.
+SCR: controlled rectification, c-ii. FET: pinch-off, b-i.
+Tunnel diode: negative resistance, d-iii. BJT: punch-through, a-iv.
+@2008-06-q39
+~ SID = serial input data.
+SID and SOD: serial input and output data. READY low: the CPU adds wait states for slow memory.
+TRAP: the interrupt that cannot be masked. ALE: address latch enable.
+@2008-06-q40
+~ The dual slope type has an integrator.
+Flash: fastest, a-ii. Dual slope: integrating, c-iv.
+Counter type: it counts up until it reaches the input, so a higher voltage takes longer, d-iii.
+Successive approximation compares and makes the difference zero, like a balance with weights: null balancing, b-i.
+@2008-06-q41
+~ Third time in three papers: learn it by heart.
+FM: pre-emphasis. DSB-SC: balanced modulator.
+PCM: companding. AM: envelope detection.
+@2008-06-q42
+~ Laser: stimulated. LED: spontaneous.
+Solar cell: a-i. Laser: b-iv.
+Photodiode: c-iii. LED: d-ii.
+@2008-06-q43
+~ The same match as in June 2007.
+8086: 16 bits. 8085: 8 bits. 8255: interface chip.
+The 80486 is really a 32-bit processor. The paper calls it 64-bit, and only option 1 fits.
+@2008-06-q44
+~ Mono = one, bi = two, a = none.
+Mono: one, a-ii. Bi: two, d-iii. Astable: none, b-i.
+Free-running is another name of the astable: it changes between high and low by itself, c-iv.
+@2008-06-q45
+~ Fewer paths, less spreading of the pulses.
+Single mode: one path, no modal dispersion: highest.
+Graded index: the paths take nearly equal time: medium. Step index multimode: many different times: lowest.
+A plain rod has no cladding and is not made for guiding data.
+@2008-06-q46
+~ In which one does a resistor at the end swallow the wave?
+A non-resonant (travelling wave) antenna has no reflected wave.
+The rhombic antenna ends in a resistor equal to its impedance, so nothing comes back. It is wide-band and sends in one direction.
+The dipole and the usual arrays of dipoles carry standing waves: resonant.
+@2008-06-q47
+~ A screw turns while it goes forward.
+The helical antenna in the axial mode sends a wave whose field turns like a screw.
+A small loop is linearly polarised, in spite of its round shape.
+Use: satellites, because the ionosphere turns the direction of the field.
+@2008-06-q48
+~ Its rods are cut for one frequency.
+The Yagi has parasitic elements (reflector and directors), often a folded dipole, and high gain.
+But the lengths fit only one narrow band of frequencies. So its bandwidth is small.
+@2008-06-q49
+~ A disc and a cone: its shape is given by an **angle**, not by a length.
+Antennas whose shape is fixed by angles work over a very wide band.
+The discone receives equally well from all sides, with low gain, over several bands: right for a multiband receiver.
+The log periodic antenna is also wide-band, but it looks in one direction. The passage in the paper names the discone.
+@2008-06-q50
+~ Which antenna is itself a waveguide that opens?
+The horn is a waveguide that becomes slowly wider.
+So the wave passes from the guide to free space with little reflection.
+@2007-12-q1
+~ Very heavy doping makes the layer very thin. But thinner than an atom?
+An ordinary junction: about 1 µm. A tunnel diode is doped about 1000 times more, so its layer is far thinner.
+The true value is about 0.01 µm (10 nm, or 100 Å).
+1 Å is smaller than one atom, so it is impossible. The nearest option is 0.1 µm.
+@2007-12-q2
+~ The name says it.
+MOS = metal, oxide, semiconductor.
+In a MOS IC the MOSFET is the switch, and it is also used as the load and as a capacitor.
+@2007-12-q3
+~ Active = it can give energy.
+With a source: active. Without a source, only R, L and C: passive.
+Linear or non-linear is another question; it depends on the parts.
+@2007-12-q4
+~ Norton: current. Thevenin: voltage.
+Norton: $I_N$ = short-circuit current, with $Z_N$ in parallel.
+Thevenin: $V_{th}$ = open-circuit voltage, with the same impedance in series (option 2).
+@2007-12-q5
+~ All four are the same circuit. Who made it first?
+Fairchild brought out the µA709 in 1965, designed by Bob Widlar.
+The other three are copies by other companies.
+The µA741 (1968) came next: it has the compensation capacitor inside and is protected against short circuits.
+@2007-12-q6
+~ Two conduct in each half-wave.
+Positive half: two diodes. Negative half: the other two. Together four.
+A centre-tap rectifier needs only two, but a special transformer.
+@2007-12-q7
+~ Take each digit alone and add 3.
+1 + 3 = 4 = 0100.
+9 + 3 = 12 = 1100.
+Together 0100 1100. (10011 is ordinary binary 19.)
+@2007-12-q8
+~ CMOS uses two of them, TTL one.
+CMOS: p- and n-channel MOSFETs. TTL and ECL: npn transistors.
+The JFET is always on at zero gate voltage and needs a voltage of the opposite sign to switch off. That is bad for logic.
+@2007-12-q9
+~ Where are there many equal places?
+Each place in memory has its own number, the address.
+Flags, accumulator and stack pointer are registers inside the CPU. They have names, not addresses.
+@2007-12-q10
+~ Words × bits.
+The first number is the number of words, the second the bits in each word.
+2 words of 8 bits, together 16 bits.
+@2007-12-q11
+~ The stack pointer holds an address.
+8 K = $2^3\times2^{10}=2^{13}$ places.
+So 13 bits are needed.
+(A real 8085 has a stack pointer of 16 bits, because it can reach 64 KB.)
+@2007-12-q12
+~ The clock still runs; the processor waits for something.
+HLT stops the fetching of instructions.
+The address and data buses go to high impedance (tri-state), and the registers keep their contents.
+It wakes up with an interrupt or a reset.
+@2007-12-q13
+~ Four times that of a simple dipole.
+Half-wave dipole: 73 Ω.
+Two equal rods: half the current for the same power, so $2^2=4$ times the resistance.
+4 × 73 = 292 Ω. The nearest value is 280 Ω. It fits well to a 300 Ω line.
+@2007-12-q14
+~ Its thick I-layer makes it slow as a rectifier.
+Forward bias: the I-layer fills with carriers, small resistance: on.
+Reverse bias: small capacitance, large resistance: off.
+Detectors and mixers are Schottky or point contact diodes.
+@2007-12-q15
+~ "De" takes away what "pre" has added.
+Pre-emphasis lifts high tones: high pass, in the **transmitter**.
+De-emphasis lowers them again: low pass, in the **receiver**. Time constant 75 µs or 50 µs.
+@2007-12-q16
+~ Coder + decoder.
+CODEC = **co**der + **dec**oder. It turns speech into PCM bits and back.
+A modem puts bits on a carrier and takes them off again.
+@2007-12-q17
+~ It has the name of a UJT, but the body of an SCR.
+The PUT has four layers (PNPN) with the gate near the anode. So 1 and 3 are wrong.
+It switches on when the anode is about 0.7 V above the gate. The gate does not switch it off: 4 is wrong.
+In a circuit it behaves like a UJT, but two resistors set η.
+@2007-12-q18
+~ It is a voltage divider.
+$\eta=\dfrac{R_{B1}}{R_{B1}+R_{B2}}$: a part divided by the whole.
+So it is always below 1, typically 0.5 to 0.8.
+@2007-12-q19
+~ Negative feedback makes the time constant smaller.
+Open loop $\dfrac K{1+sT}$. With feedback the time constant becomes $\dfrac T{1+K}$.
+A smaller time constant: the transient part $e^{-t/\tau}$ dies out faster.
+@2007-12-q20
+~ What do semiconductors not like?
+The values of transistors and resistors drift when it becomes warmer.
+Operation is easy and reliability is good, so 1 and 3 do not fit. High reliability is no problem.
+Hydraulic and pneumatic systems suffer less from temperature drift, but they are bulky.
+@2007-12-q21
+~ Does it make its own voltage?
+It only changes its resistance: R is right.
+To see that, we need an outside supply (a bridge). So it is **passive**: A is wrong.
+Active ones make their own voltage: thermocouple, piezo crystal, photovoltaic cell.
+@2007-12-q22
+~ At resonance the crystal is a pure resistance.
+At resonance $X_L=X_C$: only the resistance is left, so the phase is zero.
+The frequency is stable because Q is very high (10⁴ to 10⁶).
+Both are true, but stability is not the reason for zero phase.
+@2007-12-q23
+~ Can a second-order system with positive coefficients be unstable? And a third-order one?
+The I-part brings one more pole at s = 0: the order rises from 2 to 3.
+A second-order system with positive coefficients is always stable.
+A third-order one is stable only when $a_1a_2>a_0a_3$ (Routh). With too much integral action this fails.
+So the higher order is the reason.
+@2007-12-q24
+~ What if the loop should not run at all?
+`while` tests first, so the loop may run zero times.
+`do-while` tests at the end, so it runs at least once.
+Mostly we want to test first. So R is the reason for A.
+@2007-12-q25
+~ At which frequency is the phase margin read?
+A positive constant K has the phase 0, so the phase plot stays: A is right.
+But K moves the magnitude plot up, and the gain crossover moves to a higher frequency.
+The phase margin is read at that crossover, so it **does** change: R is wrong.
+@2007-12-q26
+~ What sets the width of the output pulse?
+Each input pulse only starts the circuit. The output width is fixed by R and C, for example $1.1RC$ with a 555.
+So the width can be chosen freely: A is right.
+It has one stable state: R is right. But the width comes from the RC time, not from the number of stable states.
+@2007-12-q27
+~ A limit cannot be the reason for an advantage.
+The carrier (light, about 10¹⁴ Hz) has a very high frequency: large bandwidth.
+Dispersion widens the pulses and does set the limit.
+Both are true, but a limit does not explain why the bandwidth is large.
+@2007-12-q28
+~ What does "universal" mean?
+Universal: every function can be built with this gate alone. NAND and NOR are universal.
+With XOR alone you cannot build AND or OR.
+So R is exactly the reason.
+@2007-12-q29
+~ Heat lifts electrons over the gap in both.
+Semiconductor: more heat, more carriers, less resistivity. True.
+Insulator: the same happens, only the gap is wider. True.
+But a fact about insulators does not explain semiconductors.
+@2007-12-q30
+~ A TRF receiver can receive too. So why the superhet?
+Both sentences are true.
+The real reason for A: a **fixed** intermediate frequency gives high gain and good, constant selectivity.
+R says only that it works, not why it is preferred.
+@2007-12-q31
+~ Write down what each method does to the resistance.
+Bootstrapping makes the bias resistors look very large and lifts the whole input: strongest.
+Darlington: β becomes about β²: next.
+Unbypassed emitter resistor: adds $\beta R_E$, for example 100 × 1 kΩ = 100 kΩ.
+Low current: only $r_\pi=\beta V_T/I_C$ rises, by a few times: weakest.
+@2007-12-q32
+~ Silicon is the last. Which one conducts already near zero?
+Tunnel diode: its peak current comes at about 0.05 to 0.1 V.
+Germanium: about 0.2 V. Schottky: about 0.3 V. Silicon: 0.7 V.
+iii, i, iv, ii.
+@2007-12-q33
+~ The order of birth.
+8085 (1976, 3 MHz), 8086 (1978, 5 to 10 MHz).
+Pentium II (1997, about 300 MHz), Pentium III (1999, 500 MHz and more).
+@2007-12-q34
+~ AM is in kHz, FM in MHz.
+AM: 530 to 1600 kHz. FM: 88 to 108 MHz.
+Microwave: 1 GHz and above. Optical: about 2 × 10¹⁴ Hz.
+@2007-12-q35
+~ The floppy holds only 1.44 MB.
+Tape: the largest and cheapest store, used for backups.
+Then the hard disk, then the RAM. (In 2007: some hundred GB and about 512 MB.)
+The floppy with 1.44 MB is the smallest.
+@2007-12-q36
+~ SCR: the name holds the answer.
+SCR = silicon **controlled rectifier**: b-iii.
+Zener: keeps the voltage constant. FET: pinch-off.
+Tunnel diode: its negative resistance makes a microwave oscillator.
+@2007-12-q37
+~ The Laplace transform of δ(t) is 1.
+$L\{\delta(t)\}=1$: c-ii.
+Thevenin uses the **open**-circuit voltage: a-i. Norton uses the **short**-circuit current: b-iv.
+A diode cannot give energy, so it is passive: d-iii.
+@2007-12-q38
+~ Common gate is like common base.
+Common gate: the input is at the source, low impedance: c-i.
+Differential amplifier: large CMRR, d-iv.
+Cascode: its first stage has a small gain, so little Miller capacitance: b-iii. (The paper prints "cascade".)
+Darlington as an emitter follower: low output impedance, a-ii.
+@2007-12-q39
+~ ECL is the fast and hungry one.
+TTL: its transistors saturate: a-iv. ECL never saturates, is the fastest and takes the most power: b-i.
+CMOS: hardly any power at rest: d-iii.
+NMOS: small transistors of one kind only: highest density, c-ii.
+@2007-12-q40
+~ The flag byte is S Z – AC – P – CY.
+From D7 to D0: **S, Z, x, AC, x, P, x, CY**.
+S is D7, the 8th bit. Z is D6, the 7th bit.
+P is D2, the 3rd bit. CY is D0, the 1st bit.
+@2007-12-q41
+~ The same match came in June 2007.
+AM: envelope detector, d-i. PCM: companding, c-ii.
+DSB-SC: balanced modulator, b-iii. FM: pre-emphasis, a-iv.
+@2007-12-q42
+~ The magnetron heats your food.
+Magnetron: high power oscillator, b-ii.
+Reflex klystron: low power oscillator, a-i.
+Klystron with several cavities: high power amplifier, c-iv. Tunnel diode: low power amplifier, d-iii.
+@2007-12-q43
+~ The S in LASER stands for "stimulated".
+Laser: stimulated emission. LED: spontaneous emission.
+Solar cell: gives power to a load. Photodiode: detects light.
+@2007-12-q44
+~ The D in LVDT.
+LVDT = linear variable **differential** transformer; it measures displacement: a-iii.
+Bourdon tube: pressure. Strain gauge: strain, and so stress. Thermistor: temperature.
+@2007-12-q45
+~ Many to one, one to many.
+Multiplexer: selects one of many inputs, a-iii. Demultiplexer: one input to many outputs, b-iv.
+Shift register: flip-flops, so sequential, c-i. Encoder: decimal to binary, d-ii.
+@2007-12-q46
+~ Hiss in a radio, snow on a TV.
+Noise is added to the wanted signal.
+The receiver cannot separate them. So noise sets the weakest signal that can still be received.
+@2007-12-q47
+~ $N=kTB$.
+Noise power goes with the bandwidth.
+A narrower band lets in less noise, so weaker echoes are seen.
+The price: pulses are less sharp, so the range resolution is poorer. Usual choice: $B\approx1/\tau$.
+@2007-12-q48
+~ When does the travel time of an electron matter?
+At high frequency the time an electron needs to cross the device is no longer small against one period.
+This gives transit-time noise, and it grows quickly with frequency.
+Shot noise is nearly the same at all frequencies.
+@2007-12-q49
+~ Which one depends on things outside the receiver?
+The input noise voltage depends on the bandwidth, the source resistance and the temperature. It says little about the receiver itself.
+Noise figure, noise temperature and equivalent noise resistance describe the receiver, so they can be compared.
+@2007-12-q50
+~ A short pulse contains many frequencies.
+Short pulses have a wide spectrum. A wider receiver takes in more of it, so the impulse noise voltage grows with the bandwidth: 2 is false.
+Thermal noise is white: 3 is true. Motors and switches make pulses: 4 is true.
+Mixers have less gain and more noise than amplifiers: 1 is true.
+@2007-06-q1
+~ Base and emitter must be made of P and N material. How do we put impurities in?
+The epitaxial n-layer is the collector.
+First a P-type impurity is diffused in: the base.
+Then an N-type impurity is diffused into the base: the emitter.
+Oxidation only makes the mask, and evaporation lays down the metal.
+@2007-06-q2
+~ Think of the black chip with two rows of legs in a college lab.
+DIL or DIP = dual in-line package: two rows of pins, easy to push into a socket or a board.
+TO-5 is a round metal can. The flat pack is thin and was used in military equipment.
+(Today most chips are surface-mount types, but this paper is from 2007.)
+@2007-06-q3
+~ Integration goes up the ladder: impulse, step, ramp, ...
+Unit ramp: $r(t)=t$.
+$\int_0^t t\,dt=\dfrac{t^2}2$, and this is the unit parabola.
+Ladder by integration: impulse → step → ramp → parabola. Differentiation goes down again.
+@2007-06-q4
+~ How wide is the band that passes?
+At the half-power points the output has fallen by 3 dB.
+Bandwidth $=f_2-f_1$.
+Selectivity is linked with it, $Q=f_0/BW$, but it is not the range itself.
+@2007-06-q5
+~ Which circuit needs a very high input resistance, but loses it in the bias resistors?
+A Darlington pair has a very high input resistance.
+The bias resistors stand in parallel with it and spoil it.
+Bootstrapping feeds the output back to the lower end of the bias resistor. Both ends then move together, so hardly any signal current flows in it.
+The bias resistor looks much larger, and the high input resistance of the Darlington is saved.
+@2007-06-q6
+~ The smallest digit 0 becomes 0 + 3.
+Excess-3 of a digit = digit + 3.
+Digit 0 gives 3 = 0011. Digit 9 gives 12 = 1100.
+So only 0011 to 1100 are used. 0001, 0010 and 1110 are outside.
+@2007-06-q7
+~ T stands for toggle.
+$Q_{next}=T\oplus Q$.
+T = 0: $Q_{next}=Q$, it holds. T = 1: $Q_{next}=\bar Q$, it toggles.
+@2007-06-q8
+~ One circuit has $A_v\approx1$, one has $A_i\approx1$. Which one is left?
+CC: current gain high, voltage gain about 1.
+CB: voltage gain high, current gain about 1.
+CE: both are high, so its power gain is the largest.
+@2007-06-q9
+~ A mast standing on the ground needs only a quarter of the wavelength.
+$\lambda=\dfrac{3\times10^8}{1080\times10^3}=277.8$ m.
+A vertical mast works with its mirror image in the ground, so λ/4 is enough.
+$277.8/4=69.44$ m.
+@2007-06-q10
+~ The range goes with the **fourth** root of the power.
+$R_{max}\propto P_t^{1/4}$.
+$81^{1/4}=3$, because $3^4=81$.
+@2007-06-q11
+~ It works by delaying the firing of SCRs. What does delay do to the current?
+A cycloconverter changes AC of one frequency directly to AC of a lower frequency, with phase-controlled SCRs.
+The firing is delayed, so the input current lags behind the voltage.
+Lagging and distorted current means a low power factor.
+@2007-06-q12
+~ To clip means to cut.
+A clipper (limiter) cuts off the part of the wave above or below a level.
+A **clamper** moves the DC level and keeps the shape: options 3 and 4 speak of that.
+Option 2 is too general. Cutting a part away is the exact description.
+@2007-06-q13
+~ What does a carrier always look like?
+In the direct method the message changes the frequency of an LC oscillator, for example through a varactor.
+An LC oscillator gives a sine wave. Only its frequency moves.
+@2007-06-q14
+~ In FM the noise is stronger at high audio frequencies.
+FM noise grows with the audio frequency.
+The transmitter lifts the high tones (pre-emphasis). The receiver lowers them again by the same amount (de-emphasis).
+The tones are back to normal, but the noise has been lowered: better S/N.
+@2007-06-q15
+~ Can a heavy motor follow a very quick command?
+Real systems have mass, inductance and friction. They follow slow commands well.
+Very quick changes are not followed: high frequencies are lost.
+So the closed loop is a low pass filter. Its bandwidth tells how quick it is.
+@2007-06-q16
+~ In which plot are the parts simply added?
+The Bode plot uses dB, so multiplying turns into **adding**.
+A new pole adds a line with −20 dB/decade and a phase of up to −90°. A zero adds the opposite.
+The new margins are read at once. The other plots must be drawn again.
+@2007-06-q17
+~ Memory is counted in powers of 2.
+1 K = $2^{10}$ = 1024.
+1 M = $2^{20}$ = 1024 × 1024 = 1048576.
+@2007-06-q18
+~ Do not mix it up with the program counter.
+The CPU fetches the opcode from memory and puts it in the instruction register.
+From there it goes to the decoder.
+The address of the next instruction is in the **program counter**: option 4.
+@2007-06-q19
+~ Which interrupts know their own address already?
+INTR is the only one that needs INTA: the device must then send the instruction (RST n or CALL).
+TRAP, RST 7.5, RST 6.5 and RST 5.5 have fixed addresses, so they need no INTA.
+So three options are true here. TRAP is the best single choice: it can never be masked and is answered at once. (The question is badly made. Remember the fact, not the letter.)
+@2007-06-q20
+~ Each line doubles the number of places.
+$2^{16}=65536$ places of one byte each.
+65536/1024 = 64 KB. (8086: 20 lines, 1 MB.)
+@2007-06-q21
+~ Two things happen with heat: more carriers and lower mobility. Which one wins?
+More heat makes many more electron-hole pairs, so the resistivity falls: A is right.
+Vibrations do lower the mobility: R is right as well.
+But R alone would make the resistivity **rise**. So it cannot be the reason for A.
+@2007-06-q22
+~ Blondel: how many wattmeters are needed for n wires?
+Blondel's theorem: for n wires, n − 1 wattmeters are enough. Three wires: two elements. A is right.
+Total power = $W_1+W_2$ for every load, balanced or not.
+The two elements do not measure the power of two phases. And when the load is unbalanced, the third phase cannot be calculated from the other two. R is wrong.
+@2007-06-q23
+~ In a TEM wave the lines of H are closed loops across the guide. What must be inside a closed loop of H?
+Ampere's law: a closed loop of H needs a current through it.
+That is a current in a centre conductor, or a displacement current along the guide, which means $E_z\neq0$.
+The hollow guide has no centre conductor, and TEM has no $E_z$. So TEM breaks Maxwell's equations.
+R is exactly the reason for A.
+@2007-06-q24
+~ What does the ALU do?
+Fetch → decode → execute, again and again: A is right.
+The ALU only calculates. The program is in the memory, and the **control unit** knows how to decode instructions. R is wrong.
+@2007-06-q25
+~ Both are effects of the gain. Is one the cause of the other?
+More gain lowers the damping ratio: more overshoot and ringing. A is right.
+More gain also raises $K_p$, $K_v$: smaller error. R is right.
+They are two separate effects of the same cause. R does not explain A.
+@2007-06-q26
+~ If $a+jb$ is a root, what else is a root?
+The characteristic equation has real coefficients.
+So with $a+jb$ also $a-jb$ is a root: a mirror image in the real axis.
+That is why the whole picture is symmetrical.
+@2007-06-q27
+~ Which bridges have the frequency in the balance equation?
+The balance of the Wien bridge depends on the frequency: $f=\dfrac1{2\pi RC}$. So it can measure frequency.
+It does have only R and C.
+But that is not the reason. The Schering bridge also has only R and C, and its balance does not depend on the frequency.
+@2007-06-q28
+~ Why cut a large job into small ones?
+Top-down: start with the whole job, cut it into smaller jobs, and go on until each one is simple.
+Small parts are easy to read, to test and to prove.
+So R is the reason for A.
+@2007-06-q29
+~ Put a fixed 1 on the data input of the demultiplexer.
+With the data input at 1, the select lines choose which output becomes 1. That is a decoder: A is right.
+It can be built with AND and NOT gates, NAND, NOR and others. "Only NAND" is wrong.
+@2007-06-q30
+~ Is the laser in a CD player cooled with liquid nitrogen?
+Stimulated emission gives light of one phase and nearly one colour: little noise.
+Semiconductor lasers work at room temperature. R is wrong.
+@2007-06-q31
+~ First change it into electricity. Last show it.
+The transducer comes first: it makes an electrical signal.
+The signal is weak, so it is amplified.
+Then it is processed, and at last displayed.
+@2007-06-q32
+~ L for long waves, S for short waves.
+L: 1 to 2 GHz. S: 2 to 4 GHz. (C: 4 to 8.)
+X: 8 to 12 GHz. (Ku: 12 to 18.) K: 18 to 27 GHz.
+L, S, X, K.
+@2007-06-q33
+~ Silicon is the slowest here, gallium arsenide the fastest.
+Electron mobility in cm²/Vs, about: Si 1350, Ge 3900, InP 4600 to 5400, GaAs 8500.
+So Si < Ge < InP < GaAs.
+@2007-06-q34
+~ The nearer to the CPU, the faster.
+Cache (SRAM): some nanoseconds. RAM (DRAM): tens of nanoseconds.
+Hard disk: milliseconds. Floppy disk: still slower.
+@2007-06-q35
+~ Think of microwave types: the silicon BJT ends first.
+Microwave BJT: up to about 10 GHz, limited by the base and by minority carriers.
+Microwave FET (GaAs MESFET): up to some tens of GHz, only majority carriers.
+Tunnel diode: up to about 100 GHz. IMPATT: up to about 300 GHz.
+(For low frequency parts a BJT may be quicker than a JFET. Here microwave devices are meant.)
+@2007-06-q36
+~ Start with the two you know: Q factor and resistance.
+$R=\rho l/a$: d-i. $Q=\omega L/r$: c-ii.
+Power factor $\cos\varphi=r/Z\approx r/\omega L=1/Q$: b-iii.
+Inductance goes with the square of the turns: a-iv. (F is a factor for the shape of the coil.)
+@2007-06-q37
+~ Pinch-off belongs to the channel of an FET.
+FET: pinch-off, b-i. Only option 3 has it.
+BJT: punch-through, when the depletion layer eats the whole base.
+Varactor: the capacitance changes with voltage, so it tunes. Tunnel diode: negative resistance.
+@2007-06-q38
+~ The number 78.5 is π/4.
+Class A with a resistor or RC: 25%. With a transformer: 50%.
+Class B: π/4 = 78.5%.
+Class D works as a switch: nearly 100%.
+@2007-06-q39
+~ Active means that it can give energy.
+Passive: no source, a-iii. Active: with a source, b-iv.
+Lumped: R, L and C are separate parts at separate places: c-i.
+Distributed: R, L and C are spread along the whole length, as in a transmission line: d-ii.
+@2007-06-q40
+~ Begin with silicon and platinum.
+Platinum is a metal. Silicon is a semiconductor.
+Barium titanate (BaTiO₃) is the standard **ferroelectric**: it keeps an electric polarisation, as iron keeps magnetism.
+Alumina (Al₂O₃) is a ceramic insulator.
+@2007-06-q41
+~ Two laws have a curl, two have a divergence.
+Ampere: curl of H from current: a-i. Faraday: curl of E from changing B: b-iv.
+Gauss, electric: the source is charge, c-ii. Magnetic: there is no single pole, d-iii.
+@2007-06-q42
+~ Which block comes just before the IF amplifier in a receiver?
+Crystal: very high Q, so a very narrow band: a-ii. Reflex klystron: microwave oscillator: b-iii.
+The IF amplifier follows the **mixer**: d-iv.
+The saw-tooth generator is left with the local oscillator: both are oscillators inside the set. This pair is weak, but only option 4 fits.
+@2007-06-q43
+~ 8085: 8 bits. 8086: 16 bits.
+8086: 16 bits. 8085: 8 bits. 8255: parallel ports, an interface chip.
+Only the 80486 is left for (iv). In truth the 80486 is a **32-bit** processor; the paper is wrong here.
+@2007-06-q44
+~ Which theorem needs only the shape of the network, not its parts?
+Superposition needs linearity: a-i.
+Tellegen depends only on the **structure** (the graph and Kirchhoff's laws): b-iii.
+Norton gives an equivalent circuit: c-ii. Reciprocity needs bilateral parts: d-iv.
+@2007-06-q45
+~ Envelope detection is for one of them only.
+AM: its envelope is the message, d-i.
+FM: pre-emphasis, a-iv. DSB-SC: made by a balanced modulator, b-iii.
+PCM: companding helps weak signals against quantising noise, c-ii. This match came again in later papers.
+@2007-06-q46
+~ It has one cavity, and the electrons come back to it.
+The returning electrons are the feedback.
+With one cavity there is no separate input and output, so it is used only as an oscillator (low power).
+The **two-cavity** klystron is the amplifier.
+@2007-06-q47
+~ Two steps: first velocity modulation, later bunching. Where is the RF voltage?
+The electrons cross the gap of the RF cavity. Its RF voltage speeds up some and slows down others: velocity modulation.
+Afterwards, in the space before the repeller, the fast ones and the slow ones meet: **bunching** (density modulation).
+The passage of the paper calls that later space the interaction gap, so the answer is the RF cavity.
+@2007-06-q48
+~ Hot metal in a vacuum.
+The heated cathode sends out electrons (thermionic emission).
+The collector or anode takes them in at the end.
+@2007-06-q49
+~ To keep oscillating, the cavity must **receive** energy.
+Electrons give energy when the field slows them down.
+After $n+\frac34$ cycles the bunch meets the largest slowing field.
+So the energy goes from the beam to the cavity, and the oscillation goes on.
+@2007-06-q50
+~ Electrons are all negative. What do equal charges do?
+The electrons repel each other, so the beam spreads.
+A magnetic field along the tube keeps it thin.
+A reflex klystron is so short that it needs no such magnet. A TWT is long and does need it.

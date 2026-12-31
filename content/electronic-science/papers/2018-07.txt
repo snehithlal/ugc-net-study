@@ -74,7 +74,7 @@ In the 8085, the auxiliary carry (AC) flag is used for work in which number syst
 = 2 AC shows a carry from bit 3 to bit 4, that is, out of one decimal digit. The `DAA` instruction uses it to correct BCD sums.
 The 8085 is not in the current syllabus, but AF in the 8086 does the same job.
 
-Q10 | 8086-instructions | E
+Q10 | 8086-instructions | E | old
 How long is the 8085 instruction `JMP 2034H`?
 1) 1 byte
 2) 2 bytes

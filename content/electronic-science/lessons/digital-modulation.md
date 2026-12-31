@@ -153,6 +153,12 @@ A coherent FSK system uses 100 kHz and 105 kHz. If this is the smallest spacing 
 
 **A good line code:** small bandwidth, low power, no DC, easy timing.
 
+**CODEC** = coder + decoder: one chip with an A/D and a D/A converter, comparators and a parallel to serial converter. It turns speech into PCM bits and back.
+
+**PDM ↔ PPM.** PDM (width) → PPM (position): a **monostable** started by the falling edge. PPM → PDM: a **bistable**, set by the clock and reset by the PPM pulse.
+
+**M-ary saves bandwidth:** one symbol carries $\log_2M$ bits, so the bandwidth is $\log_2M$ times smaller. 16 levels: a quarter.
+
 ::: exam
 PCM bit rate and SNR, Nyquist rate of a sum of signals (take the highest frequency), slope overload, baud and bits, ranking by error rate.
 :::

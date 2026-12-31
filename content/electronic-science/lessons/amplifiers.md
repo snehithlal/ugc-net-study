@@ -158,6 +158,10 @@ Audio → **comparator** (compares it with a sawtooth and makes pulses of differ
 
 **Class D:** saw-tooth generator, comparator, switching amplifier, low pass filter. **Hybrid-π model** = Giacoletto model.
 
+**Bootstrapping.** The bias resistors stand in parallel with the input and spoil a high input resistance. So the output of an emitter follower is fed back, through a capacitor, to the lower end of the bias resistor. Both ends then move together, almost no signal current flows in it, and it looks many times larger. It is used with a **Darlington pair**. The name: to pull yourself up by the straps of your own boots.
+
+**Raising the input resistance of a CE stage, strongest first:** bootstrapping → Darlington (β²) → emitter resistor without a bypass capacitor ($\beta R_E$) → small bias current ($r_\pi=\beta V_T/I_C$).
+
 ::: exam
 Which configuration has which property, order of gains, the efficiency of each class, and crossover distortion.
 :::

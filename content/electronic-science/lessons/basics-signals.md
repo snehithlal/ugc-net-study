@@ -111,6 +111,8 @@ An **analog** signal can take any value, like a mercury thermometer. A **digital
 
 **Linear or not?** y = 2x + 3 is *not* linear: zero input gives 3. A linear system must be additive and homogeneous.
 
+**The ladder of test signals.** Each one is the integral of the one before: impulse → **step** → **ramp** $t$ → **parabola** $t^2/2$. Going back is differentiation. The derivative of the impulse is called the **doublet**.
+
 ::: exam
 RMS, wavelength and CIVIL are used in almost every AC, communication and instrument question. The mix of DC and AC in one RMS value is a favourite trap.
 :::

@@ -7,7 +7,7 @@ export function questionCard(q, n, { eye = true } = {}) {
   return `<article class="q" id="${q.id}" data-q="${q.id}" data-topic-of="${q.topic}" data-a="${q.answer}" data-level="${q.level}">
 <header><b>Question ${n}</b><span class="lv ${q.level}">${LEVEL[q.level]}</span>${q.source || q.tag ? `<span class="src">${q.source || q.tag}</span>` : ''}
 <button class="icon save" type="button" aria-pressed="false" aria-label="Save this question">${STAR}</button></header>
-<div class="ask">${q.q}</div>
+${q.old ? '<p class="old">Old syllabus. You can skip this question.</p>' : ''}<div class="ask">${q.q}</div>
 <div class="opts">${q.options.map((o, i) => `<button type="button" data-i="${i}"><i>${i + 1}</i><span>${o}</span></button>`).join('')}</div>
 ${eye ? `<div class="acts"><button class="hint" type="button" aria-expanded="false">${BULB}<span>Hint</span></button><button class="eye" type="button" aria-expanded="false">${EYE}<span>Show solution</span></button></div>` : ''}
 <p class="verdict" role="status"></p>

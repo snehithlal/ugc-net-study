@@ -178,6 +178,8 @@ Port A output, port B input, port C upper output, port C lower input, all in mod
 
 **Hardware interrupts are asynchronous:** a device outside can ask at any moment, not in step with the program. The CPU first finishes the instruction in hand. **Software interrupts** (INT n) are written in the program, so their moment is known.
 
+**Vectored or polled?** In a **vectored** interrupt the address of the routine is known at once, either because it is fixed or because the device sends it. In a **polled** system the CPU asks the devices one after another.
+
 ::: exam
 Type × 4, NMI type 2, IF controls INTR, names of support chips, 8255 address lines, order of DMA steps.
 :::

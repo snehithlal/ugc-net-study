@@ -1,0 +1,399 @@
+Q1 | metallization | E
+The transistors of a monolithic IC are made inside the epitaxial n-layer by
+1) oxidation
+2) evaporation
+3) diffusing impurities one after another
+4) open operation
+= 3 Oxidation only makes the mask, and evaporation lays down the metal.
+
+Q2 | metallization | E
+The most popular package for an IC is
+1) TO-5
+2) DIL (dual in line)
+3) flat pack
+4) disc pack
+= 2 (Today most chips are surface-mount types, but this paper is from 2007.)
+
+Q3 | basics-signals | E
+Integrating a unit ramp gives
+1) the unit parabola
+2) the unit ramp
+3) the unit doublet
+4) the unit impulse
+= 1 Ladder by integration: impulse → step → ramp → parabola. Differentiation goes down again.
+
+Q4 | resonance-filters | E
+The range of frequencies between the two half-power points is called
+1) damping coefficient
+2) selectivity
+3) bandwidth
+4) cut-off
+= 3 Selectivity is linked with it, $Q=f_0/BW$, but it is not the range itself.
+
+Q5 | amplifiers | M
+Bootstrapping is used together with
+1) a Darlington connection
+2) a multistage amplifier
+3) a current controlled current source
+4) a cascode connection
+= 1 The bias resistor looks much larger, and the high input resistance of the Darlington is saved.
+
+Q6 | boolean-kmap | E
+Which of these groups of 4 bits is a valid excess-3 code?
+1) 0001
+2) 0011
+3) 0010
+4) 1110
+= 2 So only 0011 to 1100 are used. 0001, 0010 and 1110 are outside.
+
+Q7 | flip-flops-counters | E
+The output Q of a T flip-flop changes to its opposite when the input T is
+1) 0 or 1
+2) 0
+3) 1
+4) 0 and 1
+= 3 T = 0: $Q_{next}=Q$, it holds. T = 1: $Q_{next}=\bar Q$, it toggles.
+
+Q8 | amplifiers | E
+Which transistor circuit gives a high current gain **and** a high voltage gain?
+1) CC
+2) CB
+3) CE
+4) CC and CB
+= 3 CE: both are high, so its power gain is the largest.
+
+Q9 | antennas | M
+A radio station works at 1080 kHz. The smallest length of its transmitting antenna is
+1) 277.7 m
+2) 27.77 m
+3) 6.944 m
+4) 69.44 m
+= 4 $277.8/4=69.44$ m.
+
+Q10 | radar | E
+The peak power of a radar is made 81 times larger. Its maximum range becomes larger by
+1) 3
+2) 9
+3) 81
+4) 6
+= 1 $81^{1/4}=3$, because $3^4=81$.
+
+Q11 | motors | M
+The input power factor of a cycloconverter is
+1) high
+2) low
+3) always 1
+4) leading
+= 2 Lagging and distorted current means a low power factor.
+
+Q12 | multivibrators | E
+A clipper
+1) removes a part of the input signal
+2) changes the shape of the input signal
+3) raises the DC value of the signal
+4) lowers the DC value of the signal
+= 1 Option 2 is too general. Cutting a part away is the exact description.
+
+Q13 | am-fm | E
+In a directly modulated FM transmitter the carrier oscillator produces
+1) a sine wave
+2) a triangular wave
+3) a ramp
+4) a pulse
+= 1 An LC oscillator gives a sine wave. Only its frequency moves.
+
+Q14 | am-fm | E
+Pre-emphasis and de-emphasis are used to
+1) make the voice clearer
+2) raise the percentage of modulation
+3) raise the modulation index
+4) improve the S/N ratio at the receiver
+= 4 The tones are back to normal, but the noise has been lowered: better S/N.
+
+Q15 | block-diagrams | M
+Feedback control systems behave like
+1) low pass filters
+2) high pass filters
+3) band pass filters
+4) band reject filters
+= 1 So the closed loop is a low pass filter. Its bandwidth tells how quick it is.
+
+Q16 | bode | M
+The quickest way to see how added poles and zeros change the phase margin and the gain margin is the
+1) Nichols plot
+2) Bode plot
+3) magnitude versus phase plot
+4) Nyquist plot
+= 2 The new margins are read at once. The other plots must be drawn again.
+
+Q17 | memories | E
+A memory of 1 megabyte has
+1) 1000000 bytes
+2) 1000024 bytes
+3) 1024000 bytes
+4) 1048576 bytes
+= 4 1 M = $2^{20}$ = 1024 × 1024 = 1048576.
+
+Q18 | 8086-architecture | E
+The instruction register holds
+1) the place of data in memory
+2) the place of an instruction in memory
+3) the binary code of the operation to be done
+4) the address of the next instruction
+= 3 The address of the next instruction is in the **program counter**: option 4.
+
+Q19 | 8086-interfacing | H | old
+For which 8085 interrupt does the processor **not** have to send the signal INTA (active low)?
+1) TRAP
+2) INTR
+3) RST 7.5
+4) RST 5.5
+= 1 So three options are true here. TRAP is the best single choice: it can never be masked and is answered at once. (The question is badly made. Remember the fact, not the letter.)
+
+Q20 | 8086-architecture | E | old
+The 8085 has 16 address lines. It can reach
+1) 2 KB
+2) 4 KB
+3) 10 KB
+4) 64 KB
+= 4 65536/1024 = 64 KB. (8086: 20 lines, 1 MB.)
+
+Q21 | fermi-carriers | M
+Assertion: The resistivity of an intrinsic semiconductor falls when the temperature rises. Reason: Stronger vibrations of the atoms hinder the current more.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 2 But R alone would make the resistivity **rise**. So it cannot be the reason for A.
+
+Q22 | electrical-measurement | H
+Assertion: A three-phase wattmeter needs only two current coils and two pressure coils. Reason: If the power of two phases is known, that of the third is easily calculated.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 3 The two elements do not measure the power of two phases. And when the load is unbalanced, the third phase cannot be calculated from the other two. R is wrong.
+
+Q23 | waveguides | M
+Assertion: A hollow waveguide made of one conductor cannot carry a TEM wave. Reason: A TEM wave inside it would break Maxwell's equations.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 1 R is exactly the reason for A.
+
+Q24 | 8086-architecture | E
+Assertion: A microprocessor fetches and executes instructions one by one. Reason: The instruction set is stored in the ALU.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 3 The ALU only calculates. The program is in the memory, and the **control unit** knows how to decode instructions. R is wrong.
+
+Q25 | control-stability | M
+Assertion: More forward gain makes the transient response of a control system oscillatory. Reason: More forward gain makes the steady-state error smaller.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 2 They are two separate effects of the same cause. R does not explain A.
+
+Q26 | control-stability | E
+Assertion: A root locus is always symmetrical about the real axis. Reason: Complex roots of an equation with real coefficients come in conjugate pairs.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 1 That is why the whole picture is symmetrical.
+
+Q27 | ac-bridges | M
+Assertion: A Wien bridge can measure frequency. Reason: A Wien bridge uses only resistors and capacitors.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 2 But that is not the reason. The Schering bridge also has only R and C, and its balance does not depend on the frequency.
+
+Q28 | hdl | E | old
+Assertion: Programs should be developed top-down and structured. Reason: This method gives programs which are readable and easy to prove right.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 1 So R is the reason for A.
+
+Q29 | combinational | M
+Assertion: A demultiplexer can work as a decoder. Reason: A demultiplexer is built only with NAND gates.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 3 It can be built with AND and NOT gates, NAND, NOR and others. "Only NAND" is wrong.
+
+Q30 | optical | M
+Assertion: A laser is an optical source with low noise. Reason: Lasers work at cryogenic (very cold) temperatures.
+1) Both are correct, and R explains A
+2) Both are correct, but R does not explain A
+3) A is correct, R is wrong
+4) A is wrong, R is correct
+= 3 Semiconductor lasers work at room temperature. R is wrong.
+
+Q31 | transducers-bridges | E
+A non-electrical quantity is measured by four blocks: (i) amplifier (ii) display (iii) instrumentation (processing) (iv) transducer. Their order is
+1) iv, i, iii, ii
+2) iv, ii, i, iii
+3) i, iii, ii, iv
+4) i, ii, iii, iv
+= 1 Then it is processed, and at last displayed.
+
+Q32 | radar | E
+Order these microwave bands from low to high frequency: (i) K (ii) L (iii) S (iv) X
+1) i, iv, iii, ii
+2) ii, i, iii, iv
+3) ii, iii, iv, i
+4) ii, iv, i, iii
+= 3 L, S, X, K.
+
+Q33 | energy-bands | M
+Order by increasing electron mobility: (i) Si (ii) Ge (iii) GaAs (iv) InP
+1) i, ii, iii, iv
+2) iv, i, ii, iii
+3) i, ii, iv, iii
+4) i, iv, ii, iii
+= 3 So Si < Ge < InP < GaAs.
+
+Q34 | memories | E
+Order by falling speed: (i) hard disk (ii) computer disk (floppy) (iii) RAM (iv) cache
+1) ii, i, iii, iv
+2) i, ii, iii, iv
+3) iv, iii, ii, i
+4) iv, iii, i, ii
+= 4 Hard disk: milliseconds. Floppy disk: still slower.
+
+Q35 | microwave-devices | H
+Order by rising working frequency: (i) tunnel diode (ii) FET (iii) BJT (iv) IMPATT
+1) ii, iii, i, iv
+2) iii, ii, i, iv
+3) ii, i, iii, iv
+4) i, iv, iii, ii
+= 2 (For low frequency parts a BJT may be quicker than a JFET. Here microwave devices are meant.)
+
+Q36 | ac-bridges | M
+Match for a coil: (a) inductance (b) power factor (c) Q factor (d) resistance with (i) $\rho l/a$ (ii) $\omega L/r$ (iii) $r/\omega L$ (iv) $F\,n^2d$ (n turns, diameter d)
+1) a-iv, b-ii, c-iii, d-i
+2) a-iv, b-iii, c-ii, d-i
+3) a-i, b-ii, c-iii, d-iv
+4) a-i, b-iii, c-iv, d-ii
+= 2 Inductance goes with the square of the turns: a-iv. (F is a factor for the shape of the coil.)
+
+Q37 | zener-tunnel | E
+Match: (a) BJT (b) FET (c) varactor diode (d) tunnel diode with (i) pinch-off (ii) frequency tuning (iii) negative resistance (iv) punch-through
+1) a-i, b-iii, c-ii, d-iv
+2) a-i, b-ii, c-iii, d-iv
+3) a-iv, b-i, c-ii, d-iii
+4) a-i, b-iv, c-iii, d-ii
+= 3 Varactor: the capacitance changes with voltage, so it tunes. Tunnel diode: negative resistance.
+
+Q38 | amplifiers | E
+Match the highest efficiency (a) 25% (b) 78.5% (c) 100% (d) 50% with (i) class B, transformer coupled (ii) class A, RC coupled (iii) class A, transformer coupled (iv) class D, switching
+1) a-i, b-ii, c-iii, d-iv
+2) a-ii, b-i, c-iv, d-iii
+3) a-ii, b-iv, c-i, d-iii
+4) a-iv, b-iii, c-ii, d-i
+= 2 Class D works as a switch: nearly 100%.
+
+Q39 | mesh-nodal | M
+Match: (a) passive network (b) active network (c) lumped network (d) distributed network with (i) parts can be separated (ii) parts cannot be separated (iii) no source of energy (iv) with a source of energy
+1) a-iv, b-ii, c-iii, d-i
+2) a-i, b-iii, c-ii, d-iv
+3) a-iii, b-iv, c-i, d-ii
+4) a-i, b-iv, c-ii, d-iii
+= 3 Distributed: R, L and C are spread along the whole length, as in a transmission line: d-ii.
+
+Q40 | electrostatics | E
+Match: (a) conductor (b) semiconductor (c) ferroelectric (d) insulator with (i) alumina (ii) platinum (iii) silicon (iv) barium titanate
+1) a-iv, b-i, c-iii, d-ii
+2) a-i, b-iii, c-ii, d-iv
+3) a-iii, b-iv, c-i, d-ii
+4) a-ii, b-iii, c-iv, d-i
+= 4 Alumina (Al₂O₃) is a ceramic insulator.
+
+Q41 | maxwell | E
+Match: (a) Ampere's law (b) Faraday's law (c) Gauss's law, electric (d) Gauss's law, magnetic with (i) $\nabla\times H=J+\frac{\partial D}{\partial t}$ (ii) $\nabla\cdot D=\rho$ (iii) $\nabla\cdot B=0$ (iv) $\nabla\times E=-\frac{\partial B}{\partial t}$
+1) a-ii, b-iii, c-i, d-iv
+2) a-iv, b-ii, c-i, d-iii
+3) a-i, b-iv, c-iii, d-ii
+4) a-i, b-iv, c-ii, d-iii
+= 4 Gauss, electric: the source is charge, c-ii. Magnetic: there is no single pole, d-iii.
+
+Q42 | receivers | M
+Match: (a) crystal oscillator (b) reflex klystron (c) saw-tooth generator (d) IF amplifier with (i) local oscillator (ii) narrow-band oscillator (iii) microwave oscillator (iv) mixer
+1) a-i, b-ii, c-iii, d-iv
+2) a-ii, b-iii, c-iv, d-i
+3) a-iv, b-i, c-iii, d-ii
+4) a-ii, b-iii, c-i, d-iv
+= 4 The saw-tooth generator is left with the local oscillator: both are oscillators inside the set. This pair is weak, but only option 4 fits.
+
+Q43 | 8086-architecture | E
+Match: (a) 8086 (b) 8085 (c) 8255 (d) 80486 with (i) 8-bit processor (ii) interface chip (iii) 16-bit processor (iv) 64-bit processor
+1) a-iii, b-i, c-ii, d-iv
+2) a-i, b-ii, c-iii, d-iv
+3) a-iv, b-i, c-ii, d-iii
+4) a-ii, b-i, c-iv, d-iii
+= 1 Only the 80486 is left for (iv). In truth the 80486 is a **32-bit** processor; the paper is wrong here.
+
+Q44 | network-theorems | M
+Match: (a) linearity (b) structure (c) equivalent circuit (d) bilateral with (i) superposition (ii) Norton (iii) Tellegen (iv) reciprocity
+1) a-i, b-ii, c-iii, d-iv
+2) a-i, b-iii, c-ii, d-iv
+3) a-ii, b-iii, c-iv, d-i
+4) a-i, b-iii, c-iv, d-ii
+= 2 Norton gives an equivalent circuit: c-ii. Reciprocity needs bilateral parts: d-iv.
+
+Q45 | am-fm | E
+Match: (a) FM (b) DSB suppressed carrier (c) PCM (d) AM with (i) envelope detection (ii) companding (iii) balanced modulator (iv) pre-emphasis and de-emphasis
+1) a-i, b-ii, c-iii, d-iv
+2) a-i, b-ii, c-iv, d-iii
+3) a-iv, b-iii, c-i, d-ii
+4) a-iv, b-iii, c-ii, d-i
+= 4 PCM: companding helps weak signals against quantising noise, c-ii. This match came again in later papers.
+
+Q46 | microwave-devices | E
+A reflex klystron works as
+1) a microwave amplifier
+2) a microwave mixer
+3) a microwave oscillator
+4) both an amplifier and an oscillator
+= 3 The **two-cavity** klystron is the amplifier.
+
+Q47 | microwave-devices | M
+In a reflex klystron the velocity modulation happens in the
+1) drift tube
+2) interaction gap
+3) collector
+4) RF cavity
+= 4 The passage of the paper calls that later space the interaction gap, so the answer is the RF cavity.
+
+Q48 | microwave-devices | E
+The cathode of a microwave tube is there to
+1) produce electrons
+2) collect electrons
+3) reduce the electrons
+4) increase the electrons
+= 1 The collector or anode takes them in at the end.
+
+Q49 | microwave-devices | M
+The transit time in the repeller space of a reflex klystron must be $n+\frac34$ cycles, so that
+1) the gap speeds the returning electrons up
+2) the returning electrons give energy to the oscillation in the gap
+3) it equals the period of the cavity
+4) the repeller is not damaged
+= 2 So the energy goes from the beam to the cavity, and the oscillation goes on.
+
+Q50 | microwave-devices | E
+Why do microwave tubes have a focusing structure (magnets around the beam)?
+1) To produce the beam
+2) To work against the electrons pushing each other apart
+3) To protect the RF cavity
+4) To protect the repeller
+= 2 A reflex klystron is so short that it needs no such magnet. A TWT is long and does need it.

@@ -169,3 +169,4 @@ a.mode { display: block; color: var(--ink); text-decoration: none; } a.mode:firs
 .freq { display: flex; flex-wrap: wrap; gap: .1rem .7rem; margin: -.5rem 0 1rem; color: var(--soft); font-size: .97rem; } .freq b { color: var(--ink); } .freq.high b { color: var(--act); } .topics small .hot { color: var(--act); font-weight: 650; }
 .asked a.finished::before { content: '✓ '; color: var(--ok); }
 .topics small { flex-wrap: wrap; } .prose thead:not(:has(th:not(:empty))) { display: none; }
+.q .old { display: inline-block; margin: 0 0 .6rem; padding: .2rem .7rem; border-radius: 6px; background: var(--soft, #eef3ff); font-size: .9em; font-weight: 600; }
