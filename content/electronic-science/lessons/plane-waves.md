@@ -177,11 +177,13 @@ Sea water: $\sigma=4$ S/m, $\varepsilon_r=81$, $f=1$ MHz. Is it a conductor? How
 ::: try how much is left?
 A wave goes three skin depths into copper. What part of the field is left? How many dB is that?
 ---
-**Step 1.** $e^{-3}=0.05$: **5%** of the field.
+**Step 1.** *The field falls as* $e^{-x/\delta}$. Here $\dfrac x\delta=3$.
 
-**Step 2.** $20\log0.05=\mathbf{-26\ dB}$.
+**Step 2.** $e^{-3}=0.05$: **5%** of the field.
 
-**Remember.** One skin depth = 8.7 dB. So three = 26 dB.
+**Step 3.** *In decibels.* $20\log0.05=\mathbf{-26\ dB}$.
+
+**Shortcut.** One skin depth = 8.7 dB. So three = 26 dB.
 :::
 
 ::: try air to a dielectric

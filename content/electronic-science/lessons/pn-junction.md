@@ -253,9 +253,15 @@ $I_0=2$ nA at 27 °C. What is it at 77 °C?
 ::: try a diode in a circuit
 10 V feeds 470 Ω and a silicon diode. Use the model 0.7 V + 10 Ω. Find the current and the diode voltage.
 ---
-**Step 1.** $I=\dfrac{10-0.7}{470+10}=\dfrac{9.3}{480}=\mathbf{19.4\ mA}$.
+**Step 1.** *Replace the diode* by a 0.7 V battery and 10 Ω in series.
 
-**Step 2.** $V_D=0.7+0.0194\times10=\mathbf{0.89\ V}$.
+**Step 2.** *Voltage for the resistors.* $10-0.7=9.3$ V.
+
+**Step 3.** *Current.* $\dfrac{9.3}{470+10}=\mathbf{19.4\ mA}$.
+
+**Step 4.** *Diode voltage.* $0.7+0.0194\times10=\mathbf{0.89\ V}$.
+
+**Check.** 470 Ω × 19.4 mA = 9.1 V, and 9.1 + 0.89 = 10 V.
 :::
 
 ::: try two diodes

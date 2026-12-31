@@ -18,6 +18,7 @@ const forBrowser = (topic: Topic, question: Question & Partial<PastQuestion>): B
   answer: question.answer,
   hint: question.hint,
   sol: question.sol,
+  tip: question.tip,
   source: question.source,
 });
 

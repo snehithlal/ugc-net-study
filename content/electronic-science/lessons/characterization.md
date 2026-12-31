@@ -34,9 +34,15 @@ $\beta$ is the peak width at half height, in **radians**. **Wider peak = smaller
 ::: example plane spacing
 **Question.** Cu Kα X-rays (0.154 nm) give a first order peak at $2\theta=28.4°$. Find $d$.
 
-**Step 1.** $\theta=14.2°$, $\sin\theta=0.245$.
+**Step 1.** *The plot shows 2θ.* Halve it: $\theta=14.2°$.
 
-**Step 2.** $d=\dfrac{0.154}{2\times0.245}=\mathbf{0.314\ nm}$. This is the (111) plane of silicon.
+**Step 2.** *Bragg's law.* $n\lambda=2d\sin\theta$. First order: n = 1.
+
+**Step 3.** *Make d the subject.* $d=\dfrac\lambda{2\sin\theta}$.
+
+**Step 4.** *Put in.* $\sin14.2°=0.245$. $d=\dfrac{0.154}{2\times0.245}=\mathbf{0.314\ nm}$.
+
+**Meaning.** This is the (111) plane of silicon.
 :::
 
 ## Why electrons are better than light

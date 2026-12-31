@@ -55,11 +55,13 @@ If the resistances of source and diode are included: $I_m=\dfrac{V_m}{R_S+R_f+R_
 ::: example a bridge
 **Question.** A bridge rectifier gets 12 V RMS. Find the average output (ideal diodes) and the PIV.
 
-**Step 1.** Peak: $12\times1.414=17$ V.
+**Step 1.** *RMS into peak.* $V_m=12\times1.414=17$ V.
 
-**Step 2.** $V_{dc}=0.637\times17=\mathbf{10.8\ V}$.
+**Step 2.** *Average of a full wave.* $V_{dc}=\dfrac{2V_m}\pi=0.637\times17=\mathbf{10.8\ V}$.
 
-**Step 3.** PIV $=V_m=\mathbf{17\ V}$.
+**Step 3.** *PIV of a bridge.* A blocking diode sees the full peak once: $V_m=\mathbf{17\ V}$. (Centre tap: twice.)
+
+**Shortcut.** Full wave: DC = 0.9 × RMS.
 :::
 
 ## Filters
@@ -167,17 +169,23 @@ The transformer gives 12 V RMS to a bridge with silicon diodes and 100 Ω. Find 
 ::: try choose the capacitor
 A full-wave supply at 50 Hz gives 1 A. The ripple may be 2 V from peak to peak. Which C?
 ---
-**Step 1.** Ripple frequency 100 Hz.
+**Step 1.** *Ripple frequency of a full wave.* $2\times50=100$ Hz.
 
-**Step 2.** $C=\dfrac I{fV_r}=\dfrac1{100\times2}=\mathbf{5000\ \mu F}$. (Take 4700 µF.)
+**Step 2.** *Between two humps the capacitor alone feeds the load.* It loses $V_r=\dfrac I{fC}$.
+
+**Step 3.** *Make C the subject.* $C=\dfrac I{fV_r}=\dfrac1{100\times2}=0.005$ F $=\mathbf{5000\ \mu F}$. (Take 4700 µF.)
 :::
 
 ::: try heat in a regulator
 A 7805 gets 12 V and gives 5 V at 0.8 A. How much heat? How large is the efficiency?
 ---
-**Step 1.** $(12-5)\times0.8=\mathbf{5.6\ W}$. It needs a heat sink.
+**Step 1.** *Voltage that the regulator takes.* $12-5=7$ V.
 
-**Step 2.** $\eta\approx5/12=\mathbf{42\%}$. A switching supply would reach about 85%.
+**Step 2.** *The same current flows through it.* $7\times0.8=\mathbf{5.6\ W}$. It needs a heat sink.
+
+**Step 3.** *Efficiency.* Out 4 W, in 9.6 W: $\dfrac4{9.6}=\mathbf{42\%}$. A switching supply would reach about 85%.
+
+**Shortcut.** Efficiency of a linear regulator = $V_o\div V_i$ = 5/12.
 :::
 
 ::: try ripple rejection

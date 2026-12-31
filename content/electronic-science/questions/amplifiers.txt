@@ -39,7 +39,11 @@ Class AB removes it with a small bias.
 - 25%
 - 100%
 ~ $\pi/4$.
-= $P_o/P_{in}=\dfrac{V^2/2R}{2V^2/\pi R}=\dfrac\pi4=0.785$.
+= **Output power at full swing:** $P_o=\frac{V^2}{2R}$.
+**The supply** gives half sines with the average $\frac{2I}\pi$: $P_{in}=\frac{2V^2}{\pi R}$.
+**Divide:** $\frac{P_o}{P_{in}}=\frac{V^2}{2R}\times\frac{\pi R}{2V^2}=\frac\pi4$.
+**In per cent:** 78.5%.
+! A: 25 (50 with transformer), B: 78.5, C: above 90.
 ? E The transistor of a class C amplifier conducts for
 + less than half a cycle
 - the full cycle
@@ -74,6 +78,7 @@ It draws $(1+A)$ times the current, so it looks that much larger.
 ~ Decibels add.
 = Gains multiply, so their logarithms add.
 $20+30=50$ dB.
+! Gains multiply, decibels add: never multiply dB.
 ? E The current gain of a Darlington pair with $\beta_1$ and $\beta_2$ is about
 + $\beta_1\beta_2$
 - $\beta_1+\beta_2$

@@ -95,7 +95,11 @@ Send the patterns in the opposite order to turn back. The usual motor has 1.8° 
 ::: example stepper
 **Question.** A 1.8° motor must turn 90°. How many steps?
 
-$90/1.8=\mathbf{50\ steps}$.
+**Step 1.** *One step* turns the shaft by 1.8°.
+
+**Step 2.** *How many of them fit into 90°?* $\dfrac{90}{1.8}=\mathbf{50\ steps}$.
+
+**Shortcut.** A full turn has 200 steps. 90° is a quarter: 50.
 :::
 
 ## ADC, DAC, sensors

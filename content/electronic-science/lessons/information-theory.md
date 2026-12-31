@@ -169,11 +169,15 @@ A binary channel turns 10% of the bits over. How much can it carry?
 ::: try which S/N do we need?
 We want 10 kbit/s through 2 kHz.
 ---
-**Step 1.** $\log_2(1+S/N)=10/2=5$.
+**Step 1.** *Formula.* $C=B\log_2(1+S/N)$. We know C = 10 kbit/s and B = 2 kHz.
 
-**Step 2.** $1+S/N=2^5=32$, so $S/N=31$.
+**Step 2.** *Divide by B.* $\log_2(1+S/N)=\dfrac{10}2=5$.
 
-**Step 3.** $10\log31=\mathbf{14.9\ dB}$.
+**Step 3.** *Remove the logarithm.* $1+S/N=2^5=32$, so $S/N=31$.
+
+**Step 4.** *Into decibels.* $10\log31=\mathbf{14.9\ dB}$.
+
+**Shortcut.** 5 bit/s for each hertz need about 5 × 3 = 15 dB.
 :::
 
 ## Also asked in the exam

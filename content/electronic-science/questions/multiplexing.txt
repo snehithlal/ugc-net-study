@@ -20,7 +20,10 @@ Guard bands keep neighbouring channels apart.
 - 64 kbit/s
 - 8 Mbit/s
 ~ 193 bits, 8000 times a second.
-= $(24\times8+1)\times8000=1.544$ Mbit/s.
+= **One frame:** 24 channels × 8 bits = 192 bits, + 1 bit for synchronising = 193.
+**Frames per second:** 8000.
+**Bit rate:** 193 × 8000 = 1,544,000 bit/s = 1.544 Mbit/s.
+! USA: T1, 1.544. India and Europe: E1, 2.048.
 ? E In CDMA, users are separated by
 + different codes
 - different time slots
@@ -53,6 +56,7 @@ Each has 8 time slots (TDMA).
 ~ $1/e$.
 = Pure ALOHA: $1/2e=18.4\%$.
 With slots the danger time is half, so the throughput doubles to 36.8%.
+! 1/e = 0.368, 1/(2e) = 0.184.
 ? E Bluetooth uses
 + frequency hopping
 - FM broadcasting
@@ -81,7 +85,10 @@ Over one symbol, the product of two different carriers averages to zero.
 - 1 ms
 - 8 ms
 ~ 8000 frames each second.
-= $1/8000=125\times10^{-6}$ s.
+= **Each channel is sampled 8000 times in a second.** Each frame carries one sample of every channel.
+**So** 8000 frames in a second.
+**Length:** $\frac1{8000}=0.000125$ s = 125 µs.
+! 1 ÷ 8 kHz = 0.125 ms. The same for T1 and E1.
 ? E Wi-Fi avoids collisions with
 + CSMA/CA
 - CSMA/CD

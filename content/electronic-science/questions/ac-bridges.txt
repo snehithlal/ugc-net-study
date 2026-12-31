@@ -77,7 +77,10 @@ With I = 0, it is equal to E.
 - −30°
 - 60°
 ~ $\theta_1+\theta_4=\theta_2+\theta_3$.
-= $0+\theta_4=30+0$, so 30°.
+= **Condition for the angles:** opposite arms: $\theta_1+\theta_4=\theta_2+\theta_3$.
+**Put in:** $0+\theta_4=30+0$.
+**So** $\theta_4=30°$.
+! Two resistors opposite the unknown side by side → the other two must have equal angles.
 ? E The dissipation factor of a capacitor is
 + $1/Q$
 - $Q$
@@ -91,4 +94,7 @@ With I = 0, it is equal to E.
 - 40
 - 1000
 ~ $V_C/V$.
-= $2/0.02=100$.
+= **At resonance** the capacitor has Q times the applied voltage.
+**Same units:** 20 mV = 0.02 V.
+**Q** = $\frac{V_C}V=\frac2{0.02}=100$.
+! 2 V = 2000 mV. 2000 ÷ 20 = 100.

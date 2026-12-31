@@ -45,9 +45,15 @@ For $a_ns^n+\dots+a_1s+a_0=0$ to be stable, all coefficients must be **present**
 If this fails, the system is not stable and you are done. If it passes, you still have to do the Routh test, except for first and second order, where this check is enough.
 
 ::: example quick rejection
-$s^3+2s^2-3s+4=0$ has a negative term. **Unstable.**
+**Rule.** For stability all coefficients must be there and have the same sign. This is necessary, but not yet enough.
 
-$s^3+2s^2+4=0$ has no $s$ term. **Not stable.**
+**(a)** $s^3+2s^2-3s+4=0$ has a negative term. **Unstable.**
+
+**(b)** $s^3+2s^2+4=0$ has no $s$ term. **Not stable.**
+
+**Why?** If all roots are on the left, the product of factors like (s + 2) can only have positive terms.
+
+**Shortcut.** Look at the signs before you begin a Routh table.
 :::
 
 ## The Routh array

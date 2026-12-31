@@ -49,7 +49,11 @@ Oil and gas do not conduct.
 - 1 mV
 - 41 µV
 ~ Nernst equation.
-= $2.303RT/F=59.2$ mV at 25 °C.
+= **Nernst:** the voltage changes by $\frac{2.303RT}F$ for each factor of 10 in the concentration.
+**One pH unit** is exactly one factor of 10.
+**At 25 °C** (298 K): $\frac{2.303\times8.314\times298}{96500}=0.0592$ V.
+**So** 59 mV.
+! 59 mV for each pH at 25 °C, a bit more when warmer.
 ? E Which gauge is used as a standard for calibrating other vacuum gauges?
 + McLeod gauge
 - Pirani gauge

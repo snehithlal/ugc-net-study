@@ -36,8 +36,10 @@ So CMRR $=A_d/A_{cm}$, and it should be large.
 - 1
 - 100
 ~ What is $A_{cm}$ in the ideal case?
-= Ideal: $A_{cm}=0$.
-$A_d/0$ is infinite.
+= **CMRR** = $\frac{A_d}{A_{cm}}$.
+**Ideal:** what both inputs have in common gives no output: $A_{cm}=0$.
+**Divide by zero:** infinite.
+! Ideal op-amp: gain, $R_{in}$, bandwidth, CMRR, slew rate ∞; $R_{out}$ and offset 0.
 ? E An instrumentation amplifier is used in an ECG machine mainly because the heart signal
 + is very small and comes with a large common hum
 - has a very high frequency
@@ -63,6 +65,7 @@ A larger $R_G$ gives a smaller second term.
 ~ Put $R_G=\infty$.
 = $1+2R/\infty=1$.
 The two input op-amps become simple voltage followers.
+! $R_G$ open → 1, $R_G$ smaller → more gain.
 ? M For a pure common-mode input, the current in $R_G$ is
 + zero
 - maximum

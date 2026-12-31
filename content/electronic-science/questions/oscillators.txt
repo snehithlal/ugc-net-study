@@ -6,6 +6,7 @@
 ~ The returned signal must be a perfect copy.
 = The returned signal must have the same size: $|A\beta|=1$.
 It must also be in step: phase 0° or 360°.
+! Size 1, phase 0° or 360°.
 ? E An oscillator changes
 + DC power into AC power
 - AC power into DC power
@@ -22,6 +23,7 @@ Its output is an alternating wave.
 ~ The network returns 1/29.
 = At the oscillation frequency three equal RC sections give $\beta=1/29$.
 $|A\beta|\ge1$ needs $|A|\ge29$. The Wien bridge needs 3.
+! Phase shift 29, Wien 3.
 ? E The gain needed in a Wien bridge oscillator is
 + 3
 - 29
@@ -30,6 +32,7 @@ $|A\beta|\ge1$ needs $|A|\ge29$. The Wien bridge needs 3.
 ~ The network returns one third.
 = At $f=1/2\pi RC$, $\beta=1/3$ with zero phase shift.
 So A = 3, with $R_f=2R_1$.
+! Wien: gain 3 = 1 + 2, so $R_f=2R_1$.
 ? E Which oscillator uses a tapped coil (two inductors) for feedback?
 + Hartley
 - Colpitts
@@ -71,6 +74,7 @@ The loop builds up only the one with correct phase.
 = Total needed: 360°.
 The inverting amplifier gives 180°, so the network must give 180°.
 $180/3=60°$.
+! 180 ÷ number of sections: three → 60°, four → 45°.
 ? M A thinner quartz crystal has
 + a higher resonant frequency
 - a lower resonant frequency

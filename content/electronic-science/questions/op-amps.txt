@@ -14,6 +14,7 @@ The current turns away into the feedback resistor.
 ~ All the output comes back.
 = All of the output is fed back, so $V_o=V_{in}$.
 It is used as a buffer.
+! Follower: gain 1, $R_{in}$ huge, $R_{out}$ tiny.
 ? E If a square wave is given to an op-amp integrator, the output is a
 + triangular wave
 - square wave
@@ -82,6 +83,7 @@ High means it responds to the difference and ignores what is common.
 ~ Bandwidth of one stage = 1 MHz/10; then two in a row shrink it a little.
 = Each gain-10 stage has 100 kHz.
 Two in a row shrink it by $\sqrt{2^{1/2}-1}=0.644$, giving 64 kHz.
+! Dividing the gain among stages gives more bandwidth: here 6 times.
 ? H The output of an op-amp log amplifier depends on temperature because
 + $V_T=kT/q$ appears in the diode equation
 - the resistor value is infinite

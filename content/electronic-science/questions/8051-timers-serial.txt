@@ -31,6 +31,7 @@ TCON has the run bits TR and the flags TF.
 ~ R for run.
 = TR0 = 1 lets the timer count.
 TF0 is the overflow flag and ET0 allows its interrupt.
+! TR = run, TF = flag, ET = enable the interrupt, IT = type (edge or level), IE = interrupt edge flag.
 ? E The 8051 serial port can send and receive at the same time because
 + SBUF is really two separate registers
 - it has two processors

@@ -6,6 +6,7 @@
 ~ 256 entries of 4 bytes.
 = $256\times4=1024$ bytes = 1 KB.
 It begins at 00000H.
+! 256 × 4 = 1024: from 00000H to 003FFH. Address = type × 4.
 ? E NMI in the 8086 is interrupt type
 + 2
 - 0

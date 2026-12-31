@@ -48,7 +48,10 @@ In general $(I_1+I_2)^2\ne I_1^2+I_2^2$.
 - 8 Ω
 - 14 Ω
 ~ Use the size $\sqrt{R^2+X^2}$.
-= $R_L=|Z_{TH}|=\sqrt{36+64}=10$ Ω.
+= **Free load impedance** would be the conjugate 6 − j8.
+**But the load must be a pure resistor.** Then the best value is the **size** of $Z_{TH}$.
+**Size:** $\sqrt{6^2+8^2}=\sqrt{100}=10$ Ω.
+! Pure R → size. Everything allowed → conjugate.
 ? M Which theorem holds even for nonlinear networks?
 + Tellegen's theorem
 - Superposition theorem

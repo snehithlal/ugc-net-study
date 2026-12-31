@@ -14,6 +14,7 @@ So there are as many states as flip-flops: 6.
 ~ $2n$.
 = The inverted feedback first fills with 1s and then with 0s.
 That takes $5+5=10$ steps.
+! Johnson 2n, ring n.
 ? E Which register loads all bits at one clock pulse and gives them out one by one?
 + PISO
 - SIPO
@@ -31,6 +32,7 @@ So PISO.
 ~ 0011 becomes 0110.
 = Each bit moves to a place worth twice as much.
 $0011=3$ becomes $0110=6$.
+! Left × 2, right ÷ 2.
 ? E A SISO register is useful as
 + a time delay
 - an adder
@@ -72,6 +74,7 @@ It enters on the left: 1110.
 = Total states: $2^4=16$.
 Used: $2\times4=8$.
 Unused: 8.
+! $2^n-2n$ = 16 − 8.
 ? M A linear feedback shift register with 4 stages can give a sequence of at most
 + 15 states
 - 16 states
@@ -80,6 +83,7 @@ Unused: 8.
 ~ One state is a trap.
 = All zeros gives XOR = 0, so it stays there for ever.
 That state is excluded: $2^4-1=15$.
+! LFSR: $2^n-1$.
 ? E To change serial data from a cable into parallel data for a processor, use a
 + SIPO register
 - PISO register
@@ -106,3 +110,4 @@ It needs more flip-flops.
 = The sign bit is copied on the left.
 11110000 becomes 11111000.
 That is −8, which is −16 ÷ 2.
+! Arithmetic: copy the sign. Logical: put in a 0.

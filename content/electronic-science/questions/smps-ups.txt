@@ -64,7 +64,10 @@ So the average voltage is zero.
 - 10 V
 - 15 V
 ~ $V_i/(1-D)$.
-= $10/0.5=20$ V.
+= **Formula:** $V_o=\frac{V_i}{1-D}$.
+**1 − D** = 1 − 0.5 = 0.5.
+**Output:** $\frac{10}{0.5}=20$ V.
+! Boost D = 0.5 → twice. Buck D = 0.5 → half.
 ? E A drawback of an SMPS is
 + electromagnetic interference
 - low efficiency
@@ -88,6 +91,7 @@ So filters and shields are needed.
 ~ Power in = power out.
 = $24\times1=24$ W.
 $24/12=2$ A.
+! Voltage × 2 → input current × 2. Power stays.
 ? E Which converter is common in small phone chargers?
 + flyback
 - full bridge

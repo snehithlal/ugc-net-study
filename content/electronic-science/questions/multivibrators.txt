@@ -30,6 +30,7 @@ A trigger moves it away for a fixed time, then it returns.
 ~ Charging from 0 to two thirds of the supply.
 = $\frac23=1-e^{-T/RC}$.
 $e^{-T/RC}=\frac13$, so $T=RC\ln3=1.1RC$.
+! ln 3 = 1.1, ln 2 = 0.69. Monostable 1.1, astable 0.69.
 ? E Inside a 555 timer, the comparator levels are
 + $V_{CC}/3$ and $2V_{CC}/3$
 - $V_{CC}/2$ and $V_{CC}$
@@ -45,6 +46,7 @@ $e^{-T/RC}=\frac13$, so $T=RC\ln3=1.1RC$.
 ~ Charging uses both resistors; discharging uses only one.
 = On time $\propto R_A+R_B$. Off time $\propto R_B$.
 The on time is always longer.
+! Charging through both resistors → on time always longer.
 ? E A square wave given to a differentiator with a small RC gives
 + sharp spikes
 - a triangular wave

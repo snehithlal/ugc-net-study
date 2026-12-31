@@ -141,9 +141,11 @@ Access: FDMA, TDMA, CDMA. **VSAT:** small dish networks.
 ::: try cluster and distance
 i = 2, j = 1, cell radius 2 km. Find N and the reuse distance.
 ---
-**Step 1.** $N=4+2+1=\mathbf7$.
+**Step 1.** *Cluster size.* $N=i^2+ij+j^2=4+2+1=\mathbf7$.
 
-**Step 2.** $D=R\sqrt{3N}=2\times\sqrt{21}=\mathbf{9.2\ km}$.
+**Step 2.** *Reuse ratio.* $\dfrac DR=\sqrt{3N}=\sqrt{21}=4.58$.
+
+**Step 3.** *Distance.* $D=4.58\times2=\mathbf{9.2\ km}$.
 :::
 
 ::: try channels

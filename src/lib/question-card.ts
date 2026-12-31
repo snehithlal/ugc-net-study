@@ -19,6 +19,8 @@ export interface CardQuestion {
   answer: number;
   hint?: string;
   sol: string[];
+  /** The quick way. */
+  tip?: string;
   /** "June 2026, Q12" */
   source?: string;
   /** Shown in place of the source, for example the title of the lesson. */
@@ -36,7 +38,7 @@ export function questionCard(
   number: number | string,
   { help = true }: CardOptions = {},
 ) {
-  const { id, topic, level, answer, options, hint, sol } = question;
+  const { id, topic, level, answer, options, hint, sol, tip } = question;
   const from = question.source || question.tag;
 
   const optionButtons = options
@@ -59,6 +61,6 @@ ${question.old ? '<p class="old">Old syllabus. You can skip this question.</p>' 
 ${helpButtons}
 <p class="verdict" role="status"></p>
 <div class="theory" hidden>${hint ? `<p class="idea"><b>Idea to use.</b> ${hint}</p>` : ''}<div class="recap"></div></div>
-<div class="sol" hidden><b class="how">How to solve it</b>${steps}<p class="ans"><b>Answer: option ${answer + 1}</b><span>${rightOption}</span></p><a class="read" href="#">Read the lesson</a><button class="flag" type="button">Report a mistake</button><div class="mine"><button class="link write" type="button">Write a note</button></div>${from ? '<p class="fine">Worked out by us. This is not the official answer key.</p>' : ''}</div>
+<div class="sol" hidden><b class="how">How to solve it</b>${steps}<p class="ans"><b>Answer: option ${answer + 1}</b><span>${rightOption}</span></p>${tip ? `<p class="tip"><b>Shortcut</b>${tip}</p>` : ''}<div class="more"></div><a class="read" href="#">Read the lesson</a><button class="flag" type="button">Report a mistake</button><div class="mine"><button class="link write" type="button">Write a note</button></div>${from ? '<p class="fine">Worked out by us. This is not the official answer key.</p>' : ''}</div>
 </article>`;
 }

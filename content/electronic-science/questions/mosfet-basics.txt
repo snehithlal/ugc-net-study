@@ -69,6 +69,7 @@ Current goes as $1/L$, so it rises slightly: $(1+\lambda V_{DS})$.
 ~ $I_D\propto V_{ov}^2$.
 = $I_D=\frac k2V_{ov}^2$.
 Doubling $V_{ov}$ multiplies the square by 4.
+! Current: square. Transconductance: simple. Overdrive × 2 → I × 4, $g_m$ × 2.
 ? M In saturation the drain current is made 4 times larger by raising $V_{GS}$. The transconductance becomes
 + 2 times
 - 4 times
@@ -77,6 +78,7 @@ Doubling $V_{ov}$ multiplies the square by 4.
 ~ $g_m=\sqrt{2kI_D}$.
 = $g_m$ goes as the square root of the current.
 $\sqrt4=2$.
+! $g_m\propto\sqrt{I_D}$: I × 4 → × 2. (BJT: $g_m\propto I_C$ → × 4.)
 ? E When electrons gather under the gate of p-type silicon, the surface is said to be in
 + inversion
 - accumulation

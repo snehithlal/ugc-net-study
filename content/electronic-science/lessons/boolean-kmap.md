@@ -31,7 +31,17 @@ Scientific example: −5 with 4 bits: 0101 → 1010 → **1011**.
 **Overflow** in 2's complement: adding two numbers of the same sign gives the opposite sign.
 
 ::: example −20 in 8 bits
-20 = 0001 0100. Turn over: 1110 1011. Add 1: **1110 1100** = ECH.
+**Question.** Write −20 in 8-bit 2's complement.
+
+**Step 1.** *Write +20.* 16 + 4 = 0001 0100.
+
+**Step 2.** *Turn all bits over.* 1110 1011.
+
+**Step 3.** *Add 1.* **1110 1100** = ECH.
+
+**Check.** 0001 0100 + 1110 1100 = 1 0000 0000: the eight bits are 0. Right.
+
+**Shortcut.** From the right keep everything up to the first 1 (100), and turn the rest.
 :::
 
 **Codes:**
@@ -72,7 +82,17 @@ De Morgan in words: *break the bar, change the sign.*
 **Duality:** exchange + and ·, and 0 and 1; a true rule stays true.
 
 ::: example simplify by algebra
-$F=AB+A\bar B+\bar AB=A(B+\bar B)+\bar AB=A+\bar AB=\mathbf{A+B}$.
+**Question.** Simplify $F=AB+A\bar B+\bar AB$.
+
+**Step 1.** *Take A out of the first two.* $A(B+\bar B)+\bar AB$.
+
+**Step 2.** *$B+\bar B=1$.* So $F=A+\bar AB$.
+
+**Step 3.** *Rule $A+\bar AB=A+B$.* If A = 1, both are 1. If A = 0, only B is left.
+
+**Answer.** $\mathbf{A+B}$.
+
+**Shortcut.** Three of four combinations are 1, only 00 gives 0: that is OR.
 :::
 
 ## Gates

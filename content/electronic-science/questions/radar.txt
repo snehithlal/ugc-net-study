@@ -6,6 +6,7 @@
 ~ 150 m for each µs.
 = $100\times150=15000$ m = 15 km.
 30 km is the total path, there and back.
+! 1 µs = 150 m. 100 µs = 15 km.
 ? E To double the maximum range of a radar by changing only the power, the power must be
 + 16 times
 - 2 times
@@ -14,6 +15,7 @@
 ~ $R\propto P^{1/4}$.
 = $2=k^{1/4}$.
 $k=2^4=16$.
+! Range × n needs power × n⁴.
 ? E The part that lets one antenna be used for sending and receiving is the
 + duplexer
 - modulator

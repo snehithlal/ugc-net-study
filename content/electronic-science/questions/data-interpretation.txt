@@ -4,7 +4,10 @@
 - 45°
 - 100°
 ~ 1% = 3.6°.
-= $25\times3.6=90°$: a quarter of the circle.
+= **The whole circle** is 100% = 360°.
+**1%** = 3.6°.
+**25%:** 25 × 3.6 = 90°, a quarter of the circle.
+! Per cent × 3.6 = degrees.
 ? E The best chart for showing how a value changes over many years is a
 + line graph
 - pie chart
@@ -27,6 +30,7 @@
 ~ Points: simple difference.
 = 50 − 40 = 10 points.
 As a relative change it is 10/40 = 25 per cent.
+! Per cent minus per cent = percentage **points**.
 ? M The ogive (cumulative frequency curve) is used to find the
 + median
 - mode

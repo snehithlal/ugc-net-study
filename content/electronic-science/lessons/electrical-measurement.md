@@ -177,21 +177,27 @@ A meter with 1 mA and 90 Ω has a universal shunt of 10 Ω in all, across it. Wh
 ::: try two wattmeters
 $W_1=5$ kW, $W_2=2$ kW. Find the power and the power factor.
 ---
-**Step 1.** $P=\mathbf{7\ kW}$.
+**Step 1.** *Total power: simply add.* $5+2=\mathbf{7\ kW}$.
 
-**Step 2.** $\tan\phi=\sqrt3\,\dfrac{5-2}{7}=0.742$, so $\phi=36.6°$.
+**Step 2.** *Angle.* $\tan\phi=\sqrt3\,\dfrac{W_1-W_2}{W_1+W_2}=\sqrt3\times\dfrac37=0.742$.
 
-**Step 3.** $\cos\phi=\mathbf{0.80}$.
+**Step 3.** $\phi=\tan^{-1}0.742=36.6°$.
+
+**Step 4.** *Power factor.* $\cos36.6°=\mathbf{0.80}$.
+
+**Shortcut.** One reading zero → 0.5. One half of the other → 0.866. Equal → 1. Here 2 : 5 lies between 0.5 and 0.866.
 :::
 
 ::: try precision of a reading
 Five readings: 49, 51, 50, 52, 48. What is the precision of the fourth?
 ---
-**Step 1.** Average: 50.
+**Step 1.** *Average.* $\dfrac{49+51+50+52+48}5=50$.
 
-**Step 2.** Distance: 2. $2/50=0.04$.
+**Step 2.** *Distance of the fourth reading.* $52-50=2$.
 
-**Step 3.** $1-0.04=\mathbf{0.96}$.
+**Step 3.** *Compared with the average.* $\dfrac2{50}=0.04$.
+
+**Step 4.** *Precision.* $1-0.04=\mathbf{0.96}$.
 :::
 
 ::: try loading by a voltmeter

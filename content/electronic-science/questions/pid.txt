@@ -49,7 +49,10 @@ So a steady error would never be corrected.
 - 500%
 - 50%
 ~ 100/gain.
-= $100/5=20\%$.
+= **Proportional band:** the part of the full range of the error that moves the output from 0 to 100%.
+**Formula:** $PB=\frac{100}{K_p}$.
+**Put in:** $\frac{100}5=20\%$.
+! High gain ↔ narrow band.
 ? M A PI controller behaves like a
 + lag compensator
 - lead compensator
@@ -87,7 +90,10 @@ Later it takes a long time to come back, with a large overshoot.
 - $0.45K_u$
 - $K_u$
 ~ P: 0.5, PI: 0.45.
-= PID: $K_p=0.6K_u$, $T_i=T_u/2$, $T_d=T_u/8$.
+= **Method.** Take only P action and raise the gain until the loop swings steadily. This gain is $K_u$, the period is $T_u$.
+**Table for PID:** $K_p=0.6K_u$, $T_i=\frac{T_u}2$, $T_d=\frac{T_u}8$.
+**The other options:** 0.5 belongs to P alone, 0.45 to PI.
+! P 0.5, PI 0.45, PID 0.6: D allows more gain.
 ? E Increasing the proportional gain usually
 + makes the response quicker but with more overshoot
 - makes the response slower

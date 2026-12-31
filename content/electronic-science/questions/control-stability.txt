@@ -25,7 +25,11 @@
 - $G(s)=0$
 - $G(s)/H(s)=1$
 ~ The denominator of T.
-= It is the denominator of $T=G/(1+GH)$ set to zero.
+= **Closed loop:** $T=\frac G{1+GH}$.
+**The poles** are where the denominator is zero.
+**So** $1+G(s)H(s)=0$.
+**Its roots decide** whether the system is stable.
+! Negative feedback: 1 + GH. Positive: 1 − GH.
 ? E The steady-state error of a type 1 stable system to a unit step is
 + zero
 - infinity
@@ -61,7 +65,10 @@ As $K\to\infty$ they go to zeros (some at infinity).
 - 0°
 - −45°
 ~ The dangerous phase.
-= It tells how much gain can still be added before $|GH|=1$ at −180°.
+= **The loop becomes unstable** when GH = −1: size 1 and phase −180° at the same time.
+**Gain margin asks:** at −180°, how far is the size from 1?
+**So** it is read at the frequency where the phase is −180°.
+! Gain margin ↔ phase crossover. Phase margin ↔ gain crossover: crosswise.
 ? M The Routh-Hurwitz test directly tells us
 + whether the system is stable, not how stable it is
 - the exact position of every pole

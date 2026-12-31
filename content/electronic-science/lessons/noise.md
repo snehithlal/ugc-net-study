@@ -78,9 +78,13 @@ $$T_e=(F-1)T_0,\qquad T_0=290\text{ K}$$
 ::: example noise temperature
 **Question.** An amplifier has a noise figure of 3 dB. Find $T_e$.
 
-**Step 1.** $F=10^{0.3}=2$.
+**Step 1.** *Decibels into a number.* $F=10^{3/10}=2$.
 
-**Step 2.** $T_e=(2-1)\times290=\mathbf{290\ K}$.
+**Step 2.** *Formula.* $T_e=(F-1)T_0$, with $T_0=290$ K.
+
+**Step 3.** *Put in.* $(2-1)\times290=\mathbf{290\ K}$.
+
+**Shortcut.** 3 dB ↔ F = 2 ↔ 290 K.
 :::
 
 ## Stages in a row: Friis formula

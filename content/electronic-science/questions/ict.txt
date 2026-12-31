@@ -110,7 +110,10 @@ SWAYAM PRABHA: DTH television channels.
 - 14
 - 15
 ~ 8, 4, 2, 1.
-= $8+4+0+1=13$.
+= **Place values** from the right: 1, 2, 4, 8.
+**1101** = 1 × 8 + 1 × 4 + 0 × 2 + 1 × 1.
+**Sum:** 13.
+! 1111 = 15. Here the 2 is missing: 13.
 ? E Learning that combines classroom and online teaching is called
 + blended learning
 - rote learning

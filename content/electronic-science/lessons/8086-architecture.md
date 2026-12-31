@@ -85,13 +85,25 @@ $$\text{Physical address}=\text{Segment}\times10H+\text{Offset}$$
 {{fig:segment-offset}}
 
 ::: example next instruction address
-CS = 2000H, IP = 0345H.
+**Question.** CS = 2000H, IP = 0345H. From which address does the 8086 fetch the next instruction?
 
-20000H + 0345H = **20345H**.
+**Step 1.** *Formula.* Physical address = CS × 10H + IP.
+
+**Step 2.** *× 10H* means: write a 0 behind it. 2000H → 20000H.
+
+**Step 3.** *Add.* 20000H + 0345H = **20345H**.
 :::
 
 ::: example the last byte of a segment
-DS = 3000H. The segment starts at 30000H. The largest offset is FFFFH, so it ends at 30000H + FFFFH = **3FFFFH**.
+**Question.** DS = 3000H. What is the last address of this segment?
+
+**Step 1.** *Start.* 3000H × 10H = 30000H.
+
+**Step 2.** *Largest offset.* An offset has 16 bits, so at most FFFFH.
+
+**Step 3.** *Add.* 30000H + FFFFH = **3FFFFH**.
+
+**Shortcut.** Start + 10000H − 1.
 :::
 
 A segment can start only at an address **divisible by 16**. Segments may **overlap**, so many segment:offset pairs can point to the same byte.

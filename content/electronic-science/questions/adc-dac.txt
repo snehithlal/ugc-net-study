@@ -55,6 +55,7 @@ The furthest it can be is half a step.
 ~ $6.02n+1.76$.
 = One more bit halves the step.
 Noise voltage halves, and $20\log2=6$ dB.
+! 1 bit = 6 dB. 8 bits ≈ 50 dB, 16 bits ≈ 98 dB.
 ? M In a dual slope ADC, the result does **not** depend on
 + the values of R and C
 - the reference voltage

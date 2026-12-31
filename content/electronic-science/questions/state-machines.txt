@@ -22,6 +22,7 @@ So a change of input can change the output before the next clock.
 ~ $2^n\ge12$.
 = $2^3=8$ is too small.
 $2^4=16$ is enough. So 4.
+! 5 to 8 states: 3, 9 to 16: 4, 17 to 32: 5.
 ? E To detect a sequence of 4 bits, a Mealy machine normally needs how many states?
 + 4
 - 5
@@ -64,6 +65,7 @@ If it can be different, it is critical and must be avoided.
 = J = 1, K = 0 sets it.
 J = 1, K = 1 toggles it, from 0 to 1.
 So K does not matter: X.
+! 0 → 1: J must be 1. 1 → 0: K must be 1. The other is X.
 ? E The time for which data must be steady before the clock edge is the
 + setup time
 - hold time

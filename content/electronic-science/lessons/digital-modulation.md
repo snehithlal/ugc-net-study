@@ -38,9 +38,13 @@ $$SNR=6.02n+1.76\text{ dB}$$
 ::: example telephone voice
 **Question.** 8000 samples/s, 256 levels. Find the bit rate and the SNR of a full sine wave.
 
-**Step 1.** $n=\log_2256=8$. $R=8\times8000=\mathbf{64\ kbit/s}$.
+**Step 1.** *Bits for each sample.* $2^n=256$, so $n=8$.
 
-**Step 2.** $6.02\times8+1.76=\mathbf{49.9\ dB}$.
+**Step 2.** *Bit rate = bits × samples in one second.* $8\times8000=\mathbf{64\ kbit/s}$.
+
+**Step 3.** *SNR for a sine.* $6.02n+1.76=6.02\times8+1.76=\mathbf{49.9\ dB}$.
+
+**Shortcut.** 8 bits → 50 dB, 16 bits → 98 dB.
 :::
 
 ## DPCM and delta modulation
@@ -176,9 +180,15 @@ A delta modulator has steps of 0.1 V and 64,000 samples a second. The input is a
 ::: try the bit time of FSK
 A coherent FSK system uses 100 kHz and 105 kHz. If this is the smallest spacing for orthogonal signals, find the bit time and the bit rate.
 ---
-**Step 1.** $\Delta f=\dfrac1{2T_b}=5$ kHz.
+**Step 1.** *Spacing of the tones.* $105-100=5$ kHz.
 
-**Step 2.** $T_b=\mathbf{0.1\ ms}$, bit rate $\mathbf{10\ kbit/s}$.
+**Step 2.** *Smallest spacing for coherent detection.* $\Delta f=\dfrac1{2T_b}$.
+
+**Step 3.** *Bit time.* $T_b=\dfrac1{2\times5\text{ kHz}}=\mathbf{0.1\ ms}$.
+
+**Step 4.** *Bit rate.* $\dfrac1{T_b}=\mathbf{10\ kbit/s}$.
+
+**Shortcut.** Coherent: bit rate = 2 × spacing.
 :::
 
 ## Also asked in the exam
@@ -204,7 +214,7 @@ PCM bit rate and SNR, Nyquist rate of a sum of signals (take the highest frequen
 :::
 
 ::: shortcut
-- **PCM:** n × f_s. Smallest bandwidth: half of the bit rate.
+- **PCM:** n × $f_s$. Smallest bandwidth: half of the bit rate.
 - **+1 bit → +6 dB.**
 - **BPSK 1 bit, QPSK 2, 8-PSK 3, 16-QAM 4, 64-QAM 6, 256-QAM 8.** Baud = bit rate ÷ bits.
 - **Bandwidth order:** FSK > ASK = PSK > QPSK.

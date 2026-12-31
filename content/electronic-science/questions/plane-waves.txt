@@ -6,6 +6,7 @@
 ~ $120\pi$.
 = $\sqrt{\mu_0/\varepsilon_0}=120\pi=377$ Ω.
 73 Ω is the resistance of a half-wave dipole.
+! 120π = 377. In glass or water divide by $\sqrt{\varepsilon_r}$.
 ? E In a uniform plane wave, E and H are
 + perpendicular to each other and to the direction of travel
 - parallel to each other
@@ -28,7 +29,11 @@ So a higher frequency gives a thinner skin.
 - 10%
 - 63%
 ~ $e^{-1}$.
-= $e^{-\alpha\delta}=e^{-1}=0.368$.
+= **The field falls as** $e^{-\alpha x}$.
+**Skin depth** is $\delta=\frac1\alpha$, so at x = δ the exponent is −1.
+**Value:** $e^{-1}=0.368$, about 37%.
+**The power** falls to $e^{-2}=13.5\%$.
+! Field 37%, power 13.5%, loss 8.7 dB for each δ.
 ? E In a good conductor, E and H of a wave differ in phase by
 + 45°
 - 0°
@@ -43,7 +48,10 @@ So E leads H by 45°.
 - $\beta=2\pi\lambda$
 - $\beta=1/\lambda$
 ~ One wavelength is a phase change of 2π.
-= $\beta\lambda=2\pi$.
+= **β** tells how many radians the phase turns in one metre.
+**In one wavelength** the phase turns by a full circle: 2π.
+**So** βλ = 2π and $\beta=\frac{2\pi}\lambda$.
+! ω with T: $\frac{2\pi}T$. β with λ: $\frac{2\pi}\lambda$. The same idea in time and in space.
 ? E Energy in a wave travels with the
 + group velocity
 - phase velocity
@@ -68,6 +76,7 @@ A very low frequency has a large skin depth, so it reaches further down.
 ~ Tangential E at the surface must be zero.
 = $\eta_2=0$: $\Gamma=(0-\eta_1)/(0+\eta_1)=-1$.
 The reflected wave cancels E at the surface.
+! Perfect conductor = short circuit: Γ = −1. For H it is +1.
 ? E The wave $E=E_0\cos(\omega t+\beta z)$ travels in the direction
 + −z
 - +z
@@ -98,4 +107,7 @@ A smaller area means more resistance.
 - 20
 - 4.34
 ~ $20\log_{10}e$.
-= $20\times0.4343=8.686$ dB.
+= **After 1 m** the field is $e^{-1}$ of its value.
+**In dB:** $20\log_{10}e=20\times0.4343=8.686$.
+**So** 1 Np = 8.69 dB.
+! Np → dB: × 8.69.

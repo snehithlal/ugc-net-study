@@ -676,6 +676,8 @@ Z_2 | impedance in the shunt arm
 T | here: shape of the filter (T section)
 I | current
 @two-port
+Z_1 Z_2 Z_3 | impedances of the arms and of the stem
+A_1 A_2 B_1 B_2 C_1 C_2 D_1 D_2 | ABCD parameters of the first and of the second section
 h | hybrid parameters: a mixture of voltage and current ratios
 V_1 I_1 | voltage and current at the input port
 V_2 I_2 | voltage and current at the output port

@@ -186,7 +186,13 @@ Write the positions A = 1 to Z = 26. Memory help: **EJOTY** is 5, 10, 15, 20, 25
 The opposite letter is $27-$position, so A pairs with Z and D pairs with W.
 
 ::: example coding
-If **CAT** is written **FDW**, how is **DOG** written? Each letter moves +3. D→G, O→R, G→J: **GRJ**.
+**Question.** If **CAT** is written **FDW**, how is **DOG** written?
+
+**Step 1.** *Compare the letters.* C → F is +3, A → D is +3, T → W is +3.
+
+**Step 2.** *Do the same.* D → G, O → R, G → J.
+
+**Answer.** **GRJ**.
 :::
 
 ## Codes, slowly
@@ -234,7 +240,15 @@ Scientific example: ₹200 to ₹250: $\dfrac{50}{200}\times100=25\%$.
 - Up by $a\%$, then by $b\%$: total change $=a+b+\dfrac{ab}{100}$. Use a minus sign for a fall.
 
 ::: example up and down
-A price rises 20%, then falls 20%. Change $=20-20-\frac{400}{100}=\mathbf{-4\%}$. It is **not** back to the start.
+**Question.** A price rises by 20% and then falls by 20%. What is the change in all?
+
+**Step 1.** *Take 100.* After the rise: 120.
+
+**Step 2.** *20% of the **new** price.* 20% of 120 = 24. So $120-24=96$.
+
+**Answer.** From 100 to 96: $\mathbf{-4\%}$. It is **not** back to the start.
+
+**Shortcut.** Up and down by x%: always a loss of $\dfrac{x^2}{100}$ per cent.
 :::
 
 ## Per cent, from the beginning
@@ -297,9 +311,15 @@ Scientific example: 5 students average 60; a sixth with 90 comes: $\dfrac{300+90
 - Profit % is always on **cost price** unless the question says otherwise.
 
 ::: example average changes
-The average of 5 numbers is 20. One more number makes the average 22. Find it.
+**Question.** The average of 5 numbers is 20. One more number makes the average 22. Find it.
 
-New total $=6\times22=132$. Old total $=100$. The number is $\mathbf{32}$.
+**Step 1.** *Old total = average × number.* $20\times5=100$.
+
+**Step 2.** *New total.* Now 6 numbers: $22\times6=132$.
+
+**Step 3.** *Difference.* $132-100=\mathbf{32}$.
+
+**Shortcut.** The new number brings 22 for itself and 2 for each of the 5 others: $22+10$.
 :::
 
 ## Ratio and average, slowly
@@ -417,7 +437,15 @@ The difference, ₹100, is the interest on the first year's interest.
 ::: example marked price
 **Question.** A shop marks a book 40% above cost and gives 20% discount. Find the profit.
 
-Let the cost be 100. Marked price 140. Selling price $140\times0.8=112$. Profit $\mathbf{12\%}$.
+**Step 1.** *Take 100 as the cost.*
+
+**Step 2.** *Marked price.* 40% above: 140.
+
+**Step 3.** *Discount of 20% on the marked price.* $140\times0.8=112$.
+
+**Step 4.** *Profit.* $112-100=\mathbf{12\%}$.
+
+**Shortcut.** $40-20-\dfrac{40\times20}{100}=12$.
 :::
 
 **Fractions and proportion:** to compare two fractions, multiply crosswise: $\frac37$ or $\frac49$? $3\times9=27$, $4\times7=28$, so $\frac49$ is larger. In a proportion $a:b=c:d$ we have $ad=bc$. **Direct:** more goods, more cost. **Inverse:** more workers, fewer days.
@@ -433,11 +461,25 @@ $$\frac{ab}{a+b}\text{ days}$$
 **Average speed** for equal distances at $x$ and $y$ is $\dfrac{2xy}{x+y}$, **not** the simple average.
 
 ::: example average speed
-Go at 40 km/h and return at 60 km/h. $\frac{2\times40\times60}{100}=\mathbf{48\ km/h}$, not 50. You spend more time at the slower speed.
+**Question.** She goes at 40 km/h and returns on the same way at 60 km/h. Find the average speed.
+
+**Step 1.** *Take an easy way:* 120 km.
+
+**Step 2.** *Time there.* $120\div40=3$ h. *Back.* $120\div60=2$ h.
+
+**Step 3.** *Average = whole way ÷ whole time.* $\dfrac{240}5=\mathbf{48\ km/h}$, not 50. You spend more time at the slower speed.
+
+**Shortcut.** $\dfrac{2ab}{a+b}=\dfrac{2\times40\times60}{100}=48$.
 :::
 
 ::: example trains
-A 150 m train at 54 km/h passes a pole. $54\times5/18=15$ m/s. Time $=150/15=\mathbf{10\ s}$. To pass a 150 m platform it must cover 300 m: 20 s.
+**Question.** A 150 m train goes at 54 km/h. How long does it need to pass a pole? And a platform of 150 m?
+
+**Step 1.** *km/h into m/s.* $54\times\dfrac5{18}=15$ m/s.
+
+**Step 2.** *Pole.* The train must go its own length: 150 m. $\dfrac{150}{15}=\mathbf{10\ s}$.
+
+**Step 3.** *Platform.* Own length + platform = 300 m. $\dfrac{300}{15}=\mathbf{20\ s}$.
 :::
 
 ## Work and pipes, slowly
@@ -582,7 +624,15 @@ You stand 30 m from a tower. You look up at 60° to see the top. How high is it?
 - **Calendar:** divide the days by 7 and use the remainder. An ordinary year moves the day by 1, a leap year by 2.
 
 ::: example clock angle
-At 3:20: $|90-110|=\mathbf{20°}$.
+**Question.** What is the angle between the hands at 3:20?
+
+**Step 1.** *Hour hand.* 30° for each hour and 0.5° for each minute: $3\times30+20\times0.5=100°$.
+
+**Step 2.** *Minute hand.* 6° for each minute: $20\times6=120°$.
+
+**Step 3.** *Difference.* $120-100=\mathbf{20°}$.
+
+**Shortcut.** $|30H-5.5M|=|90-110|=20$.
 :::
 
 ## Directions and days, slowly

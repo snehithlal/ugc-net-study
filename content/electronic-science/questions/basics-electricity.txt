@@ -33,13 +33,20 @@
 - 2R
 - R/2
 - R
-= Length doubles and area halves, because the volume is fixed. $R=\rho L/A$ becomes 4 times.
+= **The volume stays the same.** So twice the length means half the area.
+**Formula:** $R=\frac{\rho L}A$.
+**New:** $R'=\frac{\rho\times2L}{A/2}$.
+**Dividing by ½ is multiplying by 2:** $R'=4\,\frac{\rho L}A=4R$.
+! Stretched n times: n²R.
 ? M A wire of resistance R is cut into four equal pieces, and the pieces are joined in parallel. The resistance is
 + R/16
 - R/4
 - 4R
 - R/8
-= Each piece is R/4. Four in parallel give (R/4)/4 = R/16.
+= **One piece** has a quarter of the length: $\frac R4$.
+**Four equal resistors in parallel:** divide by 4.
+**Together:** $\frac{R/4}4=\frac R{16}$.
+! Cut into n pieces and joined in parallel: R ÷ n².
 ? E Kirchhoff's current law is a result of the conservation of
 + charge
 - energy
@@ -75,16 +82,29 @@
 - 3600 J
 - 1000 J
 - $3.6\times10^3$ kJ per second
-= 1 kWh = 1000 W × 3600 s.
+= **One unit** = 1 kWh.
+**kW into W:** 1 kW = 1000 J in each second.
+**Hour into seconds:** 3600 s.
+**Energy:** 1000 × 3600 = $3.6\times10^6$ J.
+! kWh × 3.6 = MJ.
 ? M A 12 V battery has an internal resistance of 1 Ω and feeds a 5 Ω load. The voltage across the load is
 + 10 V
 - 12 V
 - 2 V
 - 11 V
-= I = 12/(5+1) = 2 A. Load voltage = 2 × 5 = 10 V. The other 2 V is lost inside the battery.
+= **The inner resistance is in series** with the load: 1 + 5 = 6 Ω.
+**Current:** $\frac{12}6=2$ A.
+**Load voltage:** 2 × 5 = 10 V.
+**The other 2 V** are lost inside the battery.
+! Divider: $12\times\frac5{5+1}=10$ V.
 ? H Twelve wires of 1 Ω each form a cube. The resistance between two opposite corners (across the body) is
 + 5/6 Ω
 - 1 Ω
 - 7/12 Ω
 - 3/4 Ω
-= Current I splits into 3, then 6, then 3 equal parts. V = I/3 + I/6 + I/3 = 5I/6.
+= **A current I enters at one corner.** Three equal ways: I/3 in each.
+**Each of them divides again into two:** I/6.
+**At the far corner three come together:** I/3 in each.
+**Follow one way through three edges of 1 Ω:** $V=\frac I3+\frac I6+\frac I3=\frac{5I}6$.
+**Resistance:** $\frac VI=\frac56$ Ω.
+! Cube: body diagonal 5/6 R, face diagonal 3/4 R, one edge 7/12 R. All three stand in the options.

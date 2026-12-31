@@ -21,6 +21,7 @@ Thermal noise has all frequencies equally (up to very high ones).
 ~ F = 1.
 = Input and output S/N are the same, so F = 1.
 $10\log1=0$ dB.
+! F = 1 ↔ 0 dB ↔ $T_e=0$: perfect.
 ? E In a chain of amplifiers, the total noise figure depends mostly on
 + the first stage
 - the last stage
@@ -57,7 +58,10 @@ So it is large near DC.
 - 1 µV
 - 12 µV
 ~ Add the powers.
-= $\sqrt{3^2+4^2}=\sqrt{25}=5$ µV.
+= **Independent noise adds as power,** so the voltages add as squares.
+**Squares:** 9 + 16 = 25.
+**Root:** 5 µV.
+! 3-4-5. If one is more than 3 times the other, the smaller hardly counts.
 ? E If the bandwidth is made four times larger, the thermal noise voltage becomes
 + two times
 - four times
@@ -82,6 +86,7 @@ The mean square is the average power (in 1 Ω).
 ~ $F=1+T_e/290$.
 = $F=1+1=2$.
 $10\log2=3$ dB.
+! $T_e$ = 290 K ↔ F = 2 ↔ 3 dB.
 ? M The autocorrelation of ideal white noise is
 + an impulse at $\tau=0$
 - a constant

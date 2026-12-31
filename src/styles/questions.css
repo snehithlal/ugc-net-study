@@ -196,6 +196,17 @@
 .sol .ans > span {
   margin-left: 0.7rem;
 }
+.sol .tip {
+  padding: 0.75rem 0.95rem;
+  background: var(--sun-bg);
+  border-radius: var(--r);
+}
+.sol .tip > b {
+  display: block;
+}
+.sol .more details {
+  margin: 0.4rem 0 0.6rem;
+}
 .sol .read {
   display: inline-block;
   margin-right: 1.4rem;

@@ -62,6 +62,7 @@ Bending round edges is diffraction.
 = After the first: $I_0/2$.
 $\cos^245°=1/2$.
 $I_0/2\times1/2=I_0/4$.
+! ½ × cos²θ. 45° → ¼, 60° → ⅛, 90° → 0.
 ? M An anti-reflection coating should have a thickness (inside the film) of
 + a quarter wavelength
 - a half wavelength

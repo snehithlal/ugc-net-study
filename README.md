@@ -59,6 +59,7 @@ Nothing runs on a server. The build turns the text files into HTML, and the brow
 | `lessons/<topic>.md`                      | Full lessons                                                                 |
 | `questions/<topic>.txt`                   | Practice questions                                                           |
 | `papers/<id>.txt`, `papers.json`          | Solved past questions, and the list of papers                                |
+| `problem-notes.txt`                       | The idea and the shortcut of number problems                                 |
 | `solutions.txt`                           | Step-by-step working for past questions                                      |
 | `mock/`                                   | Facts for the mock exams, and reading passages                               |
 | `words.txt`, `formulas.txt`, `links.json` | Word list, formula sheets, videos and articles                               |
@@ -80,7 +81,7 @@ npm run build      # stops when the content has a mistake
 
 ## Add content
 
-**A lesson:** create `content/electronic-science/lessons/<topic>.md`, using a topic name from `syllabus.txt`. Maths goes in `$...$` or `$$...$$`. Blocks start with `::: story`, `idea`, `recall`, `example`, `check`, `exam`, `mistake` or `summary` and end with `:::`. Use `::: try Title` for an example with hidden steps: the question, a line with `---`, then the steps. `::: define Name` is for an exact definition, one line for each part: `Definition: `, `Explanation: `, `Simple example: `, `Scientific example: `. `::: shortcut` holds exam shortcuts. A list of the letters in the formulas is added below definitions and quick checks by itself. A diagram is `{{fig:name}}`. The build stops if a full lesson has fewer than 30 practice questions.
+**A lesson:** create `content/electronic-science/lessons/<topic>.md`, using a topic name from `syllabus.txt`. Maths goes in `$...$` or `$$...$$`. Blocks start with `::: story`, `idea`, `recall`, `example`, `check`, `exam`, `mistake` or `summary` and end with `:::`. Use `::: try Title` for an example with hidden steps: the question, a line with `---`, then the steps. A question or solution may end with a line `! ...`: the shortcut, shown in its own box. `::: define Name` is for an exact definition, one line for each part: `Definition: `, `Explanation: `, `Simple example: `, `Scientific example: `. `::: shortcut` holds exam shortcuts. A list of the letters in the formulas is added below definitions and quick checks by itself. A diagram is `{{fig:name}}`. The build stops if a full lesson has fewer than 30 practice questions.
 
 **Practice questions:** the right answer comes first. The site shuffles them.
 

@@ -116,7 +116,7 @@ Threshold numbers, "Schmitt uses positive feedback", its noise immunity, and squ
 :::
 
 ::: summary
-- Comparator: open loop, one level, output ±V_sat.
+- Comparator: open loop, one level, output ±$V_{sat}$.
 - Schmitt: positive feedback, two levels, hysteresis.
 - Inverting: $\pm\dfrac{R_1}{R_1+R_2}V_{sat}$; $V_H$ = difference.
 - Ignores noise smaller than $V_H$; gives sharp edges.

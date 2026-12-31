@@ -90,6 +90,7 @@ Inside a process they are executed in order.
 ~ Both right sides are read first.
 = The old values are b = 1 and a = 0.
 Then a gets 1 and b gets 0: they are exchanged.
+! `<=` exchanges. With `=` both would become 1.
 ? M After `a = b; b = a;` in a Verilog block with a = 0 and b = 1, the values are
 + a = 1, b = 1
 - a = 1, b = 0

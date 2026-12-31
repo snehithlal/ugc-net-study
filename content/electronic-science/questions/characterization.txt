@@ -83,6 +83,7 @@ Only HRTEM, among these, resolves below 0.1 nm.
 ~ Read the axis carefully.
 = The axis is $2\theta$.
 $\theta=40/2=20°$.
+! Half of what the plot shows.
 ? E Which method needs a conducting sample because it uses tunnelling current?
 + STM
 - AFM

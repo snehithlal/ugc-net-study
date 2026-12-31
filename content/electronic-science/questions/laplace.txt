@@ -14,6 +14,7 @@ Impulse is 1. Its integral is the step: $1/s$.
 ~ It contains all frequencies equally.
 = $\int\delta(t)e^{-st}dt$ picks the value at $t=0$.
 $e^0=1$.
+! Impulse 1, step 1/s, ramp 1/s². Each integration: ÷ s.
 ? E The Laplace transform of $\cos\omega t$ is
 + $s/(s^2+\omega^2)$
 - $\omega/(s^2+\omega^2)$
@@ -47,6 +48,7 @@ A factor $e^{-sT}$ comes out.
 = $sF(s)=4/(s+2)$.
 Its pole is at −2, on the left, so the theorem is allowed.
 At $s=0$: $4/2=2$.
+! Cover the s below and put s = 0: 4/2.
 ? M The final value theorem **cannot** be used for
 + $\dfrac{1}{s^2+4}$
 - $\dfrac{1}{s(s+1)}$
@@ -56,6 +58,7 @@ At $s=0$: $4/2=2$.
 = $1/(s^2+4)$ is a sine wave: $\frac12\sin2t$.
 It never settles to one value.
 Its poles are on the $j\omega$ axis, so the theorem fails.
+! Poles on the jω axis (except one at 0) or on the right: theorem forbidden.
 ? M The inverse of $\dfrac{1}{(s+3)^2}$ is
 + $te^{-3t}$
 - $e^{-3t}$
@@ -107,3 +110,4 @@ Hence no pole lies inside the region.
 Top: $s+4=(s+2)+2$.
 $\dfrac{s+2}{(s+2)^2+9}\to e^{-2t}\cos3t$.
 $\dfrac{2}{(s+2)^2+9}=\frac23\cdot\dfrac{3}{(s+2)^2+9}\to\frac23e^{-2t}\sin3t$.
+! Half of the middle number is a: 4/2 = 2. Then 13 − 2² = 9 = 3². So $e^{-2t}$ with sin 3t and cos 3t. The start value must be 1.

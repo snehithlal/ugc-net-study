@@ -166,9 +166,11 @@ A platinum sensor has 100 Ω at 0 °C, α = 0.0039. What is R at 80 °C? At whic
 ::: try thermocouple with a warm end
 A type K thermocouple gives 40 µV for each °C. The meter shows 8 mV, and the cold end is at 30 °C. What is the hot temperature?
 ---
-**Step 1.** 8 mV ÷ 40 µV = 200 °C **difference**.
+**Step 1.** *A thermocouple shows only the difference of its two ends.* 8 mV = 8000 µV.
 
-**Step 2.** Add the cold end: $200+30=\mathbf{230\ °C}$. This is cold junction compensation.
+**Step 2.** *Difference.* $\dfrac{8000}{40}=200$ °C.
+
+**Step 3.** *Add the cold end.* $200+30=\mathbf{230\ °C}$. This is cold junction compensation.
 :::
 
 ::: try flow with an orifice

@@ -92,6 +92,7 @@ It becomes heat in every cycle.
 ~ $M=k\sqrt{L_1L_2}$.
 = $\sqrt{4\times9}=6$.
 $0.5\times6=3$ mH.
+! k = 1 would give 6 mH, the largest possible value.
 ? M Inside a solid round wire with uniform current, the magnetic field
 + grows in proportion to the distance from the centre
 - is zero everywhere

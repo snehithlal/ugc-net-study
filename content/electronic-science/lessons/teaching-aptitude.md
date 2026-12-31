@@ -340,9 +340,15 @@ A test can be reliable without being valid. A clock that is always ten minutes f
 **Online:** SWAYAM (courses), SWAYAM PRABHA (TV channels), MOOCs. **Computer based tests** give quick, objective results.
 
 ::: example SGPA
-Course A: 4 credits, grade point 8. Course B: 2 credits, grade point 9. Course C: 4 credits, grade point 7.
+**Question.** Course A: 4 credits, grade point 8. Course B: 2 credits, grade point 9. Course C: 4 credits, grade point 7. Find the SGPA.
 
-SGPA $=(4\times8+2\times9+4\times7)/10=78/10=\mathbf{7.8}$.
+**Step 1.** *Credits × grade point.* $4\times8=32$, $2\times9=18$, $4\times7=28$.
+
+**Step 2.** *Add.* $32+18+28=78$.
+
+**Step 3.** *Divide by all credits.* $\dfrac{78}{4+2+4}=\mathbf{7.8}$.
+
+**Trap.** The simple average (8) forgets that B has fewer credits.
 :::
 
 ## How to answer "What should the teacher do?"

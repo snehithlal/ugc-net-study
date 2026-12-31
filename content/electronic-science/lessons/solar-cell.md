@@ -64,11 +64,15 @@ A good silicon cell has FF of 0.7 to 0.85. Fill factor tells how **square** the 
 ::: example efficiency
 **Question.** A cell of 100 cm² has $V_{oc}=0.6$ V, $I_{sc}=3.5$ A and FF = 0.8. Sunlight is 1000 W/m². Find the efficiency.
 
-**Step 1.** $P_m=0.8\times0.6\times3.5=1.68$ W.
+**Step 1.** *Largest power.* $P_m=FF\times V_{oc}\times I_{sc}=0.8\times0.6\times3.5=1.68$ W.
 
-**Step 2.** Area: 100 cm² = 0.01 m². $P_{in}=1000\times0.01=10$ W.
+**Step 2.** *Area in m².* 100 cm² = 0.01 m².
 
-**Step 3.** $\eta=1.68/10=\mathbf{16.8\%}$.
+**Step 3.** *Light on the cell.* $1000\times0.01=10$ W.
+
+**Step 4.** *Efficiency.* $\dfrac{1.68}{10}=\mathbf{16.8\%}$.
+
+**Shortcut.** Full sun = 0.1 W for each cm².
 :::
 
 ## What reduces the efficiency
@@ -119,19 +123,29 @@ Cells in **series** add voltage. Cells in **parallel** add current. If one cell 
 ::: try fill factor and efficiency
 $V_{oc}=0.6$ V, $I_{sc}=3.5$ A, best point 0.5 V and 3.2 A. The cell has 100 cm², the light 1000 W/m². Find FF and the efficiency.
 ---
-**Step 1.** $P_m=0.5\times3.2=1.6$ W.
+**Step 1.** *Largest power (best point).* $P_m=0.5\times3.2=1.6$ W.
 
-**Step 2.** $FF=\dfrac{1.6}{0.6\times3.5}=\mathbf{0.76}$.
+**Step 2.** *Fill factor: compare with the box $V_{oc}\times I_{sc}$.* $\dfrac{1.6}{0.6\times3.5}=\dfrac{1.6}{2.1}=\mathbf{0.76}$.
 
-**Step 3.** Light: $1000\times0.01=10$ W. $\eta=\mathbf{16\%}$.
+**Step 3.** *Light.* $1000\text{ W/m}^2\times0.01\text{ m}^2=10$ W.
+
+**Step 4.** *Efficiency.* $\dfrac{1.6}{10}=\mathbf{16\%}$.
 :::
 
 ::: try open-circuit voltage
 $I_L=50$ mA, $I_0=0.5$ nA, 300 K. Find $V_{oc}$. What happens with ten times more light?
 ---
-**Step 1.** $V_{oc}=0.026\ln10^8=0.026\times18.4=\mathbf{0.48\ V}$.
+**Step 1.** *Formula.* $V_{oc}=\dfrac{kT}q\ln\dfrac{I_L}{I_0}$.
 
-**Step 2.** Ten times the light: only $0.026\ln10=0.06$ V more: 0.54 V. But the current is ten times larger.
+**Step 2.** *Ratio.* $\dfrac{50\times10^{-3}}{0.5\times10^{-9}}=10^8$.
+
+**Step 3.** *Logarithm.* $\ln10^8=18.4$.
+
+**Step 4.** $0.026\times18.4=\mathbf{0.48\ V}$.
+
+**Step 5.** *Ten times the light.* Only $0.026\ln10=0.06$ V more: 0.54 V. But the current is ten times larger.
+
+**Shortcut.** 60 mV for each power of ten: 8 × 60 = 480 mV.
 :::
 
 ::: try cells for a battery

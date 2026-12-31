@@ -170,9 +170,13 @@ A dose of $10^{15}$ cm⁻² is driven in with $Dt=10^{-9}$ cm². Find the surfac
 ::: try sheet resistance
 A layer of 0.5 µm has an average resistivity of 0.01 Ω·cm. Find the sheet resistance and the resistance of a strip of 200 µm × 10 µm.
 ---
-**Step 1.** $R_s=\dfrac\rho t=\dfrac{0.01}{0.5\times10^{-4}}=\mathbf{200\ \Omega/\square}$.
+**Step 1.** *Formula.* $R_s=\dfrac\rho t$. Everything in cm: 0.5 µm $=0.5\times10^{-4}$ cm.
 
-**Step 2.** Squares: $200/10=20$. $R=20\times200=\mathbf{4\ k\Omega}$.
+**Step 2.** *Put in.* $\dfrac{0.01}{0.5\times10^{-4}}=\mathbf{200\ \Omega/\square}$.
+
+**Step 3.** *How many squares has the strip?* Length ÷ width $=\dfrac{200}{10}=20$.
+
+**Step 4.** *Resistance.* $20\times200=4000\ \Omega=\mathbf{4\ k\Omega}$.
 :::
 
 ::: try how far does the etch go sideways?

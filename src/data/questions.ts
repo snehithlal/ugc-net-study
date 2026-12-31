@@ -4,7 +4,7 @@ import path from 'node:path';
 import type { ProblemSet } from '../../content/electronic-science/generators/kit.ts';
 import { inline, solutionStep } from '../lib/markdown.ts';
 import { hash, pickFrom, randomFrom, shuffleOptions } from '../lib/random.ts';
-import { readIfThere, subjectFolder } from './files.ts';
+import { blocks, readIfThere, subjectFolder } from './files.ts';
 import type { Level, Question, RawQuestion } from './types.ts';
 
 const generatorFile = pathToFileURL(path.join(subjectFolder, 'generators', 'index.ts')).href;
@@ -18,14 +18,19 @@ const TRIES = 400;
 
 /** Turns the texts of a question into HTML. */
 export function toHtml<T extends { q: string; options: string[]; hint?: string; sol: string }>(raw: T) {
-  const lines = raw.sol.split('\n').map((line) => line.trim());
+  const lines = raw.sol
+    .split('\n')
+    .map((line) => line.trim())
+    .filter(Boolean);
+  const tip = lines.find((line) => line.startsWith('! '));
   return {
     ...raw,
     // "a 8086" in a question becomes "an 8086"
     q: inline(raw.q.replace(/\b([Aa]) (?=(8|11|18|80)\b)/g, '$1n ')),
     options: raw.options.map(inline),
     hint: raw.hint && inline(raw.hint),
-    sol: lines.filter(Boolean).map(solutionStep),
+    sol: lines.filter((line) => line !== tip).map(solutionStep),
+    tip: tip && inline(tip.slice(2)),
   };
 }
 
@@ -36,6 +41,7 @@ export function toHtml<T extends { q: string; options: string[]; hint?: string; 
  *   - wrong option        (three of them)
  *   ~ hint                (may be left out: the idea to use)
  *   = solution            (one step on each line)
+ *   ! shortcut            (may be left out)
  */
 const QUESTION = /^\? ([EMH]) ([\s\S]*?)\n\+ (.*)\n- (.*)\n- (.*)\n- (.*)\n(?:~ (.*)\n)?= ([\s\S]*)$/;
 
@@ -58,6 +64,17 @@ function parseQuestions(text: string, topic: string): RawQuestion[] {
   });
 }
 
+/** problem-notes.txt: "@<lesson>-g0", then "~ idea" and "! shortcut". */
+const problemNotes = Object.fromEntries(
+  blocks(readIfThere('problem-notes.txt'), '@').map((block) => {
+    const [group, ...lines] = block.split('\n').map((line) => line.trim());
+    const find = (sign: string) => lines.find((line) => line.startsWith(sign))?.slice(2);
+    return [group, { idea: find('~ '), shortcut: find('! ') }];
+  }),
+);
+/** The problems that have a note, for the check. */
+export const notedProblems = Object.keys(problemNotes);
+
 /** "P = V²/R = 100/5 = 20 W" in one line becomes three steps: formula, numbers, answer. */
 function slowly(solution: string): string {
   return solution
@@ -66,6 +83,11 @@ function slowly(solution: string): string {
       const parts = line.split(' = ');
       const [left, formula, numbers, answer] = parts;
       const isOneCalculation = parts.length === 4 && !/[;:]|\. |, /.test(left + formula + numbers);
+      const isShort = parts.length === 3 && !/[:;]|\. |, /.test(left + formula) && /\d/.test(formula);
+      const hasLetters =
+        isShort && /[A-Za-zλτωθβµ]/.test(formula.replace(/<[^>]+>|\d[\d.]*\s?[a-zA-ZµΩ%°]+/g, ''));
+      if (isShort)
+        return `${hasLetters ? 'Formula' : 'Put in the numbers'}: ${left} = ${formula}.\nResult: ${left} = ${numbers}`;
       if (!isOneCalculation || !/[a-zA-Zα-ωΑ-Ω]/.test(formula)) return line;
       return `Formula: ${left} = ${formula}.\nPut in the numbers: ${numbers}.\nSo ${left} = ${answer}`;
     })
@@ -93,7 +115,8 @@ function makeProblems(topic: string): RawQuestion[] {
         group,
         q: made.q,
         ...options,
-        sol: slowly(made.sol),
+        hint: problemNotes[group]?.idea,
+        sol: slowly(made.sol) + (problemNotes[group]?.shortcut ? `\n! ${problemNotes[group].shortcut}` : ''),
       });
     }
   }

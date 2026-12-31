@@ -47,10 +47,10 @@ async function formulaHtml(formula: HTMLElement): Promise<string> {
 
 /** Below the steps of a solution: the letters of its formulas. */
 async function listLettersIn(card: HTMLElement) {
-  const tex = $$('.sol ol, .sol > p', card).map(texOf).filter(Boolean).join(' , ');
+  const tex = $$('.sol ol, .sol > p:not(.tip)', card).map(texOf).filter(Boolean).join(' , ');
   const rows = /[=\\]/.test(tex) ? await letterRows(tex, card.dataset.topicOf!, MOST_LETTERS) : '';
   if (rows)
-    $('.ans', card).insertAdjacentHTML(
+    (maybe('.sol .tip', card) ?? $('.ans', card)).insertAdjacentHTML(
       'afterend',
       `<div class="letters"><b>What the letters mean</b><dl>${rows}</dl></div>`,
     );
@@ -69,7 +69,7 @@ export async function markWordsIn(card: HTMLElement) {
   try {
     const { words, units } = await loadMeanings();
     markWords ??= makeWordMarker(words, units);
-    for (const text of $$('.ask, .idea, .sol ol, .sol > p:not(.fine)', card))
+    for (const text of $$('.ask, .idea, .sol ol, .sol > p:not(.fine):not(.tip)', card))
       text.innerHTML = markWords(text.innerHTML, card.dataset.topicOf!);
     await listLettersIn(card);
   } catch {

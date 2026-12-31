@@ -21,7 +21,12 @@ export function showSolution(card: HTMLElement, open: boolean) {
   if (open)
     loadRecaps()
       .then((recaps) => {
-        if (recaps[slug]) lessonLink.textContent = `Read the lesson: ${recaps[slug][0]}`;
+        if (!recaps[slug]) return;
+        const [title, , shortcuts] = recaps[slug];
+        lessonLink.textContent = `Read the lesson: ${title}`;
+        const more = $('.more', card);
+        if (shortcuts && !more.innerHTML)
+          more.innerHTML = `<details><summary>All shortcuts for this topic</summary>${shortcuts}</details>`;
       })
       .catch(() => {});
 

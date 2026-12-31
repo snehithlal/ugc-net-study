@@ -160,6 +160,7 @@ The cause has already happened.
 = The 6th paper has 6 citations: 6 ≥ 6.
 The 7th has 5: 5 < 7.
 So h = 6.
+! Number the list. Stop where the citations fall below the number.
 ? M Confirming a finding by using interviews, observation and documents together is called
 + triangulation
 - sampling

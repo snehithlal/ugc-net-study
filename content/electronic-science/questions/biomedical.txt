@@ -63,7 +63,9 @@ When the sound vanishes: diastolic.
 - 100 per minute
 - 120 per minute
 ~ 60/RR.
-= $60/1=60$.
+= **One beat** lasts from R to R: 1 s.
+**Beats in a minute:** $\frac{60}{RR}=\frac{60}1=60$.
+! 0.6 s → 100, 0.8 s → 75, 1 s → 60.
 ? E The inside of a resting nerve cell compared with the outside is at about
 + −70 mV
 - +70 mV
@@ -94,6 +96,7 @@ The right leg fixes the common level and reduces hum.
 ~ $\sqrt n$.
 = The signal adds as n, random noise as √n.
 So the ratio improves by $\sqrt{100}=10$.
+! √n: 100 → 10 times, 400 → 20 times.
 ? E Isolation in medical instruments is needed to
 + protect the patient from electric shock
 - make the signal larger

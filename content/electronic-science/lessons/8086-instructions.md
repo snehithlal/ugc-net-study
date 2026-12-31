@@ -62,7 +62,15 @@ If the quotient is too large or the divisor is 0, **interrupt type 0** happens. 
 **BCD:** `DAA` corrects AL after adding packed BCD.
 
 ::: example DAA
-AL = 38H, BL = 45H. `ADD AL,BL` gives 7DH. The low digit D is above 9, so `DAA` adds 06H: **83H**. And 38 + 45 = 83 in decimal.
+**Question.** AL = 38H and BL = 45H are BCD numbers. What is in AL after `ADD AL,BL` and `DAA`?
+
+**Step 1.** *Add in hex.* 38H + 45H = 7DH.
+
+**Step 2.** *Is each digit allowed?* In BCD a digit is at most 9. The lower one is D: too large.
+
+**Step 3.** *DAA adds 06H.* 7DH + 06H = **83H**.
+
+**Shortcut.** Add in decimal: 38 + 45 = 83.
 :::
 
 ## Logic: three uses
@@ -113,7 +121,17 @@ Source: **DS:SI**. Destination: **ES:DI**. Count: **CX**. Direction: **DF** (0 =
 ::: example flags of an addition
 **Question.** AL = 7FH, `ADD AL,01H`. Find AL and the flags CF, ZF, SF, OF.
 
-$7F+01=80H$. No carry out: **CF = 0**. Not zero: **ZF = 0**. Top bit 1: **SF = 1**. +127 + 1 gave −128: **OF = 1**.
+**Step 1.** *Add.* 7FH + 01H = 80H = 1000 0000.
+
+**Step 2.** *CF: did a ninth bit appear?* No: **CF = 0**.
+
+**Step 3.** *ZF: is the result zero?* No: **ZF = 0**.
+
+**Step 4.** *SF: copy of the top bit.* It is 1: **SF = 1**.
+
+**Step 5.** *OF: did the sign go wrong?* +127 + 1 became −128: **OF = 1**.
+
+**Shortcut.** Plus + plus = minus → OF = 1. Minus + minus = plus → OF = 1. Different signs: never.
 :::
 
 ## Assembler directives

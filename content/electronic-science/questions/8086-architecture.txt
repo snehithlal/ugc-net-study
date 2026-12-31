@@ -11,7 +11,10 @@
 - 16 MB
 - 1 GB
 ~ $2^{20}$.
-= $2^{20}=1{,}048{,}576$ bytes, which is 1 MB.
+= **Each address line doubles the number of places.**
+**20 lines:** $2^{20}=2^{10}\times2^{10}=1024\times1024$.
+**Result:** 1,048,576 places of one byte = 1 MB.
+! 10 lines = 1 K, 20 = 1 M, 30 = 1 G.
 ? E By default, an offset in BP is used with the segment register
 + SS
 - DS
@@ -41,7 +44,10 @@ Without brackets it would be immediate.
 - an odd number
 - divisible by 10
 ~ Segment × 10H.
-= Segment × 10H always ends in the hex digit 0, so it is a multiple of 16.
+= **Physical start** = segment × 10H.
+**10H = 16.** So every start is a multiple of 16: the last hex digit is 0.
+**Such a piece of 16 bytes** is called a paragraph.
+! Hex number ends in 0 = divisible by 16.
 ? M The queue is emptied when the 8086 executes a
 + jump instruction
 - register move instruction
@@ -89,3 +95,4 @@ Move the data through a register.
 ~ How many offsets 0, 10H, 20H, … are there?
 = Offsets that are multiples of 10H work, from 0000H to FFF0H.
 That is FFFH + 1 = 4096 pairs.
+! Neighbouring segments begin 16 bytes apart, a segment has 64 K: 65536 ÷ 16 = 4096.

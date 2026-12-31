@@ -76,6 +76,7 @@ So the current is linear, not square.
 ~ $2.3\,kT/q$.
 = $kT/q=26$ mV.
 $2.3\times26=60$ mV for each ten times change of current.
+! 60 mV for each factor of 10, everywhere in semiconductors.
 ? E High-k gate dielectrics are used in order to
 + reduce gate leakage while keeping the capacitance high
 - reduce the capacitance to zero

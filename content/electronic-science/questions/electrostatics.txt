@@ -82,7 +82,10 @@ From Gauss's law without charge: normal D is equal.
 - 1
 - $x+y+z$
 ~ Differentiate each part by its own letter.
-= $\partial x/\partial x+\partial y/\partial y+\partial z/\partial z=1+1+1=3$.
+= **Divergence:** each part by its own letter.
+**x by x** = 1, **y by y** = 1, **z by z** = 1.
+**Sum:** 3.
+! ∇·r = 3, ∇×r = 0. Two well known results.
 ? M A field with zero divergence everywhere is called
 + solenoidal
 - irrotational

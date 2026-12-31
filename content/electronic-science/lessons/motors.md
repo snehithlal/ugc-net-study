@@ -86,11 +86,13 @@ At standstill $s=1$. At full load 2 to 5%.
 ::: example slip
 **Question.** 4 poles, 50 Hz, speed 1440 rpm. Find the slip and the rotor frequency.
 
-**Step 1.** $N_s=120\times50/4=1500$ rpm.
+**Step 1.** *Synchronous speed.* $N_s=\dfrac{120f}P=\dfrac{120\times50}4=1500$ rpm.
 
-**Step 2.** $s=60/1500=\mathbf{4\%}$.
+**Step 2.** *Slip: how much is the rotor behind?* $s=\dfrac{1500-1440}{1500}=\dfrac{60}{1500}=\mathbf{4\%}$.
 
-**Step 3.** $f_r=0.04\times50=\mathbf{2\ Hz}$.
+**Step 3.** *Rotor frequency = slip × mains frequency.* $0.04\times50=\mathbf{2\ Hz}$.
+
+**Shortcut.** The next synchronous speed above 1440 is 1500, so 4 poles.
 :::
 
 **Power flow:** air gap : rotor copper loss : mechanical = $1:s:(1-s)$. **Torque** $\propto V^2$. Largest torque at $s=R_2/X_2$.

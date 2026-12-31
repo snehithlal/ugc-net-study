@@ -7,6 +7,7 @@
 = $f=1/(1+e^{0})$.
 $e^0=1$, so $f=1/2$.
 There is no T left, so it is true at every temperature above 0 K.
+! At $E_F$: always ½.
 ? E When donor doping is increased, the Fermi level moves
 + towards the conduction band
 - towards the valence band
@@ -70,6 +71,7 @@ Hence impurity scattering dominates.
 = More shaking means more collisions and lower mobility.
 So the power must be negative.
 The standard result is $T^{-3/2}$. Impurity scattering gives $T^{+3/2}$.
+! Lattice −3/2 (hot is bad), impurity +3/2 (cold is bad).
 ? E The Hall effect tells us
 + the type and concentration of carriers
 - the band gap
@@ -97,6 +99,7 @@ The speed settles near $10^7$ cm/s.
 = Each acceptor catches one electron from the donors.
 $n\approx N_D-N_A$.
 $10\times10^{15}-4\times10^{15}=6\times10^{15}$ cm⁻³.
+! Subtract: $N_D-N_A$. The larger one decides the type.
 ? E Electron mobility is larger than hole mobility because electrons have
 + a smaller effective mass
 - a larger charge

@@ -22,6 +22,8 @@ export interface RawQuestion {
 /** A question that is ready to show. All texts are HTML. */
 export interface Question extends Omit<RawQuestion, 'sol'> {
   sol: string[];
+  /** The quick way, shown below the answer. In the content files: a line "! ..." at the end of the solution. */
+  tip?: string;
 }
 
 export interface PastQuestion extends Question {
@@ -90,6 +92,8 @@ export interface Topic extends SyllabusTopic {
   minutes: number;
   /** The short theory behind the Hint button. */
   recap: string;
+  /** The box "Shortcuts for the exam" of the lesson. */
+  shortcuts: string;
   practice: Question[];
   past: PastQuestion[];
   links: StudyLink[];

@@ -4,7 +4,10 @@
 - $z/(z-1)$
 - 0
 ~ Only the number at $n=0$ is not zero.
-= $X(z)=1\cdot z^0=1$, for every $z$.
+= **Definition:** $X(z)=\sum x[n]z^{-n}$.
+**Only x[0] = 1** is not zero.
+**So** $X(z)=1\times z^0=1$, for every z.
+! δ[n] → 1, δ[n − k] → $z^{-k}$, u[n] → $\frac z{z-1}$.
 ? E The z-transform of $a^nu[n]$ is
 + $z/(z-a)$, $|z|>|a|$
 - $z/(z-a)$, $|z|<|a|$
@@ -85,6 +88,7 @@ The pole is at $|a|$, so the region is $|z|<|a|$.
 ~ $N_1+N_2-1$.
 = Linear convolution has $4+3-1=6$ values.
 So pad both lists with zeros to length 6.
+! L + M − 1 = 6.
 ? E The initial value $x[0]$ of a causal sequence is found from
 + $\lim_{z\to\infty}X(z)$
 - $\lim_{z\to0}X(z)$
@@ -102,6 +106,7 @@ Only $x[0]$ is left. The last option gives the final value.
 = $Y=0.8z^{-1}Y+X$.
 $Y(1-0.8z^{-1})=X$.
 $H=Y/X=1/(1-0.8z^{-1})$.
+! Bring y to the left: the sign turns. Pole at 0.8: stable.
 ? E A discrete system is stable if its region of convergence includes
 + the unit circle
 - the origin

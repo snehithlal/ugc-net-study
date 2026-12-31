@@ -34,6 +34,7 @@ It is the largest normal current of the device.
 = $1-\frac12=\frac12$.
 $(\frac12)^2=\frac14$.
 So $I_D=I_{DSS}/4$.
+! ½ of the way to pinch-off: ¼ of the current, ½ of $g_m$.
 ? E The three constants of a JFET are related by
 + $\mu=g_mr_d$
 - $\mu=g_m/r_d$

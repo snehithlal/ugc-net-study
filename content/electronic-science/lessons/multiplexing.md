@@ -52,11 +52,13 @@ Voice: 8000 samples/s × 8 bits = 64 kbit/s (**DS0**). A frame lasts $1/8000=125
 ::: example TDM of several signals
 **Question.** Ten voice signals (each up to 4 kHz) are sampled at the Nyquist rate, coded with 8 bits and sent by TDM. Find the bit rate and the smallest bandwidth.
 
-**Step 1.** $f_s=8$ kHz.
+**Step 1.** *Nyquist: twice the highest frequency.* $f_s=2\times4=8$ kHz.
 
-**Step 2.** $R=10\times8\times8000=\mathbf{640\ kbit/s}$.
+**Step 2.** *One signal.* $8\times8000=64$ kbit/s.
 
-**Step 3.** $R/2=\mathbf{320\ kHz}$.
+**Step 3.** *Ten signals.* $10\times64=\mathbf{640\ kbit/s}$.
+
+**Step 4.** *Smallest bandwidth: half of the bit rate.* $\mathbf{320\ kHz}$.
 :::
 
 ## Multiple access: many users, one station

@@ -39,6 +39,7 @@ So each is universal.
 ~ $4=2^k$.
 = $4=2^2$, so k = 2.
 Two variables change inside the group and drop out.
+! 2 cells: 1 variable, 4: 2, 8: 3, 16: 4.
 ? E Which K-map group size is **not** allowed?
 + 6
 - 4
@@ -55,6 +56,7 @@ Two variables change inside the group and drop out.
 ~ $2^{2^n}$.
 = 3 variables give $2^3=8$ rows.
 Each row can be 0 or 1: $2^8=256$.
+! $2^{2^n}$: n = 1: 4, 2: 16, 3: 256, 4: 65,536.
 ? M The smallest number of 2-input NAND gates to make an XOR gate is
 + 4
 - 3
@@ -64,6 +66,7 @@ Each row can be 0 or 1: $2^8=256$.
 = $X=\overline{AB}$. Then $\overline{AX}$ and $\overline{BX}$.
 A last NAND joins them.
 Total: 4.
+! NAND count: NOT 1, AND 2, OR 3, XOR 4, XNOR 5.
 ? E The function $F=\Sigma m(0,1,2)$ of two variables A, B is
 + $\bar A+\bar B$
 - $AB$
@@ -97,6 +100,7 @@ So BC is not needed (consensus).
 ~ $-2^{n-1}$ to $2^{n-1}-1$.
 = With n = 8: $-2^7=-128$ and $2^7-1=127$.
 Zero uses one of the positive codes.
+! One more on the negative side. 1's complement and sign-magnitude: −127 to +127.
 ? M The excess-3 code of decimal 5 is
 + 1000
 - 0101
@@ -105,6 +109,7 @@ Zero uses one of the positive codes.
 ~ Add 3 before writing in binary.
 = $5+3=8$.
 8 in binary is 1000.
+! Excess-3: digit + 3. 5 → 8 → 1000.
 ? E "Don't care" conditions in a K-map are
 + taken as 1 or 0, whichever gives a simpler result
 - always taken as 0

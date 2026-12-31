@@ -58,6 +58,7 @@ That is XOR.
 ~ Two ways: reset or toggle. What do they share?
 = Reset (01) or toggle (11) both do it.
 In both, $K=1$.
+! Table (JK): 0→0: 0X, 0→1: 1X, 1→0: X1, 1→1: X0.
 ? M Setup time is the time for which the data must be steady
 + before the active clock edge
 - after the active clock edge
@@ -90,3 +91,4 @@ Then the top bit: 100.
 ~ All states are $2^n$; Johnson uses $2n$.
 = Four flip-flops have $2^4=16$ states.
 A Johnson counter uses $2n=8$, so 8 are unused.
+! Unused: Johnson $2^n-2n$, ring $2^n-n$.

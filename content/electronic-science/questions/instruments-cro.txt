@@ -20,7 +20,10 @@ The quick fall brings it back.
 - 180°
 - 45°
 ~ x = cos, y = sin.
-= $x^2+y^2=1$ needs a sine and a cosine: 90° apart.
+= **Circle:** $x^2+y^2=1$.
+**This holds for** x = cos ωt and y = sin ωt.
+**Sine and cosine** are 90° apart.
+! Straight line 0° or 180°, circle 90°, ellipse in between.
 ? E A spectrum analyser shows
 + amplitude against frequency
 - amplitude against time
@@ -34,7 +37,10 @@ The quick fall brings it back.
 - 35 ns
 - 100 ns
 ~ 0.35/BW.
-= $0.35/(35\times10^6)=10^{-8}$ s = 10 ns.
+= **Formula:** $t_r=\frac{0.35}{BW}$.
+**Put in:** $\frac{0.35}{35\times10^6}=10^{-8}$ s.
+**In ns:** 10 ns.
+! 350 ÷ MHz = ns.
 ? E The delay line in a CRO is put in the
 + vertical channel
 - horizontal channel
@@ -80,7 +86,10 @@ The signal becomes 10 times smaller, but the circuit is hardly disturbed.
 - 6
 - 1
 ~ Horizontal touches belong to y.
-= $f_y/f_x=3/2$.
+= **Touches at the horizontal line:** 3. They belong to the vertical signal y.
+**Touches at the vertical line:** 2. They belong to x.
+**So** $\frac{f_y}{f_x}=\frac32$.
+! Horizontal touches ÷ vertical touches = $f_y$ ÷ $f_x$.
 ? E If the sampling rate of a DSO is too low, the display shows
 + a false low-frequency wave (aliasing)
 - no wave

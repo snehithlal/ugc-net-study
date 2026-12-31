@@ -4,7 +4,10 @@
 - 2.5 kHz
 - 20 kHz
 ~ Nyquist: twice.
-= $f_s\ge2f_m=2\times5=10$ kHz.
+= **Sampling theorem:** $f_s\ge2f_m$.
+**Highest frequency:** 5 kHz.
+**So** at least 2 × 5 = 10 kHz.
+! Always twice the **highest**, never twice the average frequency.
 ? E Adding one bit to a PCM word improves the SNR by about
 + 6 dB
 - 3 dB
@@ -13,6 +16,7 @@
 ~ The step becomes half.
 = Half the step gives a quarter of the noise power.
 $10\log4=6$ dB.
+! +1 bit = +6 dB, whatever the number of bits.
 ? E Slope overload happens in
 + delta modulation
 - PCM

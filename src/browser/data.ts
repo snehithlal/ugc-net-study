@@ -30,7 +30,7 @@ export interface MeaningData {
   /** The HTML of each symbol. */
   drawn: Record<string, string>;
 }
-type Recaps = Record<string, [title: string, theory: string]>;
+type Recaps = Record<string, [title: string, theory: string, shortcuts: string]>;
 
 /** Loads a file once. After an error the next call tries again. */
 function loadOnce<T>(file: string) {
@@ -51,7 +51,7 @@ function loadOnce<T>(file: string) {
 export const loadBank = loadOnce<BankQuestion[]>('bank.json');
 /** The mock exams, and the questions that only they have. */
 export const loadMocks = loadOnce<MockData>('mocks.json');
-/** The short theory of each lesson. */
+/** The short theory and the exam shortcuts of each lesson. */
 export const loadRecaps = loadOnce<Recaps>('recap.json');
 
 /** The word list and the symbols of the formulas. */

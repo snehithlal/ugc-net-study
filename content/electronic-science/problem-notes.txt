@@ -1,0 +1,530 @@
+# The idea (~) and the shortcut (!) of number problems from generators/.
+# "@lesson-g0" is the first problem of this lesson, "-g1" the second, and so on.
+@basics-electricity-g0
+~ In series the current is the same, so the voltage is shared in the ratio of the resistors: $V_2=V\frac{R_2}{R_1+R_2}$.
+! The larger resistor always gets the larger share.
+@basics-electricity-g1
+~ In parallel $\frac1R=\frac1{R_1}+\frac1{R_2}$. For two resistors this becomes product ÷ sum.
+! The result lies between half of the smaller resistor and the smaller resistor itself.
+@basics-parts-g0
+~ In series each capacitor has the same charge, so $\frac1C=\frac1{C_1}+\frac1{C_2}$: product ÷ sum.
+! Capacitors in series behave like resistors in parallel: smaller than the smallest.
+@basics-parts-g1
+~ The time constant is the time to reach 63% of the final voltage: τ = RC.
+! kΩ × µF = ms, MΩ × µF = s, kΩ × nF = µs.
+@basics-signals-g0
+~ Resistance and reactance stand at right angles, so use Pythagoras: $Z=\sqrt{R^2+X^2}$.
+! Look for 3-4-5, 5-12-13, 8-15-17 or a multiple.
+@basics-signals-g2
+~ The RMS value makes the same heat as a DC of this size. For a sine it is the peak ÷ √2.
+! Peak × 0.707 = RMS. RMS × 1.414 = peak.
+@basics-maths-g0
+~ For voltages the decibel value is $20\log_{10}A$, because power goes with the square of the voltage.
+! ×2 = 6 dB, ×10 = 20 dB. So ×20 = 26 dB, ×5 = 14 dB.
+@basics-maths-g1
+~ Gains in a chain multiply. Decibels are logarithms, so they are added. A loss has a minus.
+! Add all plus values first, then subtract the losses.
+@basics-maths-g2
+~ dBm compares a power with 1 mW: $P=10^{\text{dBm}/10}$ mW.
+! Each 10 dBm = one zero more. Each 3 dBm = twice.
+@basics-maths-g3
+~ Draw the number as an arrow: a to the right, b upwards. Then $\tan\theta=\frac ba$.
+! b larger than a → above 45°. b smaller → below 45°.
+@energy-bands-g3
+~ The heat energy grows in step with the absolute temperature: E = kT, with T in kelvin.
+! 26 meV at 300 K. At twice the temperature: twice as much.
+@fermi-carriers-g3
+~ The same collisions limit drift and diffusion. So they are linked: $\frac D\mu=\frac{kT}q$.
+! D ≈ µ ÷ 40 at room temperature.
+@fermi-carriers-g5
+~ The diffusion length is the average way of a carrier before it recombines: $L=\sqrt{D\tau}$.
+! It is a root: 100 times the lifetime gives only 10 times the length.
+@pn-junction-g2
+~ More heat makes more electron-hole pairs, so the leakage current doubles for each 10 °C.
+! Number of doublings = rise ÷ 10. Then × 2, 4, 8, 16, 32 …
+@zener-tunnel-g2
+~ Resistance is change of voltage ÷ change of current. Between peak and valley the current falls.
+! mV ÷ mA = Ω. The sign must be minus.
+@zener-tunnel-g3
+~ The Zener may carry at most $\frac PV$. The resistor must keep the current below this value.
+! Without a load the whole current goes through the Zener: the worst case.
+@metal-semiconductor-g2
+~ For the same metal the barrier for electrons and the barrier for holes together fill the gap.
+! $\phi_{Bn}+\phi_{Bp}=E_g$. The larger one, the smaller the other.
+@jfet-g2
+~ The amplification factor tells how much stronger the gate acts than the drain: $\mu=g_mr_d$.
+! mS × kΩ = plain number.
+@solar-cell-g2
+~ Efficiency is electrical power out ÷ light power in. The light power is intensity × area.
+! 1000 W/m² = 0.1 W for each cm².
+@led-lcd-g1
+~ The LED keeps its own voltage. The resistor takes the rest and sets the current.
+! (supply − LED) ÷ current. V ÷ mA = kΩ.
+@led-lcd-g2
+~ Light can leave only if it meets the surface nearly straight. The limit is $\sin\theta_c=\frac1n$.
+! Larger index, smaller cone, more light trapped.
+@crystal-growth-g0
+~ The solid takes only the part $k_0$ of the impurity in the melt.
+! $k_0<1$: the melt needs **more** than the crystal. Divide.
+@oxidation-lithography-g0
+~ Oxygen comes from outside, but the silicon comes from the wafer. SiO₂ takes more room than the silicon in it.
+! 44% of the oxide lies below the old surface, 56% above it.
+@thin-films-g1
+~ Sheet resistance is the resistivity divided by the thickness. Both must be in cm.
+! µΩ·cm ÷ nm × 10 = Ω for each square.
+@vlsi-layout-g0
+~ In λ rules every size is a number times λ.
+! Multiply only. Polysilicon width 2λ, metal 3λ.
+@vlsi-layout-g2
+~ The name of a process is its shortest channel, and this is 2λ long.
+! λ = half of the process size.
+@network-theorems-g0
+~ The Thevenin voltage is the voltage at the **open** ends. With the load taken away it is a simple voltage divider.
+! Equal resistors: half of the source.
+@network-theorems-g1
+~ Switch the source off (a voltage source becomes a wire) and look in from the ends.
+! A divider seen from its middle: both resistors in parallel.
+@network-theorems-g3
+~ Millman: all currents into the node ÷ all conductances. A branch to ground counts only below.
+! The result lies between the lowest and the highest source voltage (0 V counts too).
+@mesh-nodal-g2
+~ Each closed window of a planar circuit gives one mesh equation: B − N + 1.
+! Meshes + (N − 1) = B. Use it as a check.
+@network-graphs-g1
+~ A tree joins all nodes without a loop. For a complete graph Cayley's formula counts them: $N^{N-2}$.
+! N = 3: 3, N = 4: 16, N = 5: 125.
+@network-graphs-g2
+~ Every node is joined to all others: like handshakes in a group.
+! N(N − 1) ÷ 2: 4 → 6, 5 → 10, 6 → 15.
+@laplace-g0
+~ Final value theorem: $f(\infty)=\lim_{s\to0}sF(s)$. It is allowed only if all poles of sF(s) lie on the left.
+! Strike out the s in the denominator, put s = 0 in the rest.
+@laplace-g2
+~ Cover-up rule: cover one factor and put its zero into everything else.
+! The number over (s + a) is found with s = −a.
+@fourier-g1
+~ The spectrum of a rectangular pulse is a sinc. It is zero where whole cycles fit into the pulse.
+! 1 ÷ µs = MHz. A shorter pulse gives a wider spectrum.
+@fourier-g3
+~ The FFT has $\log_2N$ stages with $\frac N2$ multiplications each.
+! 1024 = 2¹⁰: 512 × 10.
+@sampling-dsp-g2
+~ The N lines of a DFT are spread evenly from 0 to the sampling frequency.
+! Finer lines need more samples. $\Delta f$ = 1 ÷ (time of the whole record).
+@sampling-dsp-g4
+~ For N = 4 the factors are powers of −j. For k = 2 they are +1, −1, +1, −1.
+! X[0]: add all. X[2]: add with changing signs.
+@two-port-g0
+~ $Z_{11}$ is measured with the output open. Then only the first arm and the stem carry current.
+! $Z_{11}$ = left arm + stem, $Z_{22}$ = right arm + stem, $Z_{12}$ = stem.
+@state-variables-g2
+~ A state variable is needed for each independent store of energy: capacitors and inductors.
+! Count C and L. Never count R.
+@rectifiers-regulators-g0
+~ First the peak from the RMS value, then the average of the rectified wave $\frac{2V_m}\pi$.
+! Directly: full wave DC = 0.9 × RMS.
+@rectifiers-regulators-g3
+~ A series regulator turns all extra voltage into heat: (input − output) × current.
+! Efficiency = output ÷ input voltage.
+@rectifiers-regulators-g4
+~ Load regulation compares the drop of the voltage with the full-load value.
+! Below stands the **full-load** voltage, not the no-load voltage.
+@bjt-biasing-g3
+~ KVL in the collector loop: $V_{CE}=V_{CC}-I_CR_C$.
+! kΩ × mA = V.
+@bjt-biasing-g1
+~ First the base loop gives $I_B$, then $I_C=\beta I_B$.
+! In fixed bias β counts fully: that is why this bias is not stable.
+@feedback-g0
+~ Negative feedback divides the gain by $1+A\beta$.
+! For a large $A\beta$ the gain is nearly $\frac1\beta$: use it as a check (it must be a bit less).
+@feedback-g2
+~ Gain × bandwidth stays constant. What the gain loses, the bandwidth wins.
+! Gain ÷ D, bandwidth × D.
+@feedback-g1
+~ Feedback corrects changes: $\frac{dA_f}{A_f}=\frac1{1+A\beta}\frac{dA}A$.
+! Divide the change by D.
+@feedback-g3
+~ What is sampled stays steady. A steady **current** means a large output resistance.
+! Voltage sampling ÷ D, current sampling × D.
+@oscillators-g2
+~ In a Colpitts oscillator the coil sees both capacitors in series: product ÷ sum. Then $f=\frac1{2\pi\sqrt{LC}}$.
+! $f(\text{MHz})=\frac{159}{\sqrt{L(\mu H)\,C(pF)}}$.
+@oscillators-g3
+~ In a Hartley oscillator the two coils are in series: add them. Then $f=\frac1{2\pi\sqrt{LC}}$.
+! $f(\text{MHz})=\frac{159}{\sqrt{L(\mu H)\,C(pF)}}$.
+@op-amps-g0
+~ The − input is a virtual ground, so the gain is $-\frac{R_f}{R_1}$. Then compare the output with the supply.
+! Above about ±13 V (for a 15 V supply) the output stays at the limit.
+@comparators-schmitt-g3
+~ Without feedback the op-amp only compares: $V_+$ larger → high, $V_-$ larger → low.
+! −3 is smaller than −2. Watch the minus signs.
+@comparators-schmitt-g1
+~ The + input gets the part $\frac{R_1}{R_1+R_2}$ of the output. This gives the two thresholds. Hysteresis is their distance.
+! $V_H=2V_{sat}\frac{R_1}{R_1+R_2}$.
+@instrumentation-amp-g3
+~ Only the difference of the inputs is amplified. What both have in common is removed.
+! mV × gain = mV. Then divide by 1000.
+@instrumentation-amp-g1
+~ The gain is $1+\frac{2R}{R_G}$. Solve for $R_G$: $R_G=\frac{2R}{G-1}$.
+! Never forget to subtract the 1.
+@multivibrators-g1
+~ The capacitor charges from 0 to ⅔ of the supply. This takes RC ln 3 = 1.1RC.
+! kΩ × µF = ms, then × 1.1.
+@multivibrators-g0
+~ The capacitor charges through both resistors and discharges through $R_B$ alone. So $R_B$ counts twice: $f=\frac{1.44}{(R_A+2R_B)C}$.
+! 1440 ÷ (kΩ × µF) = Hz.
+@multivibrators-g3
+~ A clamper moves the whole wave up or down. Its height does not change.
+! Height = 2 × peak. Fix one end, the other follows.
+@pll-g3
+~ In lock the divided output equals the reference: $f_{out}=N\times f_{ref}$.
+! Crystal × N ÷ first divider.
+@active-filters-g0
+~ Beyond the cut-off a filter of order n falls by 20n dB in each decade.
+! Decades = number of zeros of the frequency ratio.
+@active-filters-g1
+~ At the cut-off frequency R and $X_C$ are equal: $f=\frac1{2\pi RC}$.
+! 159 ÷ (kΩ × µF) = Hz.
+@vf-converters-g0
+~ The frequency is proportional to the voltage. Find the hertz for 1 V, then multiply.
+! Rule of three: new f = old f × new V ÷ old V.
+@vf-converters-g1
+~ The average of equal pulses is the height × the part of the time in which they are on.
+! Duty cycle = width × frequency.
+@logic-families-g2
+~ The speed-power product is the energy of one switching: delay × power.
+! ns × mW = pJ. Small is good.
+@logic-families-g3
+~ Dynamic power is $CV^2f$. Work only with the factors of the change.
+! Voltage factor squared × clock factor.
+@boolean-kmap-g1
+~ In hexadecimal the places are worth 16 and 1. A = 10 … F = 15.
+! First digit × 16 + second digit.
+@combinational-g0
+~ n select lines can name $2^n$ inputs.
+! 2, 4, 8, 16, 32, 64 → 1, 2, 3, 4, 5, 6.
+@combinational-g3
+~ Each combination of the n inputs switches on its own output: $2^n$ outputs.
+! Decoder: n → $2^n$. Encoder: $2^n$ → n.
+@combinational-g2
+~ In the worst case the carry must run through all stages, one after another.
+! n × delay. A carry look-ahead adder avoids this.
+@flip-flops-counters-g0
+~ n flip-flops have $2^n$ states. This must be at least the modulus.
+! Take the next power of 2 at or above the modulus.
+@flip-flops-counters-g2
+~ A mod-N counter needs N clock pulses for one turn. So it divides the frequency by N.
+! Several counters in a row: divide by the product.
+@flip-flops-counters-g1
+~ In a ripple counter the change runs from flip-flop to flip-flop. All delays must be over before the next pulse.
+! 1000 ÷ (n × delay in ns) = MHz.
+@flip-flops-counters-g3
+~ An n-bit counter begins again after $2^n$ pulses. So only the remainder counts.
+! Remove full rounds of $2^n$ from the pulses first, then add.
+@shift-registers-g0
+~ The data moves one stage in each clock period.
+! Delay = stages ÷ clock. Stages ÷ MHz = µs.
+@shift-registers-g1
+~ A Johnson counter with n flip-flops has 2n states.
+! Johnson: ÷ 2. Ring counter: the same number.
+@shift-registers-g2
+~ Move all bits one place to the right. The right-most one is lost and a 0 comes in from the left.
+! k shifts: write k zeros in front, strike out the last k bits.
+@shift-registers-g3
+~ In a left shift each bit moves to a place that is worth twice as much.
+! k shifts to the left: × $2^k$.
+@memories-g0
+~ Address lines choose the word: $2^n$ = number of words. The word length does not matter.
+! K = 10 lines, M = 20. 32 = 5 more.
+@adc-dac-g0
+~ A flash ADC compares with every step at the same time. $2^n$ levels have $2^n-1$ borders.
+! 3 bits: 7, 4: 15, 6: 63, 8: 255, 10: 1023.
+@adc-dac-g1
+~ An n-bit converter divides the reference into $2^n$ equal steps.
+! 10 bits: ÷ 1024. So 10.24 V gives exactly 10 mV.
+@adc-dac-g2
+~ The output is the number × the step.
+! First change the binary number into decimal.
+@adc-dac-g3
+~ Above half of the sampling rate a tone is folded back: it appears as $|f-f_s|$.
+! The false tone always lies between 0 and $\frac{f_s}2$.
+@state-machines-g0
+~ Each state needs its own binary code: $2^n$ must be at least the number of states.
+! 32 states: 5. One state more: 6.
+@state-machines-g1
+~ In one clock period the data must leave the flip-flop, pass the logic and be ready before the next edge.
+! 1000 ÷ (sum of the delays in ns) = MHz.
+@8086-architecture-g0
+~ Physical address = segment × 10H + offset. For the next instruction these are CS and IP.
+! Put a 0 behind the segment, then add.
+@8086-architecture-g1
+~ First add everything in the brackets: this is the offset. Then add segment × 10H.
+! BX, SI, DI → DS. BP → SS.
+@8086-architecture-g2
+~ A segment has 64 KB, so its last offset is FFFFH.
+! Last address = start + 10000H − 1.
+@8086-instructions-g2
+~ DIV with an 8-bit register divides AX. The quotient goes to AL, the remainder to AH.
+! Divide by 10H: only cut off the last hex digit. It is the remainder.
+@8086-instructions-g1
+~ LOOP takes 1 from CX and jumps while CX is not 0. The values n, n − 1 … 1 are added.
+! Sum of 1 to n = n(n + 1) ÷ 2.
+@8086-instructions-g3
+~ The stack grows downwards. Each PUSH stores 2 bytes.
+! PUSH − 2, POP + 2 (8051: PUSH + 1, POP − 1).
+@8086-interfacing-g0
+~ Each vector has 4 bytes: 2 for IP and 2 for CS.
+! Type × 4. In hex: 08H → 20H, 21H → 84H.
+@8051-architecture-g0
+~ Each bank has 8 registers. Bank n begins at the address 8n.
+! 00H, 08H, 10H, 18H, then add the register number.
+@8051-instructions-g2
+~ DB stores one byte for each character.
+! Count the letters, with spaces, without the quotation marks.
+@8051-instructions-g0
+~ MUL AB gives a 16-bit product. The low byte goes to A, the high byte to B.
+! Is the product above 255? Then B is not 0 and OV = 1.
+@8051-timers-serial-g2
+~ Each byte travels with a start bit and a stop bit: 10 bits.
+! Bytes per second = baud ÷ 10.
+@8051-timers-serial-g0
+~ The timer counts up and overflows after FFFFH. So load 65536 minus the counts you need.
+! At 12 MHz one count = 1 µs.
+@8051-timers-serial-g3
+~ In mode 2 the timer has 8 bits and reloads by itself: TH = 256 − counts.
+! Longest time in mode 2 at 12 MHz: 256 µs.
+@8051-interfacing-g0
+~ A full turn has 360°. Divide it by the angle of one step.
+! 1.8° → 200 steps.
+@8051-interfacing-g2
+~ In a matrix a key lies at each crossing of a row and a column.
+! Lines: add. Keys: multiply.
+@8051-interfacing-g3
+~ The LED keeps its voltage. The resistor takes the rest.
+! (supply − LED) ÷ current. V ÷ mA = kΩ.
+@electrostatics-g0
+~ Coulomb: the field of a point charge is $\frac{9\times10^9Q}{r^2}$.
+! 9 × nC ÷ m² = V/m. Square the distance!
+@electrostatics-g2
+~ The field is the negative slope of the potential: $E_x=-\frac{\partial V}{\partial x}$. Keep y fixed.
+! First differentiate, then put in the point.
+@electrostatics-g4
+~ Divergence: differentiate each part by its own letter and add.
+! First differentiate, then put in the numbers.
+@magnetostatics-g3
+~ The mutual inductance is a part k of the largest possible value $\sqrt{L_1L_2}$.
+! k lies between 0 and 1, so M is never above the geometric mean.
+@maxwell-g0
+~ In a capacitor $I=C\frac{dV}{dt}$. For a sine the peak of the slope is ω × peak voltage.
+! pF × V × 10⁶/s = µA.
+@plane-waves-g3
+~ At a border $|\Gamma|=\frac{\sqrt{\varepsilon_r}-1}{\sqrt{\varepsilon_r}+1}$. The **power** goes with the square.
+! ε = 4: 11%, 9: 25%, 16: 36%, 81 (water): 64%.
+@wave-optics-g0
+~ At the Brewster angle no light of parallel polarisation is reflected: $\tan\theta_B=\frac{n_2}{n_1}$.
+! Brewster: tan. Critical angle: sin.
+@wave-optics-g1
+~ At the critical angle the light runs along the surface (90°): $\sin\theta_c=\frac{n_2}{n_1}$.
+! Only from the denser to the thinner medium.
+@transmission-lines-g2
+~ A quarter-wave line turns the load over: $Z_{in}=\frac{Z^2}{Z_L}$. This must be equal to $Z_0$.
+! Geometric mean: the result lies between the two values.
+@transmission-lines-g3
+~ From the VSWR find $|\Gamma|=\frac{S-1}{S+1}$. The power goes with the square.
+! S = 2: 11%, S = 3: 25%, S = 9: 64%.
+@waveguides-g2
+~ For a circular guide the cut-off follows from a zero of the Bessel function: 1.841 for TE₁₁.
+! $f_c(\text{GHz})=\frac{8.79}{a(\text{cm})}$, a = radius.
+@waveguides-g3
+~ In a guide TE waves have a larger impedance than 377 Ω: $\frac{377}{\sqrt{1-(f_c/f)^2}}$.
+! TE: divide by the root. TM: multiply.
+@antennas-g0
+~ Radio waves bend a little round the earth. The distance is $4.12(\sqrt{h_t}+\sqrt{h_r})$ km.
+! Take each root alone, then add.
+@microwave-devices-g3
+~ The bands are named by letters that must be learned.
+! L 1–2, S 2–4, C 4–8, X 8–12, Ku 12–18, K 18–27, Ka 27–40.
+@radar-g2
+~ The transmitter works only during the pulses. Average power = peak × duty cycle.
+! Duty cycle = pulse width × PRF.
+@radar-g3
+~ The wave becomes weaker on the way there and on the way back: so $R\propto P^{1/4}$.
+! 16 times the power for twice the range.
+@am-fm-g2
+~ The envelope swings between $A_c(1+m)$ and $A_c(1-m)$. So m is the difference ÷ the sum.
+! m = 0.5 → maximum is 3 times the minimum. m = 1 → minimum 0.
+@am-fm-g3
+~ The sideband powers add. They go with m², so the squares add.
+! Look for 3-4-5. The total must not be above 1.
+@receivers-g0
+~ The image lies on the other side of the oscillator, two IFs away from the station.
+! Station + 910 kHz.
+@receivers-g3
+~ Between the station and its image lie two IFs.
+! Difference ÷ 2.
+@noise-g1
+~ First change the decibels into a number, then $T_e=(F-1)\,290$ K.
+! 3 dB → 290 K, 1 dB → 75 K, 5 dB → 627 K.
+@noise-g3
+~ Independent noise voltages add as squares, because their powers add.
+! The result is a bit above the larger one, far below the simple sum.
+@information-theory-g2
+~ Shannon-Hartley: $C=B\log_2(1+S/N)$.
+! S/N is chosen so that 1 + S/N is a power of 2: 3, 7, 15, 31, 63, 127 → 2, 3, 4, 5, 6, 7.
+@information-theory-g4
+~ Entropy is the average information: each information × its probability, all added.
+! ½ carries 1 bit, ¼ 2 bits, ⅛ 3 bits.
+@error-coding-g0
+~ To correct t errors the code words must be 2t + 1 places apart.
+! (d − 1) ÷ 2, rounded down.
+@error-coding-g1
+~ An error is noticed as long as it does not turn one code word into another.
+! Detect: d − 1. Correct: half of it.
+@digital-modulation-g2
+~ With M different symbols each one carries $\log_2M$ bits.
+! Baud = bit rate ÷ bits per symbol.
+@digital-modulation-g3
+~ The range is divided into $2^n$ steps. Rounding is wrong by at most half a step.
+! Largest error = range ÷ $2^{n+1}$.
+@digital-modulation-g4
+~ The staircase must climb as quickly as the steepest place of the sine: $\Delta f_s\ge2\pi f_mA$.
+! Δ = 6.28 × A × $\frac{f_m}{f_s}$.
+@multiplexing-g2
+~ An n-stage register can pass through all patterns except 0000…
+! $2^n-1$.
+@multiplexing-g0
+~ Nyquist: sample with twice the bandwidth. Then multiply channels × bits × samples per second.
+! 2 × B × n × channels.
+@multiplexing-g1
+~ Processing gain is the chip rate ÷ the data rate, in decibels.
+! Ratio 100 = 20 dB, 128 = 21 dB.
+@data-communication-g0
+~ Baud counts symbols. Each symbol carries $\log_2M$ bits.
+! 2 symbols: 1 bit, 4: 2, 8: 3, 16: 4.
+@data-communication-g2
+~ Each station needs a link to all others, but each link serves two stations.
+! Like handshakes: n(n − 1) ÷ 2.
+@data-communication-g3
+~ All SONET rates are multiples of OC-1 = 51.84 Mbit/s.
+! 50 × n + 1.84 × n.
+@data-communication-g1
+~ Each character travels with its start, parity and stop bits.
+! 1 + 8 + 1 = 10 bits: simply strike out a zero.
+@mobile-satellite-g2
+~ All channels are shared among the cells of one cluster.
+! Smaller cluster: more channels in each cell, but more interference.
+@mobile-satellite-g3
+~ The wave spreads over a larger and larger sphere. In decibels: 32.45 + 20 log d (km) + 20 log f (MHz).
+! Distance × 2 or frequency × 2: + 6 dB.
+@optical-g1
+~ First the loss in decibels, then change it into a factor.
+! 3 dB: half, 10 dB: a tenth, 5 dB: 0.316.
+@iot-g1
+~ Messages in an hour × bytes × number of sensors.
+! 60 ÷ interval in minutes = messages per hour.
+@power-devices-g2
+~ The two transistors in an SCR feed each other: $I_A=\frac{\alpha_2I_G}{1-(\alpha_1+\alpha_2)}$.
+! The nearer the sum to 1, the larger the current. At 1 the SCR turns on.
+@scr-triggering-g2
+~ A quick voltage step drives a current through the junction capacitance: $i=C\frac{dv}{dt}$.
+! mA ÷ pF × 1000 = V/µs.
+@motors-g3
+~ A full turn has 360°. Divide it by the angle of one step.
+! Half the angle: twice the steps.
+@motors-g1
+~ First the synchronous speed $\frac{120f}P$, then compare the rotor with it.
+! At 50 Hz: 6000 ÷ poles. The next value above the rotor speed.
+@smps-ups-g3
+~ Energy in the battery = V × Ah. The inverter loses a part. Then divide by the load.
+! Wh ÷ W = h.
+@block-diagrams-g1
+~ Compare the denominator with $s^2+2\zeta\omega_ns+\omega_n^2$.
+! $ω_n$ = root of the last number. ζ = middle number ÷ (2ω_n).
+@control-stability-g3
+~ Routh: the number of sign changes in the first column = the number of roots on the right.
+! Cubic $s^3+bs^2+cs+d$, all positive: bc > d → 0 roots, bc < d → 2 roots.
+@transducers-bridges-g3
+~ The resistance of platinum grows nearly in a straight line: $R=R_0(1+\alpha T)$.
+! Pt100: 100 + 0.385 × T.
+@motion-force-g0
+~ An LVDT is linear: the voltage is proportional to the movement.
+! Find the volts for 1 mm, then multiply.
+@motion-force-g1
+~ Each turn gives as many pulses as there are teeth.
+! 60 teeth: Hz = rpm.
+@motion-force-g2
+~ n bits divide the circle into $2^n$ equal parts.
+! 8 bits: 1.4°, 10 bits: 0.35°, 12 bits: 0.088°.
+@process-measurement-g0
+~ A thermocouple shows only the **difference** of its two junctions. Add the cold junction.
+! Voltage ÷ sensitivity + cold temperature.
+@process-measurement-g1
+~ At an orifice the flow goes with the square root of the pressure difference.
+! Pressure × 4 → flow × 2. × 9 → × 3.
+@process-measurement-g2
+~ Each pH unit is a factor of 10 in concentration and gives 59 mV at 25 °C.
+! 60 mV × units, a bit less.
+@process-measurement-g3
+~ Turn $R=R_0(1+\alpha T)$ round and solve for T.
+! (R − 100) ÷ 0.385.
+@electrical-measurement-g1
+~ At full scale exactly the meter current must flow. This gives the total resistance. The meter is a part of it.
+! V ÷ mA = kΩ, then subtract the meter.
+@electrical-measurement-g2
+~ Two-wattmeter method: $\tan\phi=\sqrt3\frac{W_1-W_2}{W_1+W_2}$. Then the cosine.
+! Equal: 1. One zero: 0.5. One half of the other: 0.866.
+@electrical-measurement-g3
+~ The error is a part of the **full scale**, in every place of the scale the same volts.
+! Per cent × full scale ÷ reading.
+@instruments-cro-g1
+~ Divisions × V/div gives the peak-to-peak value. Half of it is the peak. Peak ÷ √2 is the RMS.
+! RMS = peak-to-peak ÷ 2.83.
+@instruments-cro-g2
+~ Divisions × time/div gives the period. The frequency is its inverse.
+! 1000 ÷ ms = Hz.
+@instruments-cro-g3
+~ The rise times of the signal and of the scope add as squares.
+! The scope makes it slower, never quicker. A scope 5 times faster than the signal disturbs only 2%.
+@biomedical-g0
+~ Distance on the paper ÷ speed of the paper gives the time of one beat.
+! 1500 ÷ mm = beats per minute (at 25 mm/s).
+@biomedical-g1
+~ Einthoven: at every moment lead II = lead I + lead III.
+! II is the sum. So I = II − III.
+@biomedical-g2
+~ The heart rests twice as long as it pumps. So the mean lies one third above the lower value.
+! Lower + ⅓ of the difference.
+@mems-iot-g2
+~ The electric force grows quickly when the gap becomes smaller. After one third of the gap the spring loses.
+! Pull-in at gap ÷ 3.
+@maths-reasoning-g0
+~ The second change is taken from the new price. So the two percentages cannot simply be added.
+! a + b + ab/100, with the signs.
+@maths-reasoning-g3
+~ Sum = average × number. Compare the sum before and after.
+! New number = new average + old number × rise of the average.
+@maths-reasoning-g1
+~ The ways are equal, the times are not. More time is spent at the slow speed.
+! 2ab ÷ (a + b): always nearer to the slower speed.
+@maths-reasoning-g2
+~ In one day A does $\frac1a$ and B does $\frac1b$ of the job. Add them and turn the result over.
+! ab ÷ (a + b), like two resistors in parallel.
+@maths-reasoning-g4
+~ The hour hand moves 0.5° and the minute hand 6° in each minute.
+! |30 × hour − 5.5 × minutes|. Above 180: subtract from 360.
+@data-interpretation-g1
+~ Average = sum ÷ number of values.
+! Guess a middle value and average only the differences.
+@data-interpretation-g3
+~ Write the first number : the second, then divide both by the largest common number.
+! Keep the order of the question.
+@data-interpretation-g2
+~ Share = part ÷ whole × 100. The whole is the sum of all years.
+! 1% of the total first, then compare.
+@data-interpretation-g4
+~ The whole circle, 360°, is all the money. Take the same part of it.
+! 90° = ¼, 120° = ⅓, 60° = ⅙, 72° = ⅕.
+@data-interpretation-g5
+~ The second growth is counted on the larger amount.
+! a + b + ab/100.

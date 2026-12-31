@@ -105,7 +105,7 @@ It can also be written $g_m=\dfrac{2}{|V_P|}\sqrt{I_DI_{DSS}}$.
 
 **Step 2.** $V_{GS}=V_P$: the bracket is 0, so $g_m=0$.
 
-[[At V_GS = 0]]
+[[At $V_{GS}$ = 0]]
 
 **Shortcut.** $g_m=g_{m0}\sqrt{\dfrac{I_D}{I_{DSS}}}$. If $I_D$ is a quarter of $I_{DSS}$, then $g_m$ is half.
 :::
@@ -150,11 +150,15 @@ A JFET has no thermal runaway because its current **falls** when it gets hot (mo
 ::: try current and transconductance
 $I_{DSS}=12$ mA, $V_P=-4$ V, $V_{GS}=-2$ V. Find $I_D$ and $g_m$.
 ---
-**Step 1.** $1-\dfrac24=0.5$.
+**Step 1.** *How far is the way to pinch-off?* $1-\dfrac{V_{GS}}{V_P}=1-\dfrac{-2}{-4}=0.5$.
 
-**Step 2.** $I_D=12\times0.25=\mathbf{3\ mA}$.
+**Step 2.** *Current: square it.* $I_D=I_{DSS}\times0.5^2=12\times0.25=\mathbf{3\ mA}$.
 
-**Step 3.** $g_{m0}=\dfrac{2\times12}4=6$ mS. $g_m=6\times0.5=\mathbf{3\ mS}$.
+**Step 3.** *Largest transconductance.* $g_{m0}=\dfrac{2I_{DSS}}{|V_P|}=\dfrac{24}4=6$ mS.
+
+**Step 4.** *Here: not squared.* $g_m=6\times0.5=\mathbf{3\ mS}$.
+
+**Shortcut.** Half way: ¼ of the current, ½ of $g_m$.
 :::
 
 ::: try as a resistor

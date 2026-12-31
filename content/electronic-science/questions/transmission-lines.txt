@@ -4,7 +4,10 @@
 - −1
 - infinite
 ~ $(Z_L-Z_0)/(Z_L+Z_0)$.
-= $Z_L=Z_0$ makes the top of $(Z_L-Z_0)/(Z_L+Z_0)$ zero.
+= **Formula:** $\Gamma=\frac{Z_L-Z_0}{Z_L+Z_0}$.
+**Matched** means $Z_L=Z_0$.
+**The upper part is 0,** so Γ = 0. Nothing comes back.
+! Matched 0, short −1, open +1.
 ? E A line ended in a short circuit has a voltage reflection coefficient of
 + −1
 - +1
@@ -13,6 +16,7 @@
 ~ Put $Z_L=0$.
 = $(0-Z_0)/(0+Z_0)=-1$.
 The voltage at a short must be zero, so the returning wave cancels the going one.
+! Short −1 (voltage 0 there), open +1 (voltage doubled).
 ? E The smallest possible value of VSWR is
 + 1
 - 0
@@ -21,6 +25,7 @@ The voltage at a short must be zero, so the returning wave cancels the going one
 ~ No reflection at all.
 = $S=(1+|\Gamma|)/(1-|\Gamma|)$.
 With $\Gamma=0$ it is 1.
+! S from 1 (perfect) to ∞ (everything comes back).
 ? E The distance between two neighbouring voltage maxima on a line is
 + λ/2
 - λ
@@ -58,6 +63,7 @@ A maximum and the next minimum are λ/4 apart.
 ~ The angle turns by $2\beta l$.
 = $\Gamma$ turns by $2\beta l$.
 For 360° this needs $l=\lambda/2$.
+! Full turn λ/2, half turn λ/4: from short to open.
 ? M If the length of a lossless line is doubled, its characteristic impedance
 + stays the same
 - doubles
@@ -71,14 +77,20 @@ For 360° this needs $l=\lambda/2$.
 - 0
 - 2
 ~ Does it absorb any power?
-= A reactance absorbs no power, so everything returns: $|\Gamma|=1$.
+= **A reactance uses no power.** So all the power must come back.
+**That means** |Γ| = 1.
+**VSWR:** $\frac{1+1}{1-1}=\infty$.
+! Short, open, pure L, pure C: all give S = ∞.
 ? H The input impedance of a line is 100 Ω when the far end is open and 25 Ω when it is shorted (magnitudes, lossless). $Z_0$ is
 + 50 Ω
 - 62.5 Ω
 - 75 Ω
 - 125 Ω
 ~ Geometric mean.
-= $Z_0=\sqrt{Z_{oc}Z_{sc}}=\sqrt{2500}=50$ Ω.
+= **Formula:** $Z_0=\sqrt{Z_{oc}Z_{sc}}$.
+**Why?** $Z_{oc}=-jZ_0\cot\beta l$ and $Z_{sc}=jZ_0\tan\beta l$. In the product cot and tan cancel.
+**Put in:** $\sqrt{100\times25}=\sqrt{2500}=50$ Ω.
+! Geometric mean, not the average (62.5 is the trap).
 ? H The first voltage **minimum** is found exactly at the load. The load is
 + a resistance smaller than $Z_0$
 - a resistance larger than $Z_0$

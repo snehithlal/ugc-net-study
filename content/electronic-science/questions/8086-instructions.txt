@@ -53,6 +53,7 @@ SUB stores it.
 ~ AND with 0 clears, AND with 1 keeps.
 = 0FH = 0000 1111.
 The upper bits meet 0 and are cleared; the lower bits meet 1 and stay.
+! AND clears (with 0), OR sets (with 1), XOR turns (with 1).
 ? M In `REP MOVSB`, the source address is given by
 + DS:SI
 - ES:DI
@@ -78,6 +79,7 @@ RET takes it back into IP.
 = The result is 100H.
 AL = 00H, so ZF = 1.
 The ninth bit is the carry, so CF = 1.
+! FF + 1 = 00 with a carry: both CF and ZF are 1.
 ? M AL = 0AH. After `SHL AL,1` twice, AL holds
 + 28H
 - 14H
@@ -87,13 +89,18 @@ The ninth bit is the carry, so CF = 1.
 = 0AH = 10.
 Two shifts: ×4 = 40.
 40 = 28H.
+! Left shift: × 2. Two times: × 4. 10 × 4 = 40 = 28H.
 ? E `DW 1234H` keeps how many bytes of memory?
 + 2
 - 1
 - 4
 - 8
 ~ W for word.
-= A word in the 8086 is 16 bits = 2 bytes.
+= **DW** = define word.
+**A word of the 8086** has 16 bits.
+**In bytes:** 16 ÷ 8 = 2.
+**In memory** the low byte comes first: 34H, then 12H.
+! DB 1, DW 2, DD 4, DQ 8 bytes.
 ? M Compared with a procedure, a macro
 + makes the program longer but runs a little faster
 - makes the program shorter

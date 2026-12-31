@@ -85,4 +85,8 @@ Full: $EG_f\varepsilon$.
 - 0.6
 - 2.6
 ~ $1+2\nu$.
-= $G_f=1+2\nu=1+0.6=1.6$.
+= **Gauge factor:** $G_f=1+2\nu+\frac{\Delta\rho/\rho}\varepsilon$.
+**The last part is 0,** because the resistivity does not change.
+**Put in:** 1 + 2 × 0.3 = 1.6.
+**Meaning.** 1 comes from the length, 2ν from the thinner cross-section.
+! Metals about 1.6 to 2. Semiconductors 100 and more: there the last part rules.

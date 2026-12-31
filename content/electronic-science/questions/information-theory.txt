@@ -4,7 +4,10 @@
 - infinite bits
 - 0.5 bit
 ~ $\log_2(1/p)$ with p = 1.
-= $\log_21=0$. No surprise, no information.
+= **Information:** $I=\log_2\frac1p$.
+**Certain:** p = 1.
+**So** $\log_21=0$: no surprise, no information.
+! p = ½ → 1 bit, ¼ → 2 bits, ⅛ → 3 bits.
 ? E Entropy is largest when all symbols are
 + equally likely
 - different in length
@@ -21,6 +24,7 @@ Equal probabilities are the hardest to guess.
 ~ Zero signal must give zero capacity.
 = With S = 0, $\log_21=0$. Good.
 The logarithm is to the base 2 because we count bits.
+! B, log₂, 1 + S/N. S = 0 must give C = 0: options 2 and 4 are out.
 ? E Huffman coding gives
 + shorter codes to more likely symbols
 - longer codes to more likely symbols
@@ -37,13 +41,17 @@ It is source coding, not error correction.
 ~ $1-H(p)$.
 = $H(0.5)=1$, so C = 0.
 The output is like tossing a coin: it says nothing about the input.
+! p = 0.5 → C = 0. p = 0 **or** 1 → C = 1 (always wrong is also a sure answer).
 ? M A source code has H = 1.8 bits and an average length of 2 bits. Its efficiency is
 + 90%
 - 111%
 - 80%
 - 20%
 ~ $H/L$.
-= $1.8/2=0.9$.
+= **Efficiency** = entropy ÷ average length.
+**Put in:** $\frac{1.8}2=0.9=90\%$.
+**It can never be above 100%,** because L ≥ H.
+! 111% is the fraction upside down.
 ? E Entropy is measured in
 + bits per symbol
 - bits per second

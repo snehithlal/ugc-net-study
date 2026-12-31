@@ -193,21 +193,27 @@ Core radius 25 µm, NA = 0.2, wavelength 1.55 µm. How many modes in a step inde
 ::: try power at the end of the fibre
 2 mW enter a fibre with 0.2 dB/km. What arrives after 50 km?
 ---
-**Step 1.** Loss: $0.2\times50=10$ dB.
+**Step 1.** *Loss in decibels.* $0.2\times50=10$ dB.
 
-**Step 2.** 10 dB is one tenth: $\mathbf{0.2\ mW}$.
+**Step 2.** *10 dB as a factor.* One tenth.
 
-**In dBm:** 2 mW = +3 dBm. $3-10=-7$ dBm = 0.2 mW. The same.
+**Step 3.** *Output.* $2\times\dfrac1{10}=\mathbf{0.2\ mW}$.
+
+**The same in dBm.** 2 mW = +3 dBm. $3-10=-7$ dBm = 0.2 mW.
+
+**Shortcut.** 3 dB = half, 10 dB = a tenth, 20 dB = a hundredth.
 :::
 
 ::: try responsivity
 A photodiode has a quantum efficiency of 0.8 at 1.55 µm. Which current do 5 µW give?
 ---
-**Step 1.** $R=\dfrac{0.8\times1.55}{1.24}=\mathbf{1\ A/W}$.
+**Step 1.** *Formula.* $R=\dfrac{\eta\lambda}{1.24}$ with λ in µm.
 
-**Step 2.** $I=1\times5\ \mu W=\mathbf{5\ \mu A}$.
+**Step 2.** *Put in.* $\dfrac{0.8\times1.55}{1.24}=\mathbf{1\ A/W}$.
 
-An APD with a gain of 20 would give 100 µA.
+**Step 3.** *Current = responsivity × light power.* $1\times5=\mathbf{5\ \mu A}$.
+
+**With an APD** of gain 20: $20\times5=100$ µA.
 :::
 
 ::: try energy of photons

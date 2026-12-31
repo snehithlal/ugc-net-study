@@ -93,6 +93,7 @@ More light enters and $I_{sc}$ rises.
 ~ Series adds voltage.
 = $10\times0.6=6$ V.
 The current stays that of one cell.
+! Series: V × n. Parallel: I × n.
 ? M A bypass diode in a solar panel is used to
 + protect shaded cells from overheating
 - increase the band gap

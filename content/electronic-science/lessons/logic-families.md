@@ -46,9 +46,15 @@ $$NM_H=V_{OH}-V_{IH}\qquad NM_L=V_{IL}-V_{OL}$$
 ::: example TTL numbers
 **Question.** Standard TTL: $V_{OH}=2.4$, $V_{IH}=2.0$, $V_{IL}=0.8$, $V_{OL}=0.4$ V; $I_{OL}=16$ mA, $I_{IL}=1.6$ mA, $I_{OH}=400$ µA, $I_{IH}=40$ µA. Find the noise margins and fan-out.
 
-**Step 1.** $NM_H=2.4-2.0=0.4$ V. $NM_L=0.8-0.4=0.4$ V.
+**Step 1.** *High noise margin.* $V_{OH}-V_{IH}=2.4-2.0=0.4$ V.
 
-**Step 2.** Low: $16/1.6=10$. High: $400/40=10$. Fan-out $=\mathbf{10}$.
+**Step 2.** *Low noise margin.* $V_{IL}-V_{OL}=0.8-0.4=0.4$ V.
+
+**Step 3.** *Fan-out at low level.* $\dfrac{I_{OL}}{I_{IL}}=\dfrac{16}{1.6}=10$.
+
+**Step 4.** *Fan-out at high level.* $\dfrac{I_{OH}}{I_{IH}}=\dfrac{400}{40}=10$.
+
+**Step 5.** *Take the smaller one.* Fan-out $=\mathbf{10}$.
 :::
 
 ## Saturated or not?
@@ -164,11 +170,11 @@ $V_{OH}=4.4$, $V_{OL}=0.1$, $V_{IH}=3.15$, $V_{IL}=1.35$ V. Find both margins an
 ::: try fan-out
 $I_{OH}=0.4$ mA, $I_{OL}=8$ mA. Each input takes $I_{IH}=20$ µA and $I_{IL}=0.4$ mA.
 ---
-**Step 1.** High: $400/20=20$.
+**Step 1.** *High level, same units.* 0.4 mA = 400 µA. $\dfrac{I_{OH}}{I_{IH}}=\dfrac{400}{20}=20$.
 
-**Step 2.** Low: $8/0.4=20$.
+**Step 2.** *Low level.* $\dfrac{I_{OL}}{I_{IL}}=\dfrac8{0.4}=20$.
 
-**Answer.** $\mathbf{20}$. If the two are different, always the smaller one.
+**Step 3.** *Both must work,* so take the smaller: $\mathbf{20}$.
 :::
 
 ::: try read a pull-down network

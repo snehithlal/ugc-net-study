@@ -209,9 +209,13 @@ A CMOS inverter has $V_{DD}=5$ V, thresholds 1 V and −1 V. Where does it switc
 ::: try power of a chip
 A chip switches 2 nF in all at 500 MHz with 1 V. How much power is it? What does 0.8 V save?
 ---
-**Step 1.** $P=CV^2f=2\times10^{-9}\times1\times5\times10^8=\mathbf{1\ W}$.
+**Step 1.** *Formula.* $P=CV^2f$.
 
-**Step 2.** $0.8^2=0.64$: only 0.64 W, **36% less**. Voltage is the best place to save.
+**Step 2.** *Put in.* $2\times10^{-9}\times1^2\times5\times10^8=\mathbf{1\ W}$.
+
+**Step 3.** *0.8 V: only the voltage changes, and it counts squared.* $0.8^2=0.64$. So 0.64 W, **36% less**.
+
+**Lesson.** Voltage is the best place to save.
 :::
 
 ## Also asked in the exam

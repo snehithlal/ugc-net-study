@@ -47,6 +47,7 @@ So the output shows only which input is larger.
 ~ Which input is larger?
 = $V_+-V_-=-0.5$ V: negative.
 The huge gain drives the output to negative saturation.
+! + larger → +$V_{sat}$. − larger → −$V_{sat}$.
 ? E A comparator with zero reference is called a
 + zero crossing detector
 - peak detector

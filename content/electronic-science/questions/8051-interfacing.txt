@@ -19,7 +19,11 @@ RS = 1 selects the data register, for characters.
 - 4
 - 32
 ~ Rows + columns.
-= 4 rows + 4 columns = 8 lines for 16 keys.
+= **A matrix** has a key at each crossing of a row and a column.
+**Lines:** 4 rows + 4 columns = 8.
+**Keys:** 4 × 4 = 16.
+**Without a matrix** each key would need its own line: 16.
+! Lines add, keys multiply.
 ? E Key debouncing is needed because
 + the contacts jump several times when pressed
 - the key is too slow
@@ -34,7 +38,10 @@ Without a wait, the program counts many presses.
 - 100
 - 360
 ~ Divide.
-= $360/1.8=200$.
+= **One full turn** = 360°.
+**One step** = 1.8°.
+**Steps:** $\frac{360}{1.8}=200$.
+! 1.8° → 200, 7.5° → 48, 15° → 24, 0.9° → 400.
 ? E A motor cannot be joined directly to an 8051 pin because
 + the pin gives too little current
 - the motor needs AC only
@@ -74,6 +81,7 @@ Changing the duty cycle changes the speed with little loss of power.
 ~ Line 2 begins at address 40H.
 = The command is 80H + address.
 Line 2 starts at 40H: 80H + 40H = C0H.
+! Line 1: 80H, line 2: C0H. Place n: add n − 1.
 ? E A freewheeling diode is placed across a relay coil to
 + protect the driver from the voltage spike at switch off
 - light the coil
@@ -98,6 +106,7 @@ So the angle halves and the number of steps doubles.
 ~ The other end is at +5 V.
 = All anodes are joined to +5 V.
 Current flows only if the cathode is pulled to 0.
+! Common **a**node: **a** zero lights it. Common cathode: a one.
 ? E Which serial bus uses only two wires, SDA and SCL?
 + I²C
 - SPI
@@ -112,4 +121,6 @@ SPI needs four wires.
 - 3.7 V
 - 27 mV
 ~ Multiply.
-= $37\times10=370$ mV.
+= **Each °C gives 10 mV.** So multiply the temperature by 10 mV.
+**Voltage:** 37 × 10 mV = 370 mV = 0.37 V.
+! LM35: °C ÷ 100 = volts. 37 °C → 0.37 V.

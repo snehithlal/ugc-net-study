@@ -29,7 +29,13 @@ Mesh analysis works only for **planar** circuits (those that can be drawn flat w
 ::: example how many equations?
 **Question.** A circuit has 8 branches and 5 nodes. How many equations by each method?
 
-Nodal: $5-1=\mathbf4$. Mesh: $8-5+1=\mathbf4$. Equal work here.
+**Step 1.** *Nodal.* One node is the reference, so $N-1=5-1=\mathbf4$.
+
+**Step 2.** *Mesh.* $B-N+1=8-5+1=\mathbf4$.
+
+**Answer.** Equal work here. Take nodal if there are current sources, mesh if there are voltage sources.
+
+**Check.** 4 + 4 = 8 = number of branches.
 :::
 
 ## Nodal analysis in five steps

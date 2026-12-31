@@ -199,6 +199,7 @@ Sorting comes later.
 ~ Σ(credit × grade)/Σ credit.
 = $(36+24+18)/10=78/10=7.8$.
 The simple average, 7.67, ignores credits.
+! Multiply by the credits, divide by the credits.
 ? H Which set has only learner-centred methods?
 + Project, discussion, role play
 - Lecture, demonstration, dictation

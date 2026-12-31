@@ -14,6 +14,7 @@ Op-amps with R and C can do the same job.
 ~ 20 dB for each order.
 = $2\times20=40$ dB per decade, and it falls.
 This is the same as −12 dB/octave.
+! Order × 20 per decade, order × 6 per octave.
 ? E Which filter has the flattest pass band?
 + Butterworth
 - Chebyshev
@@ -78,6 +79,7 @@ Only the band between them is left.
 ~ $A=3-1/Q$ with $Q=0.707$.
 = $1/0.707=1.414$.
 $3-1.414=1.586$.
+! Butterworth of order 2 with equal parts: always gain 1.586.
 ? M At its cut-off frequency, a fourth-order Butterworth filter has a gain (relative to the pass band) of
 + −3 dB
 - −12 dB
@@ -86,6 +88,7 @@ $3-1.414=1.586$.
 ~ Put $f=f_c$ in the formula.
 = $|H|=1/\sqrt{1+1^{2n}}=1/\sqrt2$.
 It is −3 dB for every order.
+! At $f_c$ every Butterworth has −3 dB. The order decides only what comes after.
 ? M In a switched capacitor filter, a capacitor C switched at $f$ behaves as a resistor of
 + $1/(fC)$
 - $fC$

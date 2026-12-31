@@ -84,6 +84,7 @@ The state method has no such limits.
 = $\dot x_1=x_2$: first row 0, 1.
 $\dot x_2=-3y-4\dot y+u=-3x_1-4x_2+u$.
 Second row: −3, −4.
+! Last row: coefficients backwards with minus: −3, −4.
 ? M If a different set of state variables is chosen for the same system, which one does **not** change?
 + the transfer function
 - the matrix A

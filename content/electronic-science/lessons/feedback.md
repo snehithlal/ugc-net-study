@@ -158,19 +158,23 @@ A voltage-series amplifier has $A=1000$, $R_i=2$ kΩ, $R_o=1$ kΩ, bandwidth 20 
 ::: try β from two resistors
 In a non-inverting op-amp circuit 9 kΩ go from the output to the minus input, 1 kΩ from there to ground. Find β and the gain.
 ---
-**Step 1.** Divider: $\beta=\dfrac1{1+9}=\mathbf{0.1}$.
+**Step 1.** *β is the part of the output that comes back.* 1 kΩ and 9 kΩ divide it: $\beta=\dfrac1{1+9}=\mathbf{0.1}$.
 
-**Step 2.** The op-amp gain is very large, so $A_f=1/\beta=\mathbf{10}$. It is the same as $1+9/1$.
+**Step 2.** *Closed-loop gain.* $A_f=\dfrac A{1+A\beta}$. The op-amp gain A is very large, so the 1 can be left out.
+
+**Step 3.** $A_f=\dfrac1\beta=\mathbf{10}$. It is the same as $1+\dfrac91$.
 :::
 
 ::: try distortion
 An amplifier has a gain of 100 and 10% distortion. We use β = 0.1. What is the distortion now? How many dB of feedback is it?
 ---
-**Step 1.** $D=1+100\times0.1=11$.
+**Step 1.** *Desensitivity.* $D=1+A\beta=1+100\times0.1=11$.
 
-**Step 2.** Distortion: $10\%/11=\mathbf{0.91\%}$ (for the same output).
+**Step 2.** *Distortion is divided by D.* $\dfrac{10\%}{11}=\mathbf{0.91\%}$ (for the same output).
 
-**Step 3.** Feedback: $20\log11=\mathbf{20.8\ dB}$.
+**Step 3.** *Feedback in decibels.* $20\log11=\mathbf{20.8\ dB}$.
+
+**The price.** The gain also falls 11 times: $100\div11=9.1$.
 :::
 
 ## Also asked in the exam

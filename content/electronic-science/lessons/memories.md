@@ -86,7 +86,15 @@ A ROM is also a **combinational circuit**: a fixed AND array (decoder) and a pro
 ::: example squares by ROM
 **Question.** What ROM gives the square of a 3-bit number?
 
-Inputs: 3 address lines, 8 words. Largest output $7^2=49$: 6 bits. So **8 × 6**.
+**Step 1.** *Inputs = address lines.* 3 bits: $2^3=8$ words.
+
+**Step 2.** *Largest output.* $7^2=49$.
+
+**Step 3.** *How many bits has 49?* $2^5=32$ is too small, $2^6=64$ is enough: 6 bits.
+
+**Answer.** **8 × 6**.
+
+**Shortcut.** n bits squared need at most 2n bits.
 :::
 
 ## Newer types

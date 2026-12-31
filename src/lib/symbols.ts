@@ -31,6 +31,7 @@ export const tidySymbol = (tex: string) =>
 function tidyFormula(tex: string): string {
   return tidySymbol(
     tex
+      .replace(/\\\\\[\d+pt\]/g, ' ')
       .replace(/\\(text|mathrm|operatorname)\s*\{[^{}]*\}/g, ' ')
       .replace(/\\(begin|end)\{\w+\}(\{[^}]*\})?/g, ' ')
       .replace(/\((\\mu\s*)?(m|cm|eV|torr)\)/g, '')

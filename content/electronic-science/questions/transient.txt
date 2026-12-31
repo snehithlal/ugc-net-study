@@ -38,6 +38,7 @@ So it is about 99.3% complete.
 ~ Set $\alpha=\omega_0$.
 = $\dfrac R{2L}=\dfrac1{\sqrt{LC}}$.
 $R=\dfrac{2L}{\sqrt{LC}}=2\sqrt{L/C}$.
+! ζ = 1. Series: $R=2\sqrt{L/C}$. Parallel: $R=\frac12\sqrt{L/C}$.
 ? E A series RLC circuit with a very small resistance has a response that is
 + underdamped
 - overdamped
@@ -71,6 +72,7 @@ Hence $L/R$.
 ~ Find the time for 10% and for 90%.
 = 10%: $t=0.105\tau$. 90%: $t=2.303\tau$.
 Difference: $2.2\tau$.
+! $t_r=2.2\tau$ and $f_H=\frac1{2\pi\tau}$ give $t_r=\frac{0.35}{f_H}$.
 ? E A diode placed across a relay coil is used to
 + give a path to the coil current when it is switched off
 - make the coil stronger
@@ -115,3 +117,4 @@ But the slope of the voltage can change at once, so the current can jump.
 = The middle term is $2\alpha$.
 $2\alpha=R/L$, so $\alpha=R/2L$.
 $1/(2RC)$ belongs to the parallel circuit.
+! Series R/2L, parallel 1/(2RC).

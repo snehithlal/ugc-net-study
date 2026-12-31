@@ -52,9 +52,13 @@ $$f_{image}=f_s+2f_{IF}$$
 ::: example image frequency
 **Question.** A receiver with IF 455 kHz is tuned to 1000 kHz. Find the LO and the image.
 
-**Step 1.** $f_{LO}=1000+455=\mathbf{1455\ kHz}$.
+**Step 1.** *Local oscillator above the station.* $f_{LO}=1000+455=\mathbf{1455\ kHz}$.
 
-**Step 2.** $f_{image}=1000+910=\mathbf{1910\ kHz}$. Check: $1910-1455=455$ ✓.
+**Step 2.** *Which other signal also gives 455 kHz?* One that lies 455 **above** the oscillator: $1455+455=\mathbf{1910\ kHz}$.
+
+**Check.** $1910-1455=455$ ✓.
+
+**Shortcut.** Image = station + 2 × IF = 1000 + 910.
 :::
 
 **Image rejection ratio** of one tuned circuit:

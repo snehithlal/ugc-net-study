@@ -69,6 +69,7 @@ So wave and electrons keep together and exchange energy.
 ~ The bunch must be slowed most strongly.
 = The bunch forms around the electron that passed when the gap voltage was zero and falling.
 It gives the most energy if it returns at the peak retarding field, $n+\frac34$ cycles later.
+! n + ¾: the first mode is 0.75, then 1.75, 2.75.
 ? E Which solid state source gives more power but is noisy?
 + IMPATT
 - Gunn

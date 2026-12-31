@@ -29,6 +29,7 @@ The stored bits decide which minterms are joined: a programmable OR array.
 ~ One bit for each row of the truth table.
 = 4 inputs give $2^4=16$ rows.
 Each row needs one bit.
+! k inputs → 2ᵏ bits.
 ? E Most FPGAs must be loaded again after power is switched on because their configuration is stored in
 + SRAM
 - antifuses
@@ -110,6 +111,7 @@ Synthesis creates the network of gates.
 ~ Each of its bits can be 0 or 1.
 = A 3-input LUT has 8 bits.
 $2^8=256$ different contents, so 256 functions.
+! k inputs → $2^{2^k}$ functions.
 ? E A CPLD can start working immediately after power on because its configuration is
 + stored in non-volatile memory
 - loaded from the internet
@@ -227,6 +229,7 @@ An SRAM FPGA is larger and must be loaded first.
 = AND array: $2\times4\times6=48$.
 OR array: $6\times3=18$.
 Total: $48+18=66$.
+! (2 × inputs + outputs) × terms = (8 + 3) × 6 = 66.
 ? E HDL code for an FPGA is first checked by
 + simulation
 - burning a fuse

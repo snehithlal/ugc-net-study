@@ -270,33 +270,53 @@ Three colleges:
 ::: try question 1
 How many girls passed in all three colleges?
 ---
-$180+180+240=\mathbf{600}$. One line, because the table is ready.
+**Step 1.** *Girls who passed:* A 180, B 180, C 240 (from the table that we made).
+
+**Step 2.** *Add.* $180+180+240=\mathbf{600}$. One line, because the table is ready.
 :::
 
 ::: try question 2
 What per cent of all girls passed?
 ---
-All girls: $240+300+300=840$. $\dfrac{600}{840}=\mathbf{71.4\%}$.
+**Step 1.** *All girls.* $240+300+300=840$.
+
+**Step 2.** *Girls who passed.* 600 (question 1).
+
+**Step 3.** *Per cent of **all girls**:* 840 stands below. $\dfrac{600}{840}\times100=\mathbf{71.4\%}$.
 
 **Trap.** The average of 75, 60 and 80 is 71.7%. That is wrong, because the groups have different sizes.
+
+**Shortcut.** $\dfrac{600}{840}=\dfrac57$, and 1/7 = 14.28%.
 :::
 
 ::: try question 3
 The boys of B are how many per cent more than the boys of A?
 ---
-"Than A": divide by A. $\dfrac{500-360}{360}=\dfrac{140}{360}=\mathbf{38.9\%}$.
+**Step 1.** *Difference.* $500-360=140$.
+
+**Step 2.** *"Than A":* divide by A.
+
+**Step 3.** $\dfrac{140}{360}\times100=\mathbf{38.9\%}$.
+
+**Shortcut.** 40% of 360 is 144. 140 is a bit less: a bit below 40%.
 :::
 
 ::: try question 4
 What is the ratio of girls who failed in B to girls who failed in C?
 ---
-B: $300-180=120$. C: $300-240=60$. Ratio $\mathbf{2:1}$.
+**Step 1.** *Failed = all − passed.* B: $300-180=120$. C: $300-240=60$.
+
+**Step 2.** *Ratio in the order of the question.* $120:60=\mathbf{2:1}$.
 :::
 
 ::: try question 5
 The girls of C are what part of all students?
 ---
-All: 1900. $\dfrac{300}{1900}=\mathbf{15.8\%}$.
+**Step 1.** *All students, boys and girls of the three colleges.* 1900.
+
+**Step 2.** *"Of all students":* 1900 stands below. $\dfrac{300}{1900}\times100=\mathbf{15.8\%}$.
+
+**Shortcut.** $\dfrac3{19}$ is a bit less than $\dfrac3{18}=16.7\%$.
 :::
 
 ::: exam

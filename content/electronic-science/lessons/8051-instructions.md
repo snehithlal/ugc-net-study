@@ -50,8 +50,19 @@ Others: `PUSH 30H`, `POP`, `XCH A,R1`, `XCHD A,@R0` (only the low 4 bits), `SWAP
 - `DA A`: decimal correction after ADD.
 
 ::: example MUL and DIV
-A = 25 (19H), B = 10 (0AH). `MUL AB`: 250 = 00FAH, so A = **FAH**, B = **00H**.
-A = 95, B = 10. `DIV AB`: A = **9**, B = **5**. This is how a number is split into digits.
+**Question 1.** A = 25 (19H), B = 10 (0AH). What does `MUL AB` give?
+
+**Step 1.** *Multiply in decimal.* $25\times10=250$.
+
+**Step 2.** *Into hex, 16 bits.* 250 = 00FAH.
+
+**Step 3.** *Low byte in A, high byte in B.* A = **FAH**, B = **00H**.
+
+**Question 2.** A = 95, B = 10. What does `DIV AB` give?
+
+**Step 1.** *Divide.* $95\div10=9$, and 5 is left.
+
+**Step 2.** *Quotient in A, remainder in B.* A = **9**, B = **5**. This is how a number is split into digits.
 :::
 
 ## Logic and bits
@@ -78,7 +89,14 @@ A = 95, B = 10. `DIV AB`: A = **9**, B = **5**. This is how a number is split in
       MOV R2,#200     ; 1 cycle
 HERE: DJNZ R2,HERE    ; 2 cycles × 200
 ```
-At 12 MHz, one machine cycle = 1 µs. Time = 1 + 400 = **401 µs**.
+
+**Step 1.** *One machine cycle at 12 MHz.* $12\div12\text{ MHz}=1$ µs.
+
+**Step 2.** *MOV runs once.* 1 cycle.
+
+**Step 3.** *DJNZ runs 200 times,* 2 cycles each: 400 cycles.
+
+**Step 4.** *Together.* $1+400=401$ cycles = **401 µs**.
 :::
 
 ::: example add five numbers

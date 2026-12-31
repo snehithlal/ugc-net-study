@@ -50,7 +50,15 @@ A half adder needs **5** NAND gates; a full adder **9**.
 ::: example BCD addition
 **Question.** Add 7 and 8 in BCD.
 
-$0111+1000=1111$ (15). It is above 9, so add 0110: $1111+0110=1\,0101$. Read: carry 1 and 0101 = **15**.
+**Step 1.** *Add in binary.* 0111 + 1000 = 1111 (15).
+
+**Step 2.** *Is it a BCD digit?* The largest is 1001 (9). 1111 is not allowed.
+
+**Step 3.** *Add 6 (0110)* to jump over the six unused codes: 1111 + 0110 = 1 0101.
+
+**Step 4.** *Read.* Carry 1 and 0101: the digits 1 and 5 = **15**.
+
+**Shortcut.** Sum above 9 or a carry → + 6.
 :::
 
 ## Multiplexer (MUX): many to one
@@ -75,7 +83,17 @@ $$Y=\bar S_1\bar S_0I_0+\bar S_1S_0I_1+S_1\bar S_0I_2+S_1S_0I_3$$
 ::: example a function with a MUX
 **Question.** Make $F(A,B,C)=\Sigma m(1,2,6,7)$ with a 4-to-1 MUX; A and B are the select lines.
 
-Write the pairs: (0,1): only 1, so $I_0=C$. (2,3): only 2, so $I_1=\bar C$. (4,5): none, so $I_2=0$. (6,7): both, so $I_3=1$.
+**Step 1.** *A and B choose the input.* Each input covers two rows: C = 0 and C = 1.
+
+**Step 2.** *Rows 0 and 1 (AB = 00).* Only row 1 is in the list, and there C = 1. So $I_0=C$.
+
+**Step 3.** *Rows 2 and 3 (01).* Only 2, there C = 0. So $I_1=\bar C$.
+
+**Step 4.** *Rows 4 and 5 (10).* None. So $I_2=0$.
+
+**Step 5.** *Rows 6 and 7 (11).* Both. So $I_3=1$.
+
+**Shortcut.** Even row only → $\bar C$, odd row only → C, both → 1, none → 0.
 :::
 
 **Demultiplexer:** one input to one of $2^n$ outputs. It is a **decoder** whose enable pin is used as the data input.

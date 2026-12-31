@@ -83,6 +83,7 @@ Selectivity is about neighbours, fidelity about a true copy.
 ~ One after the other.
 = Stages in a row multiply.
 $10\times8=80$.
+! As numbers they multiply, in dB they add.
 ? E De-emphasis is used in
 + FM receivers
 - AM transmitters

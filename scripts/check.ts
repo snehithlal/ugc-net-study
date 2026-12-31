@@ -3,6 +3,7 @@
 import {
   explain,
   lessonSource,
+  notedProblems,
   officialSyllabus,
   pastQuestions,
   solvedIds,
@@ -25,14 +26,17 @@ const hasAnswer = ({ answer }: Question) => answer >= 0 && answer < 4;
 
 function checkQuestions() {
   const ids = new Set<string>();
+  const groups = new Set<string>();
   for (const question of topics.flatMap((topic) => [...topic.practice, ...topic.past])) {
     const { id, q, options, sol } = question;
     report(ids.has(id), `Double id ${id}`);
     ids.add(id);
+    if (question.group) groups.add(question.group);
     report(!hasFourOptions(question), `Options repeat in ${id}: ${options}`);
     report(!hasAnswer(question), `No answer in ${id}`);
     report(/NaN|undefined/.test(`${q}${options}${sol}`), `Bad number in ${id}: ${q}`);
   }
+  for (const group of notedProblems) report(!groups.has(group), `Note for unknown problem ${group}`);
 }
 
 function checkPastPapers() {

@@ -4,8 +4,10 @@
 - 16
 - 8
 ~ Four ports.
-= $4\times8=32$.
-The chip has 40 pins in total, but the others are for power, clock and control.
+= **Ports.** The 8051 has four ports: P0, P1, P2 and P3.
+**Each port has 8 pins:** 4 × 8 = 32.
+**Trap.** The chip has 40 pins in all. The other 8 are for power, ground, crystal (2), reset, EA, ALE and PSEN.
+! 32 I/O pins + 8 others = 40.
 ? E After reset, the stack pointer of the 8051 holds
 + 07H
 - 00H
@@ -70,6 +72,7 @@ The outside signal can then set the level freely.
 = 18H = 0001 1000.
 Bits 4 and 3 are both 1.
 RS1 RS0 = 11: bank 3.
+! 00H bank 0, 08H bank 1, 10H bank 2, 18H bank 3.
 ? E The signal used to read outside program memory of the 8051 is
 + PSEN
 - RD

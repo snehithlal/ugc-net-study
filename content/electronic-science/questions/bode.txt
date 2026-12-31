@@ -14,6 +14,7 @@ Ten times the frequency gives one tenth of the gain: −20 dB.
 ~ Put $s=j\omega_c$ in $1/(1+s/\omega_c)$.
 = $1/(1+j1)$ has the angle $-\tan^{-1}(1)$.
 That is −45°.
+! At the corner: 45° and 3 dB. A decade before: about 6°, a decade after: about 84°.
 ? E A slope of −20 dB/decade is the same as
 + −6 dB/octave
 - −3 dB/octave
@@ -22,6 +23,7 @@ That is −45°.
 ~ An octave is a factor of 2.
 = $20\log_{10}2=6$ dB.
 So for a double frequency the change is −6 dB.
+! 20 dB/decade = 6 dB/octave. 40 = 12, 60 = 18.
 ? E The transfer function is defined with all initial conditions equal to
 + zero
 - one
@@ -55,6 +57,7 @@ Hence the impulse response has H(s) as its transform.
 ~ Phase margin belongs to the **gain** crossover.
 = Gain crossover is where $|GH|=1$, that is 0 dB.
 There we see how far the phase is from −180°.
+! PM at 0 dB, GM at −180°.
 ? E A feedback system is stable (minimum phase) when
 + both gain and phase margins are positive
 - both margins are negative
@@ -95,6 +98,7 @@ Without such zeros, the lag is minimum.
 ~ $|1/(1+j)|$.
 = $1/\sqrt2=0.707$.
 $20\log0.707=-3$ dB.
+! At the corner 3 dB, one octave away 1 dB.
 ? E The poles of a system that decide most of its response are
 + those nearest to the imaginary axis
 - those furthest to the left

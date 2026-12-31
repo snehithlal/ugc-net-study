@@ -12,7 +12,10 @@ Speed goes as 1/φ and becomes dangerously high.
 - 1000 rpm
 - 750 rpm
 ~ $120f/P$.
-= $120\times50/4=1500$.
+= **Formula:** $N_s=\frac{120f}P$.
+**Put in:** $\frac{120\times50}4=\frac{6000}4=1500$ rpm.
+**The rotor itself** runs a little slower, about 1440 rpm.
+! At 50 Hz: 6000 ÷ poles.
 ? E The job of the commutator in a DC motor is to
 + reverse the armature current at the right moments
 - increase the field
@@ -34,7 +37,11 @@ So the torque always acts in the same direction.
 - 0.05
 - infinite
 ~ N = 0.
-= $s=(N_s-0)/N_s=1$.
+= **Slip:** $s=\frac{N_s-N}{N_s}$.
+**At the start** the rotor stands still: N = 0.
+**So** $s=\frac{N_s}{N_s}=1$.
+**In normal running** it is 0.02 to 0.05.
+! Standstill 1, synchronous speed 0.
 ? E An induction motor cannot run at synchronous speed because
 + no current would then be induced in the rotor
 - the bearings are weak

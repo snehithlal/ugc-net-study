@@ -48,11 +48,15 @@ When the count passes FFFFH it returns to 0000H and sets the flag **TF**.
 ::: example 5 ms delay
 **Question.** Crystal 12 MHz. Which value gives 5 ms in mode 1?
 
-**Step 1.** Counts: $5000\ \mu s/1=5000$.
+**Step 1.** *One count at 12 MHz* lasts 1 µs.
 
-**Step 2.** $65536-5000=60536$.
+**Step 2.** *How many counts?* 5 ms = 5000 µs, so 5000 counts.
 
-**Step 3.** In hex: **EC78H**. So TH0 = ECH, TL0 = 78H.
+**Step 3.** *Where to begin?* The timer counts **up** and overflows after 65535. So load $65536-5000=60536$.
+
+**Step 4.** *Into hex.* 60536 = **EC78H**. So TH0 = ECH, TL0 = 78H.
+
+**Shortcut.** Load = 65536 − time in µs (at 12 MHz).
 :::
 
 **Longest delay at 12 MHz:** mode 1: 65.536 ms; mode 2: 256 µs. For longer ones, repeat in a loop.

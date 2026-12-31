@@ -88,7 +88,17 @@ Before converting, a **sample and hold** circuit keeps the voltage still.
 ::: example SAR by hand
 **Question.** A 4-bit SAR with a 16 V full scale (1 V steps) measures 10.4 V. Follow it.
 
-Try 8: 10.4 ≥ 8, keep: 1. Try 12: too big: 0. Try 10: keep: 1. Try 11: too big: 0. Result **1010** = 10.
+**Step 1.** *Try 8 V.* $10.4\ge8$: keep it, bit = 1.
+
+**Step 2.** *Try 8 + 4 = 12 V.* Too large: take it away, bit = 0.
+
+**Step 3.** *Try 8 + 2 = 10 V.* $10.4\ge10$: keep it, bit = 1.
+
+**Step 4.** *Try 10 + 1 = 11 V.* Too large: bit = 0.
+
+**Answer.** **1010** = 10. The rest of 0.4 V is the rounding error.
+
+**Shortcut.** The result is the whole number of steps: 10.4 → 10 → 1010.
 :::
 
 **Dual slope:** charge an integrator with the input for a **fixed time**, then discharge it with a reference and measure the time:

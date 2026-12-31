@@ -130,7 +130,15 @@ If a pole and a zero cancel in $H(s)$, the system has lost controllability or ob
 ::: example controllable?
 **Question.** $A=\begin{pmatrix}0&1\\-2&-3\end{pmatrix}$, $B=\begin{pmatrix}0\\1\end{pmatrix}$.
 
-$AB=\begin{pmatrix}1\\-3\end{pmatrix}$. $Q_c=\begin{pmatrix}0&1\\1&-3\end{pmatrix}$, $\det=-1\ne0$: **controllable**.
+**Rule.** The system is controllable if the matrix $Q_c=[B\ AB]$ has a determinant that is not zero.
+
+**Step 1.** *AB: rows of A times B.* First row: $0\times0+1\times1=1$. Second row: $-2\times0-3\times1=-3$. $AB=\begin{pmatrix}1\\-3\end{pmatrix}$.
+
+**Step 2.** *Put them side by side.* $Q_c=\begin{pmatrix}0&1\\1&-3\end{pmatrix}$.
+
+**Step 3.** *Determinant.* $0\times(-3)-1\times1=-1\ne0$: **controllable**.
+
+**Shortcut.** The companion form with B = (0, 1) is **always** controllable.
 :::
 
 ::: check How many state variables does a circuit with 2 capacitors in parallel and 1 inductor need?

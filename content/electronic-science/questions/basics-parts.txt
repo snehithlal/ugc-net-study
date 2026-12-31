@@ -45,7 +45,10 @@
 - 37% of the final voltage
 - 50% of the final voltage
 - 99% of the final voltage
-= $1-e^{-1}=0.632$.
+= **Charging:** $v=V(1-e^{-t/\tau})$.
+**t = τ:** $e^{-1}=0.368$.
+**So** 1 − 0.368 = 0.632, about 63%.
+! Rising: 63%. Falling: 37%. Together 100.
 ? E A silicon diode starts to conduct well at a forward voltage of about
 + 0.7 V
 - 0.3 V
@@ -75,4 +78,8 @@
 - 10 mJ
 - 0 mJ
 - 2.5 mJ
-= At first E = ½ × 2 µF × 100² = 10 mJ. The charge is shared, so each has 50 V. Final E = 2 × ½ × 2 µF × 50² = 5 mJ. The lost 5 mJ becomes heat.
+= **Energy at first:** $\frac12CV^2=\frac12\times2\times10^{-6}\times100^2=10$ mJ.
+**The charge is shared** by two equal capacitors: each gets half, so each has 50 V.
+**Energy after:** $2\times\frac12\times2\times10^{-6}\times50^2=5$ mJ.
+**Lost:** 10 − 5 = 5 mJ, as heat in the wires.
+! Equal capacitors: always half of the energy is lost, whatever the wire resistance.

@@ -12,7 +12,11 @@ The others measure their output.
 - $GH/(1+G)$
 - $1/(1+GH)$
 ~ $C=G(R-HC)$.
-= $C+GHC=GR$, so $C/R=G/(1+GH)$.
+= **Error:** E = R − HC.
+**Output:** C = G(R − HC) = GR − GHC.
+**Bring C to one side:** C + GHC = GR, so C(1 + GH) = GR.
+**Result:** $\frac CR=\frac G{1+GH}$.
+! Forward ÷ (1 + loop). Negative feedback: plus.
 ? E A transfer function is defined with initial conditions
 + equal to zero
 - equal to one
@@ -35,6 +39,7 @@ The others measure their output.
 ~ $1/(1+GH)$.
 = Open loop: 1.
 Closed loop: $1/(1+GH)$, which is much smaller for a large loop gain.
+! Everything is divided by 1 + GH: gain, sensitivity, distortion.
 ? E A second-order system with ζ = 1 is
 + critically damped
 - underdamped
@@ -57,6 +62,7 @@ Closed loop: $1/(1+GH)$, which is much smaller for a large loop gain.
 ~ The product appears only for non-touching loops.
 = $\Delta=1-(L_1+L_2)$.
 Because they touch, there is no product term.
+! Touching loops: only the sum. Not touching: also the product.
 ? M A take-off point is moved from before a block G to after it. The branch must then contain
 + $1/G$
 - $G$

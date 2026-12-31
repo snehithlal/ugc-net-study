@@ -158,9 +158,13 @@ A CRO shows **amplitude against time**; a spectrum analyser shows **amplitude ag
 ::: try true rise time
 A 100 MHz oscilloscope shows a rise time of 6 ns. What is the real one?
 ---
-**Step 1.** Own rise time of the scope: $0.35/100\text{ MHz}=3.5$ ns.
+**Step 1.** *The scope itself needs time.* $\dfrac{0.35}{100\text{ MHz}}=3.5$ ns.
 
-**Step 2.** $t=\sqrt{6^2-3.5^2}=\sqrt{36-12.25}=\mathbf{4.87\ ns}$.
+**Step 2.** *Rise times add as squares.* Shown² = real² + scope².
+
+**Step 3.** *Real.* $\sqrt{6^2-3.5^2}=\sqrt{36-12.25}=\mathbf{4.87\ ns}$.
+
+**Shortcut.** The real one is always shorter than the shown one.
 :::
 
 ::: try frequency from a figure
@@ -188,11 +192,15 @@ On the 1 V range the same meter shows 0.6789 as 0.6789 (four places after the po
 ::: try accuracy at a small reading
 A 0 to 300 V voltmeter has 1% accuracy at full scale. It shows 60 V. What is the possible error in per cent?
 ---
-**Step 1.** 1% of 300 V = 3 V, everywhere on the scale.
+**Step 1.** *The accuracy belongs to the full scale.* 1% of 300 V = 3 V.
 
-**Step 2.** $3/60=\mathbf{5\%}$.
+**Step 2.** *This error is the same everywhere on the scale.* So also at 60 V.
+
+**Step 3.** *Compared with the reading.* $\dfrac3{60}\times100=\mathbf{5\%}$.
 
 **Lesson.** Choose the range so that the pointer stands in the upper part.
+
+**Shortcut.** Error × full scale ÷ reading: $1\%\times5$.
 :::
 
 ## Also asked in the exam

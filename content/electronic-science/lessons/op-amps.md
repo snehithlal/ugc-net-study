@@ -175,17 +175,25 @@ Inputs 1 V through 10 kΩ and −2 V through 20 kΩ, feedback 30 kΩ, plus input
 ::: try an op-amp with small gain
 Non-inverting circuit, $R_f=9$ kΩ, $R_1=1$ kΩ, but the op-amp has a gain of only 90. Find the real gain.
 ---
-**Step 1.** $\beta=1/10$. Ideal gain 10.
+**Step 1.** *Part fed back.* $\beta=\dfrac{R_1}{R_1+R_f}=\dfrac1{10}$.
 
-**Step 2.** $A_f=\dfrac{90}{1+90/10}=\dfrac{90}{10}=\mathbf9$. That is 10% less than ideal.
+**Step 2.** *Ideal gain.* $\dfrac1\beta=10$. But A is only 90, so use the full formula.
+
+**Step 3.** $A_f=\dfrac A{1+A\beta}=\dfrac{90}{1+9}=\mathbf9$. That is 10% less than ideal.
+
+**Shortcut.** Error ≈ $\dfrac1{1+A\beta}$ = 1/10.
 :::
 
 ::: try bandwidth
 An op-amp has a gain-bandwidth product of 1 MHz. Which bandwidth is left for a gain of 50? What is its open-loop bandwidth if the DC gain is 100 dB?
 ---
-**Step 1.** $1\text{ MHz}/50=\mathbf{20\ kHz}$.
+**Step 1.** *Rule.* Gain × bandwidth stays 1 MHz.
 
-**Step 2.** 100 dB = 100,000. $1\text{ MHz}/10^5=\mathbf{10\ Hz}$.
+**Step 2.** *Gain 50.* $\dfrac{1\text{ MHz}}{50}=\mathbf{20\ kHz}$.
+
+**Step 3.** *100 dB as a number.* $10^{100/20}=10^5$.
+
+**Step 4.** *Open loop.* $\dfrac{10^6}{10^5}=\mathbf{10\ Hz}$.
 :::
 
 ::: try slew rate or bandwidth?

@@ -26,7 +26,11 @@ The needle shows the average.
 - 0
 - 0.866
 ~ $\cos(30°+\phi)=0$.
-= $30°+\phi=90°$, so $\phi=60°$ and $\cos60°=0.5$.
+= **Readings:** $W_1=VI\cos(30°-\phi)$ and $W_2=VI\cos(30°+\phi)$.
+**One is zero:** cos(30° + φ) = 0, so 30° + φ = 90°.
+**So** φ = 60°.
+**Power factor:** cos 60° = 0.5.
+! Equal readings → 1. One zero → 0.5. One negative → below 0.5. Equal and opposite → 0.
 ? E The commercial unit of electrical energy is
 + kWh
 - kW
@@ -87,7 +91,10 @@ Other shapes have other form factors.
 - 6%
 - 2.5%
 ~ Relative errors add.
-= For products and quotients: 2% + 3%.
+= **Rule.** In products and quotients the relative errors add in the worst case.
+**Here:** 2% + 3% = 5%.
+**Why?** $1.02\times1.03=1.0506$: about 5% more.
+! Product, quotient: add per cents. Sum, difference: add the absolute errors.
 ? E The damping in a PMMC meter is usually produced by
 + eddy currents
 - oil
@@ -102,4 +109,7 @@ Eddy currents in it oppose the movement and stop the swinging.
 - 2 kΩ
 - 2 MΩ
 ~ Multiply by the range.
-= $20\times10=200$ kΩ.
+= **Sensitivity** tells the resistance for each volt of the **range**, not of the reading.
+**Range:** 10 V.
+**Resistance:** 20 kΩ/V × 10 V = 200 kΩ.
+! Larger range, larger resistance, smaller loading error.

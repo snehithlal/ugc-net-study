@@ -186,9 +186,13 @@ How do you see from the symbol whether a MOSFET is enhancement or depletion, and
 ::: try how fast?
 μ = 500 cm²/Vs, overdrive 1 V, L = 1 µm. Find $f_T$. What does L = 0.5 µm give?
 ---
-**Step 1.** $L=10^{-4}$ cm. $f_T=\dfrac{500\times1}{2\pi\times10^{-8}}=\mathbf{8\ GHz}$.
+**Step 1.** *Formula.* $f_T=\dfrac{\mu V_{ov}}{2\pi L^2}$.
 
-**Step 2.** Half the length: four times: **32 GHz** (as long as the carriers do not reach their top speed).
+**Step 2.** *L in cm, because μ is in cm².* 1 µm $=10^{-4}$ cm, squared $10^{-8}$ cm².
+
+**Step 3.** *Put in.* $\dfrac{500\times1}{2\pi\times10^{-8}}=8\times10^9$ Hz $=\mathbf{8\ GHz}$.
+
+**Step 4.** *Half the length.* L stands squared below: four times as fast, **32 GHz** (as long as the carriers do not reach their top speed).
 :::
 
 ## Also asked in the exam

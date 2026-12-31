@@ -190,7 +190,11 @@ The same with a constant voltage.
 ::: try count the transistors
 A chip has 2 billion transistors. How many has its follower after 6 years by Moore's law?
 ---
-6 years = 3 doublings. $2\times2^3=\mathbf{16\ billion}$.
+**Step 1.** *Moore: doubling every 2 years.* 6 years = 3 doublings.
+
+**Step 2.** *Factor.* $2^3=8$.
+
+**Step 3.** $2\times8=\mathbf{16\ billion}$.
 :::
 
 ## Also asked in the exam

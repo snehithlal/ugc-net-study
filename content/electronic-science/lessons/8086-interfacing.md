@@ -121,7 +121,17 @@ A word at an **even** address needs **one** bus cycle; at an **odd** address **t
 ::: example 8255 control word
 **Question.** Mode 0 everywhere, A output, B input, C output. Find the control word.
 
-D7 = 1, D6 D5 = 00, D4 = 0 (A out), D3 = 0, D2 = 0, D1 = 1 (B in), D0 = 0. $1000\,0010=\mathbf{82H}$.
+**Step 1.** *D7 = 1* always, when the ports are set up.
+
+**Step 2.** *D6 D5 = 00:* mode 0 for group A.
+
+**Step 3.** *D4 = 0:* A output. *D3 = 0:* upper half of C output.
+
+**Step 4.** *D2 = 0:* mode 0 for group B. *D1 = 1:* B **input**. *D0 = 0:* lower half of C output.
+
+**Step 5.** *Write them together.* $1000\,0010=\mathbf{82H}$.
+
+**Shortcut.** 1 = **I**nput, 0 = **O**utput. All output 80H. Then add: A input 10H, C upper 08H, B 02H, C lower 01H.
 :::
 
 **8253 modes:** 0 interrupt on end of count, 1 one-shot, 2 rate generator (÷N), **3 square wave**, 4 software strobe, 5 hardware strobe.

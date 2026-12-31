@@ -68,11 +68,13 @@ Symmetric filters are built from **cosines**, antisymmetric ones from **sines**.
 ::: example the false tone
 **Question.** A 7 kHz tone is sampled at 10 kHz. What do you hear?
 
-**Step 1.** Half of $f_s$ is 5 kHz. The tone is above it, so there is aliasing.
+**Step 1.** *Limit.* Half of $f_s$ is 5 kHz. The tone of 7 kHz is above it, so there is aliasing.
 
-**Step 2.** $|7-10|=3$.
+**Step 2.** *It is folded back.* False frequency $=|f-f_s|=|7-10|=3$.
 
 **Answer.** **3 kHz**.
+
+**Shortcut.** Mirror at 5 kHz: 7 is 2 above, so 2 below = 3.
 :::
 
 ::: example Nyquist rate of a product

@@ -15,13 +15,19 @@
 - 0 W
 - 1 W
 - 10 mW
-= dBm compares with 1 mW, and $\log1=0$.
+= **dBm** = $10\log\frac P{1\text{ mW}}$.
+**Set it to 0:** the logarithm is 0 if the ratio is 1.
+**So** P = 1 mW.
+! 0 dB = equal, not nothing.
 ? E 30 dBm is equal to
 + 1 W
 - 30 mW
 - 30 W
 - 0.3 W
-= $10^{30/10}=1000$ mW.
+= **Turn the formula round:** $P=10^{\text{dBm}/10}$ mW.
+**Put in:** $10^{30/10}=10^3=1000$ mW.
+**In watts:** 1 W.
+! 30 dBm = 1 W, 0 dBm = 1 mW, −30 dBm = 1 µW.
 ? E $j^2$ equals
 + −1
 - 1
@@ -39,7 +45,10 @@
 - 16
 - 1.5
 - 6
-= $2^5=32$.
+= **Question behind it:** 2 to which power gives 32?
+2, 4, 8, 16, 32: five steps.
+**So** $2^5=32$ and $\log_232=5$.
+! With a calculator: log 32 ÷ log 2 = 1.505 ÷ 0.301 = 5.
 ? M The derivative of $\sin\omega t$ is
 + $\omega\cos\omega t$
 - $\cos\omega t$
@@ -51,7 +60,10 @@
 - $10^{-9}$ cm
 - $10^{-10}$ m
 - $10^{-6}$ mm × 10
-= $10^{-9}$ m $=10^{-7}$ cm. Semiconductor problems use cm, so this is worth knowing.
+= **nano** = $10^{-9}$: 1 nm = $10^{-9}$ m.
+**1 m = 100 cm** = $10^2$ cm.
+**So** $10^{-9}\times10^2=10^{-7}$ cm.
+! nm → 10⁻⁷ cm, µm → 10⁻⁴ cm, Å → 10⁻⁸ cm. Semiconductor formulas need cm.
 ? M $1/j$ is equal to
 + $-j$
 - $j$
@@ -69,13 +81,20 @@
 - 14
 - 12
 - 2
-= $3\times4-2\times1=10$.
+= **Rule for 2 × 2:** main diagonal minus the other diagonal.
+**Main diagonal:** 3 × 4 = 12.
+**Other diagonal:** 2 × 1 = 2.
+**Result:** 12 − 2 = 10.
+! ad − bc. With a plus you would get 14: the trap.
 ? E After five time constants, a decaying voltage has fallen to
 + less than 1%
 - about 37%
 - about 5%
 - exactly zero
-= $e^{-5}=0.0067$, that is 0.7%.
+= **Decay:** $v=V_0e^{-t/\tau}$.
+**t = 5τ:** $e^{-5}=0.0067$.
+**In per cent:** 0.7%, less than 1%.
+! 1τ: 37%, 2τ: 14%, 3τ: 5%, 4τ: 2%, 5τ: 0.7%.
 ? E kΩ × µF gives a time in
 + ms
 - µs

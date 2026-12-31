@@ -5,7 +5,7 @@ import type { BankQuestion, MockData } from '../browser/data.ts';
 
 const ids = (questions: Question[]) => questions.map((question) => question.id);
 
-function forBrowser({ id, topic: slug, level, q, options, answer, hint, sol }: Question): BankQuestion {
+function forBrowser({ id, topic: slug, level, q, options, answer, hint, sol, tip }: Question): BankQuestion {
   const topic = topicBySlug[slug];
   const paper = topic.paper as 1 | 2;
   return {
@@ -20,6 +20,7 @@ function forBrowser({ id, topic: slug, level, q, options, answer, hint, sol }: Q
     answer,
     hint,
     sol,
+    tip,
   };
 }
 

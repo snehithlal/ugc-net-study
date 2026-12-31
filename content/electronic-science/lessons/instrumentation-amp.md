@@ -51,9 +51,13 @@ $$\boxed{V_o=\left(1+\frac{2R}{R_G}\right)\frac{R_3}{R_2}(V_2-V_1)}$$
 ::: example gain
 **Question.** $R=25$ kΩ, $R_G=500$ Ω, $R_3=R_2$. The input difference is 5 mV. Find the output.
 
-**Step 1.** Gain $=1+\dfrac{2\times25000}{500}=101$.
+**Step 1.** *Formula.* First stage $1+\dfrac{2R}{R_G}$, second stage $\dfrac{R_3}{R_2}=1$.
 
-**Step 2.** $V_o=101\times5=\mathbf{505\ mV}$.
+**Step 2.** *Same units.* 25 kΩ = 25,000 Ω.
+
+**Step 3.** *Gain.* $1+\dfrac{2\times25000}{500}=1+100=101$.
+
+**Step 4.** *Output.* $101\times5=\mathbf{505\ mV}$.
 :::
 
 ::: example finding $R_G$

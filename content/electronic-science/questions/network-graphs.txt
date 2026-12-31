@@ -47,6 +47,7 @@ So there are as many cut-sets as twigs: N − 1.
 ~ Each branch leaves one node and enters another.
 = Each column has one +1 and one −1.
 Their sum is 0.
+! Reduced matrix: one row is left out, and nothing is lost.
 ? M The number of trees of a graph with reduced incidence matrix A is
 + $\det(AA^T)$
 - $\det(A)$

@@ -47,6 +47,7 @@ The others lose data without power.
 ~ $2^{12}$.
 = $2^{12}=4096=4K$ words.
 Each word is 8 bits = 1 byte. So 4 KB.
+! 12 = 2 + 10 → 4 K.
 ? M How many 1K × 4 chips are needed to make a 4K × 8 memory?
 + 8
 - 4
@@ -54,6 +55,7 @@ Each word is 8 bits = 1 byte. So 4 KB.
 - 2
 ~ Total bits ÷ bits in one chip.
 = $\dfrac{4K\times8}{1K\times4}=4\times2=8$.
+! Words: 4K ÷ 1K = 4. Bits: 8 ÷ 4 = 2. Multiply.
 ? E EEPROM differs from EPROM because it
 + is erased electrically, byte by byte
 - is erased by UV light

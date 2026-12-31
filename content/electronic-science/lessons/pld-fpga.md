@@ -32,7 +32,13 @@ Memory: in PA**L** the OR is **L**ocked. PL**A** = **A**ll programmable.
 ::: example size of a PLA
 **Question.** A PLA has 16 inputs, 48 product terms and 8 outputs. How many programmable links?
 
-AND array: each term may use each input or its inverse: $2\times16\times48=1536$. OR array: $48\times8=384$. Total $\mathbf{1920}$ (plus 8 for output inversion, if present).
+**Step 1.** *AND array.* Each term may use each input or its inverse: $2\times16=32$ lines. With 48 terms: $32\times48=1536$.
+
+**Step 2.** *OR array.* Each of the 8 outputs may use each term: $48\times8=384$.
+
+**Step 3.** *Together.* $1536+384=\mathbf{1920}$ (plus 8 for output inversion, if present).
+
+**Shortcut.** (2 × inputs + outputs) × terms = $40\times48$.
 :::
 
 **GAL:** an erasable PAL (E²CMOS) with an **output macrocell (OLMC)**. The macrocell can be combinational or registered, active high or low.

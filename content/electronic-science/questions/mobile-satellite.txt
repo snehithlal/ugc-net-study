@@ -81,7 +81,11 @@ With one, it is Rician.
 - 2.5 s
 - 1 ms
 ~ 72,000 km at the speed of light.
-= $72\times10^6/3\times10^8=0.24$ s.
+= **Way:** 36,000 km up and 36,000 km down = 72,000 km = $7.2\times10^7$ m.
+**Speed:** $3\times10^8$ m/s.
+**Time:** $\frac{7.2\times10^7}{3\times10^8}=0.24$ s, about 250 ms.
+**Question and answer** in a call need twice that: half a second.
+! GEO: ¼ second for one hop.
 ? M The orbital period T of a satellite and its orbit radius r are related by
 + $T^2\propto r^3$
 - $T\propto r$

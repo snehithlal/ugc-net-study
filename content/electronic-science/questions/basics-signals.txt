@@ -51,19 +51,29 @@
 - 1
 - 0.5
 - 0.707
-= $\cos90°=0$. A pure capacitor uses no average power.
+= **Power factor** = cos φ.
+**A pure capacitor:** the current leads the voltage by 90°.
+**cos 90° = 0.**
+**Meaning.** It takes energy and gives it back. On average it uses nothing.
+! Pure R: 1. Pure L or C: 0. At resonance: 1.
 ? M A voltage is $3+4\sqrt2\sin\omega t$ volts. Its RMS value is
 + 5 V
 - 7 V
 - 3 V
 - $4\sqrt2$ V
-= DC is 3 V and the AC part has an RMS of 4 V. $\sqrt{9+16}=5$ V.
+= **DC part:** 3 V. Its RMS is 3 V.
+**AC part:** peak $4\sqrt2$ V. RMS = peak ÷ √2 = 4 V.
+**Different frequencies add as squares:** $\sqrt{3^2+4^2}=\sqrt{25}=5$ V.
+! 3-4-5 again. RMS values never add directly.
 ? M The peak of a sine wave is 10 V. It is full-wave rectified. The average value is
 + 6.37 V
 - 7.07 V
 - 3.18 V
 - 0 V
-= $2V_m/\pi=0.637\times10$.
+= **Average of a rectified full wave:** $\frac{2V_m}\pi$.
+**2/π = 0.637.**
+**Put in:** 0.637 × 10 = 6.37 V.
+! Half wave: 0.318, full wave: 0.637, RMS: 0.707.
 ? E Digital signals survive noise better than analog ones because
 + the receiver only has to tell high from low
 - they use no power
@@ -75,4 +85,8 @@
 - 20 V
 - 14.1 V
 - 10 V
-= $\sqrt{10^2+10^2+2\times10\times10\cos60°}=\sqrt{300}=17.3$ V.
+= **Add them like arrows** with 60° between them.
+**Formula:** $\sqrt{a^2+b^2+2ab\cos\phi}$.
+**Put in:** $\sqrt{100+100+2\times100\times0.5}=\sqrt{300}$.
+**Result:** 17.3 V.
+! Equal size: $2a\cos\frac\phi2=20\cos30°=17.3$. 120° apart: just a.

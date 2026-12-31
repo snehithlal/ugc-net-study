@@ -75,6 +75,7 @@ We write Ω/□ to show that it is multiplied by the number of squares.
 ~ $R=R_sL/W$.
 = For any square $L=W$, so $R=R_s$.
 The size does not matter.
+! Square = square: $R_s$, whatever its size.
 ? E Laser trimming of a thin film resistor
 + increases its resistance
 - decreases its resistance

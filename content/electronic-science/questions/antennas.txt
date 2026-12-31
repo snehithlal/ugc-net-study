@@ -48,6 +48,7 @@ Rotation in the ionosphere then does no harm.
 ~ It must have the unit m².
 = λ² gives m² and G has no unit.
 The standard result is $A_e=G\lambda^2/4\pi$.
+! Test the unit: an area needs λ² above. Only options 1 and 4 have it, and 4π λ² would be far too large.
 ? M The distance between a transmitter and a receiver in free space is doubled. The received power falls by
 + 6 dB
 - 3 dB
@@ -56,6 +57,7 @@ The standard result is $A_e=G\lambda^2/4\pi$.
 ~ $1/d^2$.
 = Power becomes 1/4.
 $10\log4=6$ dB.
+! Distance × 2 → −6 dB. × 10 → −20 dB.
 ? E The dipole pattern is zero
 + along the axis of the wire
 - at right angles to the wire
@@ -80,6 +82,7 @@ So the beam moves electronically.
 ~ $G\propto(D/\lambda)^2$.
 = The square of 2 is 4.
 $10\log4=6$ dB.
+! Dish: D × 2 or f × 2 → +6 dB.
 ? E Short-wave radio reaches far countries by
 + reflection from the ionosphere
 - line of sight

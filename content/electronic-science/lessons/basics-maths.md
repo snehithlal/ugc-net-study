@@ -27,9 +27,13 @@ Rules: when you **multiply, add** the powers. When you **divide, subtract** them
 $$10^5\times10^{-3}=10^2\qquad\frac{10^4}{10^{-6}}=10^{10}$$
 
 ::: example quick time constant
-10 kΩ × 100 nF $=10^4\times10^{-7}=10^{-3}$ s $=\mathbf{1\ ms}$.
+**Question.** R = 10 kΩ and C = 100 nF. Find τ = RC.
 
-Pairs worth remembering: kΩ × µF = ms, kΩ × nF = µs, V ÷ kΩ = mA.
+**Step 1.** *Into basic units.* 10 kΩ $=10^4$ Ω, 100 nF $=10^{-7}$ F.
+
+**Step 2.** *Multiply: the exponents add.* $10^4\times10^{-7}=10^{-3}$ s $=\mathbf{1\ ms}$.
+
+**Shortcut.** Pairs worth remembering: kΩ × µF = ms, kΩ × nF = µs, V ÷ kΩ = mA.
 :::
 
 ## Logarithms
@@ -161,7 +165,15 @@ $$Z=R+jX=|Z|\angle\theta\qquad|Z|=\sqrt{R^2+X^2}\qquad\theta=\tan^{-1}\frac XR$$
 - Euler: $e^{j\theta}=\cos\theta+j\sin\theta$.
 
 ::: example size and angle
-$Z=3+j4$: size $=\sqrt{9+16}=\mathbf5$ and angle $=\tan^{-1}(4/3)=\mathbf{53.1°}$.
+**Question.** Find the size and the angle of $Z=3+j4$.
+
+**Step 1.** *Draw it:* 3 to the right, 4 upwards. The arrow is the long side of a right triangle.
+
+**Step 2.** *Size (Pythagoras).* $\sqrt{3^2+4^2}=\sqrt{25}=\mathbf5$.
+
+**Step 3.** *Angle.* $\tan\theta=\dfrac43$, so $\theta=\mathbf{53.1°}$.
+
+**Shortcut.** 3-4-5: the angles are always 36.9° and 53.1°.
 :::
 
 ## A little trigonometry

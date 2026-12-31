@@ -83,6 +83,7 @@ The other pins do not change.
 ~ F0 + 20 = 110H.
 = The sum is 110H, nine bits.
 A keeps 10H and the ninth bit goes to CY = 1.
+! Add in hex. A third digit in front is the carry: 1|10H.
 ? E The 8051 instruction with the longest reach is
 + LJMP
 - SJMP
@@ -107,6 +108,7 @@ Only MUL and DIV take 4.
 = 25H − 35H = −10H.
 In 8 bits: 100H − 10H = F0H.
 A borrow was needed, so CY = 1.
+! Smaller minus larger → CY = 1. The result is 100H minus the difference.
 ? E `MOVX A,@DPTR` reads from
 + outside data memory
 - inside RAM
@@ -122,3 +124,4 @@ A borrow was needed, so CY = 1.
 ~ Mask the upper half.
 = 95H = 1001 0101.
 AND with 0000 1111 keeps only 0101 = 05H.
+! AND with 0F keeps the right digit, AND with F0 keeps the left one.

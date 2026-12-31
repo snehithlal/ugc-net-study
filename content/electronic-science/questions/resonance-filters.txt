@@ -23,6 +23,7 @@ Impedance is largest and the current smallest.
 ~ Voltage and current are in phase.
 = The reactive parts cancel.
 Only R is seen, so the phase angle is 0 and $\cos0=1$.
+! Resonance: Z = R, φ = 0, power factor 1.
 ? E A series circuit with a high Q has
 + a narrow bandwidth
 - a wide bandwidth
@@ -65,6 +66,7 @@ So output across C passes only low frequencies.
 ~ $R=X_C$ there.
 = $V_o/V_i=X_C/\sqrt{R^2+X_C^2}$.
 With $R=X_C$: $1/\sqrt2=0.707$, that is −3 dB.
+! 0.707 = −3 dB = half the power = 45°.
 ? E At the half-power frequencies of a series resonant circuit, the current is
 + 0.707 of its maximum
 - 0.5 of its maximum

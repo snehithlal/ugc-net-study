@@ -196,7 +196,11 @@ An SCR has a surge rating of 2000 A for half a cycle at 50 Hz. Find $I^2t$ and t
 ::: try the highest switching frequency
 An SCR needs 4 µs to turn on and 96 µs to turn off. How often can it switch in one second?
 ---
-One full cycle needs at least $4+96=100$ µs. $f=1/100\ \mu s=\mathbf{10\ kHz}$.
+**Step 1.** *One full cycle* contains one turn-on and one turn-off: $4+96=100$ µs at least.
+
+**Step 2.** *Frequency = 1 ÷ time.* $\dfrac1{100\ \mu s}=\mathbf{10\ kHz}$.
+
+**Shortcut.** 1000 ÷ µs = kHz.
 :::
 
 ::: try true or false?

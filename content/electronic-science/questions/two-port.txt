@@ -82,6 +82,7 @@ So $Z_{12}=Z_c$.
 ~ The current is the same on both sides.
 = $I_1=-I_2$, so C = 0 and D = 1.
 $V_1=V_2+Z(-I_2)$, so A = 1 and B = Z.
+! Series Z → B. Shunt Y → C. The diagonal stays 1.
 ? M A network has $Z_{11}=Z_{22}=5$ Ω and $Z_{12}=Z_{21}=3$ Ω. It is
 + reciprocal and symmetrical
 - reciprocal only

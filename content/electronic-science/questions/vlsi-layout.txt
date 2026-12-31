@@ -81,6 +81,7 @@ Current must pass through all nMOS, so they are in series.
 = AND = NAND + inverter.
 NAND: 4 transistors. Inverter: 2.
 Total 6.
+! NAND, NOR 4, AND, OR 6, inverter 2.
 ? M For $F=\overline{(A+B)C}$, the pull-up network has
 + A and B in series, together in parallel with C
 - A and B in parallel, together in series with C

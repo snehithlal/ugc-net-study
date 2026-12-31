@@ -45,11 +45,15 @@ If $E$ is more than about $3kT$ above $E_F$, the 1 can be dropped: $f\approx e^{
 ::: example chance at a level
 **Question.** A level is 0.1 eV above $E_F$ at 300 K ($kT=0.026$ eV). What is the chance that it is filled?
 
-**Step 1.** $(E-E_F)/kT=0.1/0.026=3.85$.
+**Step 1.** *Formula.* $f(E)=\dfrac1{1+e^{(E-E_F)/kT}}$.
 
-**Step 2.** $e^{3.85}=47$.
+**Step 2.** *Exponent.* $\dfrac{0.1}{0.026}=3.85$.
 
-**Step 3.** $f=1/(1+47)=\mathbf{0.021}$, about 2%.
+**Step 3.** *Exponential.* $e^{3.85}=47$.
+
+**Step 4.** *Put in.* $\dfrac1{1+47}=\mathbf{0.021}$, about 2%.
+
+**Shortcut.** Far above $E_F$ the 1 hardly counts: $f\approx e^{-3.85}$. Each 60 meV further: 10 times less.
 :::
 
 ## Multiply them: carrier concentration

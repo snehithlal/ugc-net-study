@@ -166,19 +166,27 @@ Small facts, but in nearly every paper. Learn this card by heart:
 ::: try choose a register bank
 RS1 = 1 and RS0 = 0. Which bank is in use, and which address has R5?
 ---
-**Step 1.** 10 in binary = bank **2**.
+**Step 1.** *Which bank?* The two bits RS1 RS0 are a binary number: 10 = bank **2**.
 
-**Step 2.** Each bank has 8 bytes, so bank 2 begins at $2\times8=16=10H$.
+**Step 2.** *Where does it begin?* Each bank has 8 registers, so 8 bytes. Bank 2 begins at $2\times8=16=10H$.
 
-**Step 3.** R5: $10H+5=\mathbf{15H}$.
+**Step 3.** *R5 is five places further.* $10H+5=\mathbf{15H}$.
+
+**Shortcut.** Starts of the banks: 00H, 08H, 10H, 18H.
 :::
 
 ::: try from bit address to byte
 Which byte holds the bit with the address 4BH?
 ---
-**Step 1.** Divide by 8: $4BH=75$. $75=9\times8+3$.
+**Rule.** The bit addresses 00H to 7FH lie in the bytes 20H to 2FH, eight bits in each byte.
 
-**Step 2.** Byte: $20H+9=\mathbf{29H}$, bit number **3**. So 4BH is 29H.3.
+**Step 1.** *Into decimal.* 4BH $=4\times16+11=75$.
+
+**Step 2.** *Divide by 8.* $75=9\times8+3$: nine full bytes, and 3 is left.
+
+**Step 3.** *Byte.* $20H+9=\mathbf{29H}$. *Bit number* **3**. So 4BH is 29H.3.
+
+**Shortcut.** Split the bit address into bits: 0**1001**|**011**. The last three bits give the bit number (3), the others the byte (9).
 :::
 
 ::: try stack after reset

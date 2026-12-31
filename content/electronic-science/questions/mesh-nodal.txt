@@ -48,6 +48,7 @@ So we go around both meshes, avoiding that branch.
 = A tree uses N − 1 branches.
 Each remaining branch makes one new loop.
 $B-(N-1)=B-N+1$.
+! Nodes give N − 1, loops B − N + 1, together B.
 ? E Two neighbouring meshes have clockwise currents $I_1$ and $I_2$. The current in the shared resistor is
 + $I_1-I_2$
 - $I_1+I_2$
@@ -65,6 +66,7 @@ So they subtract.
 ~ Use the sum of products over the opposite resistor.
 = $R^2+R^2+R^2=3R^2$.
 Divide by R: $3R$.
+! Star → delta: × 3 (delta is the larger one).
 ? E Three equal resistors R in delta are changed to star. Each star resistor is
 + R/3
 - 3R
@@ -72,6 +74,7 @@ Divide by R: $3R$.
 - R
 ~ Product of two over the sum of three.
 = $\dfrac{R\times R}{R+R+R}=\dfrac R3$.
+! Delta → star: ÷ 3.
 ? E A 10 V source in series with 5 Ω is equal to a
 + 2 A source in parallel with 5 Ω
 - 2 A source in series with 5 Ω
@@ -80,6 +83,7 @@ Divide by R: $3R$.
 ~ The short-circuit current must be the same.
 = Short circuit current: $10/5=2$ A.
 The resistance stays 5 Ω but goes in parallel.
+! V → I: I = V/R, the same R, now parallel.
 ? E Which element is unilateral?
 + diode
 - resistor

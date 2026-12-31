@@ -48,9 +48,13 @@ A **quantum dot** has separate levels like an atom, so it is called an **artific
 ::: example first level of a well
 **Question.** A GaAs well ($m^*=0.067m_0$) is 10 nm wide. Find the first level, treating the walls as infinite. (For a free electron in 1 nm, $E_1=0.376$ eV.)
 
-**Step 1.** Width is 10 times larger, so divide by $10^2$: 0.00376 eV.
+**Step 1.** *Formula.* $E_n=\dfrac{n^2h^2}{8m^*L^2}$. So $E\propto\dfrac1{m^*L^2}$.
 
-**Step 2.** Mass is 0.067 times, so divide by 0.067: $0.00376/0.067=\mathbf{0.056\ eV}$.
+**Step 2.** *Width.* 10 nm is 10 times 1 nm. Divide by $10^2$: $\dfrac{0.376}{100}=0.00376$ eV.
+
+**Step 3.** *Mass.* It is 0.067 times, so divide by 0.067: $\dfrac{0.00376}{0.067}=\mathbf{0.056\ eV}$.
+
+**Shortcut.** Use the known value and only the ratios. No Planck constant needed.
 :::
 
 ## How a well is made: heterojunction

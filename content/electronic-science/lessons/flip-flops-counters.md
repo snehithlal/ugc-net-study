@@ -41,9 +41,15 @@ $Q$ is the state now and $Q^+$ is the state after the clock edge.
 JK in full: 00 hold, 01 reset, 10 set, 11 toggle.
 
 ::: example read a JK flip-flop
-$Q=1$, $J=0$, $K=1$. Then $Q^+=0\cdot\bar Q+\bar1\cdot1=\mathbf{0}$. It resets.
+**Question.** $Q=1$. The inputs are $J=0$, $K=1$, and at the next clock $J=K=1$. Follow Q.
 
-Next clock with $J=K=1$: $Q^+=1\cdot1+0=\mathbf{1}$. It toggles.
+**Step 1.** *Formula.* $Q^+=J\bar Q+\bar KQ$.
+
+**Step 2.** *First clock.* $Q^+=0\cdot0+0\cdot1=\mathbf{0}$. It resets.
+
+**Step 3.** *Second clock,* now Q = 0. $Q^+=1\cdot1+0\cdot0=\mathbf{1}$. It toggles.
+
+**Shortcut.** JK: 00 hold, 01 to 0, 10 to 1, 11 change over.
 :::
 
 ## Excitation table
@@ -177,17 +183,23 @@ The data must be steady for a short time **before** the clock edge (**setup**) a
 ::: try how many flip-flops, which frequency?
 A ripple counter counts up to 1023. The clock is 2.048 MHz. How many flip-flops? What is the frequency of the last bit?
 ---
-**Step 1.** 0 to 1023 are $1024=2^{10}$ states: $\mathbf{10}$ flip-flops.
+**Step 1.** *How many states?* From 0 to 1023: 1024.
 
-**Step 2.** Each one halves: $\dfrac{2.048\text{ MHz}}{1024}=\mathbf{2\ kHz}$.
+**Step 2.** *Which power of 2?* $1024=2^{10}$: $\mathbf{10}$ flip-flops.
+
+**Step 3.** *Each flip-flop halves the frequency.* Ten times: ÷ 1024.
+
+**Step 4.** $\dfrac{2.048\text{ MHz}}{1024}=\dfrac{2048\text{ kHz}}{1024}=\mathbf{2\ kHz}$.
 :::
 
 ::: try the highest clock
 Four flip-flops with 25 ns each. Highest clock as a ripple counter? And as a synchronous counter with one gate of 10 ns?
 ---
-**Ripple:** $4\times25=100$ ns → $\mathbf{10\ MHz}$.
+**Ripple counter.** The change runs from one flip-flop to the next, so the delays **add**: $4\times25=100$ ns. $f=\dfrac1{100\text{ ns}}=\mathbf{10\ MHz}$.
 
-**Synchronous:** $25+10=35$ ns → $\mathbf{28.6\ MHz}$.
+**Synchronous counter.** All change together. Only one flip-flop and one gate count: $25+10=35$ ns. $f=\dfrac1{35\text{ ns}}=\mathbf{28.6\ MHz}$.
+
+**Shortcut.** 1000 ÷ ns = MHz.
 :::
 
 ::: try follow the pulses

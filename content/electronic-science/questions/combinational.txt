@@ -48,6 +48,7 @@ That is a demultiplexer.
 ~ Like a knockout tournament.
 = First level 4, second level 2, third level 1.
 $4+2+1=7=2^3-1$.
+! n : 1 from 2 : 1 → n − 1.
 ? M How many 3-to-8 decoders are needed to build a 6-to-64 decoder?
 + 9
 - 8
@@ -57,6 +58,7 @@ $4+2+1=7=2^3-1$.
 = 64 ÷ 8 = 8 decoders give the outputs.
 One more uses the top 3 bits to enable them.
 Total 9.
+! 64 ÷ 8 = 8, 8 ÷ 8 = 1: together 9.
 ? E The advantage of a carry look-ahead adder over a ripple carry adder is
 + speed
 - fewer gates

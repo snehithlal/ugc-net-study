@@ -44,6 +44,10 @@ function loadLesson(slug: string): Lesson | null {
   return { html, parts: splitIntoParts(html) };
 }
 
+/** The "Shortcuts for the exam" box of a lesson. */
+const shortcutsOf = (lesson: Lesson) =>
+  lesson.html.match(/<section class="note shortcut"><h3>[\s\S]*?<\/h3>([\s\S]*?)<\/section>/)?.[1] ?? '';
+
 /** The "One-minute revision" box of a lesson. */
 export const summaryOf = (lesson: Lesson) =>
   lesson.html.match(/<section class="note summary"><h3>[\s\S]*?<\/h3>([\s\S]*?)<\/section>/)?.[1] ?? '';
@@ -67,6 +71,7 @@ function buildTopic(topic: SyllabusTopic, unit: Unit): Topic {
     paper: unit.paper,
     lesson,
     minutes: readingMinutes(lesson),
+    shortcuts: lesson ? shortcutsOf(lesson) : '',
     recap: lesson ? summaryOf(lesson) : `<ul>${notes.map((note) => `<li>${note}</li>`).join('')}</ul>`,
     practice: practiceFor(topic.slug),
     past: pastQuestions.filter((question) => question.topic === topic.slug && !question.old),

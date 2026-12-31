@@ -96,6 +96,7 @@ A sine lasting for ever has infinite energy and an average power of $A^2/2$.
 = Laplace: $1/(s+a)$.
 With $a>0$ the $j\omega$ axis is in the ROC.
 Put $s=j\omega$: $1/(a+j\omega)$.
+! One-sided e: $\frac1{a+j\omega}$. Two-sided $e^{-a|t|}$: $\frac{2a}{a^2+\omega^2}$.
 ? E The DC term $a_0$ of a Fourier series is the
 + average of the signal over one period
 - peak value

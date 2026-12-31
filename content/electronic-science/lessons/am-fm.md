@@ -187,9 +187,15 @@ A carrier of 5 kW is modulated by two tones with m = 0.6 and m = 0.8. Find the t
 ::: try find m from two powers
 A transmitter gives 8 kW without modulation and 9 kW with it. Find m.
 ---
-**Step 1.** $1+\dfrac{m^2}2=\dfrac98=1.125$.
+**Step 1.** *Formula.* $P_t=P_c\left(1+\dfrac{m^2}2\right)$. Without modulation we see $P_c=8$ kW.
 
-**Step 2.** $m^2=0.25$, so $m=\mathbf{0.5}$.
+**Step 2.** *Divide by $P_c$.* $1+\dfrac{m^2}2=\dfrac98=1.125$.
+
+**Step 3.** *Take 1 away.* $\dfrac{m^2}2=0.125$, so $m^2=0.25$.
+
+**Step 4.** *Root.* $m=\mathbf{0.5}$.
+
+**Shortcut.** Factor 1.125 ↔ m = 0.5. Factor 1.5 ↔ m = 1.
 :::
 
 ::: try read an FM wave

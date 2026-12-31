@@ -174,9 +174,15 @@ $H(s)=\dfrac{50}{s(1+s/5)}$. Find the gain at $\omega=1$ and at $\omega=10$ from
 ::: try two equal poles
 $H(s)=\dfrac1{(1+s/10)^2}$. Find size and phase at $\omega=10$.
 ---
-**Step 1.** One pole at its corner gives $1/\sqrt2$, −3 dB and −45°.
+**Step 1.** *One pole at its corner frequency:* $\left|\dfrac1{1+j}\right|=\dfrac1{\sqrt2}$. That is −3 dB, and the angle is −45°.
 
-**Step 2.** Two of them: $1/2$, that is $\mathbf{-6\ dB}$, and $\mathbf{-90°}$.
+**Step 2.** *Two of them:* the sizes multiply, the angles add.
+
+**Step 3.** *Size.* $\dfrac1{\sqrt2}\times\dfrac1{\sqrt2}=\dfrac12$, that is $\mathbf{-6\ dB}$.
+
+**Step 4.** *Phase.* $-45°-45°=\mathbf{-90°}$.
+
+**Shortcut.** n equal poles at the corner: −3n dB and −45n degrees.
 :::
 
 ::: try gain margin with numbers
