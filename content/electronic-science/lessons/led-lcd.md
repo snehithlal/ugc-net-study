@@ -8,6 +8,13 @@ An **LED** is the firefly. An **LCD** is the blind. Your phone screen is one of 
 
 ## LED: light from a junction
 
+::: define Light emitting diode
+Definition: A light emitting diode (LED) is a forward biased PN junction of a direct band gap semiconductor that emits light by the recombination of electrons and holes.
+Explanation: This is **injection electroluminescence**. The emission is **spontaneous**, so the light is not coherent. The colour follows from the gap: $\lambda=\dfrac{1.24}{E_g}$ µm.
+Simple example: People jump from a wall, and at each landing a lamp flashes.
+Scientific example: GaAsP with 1.9 eV gives $\dfrac{1.24}{1.9}=0.65$ µm = 650 nm: red.
+:::
+
 Forward bias a PN junction. Electrons and holes meet near the junction and **recombine**. In a **direct gap** material the energy comes out as a photon. This is **electroluminescence**, and the emission is **spontaneous** (random in time and direction).
 
 $$\lambda(\mu m)=\frac{1.24}{E_g(eV)}\qquad E=h\nu$$
@@ -37,6 +44,13 @@ Silicon and germanium are not used, because their gap is indirect and the energy
 :::
 
 ## How much light gets out?
+
+::: define Quantum efficiency
+Definition: The internal quantum efficiency is the ratio of photons generated to electrons injected. The external quantum efficiency is the ratio of photons that leave the device to electrons injected.
+Explanation: Internal: $\eta_{int}=\dfrac{\tau_{nr}}{\tau_r+\tau_{nr}}$. Much light stays inside by **total internal reflection**.
+Simple example: Letters written, and letters that really reach the post office.
+Scientific example: $\tau_r=\tau_{nr}$: half of the pairs give light, $\eta_{int}=50\%$.
+:::
 
 - **Internal quantum efficiency:** photons made ÷ electrons sent. $\eta_{int}=\dfrac{\tau_{nr}}{\tau_r+\tau_{nr}}$, where $\tau_r$ is the radiative and $\tau_{nr}$ the non-radiative lifetime.
 - **External quantum efficiency:** photons that come **out** ÷ electrons sent. This is much smaller.
@@ -68,6 +82,13 @@ LEDs are quick (nanoseconds), last long, and need little power. Brightness is pr
 **LED or laser?** An LED gives a wide spectrum (30 to 40 nm), in all directions, with random phase. A laser gives a narrow spectrum (below 1 to 2 nm), one direction, and in step (coherent).
 
 ## LCD: a light valve
+
+::: define Liquid crystal display
+Definition: A liquid crystal display (LCD) is a passive display that controls the passage of light by turning the molecules of a liquid crystal with an electric field, between two polarisers.
+Explanation: It makes no light itself. In the **twisted nematic** cell the molecules turn the polarisation by 90° without voltage; with voltage they do not.
+Simple example: A window blind: it does not shine, it only opens and closes.
+Scientific example: It needs AC (30 to 60 Hz and more), because DC would destroy the liquid by electrolysis. Power: some µW/cm².
+:::
 
 A **liquid crystal** flows like a liquid but its long molecules line up like a crystal. An electric field can turn them. It does **not** make light.
 
@@ -106,7 +127,15 @@ To bend a screen, nothing in it may be brittle.
 - **E-paper** (e-book readers): tiny capsules with black and white charged particles. It uses power only when the page changes (**bistable**).
 
 ::: check Why does an e-book reader run for weeks on one charge?
-The picture stays without any power. Energy is needed only to turn the page, and there is no backlight.
+**Idea.** Ask when the display needs energy.
+
+**Step 1.** Electronic ink consists of small black and white particles that a voltage moves. Without voltage they **stay** where they are (bistable).
+
+**Step 2.** It reflects the light of the room, so there is no backlight.
+
+**Answer.** Energy is needed only to **turn the page**.
+
+**Remember.** LED, OLED: make light. LCD: needs a backlight. E-paper: reflects.
 :::
 
 ## Also asked in the exam
@@ -121,6 +150,12 @@ The picture stays without any power. Energy is needed only to turn the page, and
 
 ::: exam
 Wavelength from the band gap, ordering by wavelength, external efficiency, "LCD needs AC", and which one emits light.
+:::
+
+::: shortcut
+- **LED resistor:** $R=\dfrac{V_{CC}-V_{LED}}I$. 5 V, 2 V, 10 mA: 300 Ω.
+- **Colour:** red 1.9 eV, green 2.3 eV, blue 2.7 eV. More volts, bluer light.
+- **LED makes light (mW), LCD controls light (µW).**
 :::
 
 ::: mistake

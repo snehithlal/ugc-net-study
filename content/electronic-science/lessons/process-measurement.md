@@ -8,6 +8,13 @@ Nobody can put a finger into a boiler. So for each of these there is a sensor th
 
 ## Temperature
 
+::: define Temperature scales and pyrometer
+Definition: A pyrometer measures the temperature of a body from its thermal radiation, without touching it.
+Explanation: **Stefan-Boltzmann:** $W=\sigma T^4$. For contact: RTD, thermocouple, thermistor, bimetal.
+Simple example: You feel the warmth of a fire from afar.
+Scientific example: Double the kelvin temperature: 16 times the radiation. For molten steel.
+:::
+
 | | **RTD (Pt100)** | **Thermistor (NTC)** | **Thermocouple** | IC (LM35) |
 |---|---|---|---|---|
 | Idea | metal resistance **rises** | oxide resistance **falls** strongly | two metals make a voltage | $V_{BE}$ of a transistor |
@@ -36,6 +43,13 @@ Nobody can put a finger into a boiler. So for each of these there is a sensor th
 
 ## Pressure
 
+::: define Pressure
+Definition: Pressure is the force for each unit of area. Its SI unit is the pascal (N/m²).
+Explanation: $P=\rho gh$. **Absolute** = gauge + atmospheric. Elastic: **Bourdon tube**, bellows, diaphragm. Vacuum: **McLeod**, **Pirani**, ionisation gauge.
+Simple example: High heels press deeper into the ground than flat shoes.
+Scientific example: 1 atm = 101.3 kPa = 760 mm Hg. Bourdon: high pressure.
+:::
+
 1 atm = 101.3 kPa = 1.013 bar = **760 mm Hg (torr)** = 14.7 psi. Absolute = gauge + atmospheric.
 
 - **Manometer:** $P=\rho gh$.
@@ -51,6 +65,13 @@ Nobody can put a finger into a boiler. So for each of these there is a sensor th
 | **Ionisation** | $10^{-3}$ to $10^{-11}$ | counts gas ions |
 
 ## Flow
+
+::: define Flow rate
+Definition: The volume flow rate is the volume of a fluid that passes a cross-section in one second.
+Explanation: Differential pressure: $Q\propto\sqrt{\Delta P}$ (orifice, venturi, nozzle). **Electromagnetic:** $e=BDv$, linear, only for conducting liquids.
+Simple example: Buckets filled in a minute.
+Scientific example: Four times the pressure difference: twice the flow.
+:::
 
 {{fig:orifice}}
 
@@ -77,18 +98,42 @@ $$Q\propto\sqrt{\Delta P}$$
 
 ## Humidity
 
+::: define Relative humidity
+Definition: The relative humidity is the ratio of the water vapour present in the air to the largest amount it can hold at the same temperature, in per cent.
+Explanation: Measured by a hygrometer or by the wet and dry bulb **psychrometer**.
+Simple example: How full the sponge is.
+Scientific example: Dry and wet bulb equal: 100%.
+:::
+
 $$RH=\frac{\text{vapour present}}{\text{the most possible at that temperature}}\times100\%$$
 
 **Psychrometer:** dry and wet bulb thermometers. The drier the air, the larger the difference; at 100% it is zero. **Hygrometer:** hair, **capacitive** (polymer film), resistive (LiCl). **Dew point** meter.
 
 ## Thickness and pH
 
+::: define pH value
+Definition: The pH value is the negative logarithm to the base 10 of the hydrogen ion concentration in moles per litre.
+Explanation: Glass electrode: **59 mV** for each pH at 25 °C, with a very high source resistance, so the amplifier needs a FET input.
+Simple example: A scale from sour to soapy.
+Scientific example: $10^{-3}$: pH 3, acid. 7: neutral.
+:::
+
 **Thickness:** beta or gamma rays ($I=I_0e^{-\mu x}$: moving paper, steel), ultrasonic echo ($d=vt/2$), capacitive, eddy current.
 
 **pH** $=-\log_{10}[H^+]$: 7 neutral, below acid. **Glass electrode + reference electrode**: **59 mV per pH** at 25 °C (Nernst). The glass has a huge resistance (~100 MΩ), so an amplifier with very high input impedance and temperature correction are needed.
 
 ::: check Why do doctors measure blood flow in an opened vessel with an electromagnetic meter?
-Blood conducts, and nothing stands in its way.
+**Formula.** $e=BDv$: a conductor that moves through a magnetic field gives a voltage.
+
+**Step 1.** Blood contains salt, so it **conducts**.
+
+**Step 2.** The magnet and electrodes stay outside or at the wall: nothing stands in the flow.
+
+**Step 3.** The voltage is proportional to the speed, without a root.
+
+**Example.** $B=0.1$ T, $D=5$ mm, $v=0.4$ m/s: $e=0.1\times0.005\times0.4=0.2$ mV.
+
+**Remember.** Works for water, acid, blood, milk. Not for oil, petrol or gas.
 :::
 
 ## What the papers keep asking
@@ -168,6 +213,13 @@ Pipe 10 cm, field 0.05 T, the meter shows 5 mV. Find the speed.
 
 ::: exam
 Matching sensor with quantity and range; $Q\propto\sqrt{\Delta P}$; vacuum gauges; 59 mV per pH; which temperature sensor is active.
+:::
+
+::: shortcut
+- **Flow ∝ √ΔP.** Half the flow: a quarter of the pressure difference.
+- **Level from pressure:** 10 m of water ≈ 1 bar.
+- **pH: one step = ×10**, 59 mV.
+- **Vacuum:** McLeod is absolute (for calibration), Pirani heat, ionisation the lowest.
 :::
 
 ::: mistake

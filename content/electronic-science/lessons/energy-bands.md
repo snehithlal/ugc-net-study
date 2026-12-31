@@ -10,6 +10,13 @@ That is a semiconductor. The ground floor is the **valence band**, the upper flo
 
 ## From single atoms to bands
 
+::: define Energy band
+Definition: An energy band is a range of very closely spaced energy levels that electrons in a solid may occupy.
+Explanation: In a crystal each atomic level splits into as many levels as there are atoms, because by **Pauli's exclusion principle** no two electrons may have the same set of quantum numbers. The **valence band** is the highest band that is filled at 0 K. The **conduction band** is the next higher one, where electrons are free to move. The **band gap** is the energy difference between the lower edge of the conduction band and the upper edge of the valence band.
+Simple example: From far away the steps of a long staircase look like a ramp.
+Scientific example: Silicon has about $5\times10^{22}$ atoms in each cm³. So a band a few eV wide holds some $10^{22}$ levels: practically continuous.
+:::
+
 An electron in a single atom can have only certain energies, like the steps of a ladder. These are **energy levels**.
 
 Bring two atoms close together. Each level splits into two slightly different levels, because of **Pauli's rule**: no two electrons may be in exactly the same state. Think of the seats in a cinema: one seat, one person. When a seat is taken, the next person needs another seat. So the levels must move a little apart. Bring $10^{22}$ atoms together and each level becomes so many levels that they form a continuous **band**.
@@ -22,6 +29,13 @@ Bring two atoms close together. Each level splits into two slightly different le
 
 ## Conductor, semiconductor, insulator
 
+::: define Semiconductor
+Definition: A semiconductor is a material whose conductivity lies between that of a conductor and an insulator, and rises with temperature and with added impurities. Its band gap is small, roughly up to 3 eV.
+Explanation: At 0 K its valence band is full and its conduction band empty, so it insulates. Heat lifts a few electrons across the gap, and each leaves a **hole**.
+Simple example: A shop with a locked upper floor: on hot days somebody opens the door a little.
+Scientific example: Resistivity at 300 K: copper about $10^{-6}$ Ω·cm, pure silicon about $2.3\times10^5$ Ω·cm, SiO₂ about $10^{14}$ Ω·cm or more.
+:::
+
 | Material | Gap | What happens |
 |---|---|---|
 | Conductor (copper) | none, bands overlap | always many free electrons |
@@ -33,10 +47,25 @@ At 300 K the heat energy is only $kT=0.026$ eV. That is far less than 1.12 eV. B
 So when temperature rises, a **semiconductor conducts better** and a **metal conducts worse**. In the metal the number of electrons is fixed, and the shaking atoms get in their way.
 
 ::: check At 0 K, what is a pure semiconductor like?
-A perfect **insulator**. The valence band is completely full and the conduction band is completely empty.
+**Idea.** A current needs free places for the electrons to move into, or free electrons.
+
+**Step 1.** At 0 K there is no heat energy: $kT=0$. No electron can cross the gap.
+
+**Step 2.** The valence band is completely **full**: no free place. The conduction band is completely **empty**: no electron.
+
+**Answer.** No carriers, so a perfect **insulator**.
+
+**Remember.** Exam pair: semiconductor at 0 K → insulator. Metal at low temperature → **better** conductor.
 :::
 
 ## Direct and indirect gap
+
+::: define Direct and indirect band gap
+Definition: A semiconductor has a direct band gap if the minimum of the conduction band and the maximum of the valence band occur at the same wave number k. If they occur at different values of k, the gap is indirect.
+Explanation: When an electron falls across the gap, energy **and** momentum must be conserved. A photon has much energy but almost no momentum. So in a direct material one photon is enough. In an indirect material a **phonon** must take the momentum, which is unlikely.
+Simple example: The two cases of jumping down that follow show the same idea.
+Scientific example: GaAs (direct, 1.42 eV) is used for LEDs and lasers. Silicon (indirect, 1.12 eV) gives practically only heat.
+:::
 
 **Momentum** is "how much movement" a thing has: mass × speed. A rolling lorry has much of it, a rolling ball little. An electron has energy **and** momentum. In the drawings energy goes up, and momentum goes to the right. For momentum we write the **wave number** $k$ (momentum is $\hbar k$).
 
@@ -104,12 +133,29 @@ Four steps, always the same: **1.** divide 1.24 by the gap, **2.** multiply by 1
 :::
 
 ::: check An LED gives light of 550 nm. Which kind of light is it?
-550 lies between 400 and 700: **visible**. (It is green.)
+**Idea.** Compare the wavelength with the limits of the ranges.
+
+**Step 1.** Visible light: 400 nm (violet) to 700 nm (red).
+
+**Step 2.** $400<550<700$.
+
+[[Visible: green]]
+
+**Step 3.** *Which gap?* $E_g=\dfrac{1240}{550}=2.25$ eV.
+
+**Shortcut.** $E_g(\text{eV})\times\lambda(\text{nm})=1240$. Gap above 3.1 eV → ultraviolet. Below 1.77 eV → infrared. Between them → visible.
 :::
 
 **One line for the exam:** *small gap → long wave → infrared. Large gap → short wave → ultraviolet.*
 
 ## Effective mass
+
+::: define Effective mass
+Definition: The effective mass is the mass that a carrier in a crystal appears to have when it responds to an external force.
+Explanation: It contains the effect of the periodic potential of the atoms and depends on the curvature of the band: $m^*=\hbar^2\Big/\dfrac{d^2E}{dk^2}$.
+Simple example: In water you feel lighter than you are, because the water also pushes.
+Scientific example: In GaAs $m^*=0.067\,m_0$. In the same field its electron gains speed about 15 times faster than a free electron would.
+:::
 
 An electron inside a crystal is not alone. The atoms pull and push it all the time. Doing the maths for every atom is impossible. So we use a trick: keep **Newton's law** $F=ma$ (force = mass × acceleration: a heavier thing needs a stronger push), but change the mass. This corrected mass is the **effective mass** $m^*$. It hides all the pushes of the crystal inside one number.
 
@@ -132,6 +178,13 @@ The bottom part is the **curvature** of the band.
 **Group velocity** is the slope: $v=\frac1\hbar\frac{dE}{dk}$. At the very bottom and the very top of a band the slope is zero, so the velocity is zero.
 
 ## Intrinsic and doped semiconductors
+
+::: define Intrinsic and extrinsic semiconductor
+Definition: An intrinsic semiconductor is a pure semiconductor in which the number of electrons equals the number of holes. An extrinsic semiconductor is one whose carrier concentration is controlled by added impurities (doping).
+Explanation: A **donor** (group V, such as phosphorus) gives a free electron: **n-type**. An **acceptor** (group III, such as boron) takes one and leaves a hole: **p-type**.
+Simple example: A cup of plain water, and the same cup with a pinch of salt.
+Scientific example: Pure silicon has $1.5\times10^{10}$ electrons in each cm³. With $10^{16}$ phosphorus atoms (one in five million) it has $10^{16}$: nearly a million times more.
+:::
 
 - **Intrinsic** = pure. Electrons and holes are made in pairs, so $n=p=n_i$.
 - **n-type** = doped with **donors** (P, As, Sb; 5 outer electrons). The donor level is just **below the conduction band**, about 0.045 eV in Si.
@@ -231,6 +284,13 @@ Arrange by rising band gap: GaP, Ge, diamond, GaAs.
 - "Arrange by increasing band gap" comes again and again. Learn the table.
 - Direct or indirect, and which materials suit LEDs.
 - Effective mass from curvature, or its sign near the top of a band.
+:::
+
+::: shortcut
+- **1240 rule.** $E_g(\text{eV})=\dfrac{1240}{\lambda(\text{nm})}$. 1.42 eV → 873 nm (infrared).
+- **Direct or not?** Silicon, germanium, GaP, SiC and AlAs are **indirect**. GaAs, InP, InSb, GaN, CdS are direct.
+- **n × p = n_i².** Doping $10^{16}$ in silicon: $p=\dfrac{2.25\times10^{20}}{10^{16}}=2.25\times10^4$.
+- **III donor or V?** Group V gives (P, As, Sb: n). Group III takes (B, Al, Ga, In: p).
 :::
 
 ::: mistake

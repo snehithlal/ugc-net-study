@@ -36,7 +36,17 @@ Now the same five calculations that every exam asks, with this tea shop.
 **5. Average.** Coffee for each day: $\frac{10+25+15}3=\frac{50}3=\mathbf{16.7}$ cups.
 
 ::: check Tea from Tuesday (50) to Wednesday (30): how many per cent less?
-20 less. The old value is **50**: $\frac{20}{50}\times100=\mathbf{40\%}$ less.
+**Formula.** Change in per cent = $\dfrac{\text{change}}{\text{old value}}\times100$
+
+**Step 1.** *Change.* $50-30=20$ less.
+
+**Step 2.** *Old value.* "From Tuesday": 50.
+
+**Step 3.** $\dfrac{20}{50}\times100=40$.
+
+[[40% less]]
+
+**Shortcut.** The number behind the word **from** (or **than**) always goes below. Trap: $\dfrac{20}{30}=67\%$ is among the options.
 :::
 
 ::: idea
@@ -51,6 +61,13 @@ Now the same five calculations that every exam asks, with this tea shop.
 4. Only then the questions. Estimate first; often the options are far apart.
 
 ## Kinds of data
+
+::: define Data
+Definition: Data are recorded facts or figures. Quantitative data are numbers; qualitative data are descriptions or categories.
+Explanation: **Primary**: collected by oneself. **Secondary**: taken from others. **Discrete**: counted. **Continuous**: measured.
+Simple example: Number of eggs (discrete), weight of the basket (continuous), colour (qualitative).
+Scientific example: Own questionnaire = primary, Census of India used by you = secondary.
+:::
 
 - **Qualitative** (colour, city, subject) or **quantitative** (number). **Discrete** (counted) or **continuous** (measured).
 - **Primary** or **secondary**. **Big data:** volume, velocity, variety (veracity, value).
@@ -166,6 +183,13 @@ The exact value is 32.4%. If the options are 22, 32, 42 and 52, you are ready in
 
 ## Pie charts
 
+::: define Pie chart
+Definition: A pie chart is a circle divided into sectors whose angles are proportional to the shares of the parts in the whole.
+Explanation: Whole = 360° = 100%, so 1% = 3.6°.
+Simple example: A cake shared according to hunger.
+Scientific example: 25% → $25\times3.6=90°$. 72° → $\dfrac{72}{360}=20\%$.
+:::
+
 ::: example money in a circle
 A family spends ₹30,000: food 120°, rent 90°, school 60°, others 90°.
 
@@ -196,7 +220,15 @@ Rent is 40% of the money. Which angle is it?
 - If the answer is not in the data, choose **"cannot be determined"**.
 
 ::: check Sales rise from 80 to 100 and later fall back to 80. Is the fall also 25%?
-No: $20/100=\mathbf{20\%}$. The base has changed.
+**Step 1.** *Rise.* $\dfrac{20}{80}\times100=25\%$.
+
+**Step 2.** *Fall.* The change is again 20, but now the old value is 100: $\dfrac{20}{100}\times100=20\%$.
+
+[[No: only 20%]]
+
+**Why?** The same 20 is compared with a larger number.
+
+**Shortcut.** After a rise of $\dfrac1n$, a fall of $\dfrac1{n+1}$ brings you back. Rise ¼ (25%) → fall ⅕ (20%). Rise ⅓ → fall ¼.
 :::
 
 ## Reading a line chart
@@ -269,6 +301,13 @@ All: 1900. $\dfrac{300}{1900}=\mathbf{15.8\%}$.
 
 ::: exam
 A table over years with five questions: growth, average, ratio, share, highest or lowest. Do it when your mind is fresh; do not begin the paper with it.
+:::
+
+::: shortcut
+- **Read the head and the unit first** (thousand? per cent?).
+- **10% first:** 35% of 480 = 48 × 3 + 24 = 168.
+- **Pie:** 1% = 3.6°. 90° = 25%.
+- **Compare fractions crosswise:** $\dfrac37$ or $\dfrac5{12}$? 36 > 35 → the first.
 :::
 
 ::: mistake

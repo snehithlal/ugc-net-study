@@ -8,6 +8,13 @@ A system that makes its own small error grow is **unstable**. The same can happe
 
 ## The big idea
 
+::: define Stability
+Definition: A system is stable if every bounded input produces a bounded output (BIBO).
+Explanation: Linear systems: stable if **all poles lie in the left half** of the s-plane. Single poles on the $j\omega$ axis: **marginally** stable. Repeated poles there, or any on the right: unstable.
+Simple example: A ball in a bowl, on a table, on top of a hill.
+Scientific example: $\dfrac1{s^2+4}$: marginal, it swings for ever. $\dfrac1{s-1}$: unstable.
+:::
+
 ::: idea
 Put a ball in a bowl and push it. It rolls about and comes to rest. That is **stable**. Balance a ball on an upturned bowl and it rolls away. That is **unstable**. On a flat table it just stays wherever you leave it. That is **marginal**.
 
@@ -44,6 +51,13 @@ $s^3+2s^2+4=0$ has no $s$ term. **Not stable.**
 :::
 
 ## The Routh array
+
+::: define Routh-Hurwitz criterion
+Definition: Routh-Hurwitz criterion: the number of roots of the characteristic equation in the right half plane is equal to the number of sign changes in the first column of the Routh array.
+Explanation: Stable: no sign change. It finds only **how many**, not where.
+Simple example: A blood test: healthy or not, without operation.
+Scientific example: $s^3+6s^2+11s+K$: stable for $0<K<66$.
+:::
 
 For $a_3s^3+a_2s^2+a_1s+a_0$:
 
@@ -100,6 +114,13 @@ $s^1$ row: $(\varepsilon-K)/\varepsilon$, which is about $-K/\varepsilon$: a hug
 
 ## Other stability tools
 
+::: define Nyquist criterion
+Definition: Nyquist criterion: the number of closed loop poles in the right half plane is Z = N + P, where N is the number of clockwise encirclements of the point −1 by the plot of the open loop, and P the number of its open loop poles there.
+Explanation: Stable: $Z=0$. For $P=0$ the plot must not go round −1. **Root locus:** begins at the open loop poles ($K=0$), ends at the zeros ($K=\infty$).
+Simple example: Did the dog run round the pole? Look at the rope.
+Scientific example: The plot crosses the axis at −0.5: gain margin $\dfrac1{0.5}=2$ = 6 dB.
+:::
+
 - **Root locus:** the path of the closed-loop poles as $K$ goes from 0 to infinity. Branches start at open-loop **poles** and end at open-loop **zeros**.
 - **Nyquist:** $N=Z-P$ (clockwise encirclements of $-1$). Stable when $Z=0$.
 - **Gain margin:** how much more gain before instability, read where the phase is −180°.
@@ -108,6 +129,13 @@ $s^1$ row: $(\varepsilon-K)/\varepsilon$, which is about $-K/\varepsilon$: a hug
 Routh tells you **whether** a system is stable (absolute stability). It does not show directly how close to the edge you are.
 
 ## Steady-state error
+
+::: define Steady state error
+Definition: The steady state error is the difference between the desired and the actual output as time goes to infinity.
+Explanation: $e_{ss}=\lim_{s\to0}\dfrac{sR(s)}{1+G(s)H(s)}$. The **type** is the number of poles at the origin. Step: $\dfrac1{1+K_p}$, ramp: $\dfrac1{K_v}$, parabola: $\dfrac1{K_a}$.
+Simple example: A clock that always goes two minutes late.
+Scientific example: Type 1: step error 0, ramp error finite, parabola error infinite.
+:::
 
 The **type** is the number of open-loop poles at $s=0$ (unity feedback).
 
@@ -207,6 +235,13 @@ $G(s)=\dfrac K{s(s+2)(s+4)}$. Sketch it in words.
 **Nyquist plot on the real axis:** far from −1: well damped. Near −1: oscillatory. On −1: marginal. Left of −1: unstable.
 
 **Sensitivity to G:** closed loop $S=\dfrac{1}{1+GH}$, open loop S = 1.
+
+::: shortcut
+- **Cubic $as^3+bs^2+cs+d$:** stable if all positive and $bc>ad$.
+- **A coefficient missing or negative → not stable.** Done in a second.
+- **Limit case $bc=ad$:** $\omega=\sqrt{\dfrac db}$.
+- **Root locus:** asymptotes $=P-Z$, centre $\dfrac{\sum p-\sum z}{P-Z}$.
+:::
 
 ::: mistake
 - **"All positive means stable."** True only up to second order.

@@ -19,6 +19,13 @@ SiO₂: relative permittivity 3.9, gap about 9 eV, breakdown field about $10^7$ 
 
 ## Dry and wet oxidation
 
+::: define Thermal oxidation
+Definition: Thermal oxidation is the formation of silicon dioxide by the reaction of silicon with oxygen or water vapour at high temperature, usually 900 to 1200 °C.
+Explanation: Dry: Si + O₂ → SiO₂. Wet: Si + 2H₂O → SiO₂ + 2H₂. The oxygen must diffuse through the oxide, so the oxide grows **at the border** to the silicon.
+Simple example: Iron rusts, but here the "rust" is a perfect glass that protects.
+Scientific example: Dry oxide is dense and slow: for the gate. Wet oxide is about ten times faster: for thick isolation.
+:::
+
 $$\text{Dry: }Si+O_2\to SiO_2\qquad\text{Wet: }Si+2H_2O\to SiO_2+2H_2$$
 
 | | Dry | Wet |
@@ -68,6 +75,13 @@ Oxide **grows faster** on (111) than (100), on heavily doped silicon, at higher 
 
 ## Lithography step by step
 
+::: define Photolithography
+Definition: Photolithography is the transfer of a pattern from a mask to a light-sensitive layer (photoresist) on the wafer by means of light.
+Explanation: **Positive** resist becomes soluble where light falls. **Negative** resist becomes hard there.
+Simple example: A shadow of a leaf on paper that turns brown in the sun.
+Scientific example: A modern chip needs 30 to 80 such steps, and each mask must fit the one before within some nm.
+:::
+
 1. **Clean** the wafer (RCA clean) and dry it. Add **HMDS** so that resist sticks.
 2. **Spin** photoresist. Faster spinning gives a thinner film.
 3. **Soft bake** (about 90 °C) to remove solvent.
@@ -85,6 +99,13 @@ Oxide **grows faster** on (111) than (100), on heavily doped silicon, at higher 
 Memory line: **positive: what shows, goes.**
 
 ## How small can we print?
+
+::: define Resolution
+Definition: The resolution of a lithographic system is the smallest line width that it can print reliably.
+Explanation: $R=\dfrac{k_1\lambda}{NA}$. The price of a better resolution is a smaller **depth of focus**: $DOF=\dfrac{k_2\lambda}{NA^2}$.
+Simple example: A thick pen cannot write small letters.
+Scientific example: EUV with 13.5 nm, NA 0.33 and $k_1=0.4$: $R=\dfrac{0.4\times13.5}{0.33}=16$ nm.
+:::
 
 | Printing | Note |
 |---|---|
@@ -114,7 +135,15 @@ Light sources: g-line 436 nm, i-line 365 nm, KrF 248 nm, ArF 193 nm, ArF with wa
 :::
 
 ::: check Why are lithography rooms lit with yellow light?
-Photoresist reacts to blue and UV light. Yellow light does not affect it, so people can work safely.
+**Idea.** Compare the energy of the photons with what the resist needs.
+
+**Step 1.** Resist reacts to short wavelengths: below about 450 nm (blue and UV).
+
+**Step 2.** Yellow light has about 580 nm: $E=\dfrac{1240}{580}=2.1$ eV. Not enough.
+
+**Answer.** Yellow light does **not expose** the resist, and people can still see.
+
+**Remember.** Exposure: g-line 436, i-line 365, KrF 248, ArF 193, EUV 13.5 nm. Shorter wavelength, smaller lines.
 :::
 
 Clean rooms are graded by dust: class 100 means at most 100 particles (0.5 µm or larger) in a cubic foot of air.
@@ -170,6 +199,12 @@ A = 0.2 µm, B = 0.3 µm²/h, no oxide at the start. How long for 0.4 µm?
 
 ::: exam
 Dry or wet oxide, the 0.44 rule, linear and parabolic growth, positive or negative resist, and the trap that ordinary UV "easily" prints nanometres.
+:::
+
+::: shortcut
+- **Silicon used = 0.44 × oxide.** 100 nm oxide eats 44 nm of silicon.
+- **Thin oxide: time ×2 → thickness ×2 (linear). Thick oxide: time ×4 → thickness ×2 (parabolic).**
+- **Positive resist: light goes, light area goes away.** Negative: stays.
 :::
 
 ::: mistake

@@ -14,6 +14,13 @@ Now, past, future. In 1922 Nicolas Minorsky watched sailors steer a ship and saw
 
 ## On-off control
 
+::: define Controller
+Definition: A controller is a device that compares the measured value with the set point and produces a signal that reduces the error.
+Explanation: The on-off controller knows only two positions and needs a **neutral zone** (differential gap).
+Simple example: Hands on the steering wheel.
+Scientific example: Iron, refrigerator, water tank: on-off control.
+:::
+
 The simplest: fully on or fully off. Fridge, iron, geyser.
 
 - The output always **swings** around the set point.
@@ -21,6 +28,13 @@ The simplest: fully on or fully off. Fridge, iron, geyser.
 - Good for large, slow systems.
 
 ## P: the present
+
+::: define Proportional control
+Definition: In proportional control the output of the controller is proportional to the present error.
+Explanation: $u=K_pe+u_0$. It leaves an **offset**. **Proportional band** $=\dfrac{100}{K_p}\%$.
+Simple example: The further from the wall, the more you turn the wheel.
+Scientific example: $K_p=5$: band 20%.
+:::
 
 $$u=K_pe\qquad\text{Proportional band}=\frac{100\%}{K_p}$$
 
@@ -31,6 +45,13 @@ For a type 0 system: offset $=\dfrac1{1+K_pK}$ for a unit step.
 
 ## I: the past
 
+::: define Integral control
+Definition: In integral control the output is proportional to the integral of the error over time.
+Explanation: It removes the **offset**, but makes the loop slower and less stable. Danger: **windup**.
+Simple example: A small debt that grows until somebody pays.
+Scientific example: It adds a pole at the origin: the type rises by 1.
+:::
+
 $$u=K_i\int e\,dt$$
 
 - Even a tiny error adds up until it is zero: **no offset**.
@@ -38,6 +59,13 @@ $$u=K_i\int e\,dt$$
 - **Integral windup:** if the actuator is at its limit, the integral goes on growing.
 
 ## D: the future
+
+::: define Derivative control
+Definition: In derivative control the output is proportional to the rate of change of the error.
+Explanation: It acts early and damps, but it amplifies **noise**, and it does nothing against a constant error. So never alone.
+Simple example: You brake when the red light comes nearer quickly.
+Scientific example: PID: $u=K_pe+K_i\int e\,dt+K_d\dfrac{de}{dt}$.
+:::
 
 $$u=K_d\frac{de}{dt}$$
 
@@ -92,7 +120,15 @@ Use only P. Raise the gain until the output swings steadily: note the **ultimate
 | **PID** | $0.6K_u$ | $T_u/2$ | $T_u/8$ |
 
 ::: check A room heater with P control settles at 23 °C, though 25 °C is set. What should be added?
-**I** action: it removes the offset.
+**Idea.** Remember which weakness each part removes.
+
+**Step 1.** P alone needs an error to give any output. At 23 °C the remaining 2 °C just keep the heater warm enough: that is the **offset**.
+
+**Step 2.** The I part adds up the error over time. As long as an error is there, its output grows.
+
+**Answer.** Add **I** action. It stops growing only when the error is 0.
+
+**Easy way to remember.** P = present, I = past (removes offset), D = future (damps, reduces overshoot).
 :::
 
 ## Also asked in the exam
@@ -111,6 +147,12 @@ Use only P. Raise the gain until the output swings steadily: note the **ultimate
 
 ::: exam
 Match P, I, D to effects; which removes offset; which amplifies noise; the table of effects; PI = lag, PD = lead.
+:::
+
+::: shortcut
+- **PB = 100 ÷ K.** PB 20% → K = 5.
+- **P leaves an offset, I kills it, D calms.**
+- **Ziegler-Nichols PID:** $0.6K_u$, $\dfrac{T_u}2$, $\dfrac{T_u}8$.
 :::
 
 ::: mistake

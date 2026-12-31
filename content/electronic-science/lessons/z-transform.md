@@ -8,6 +8,13 @@ Laplace works on smooth signals. For lists of numbers we need its cousin, the **
 
 ## Definition
 
+::: define z-transform
+Definition: The z-transform changes a sequence of numbers into a function of the complex variable z, by multiplying each sample with a negative power of z and adding.
+Explanation: $X(z)=\sum_{n=-\infty}^\infty x[n]z^{-n}$. It is for discrete signals what Laplace is for continuous ones, with $z=e^{sT}$.
+Simple example: Each sample gets a number on its back, and $z^{-1}$ means "one place later".
+Scientific example: $x=\{1,2,3\}$: $X=1+2z^{-1}+3z^{-2}$. And $a^nu[n]$ has $\dfrac z{z-a}$ for $|z|>|a|$.
+:::
+
 $$X(z)=\sum_{n=-\infty}^\infty x[n]z^{-n}$$
 
 Read it as: write each number and hang a label $z^{-n}$ on it to say **when** it came.
@@ -61,6 +68,13 @@ $$z=e^{sT}$$
 Put $z=e^{j\omega}$ and you get the DTFT: the Fourier transform is the z-transform **on the unit circle**.
 
 ## Stability and causality
+
+::: define Stability and causality of a discrete system
+Definition: A discrete system is stable if every bounded input gives a bounded output. It is causal if the output depends only on present and past inputs.
+Explanation: Stable: the ROC contains the **unit circle**. Causal and stable: **all poles inside** the unit circle.
+Simple example: A bell that rings out is stable. One that knows tomorrow's stroke is not causal.
+Scientific example: $H=\dfrac z{z-0.8}$: pole at 0.8, stable. $\dfrac z{z-1.2}$, causal: unstable.
+:::
 
 - **Causal** (does not use the future): $h[n]=0$ for $n<0$; the ROC is **outside** the outermost pole.
 - **Stable:** the ROC **contains the unit circle**, which means $\sum|h[n]|<\infty$.
@@ -122,7 +136,15 @@ In a DFT, lists behave as if written round a circle. $x((n-2))_4$ of {1,2,3,4} i
 :::
 
 ::: check The impulse response of a filter is {1, 2, 1}. Is it FIR or IIR, and is it stable?
-**FIR**, because the list ends. It is **always stable**, because a finite sum is finite. It is symmetric, so it also has linear phase.
+**Step 1.** *FIR or IIR?* The list ends after 3 values: finite → **FIR**.
+
+**Step 2.** *Stable?* The sum $1+2+1=4$ is finite. A FIR filter is **always** stable.
+
+**Step 3.** *Transfer function.* $H(z)=1+2z^{-1}+z^{-2}=(1+z^{-1})^2$: two zeros at $z=-1$, poles only at 0.
+
+**Step 4.** *Phase.* 1, 2, 1 is symmetric: **linear phase**.
+
+**Remember.** Gain at DC ($z=1$): 4. At half the sampling rate ($z=-1$): 0. So it is a **low pass**.
 :::
 
 ## The method, slowly
@@ -212,6 +234,13 @@ $X(z)=\dfrac{z}{(z-1)(z-0.6)}$. Where does $x[n]$ settle?
 
 ::: exam
 ROC and stability by assertion-reason, s to z mapping, FIR or IIR methods, circular shift.
+:::
+
+::: shortcut
+- **Final value:** $\lim_{z\to1}(1-z^{-1})X(z)$.
+- **Causal → ROC outside. Anti-causal → inside. Two-sided → ring.**
+- **Causal stable = all poles inside the unit circle.** Look only at the sizes.
+- **Divide long:** the first terms of the sequence come directly from the division.
 :::
 
 ::: mistake

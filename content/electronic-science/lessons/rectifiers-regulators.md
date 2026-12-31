@@ -10,6 +10,13 @@ Four workers do the job, one after another. The **transformer** brings the heigh
 
 ## Half wave rectifier
 
+::: define Rectifier
+Definition: A rectifier is a circuit that converts alternating voltage into pulsating direct voltage by means of diodes.
+Explanation: **Ripple factor** $r=\dfrac{V_{ac}}{V_{dc}}$: 1.21 (half wave), 0.482 (full wave). **Efficiency** at most 40.6% and 81.2%. **PIV**: $V_m$ (half wave, bridge), $2V_m$ (centre tap).
+Simple example: A door that lets people in, but never out.
+Scientific example: 12 V RMS in a bridge: $V_m=17$ V, $V_{dc}=\dfrac{2V_m}\pi=10.8$ V (ideal diodes).
+:::
+
 One diode. Only one half of each cycle passes.
 
 $$V_{dc}=\frac{V_m}{\pi}=0.318V_m\qquad V_{rms}=\frac{V_m}2$$
@@ -57,6 +64,13 @@ If the resistances of source and diode are included: $I_m=\dfrac{V_m}{R_S+R_f+R_
 
 ## Filters
 
+::: define Ripple
+Definition: Ripple is the remaining alternating component in the output voltage of a rectifier.
+Explanation: With a capacitor $V_{r(pp)}\approx\dfrac I{f_rC}$, with $f_r=100$ Hz for full wave in India. A choke filter suits **large** currents, a capacitor filter small ones.
+Simple example: Small waves on a lake that should be flat.
+Scientific example: 100 mA, 1000 µF, 100 Hz: $\dfrac{0.1}{100\times10^{-3}}=1$ V.
+:::
+
 **Capacitor filter:** the capacitor charges to the peak and feeds the load between peaks.
 
 $$V_{r(pp)}=\frac{I_{dc}}{f_rC}\qquad\text{ripple factor}=\frac1{2\sqrt3f_rR_LC}\qquad V_{dc}=V_m-\frac{V_{r(pp)}}2$$
@@ -68,6 +82,13 @@ With a capacitor filter, the PIV of a **half wave** rectifier becomes $2V_m$.
 **Inductor filter:** in series; good for **heavy** loads (large current). **Capacitor:** good for light loads. **LC** and **CLC (π)** filters are better than either. A **bleeder resistor** discharges the capacitor when power is off.
 
 ## Regulators
+
+::: define Line and load regulation
+Definition: Line regulation is the change of the output voltage for a given change of the input voltage. Load regulation is its change between no load and full load.
+Explanation: In per cent: $\dfrac{V_{NL}-V_{FL}}{V_{FL}}\times100$. Ideal: 0.
+Simple example: A good driver keeps his speed uphill and with passengers.
+Scientific example: 12.0 V without load, 11.8 V with full load: $\dfrac{0.2}{11.8}\times100=1.7\%$.
+:::
 
 Two measures:
 
@@ -103,7 +124,17 @@ They need the input about **2 to 3 V above** the output (**dropout voltage**). A
 :::
 
 ::: check A 7805 gets 12 V and gives 1 A. How much heat must it lose?
-$(12-5)\times1=$ **7 W**. That is more than it gives to the load (5 W). A switching supply would waste far less.
+**Idea.** In a series regulator the same current flows through regulator and load. The regulator takes the rest of the voltage.
+
+**Step 1.** Voltage across it: $12-5=7$ V.
+
+**Step 2.** Heat: $P=7\times1=7$ W.
+
+**Step 3.** Load: $5\times1=5$ W. Efficiency: $\dfrac5{12}=42\%$.
+
+[[7 W of heat]]
+
+**Shortcut.** Efficiency of a linear regulator = $\dfrac{V_o}{V_i}$. A 7805 needs at least about 2 V more at its input: 7 V. "78" = positive, "79" = negative, the last digits = volts.
 :::
 
 ## Wave shapers from diodes
@@ -165,6 +196,13 @@ A regulator has 60 dB ripple rejection and gets 1 V ripple. What is left?
 
 ::: exam
 The big table: ripple factor, efficiency, PIV and ripple frequency. Also 78/79 numbers, and which diode conducts for how long (each conducts for half a cycle).
+:::
+
+::: shortcut
+- **Learn one line:** half wave: 0.318, 1.21, 40.6%, $V_m$. Full wave: 0.636, 0.48, 81.2%, $2V_m$ (bridge $V_m$).
+- **Ripple frequency:** half wave 50 Hz, full wave 100 Hz.
+- **RMS × 1.41 = peak. Peak × 0.636 = DC.** So 0.9 × RMS = DC (full wave).
+- **Load ×2 → ripple ×2. C ×2 → ripple half.**
 :::
 
 ::: mistake

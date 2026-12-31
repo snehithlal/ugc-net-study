@@ -8,6 +8,13 @@ A new film or crystal is also a patient. **XRD** shows how its atoms are arrange
 
 ## XRD: how are the atoms arranged?
 
+::: define X-ray diffraction
+Definition: X-ray diffraction (XRD) is a method that finds the crystal structure of a material from the directions in which it reflects X-rays.
+Explanation: **Bragg's law** $n\lambda=2d\sin\theta$: waves from neighbouring planes add only if their path difference is a whole number of wavelengths.
+Simple example: Soldiers in rows: only from certain directions do you look through the lines.
+Scientific example: Cu-Kα has 0.154 nm. A peak at $\theta=14.2°$ gives $d=\dfrac{0.154}{2\sin14.2°}=0.314$ nm: silicon (111).
+:::
+
 X-rays have a wavelength of about 0.1 nm, close to the distance between atoms. So crystal planes reflect them like many mirrors. The reflections add up only at special angles. This is **Bragg's law**:
 
 $$n\lambda=2d\sin\theta$$
@@ -42,6 +49,13 @@ At 10 kV this is only 0.012 nm.
 
 ## SEM: what does the surface look like?
 
+::: define Scanning electron microscope
+Definition: A scanning electron microscope (SEM) forms an image of a surface by scanning it with a focused electron beam and collecting the emitted electrons.
+Explanation: **Secondary** electrons show the shape. **Back-scattered** electrons show heavy and light elements.
+Simple example: A torch moved over a wall in the dark, line by line.
+Scientific example: Resolution about 1 to 10 nm. An insulator must be coated with gold, or it charges.
+:::
+
 The **scanning electron microscope** moves a thin beam (1 to 30 keV) over the sample line by line, like reading a page. The sample gives out signals:
 
 | Signal | Tells |
@@ -56,6 +70,13 @@ The **scanning electron microscope** moves a thin beam (1 to 30 keV) over the sa
 - Needs vacuum.
 
 ## TEM: what is inside?
+
+::: define Transmission electron microscope
+Definition: A transmission electron microscope (TEM) forms an image from electrons that have passed through a very thin specimen.
+Explanation: The specimen must be thinner than about 100 nm. Its electrons have 100 to 300 keV.
+Simple example: Light through a slide in a projector.
+Scientific example: Resolution about 0.1 nm: single rows of atoms.
+:::
 
 The **transmission electron microscope** sends a strong beam (100 to 300 keV) **through** the sample.
 
@@ -75,6 +96,13 @@ The **transmission electron microscope** sends a strong beam (100 to 300 keV) **
 
 ## EDX: which elements?
 
+::: define Energy dispersive X-ray analysis
+Definition: Energy dispersive X-ray analysis (EDX) identifies the elements of a sample from the energies of the X-rays it emits under an electron beam.
+Explanation: The beam knocks out an inner electron, an outer one falls in, and the difference leaves as an X-ray. **Moseley's law**: $\sqrt\nu\propto(Z-b)$.
+Simple example: Each bell has its own tone, so you know the bell without seeing it.
+Scientific example: A line at 1.74 keV means silicon, at 8.05 keV copper.
+:::
+
 **Energy dispersive X-ray analysis** (EDX or EDS) is attached to an SEM or TEM. The beam knocks out an inner electron. An outer electron falls into the gap and an X-ray comes out. Its energy is a **fingerprint** of the element (**Moseley's law**: $\sqrt\nu\propto Z$).
 
 - Gives elements and their approximate percentage (about 0.1 to 1% limit).
@@ -91,11 +119,25 @@ The **transmission electron microscope** sends a strong beam (100 to 300 keV) **
 - **Raman, FTIR:** bonds. **PL:** band gap. **Hall:** carriers.
 
 ::: check You must find the depth profile of boron in silicon at $10^{16}$ cm⁻³. EDX or SIMS?
-**SIMS.** $10^{16}$ in $5\times10^{22}$ is 0.2 ppm. EDX cannot see below about 0.1%.
+**Idea.** Compare the amount with the smallest amount that each method can see.
+
+**Step 1.** Silicon has $5\times10^{22}$ atoms in 1 cm³. Share of boron: $\dfrac{10^{16}}{5\times10^{22}}=2\times10^{-7}=0.2$ ppm.
+
+**Step 2.** EDX sees from about 0.1% = 1000 ppm: 5000 times too little. Boron is also very light. SIMS sees down to ppb and removes layer after layer.
+
+**Answer.** **SIMS.**
+
+**Easy way to remember.** Crystal structure: XRD. Shape of a surface: SEM, AFM. Rows of atoms: TEM. Elements: EDX, XPS. Depth profile of dopants: **SIMS**.
 :::
 
 ::: exam
 Match the technique with what it tells, Bragg's law numbers, the thin sample needed for TEM, and "EDX gives elements, not structure".
+:::
+
+::: shortcut
+- **Bragg uses θ, the plot shows 2θ.** Halve it first.
+- **Cubic:** $d=\dfrac a{\sqrt{h^2+k^2+l^2}}$. (111): $\dfrac a{1.732}$.
+- **Broad peak = small grains** (Scherrer: $\dfrac{0.9\lambda}{\beta\cos\theta}$).
 :::
 
 ::: mistake

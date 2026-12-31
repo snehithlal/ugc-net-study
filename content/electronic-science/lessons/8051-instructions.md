@@ -8,6 +8,13 @@ The 8051 finds its data in these same five ways. They are the **addressing modes
 
 ## Addressing modes
 
+::: define Addressing modes of the 8051
+Definition: The addressing mode is the way in which an instruction gives its operand: immediate, register, direct, register indirect, or indexed.
+Explanation: `MOV A,#25H` (the number), `MOV A,25H` (the content of 25H), `MOV A,@R0` (R0 points), `MOVC A,@A+DPTR` (table in ROM). Only **R0** and **R1** can point.
+Simple example: Money in the hand, money in drawer 25, a note that tells the drawer.
+Scientific example: Forgetting `#` is the most common mistake: 25H becomes an address.
+:::
+
 | Mode | Example | Where is the data? |
 |---|---|---|
 | **Immediate** | `MOV A,#25H` | in the instruction (sign **#**) |
@@ -93,7 +100,15 @@ The indirect mode lets one line reach five places.
 **Machine cycle** = 12 clocks. Most instructions take 1, jumps 2, and **MUL and DIV take 4**.
 
 ::: check What is A after `MOV A,#3CH` and `SWAP A`?
-**C3H.** The two halves change places.
+**Idea.** `SWAP A` exchanges the two halves (nibbles) of the accumulator. Each hex digit is one nibble.
+
+**Step 1.** 3CH = 0011 1100. High half 3, low half C.
+
+**Step 2.** Change places: 1100 0011.
+
+**Answer.** A = **C3H**.
+
+**Shortcut.** Just write the two hex digits the other way round. `SWAP A` is the same as four times `RL A`, and it changes no flags.
 :::
 
 ## The method, slowly
@@ -161,6 +176,13 @@ A = 25H, R0 = 10H, and the carry is 1. What is A after `SUBB A,R0`?
 
 ::: exam
 Match each mode with its example, results of MUL and DIV, which memory MOVX and MOVC use, bytes of DB, and small programs.
+:::
+
+::: shortcut
+- **`MUL AB`: low byte in A, high byte in B. `DIV AB`: quotient in A, remainder in B.**
+- **`ANL` clears bits, `ORL` sets bits, `XRL` turns bits.**
+- **`DJNZ` with 0 → 256 rounds.**
+- **`SJMP` −128 to +127, `AJMP` 2 KB, `LJMP` 64 KB.**
 :::
 
 ::: mistake

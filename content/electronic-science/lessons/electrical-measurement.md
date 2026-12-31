@@ -8,6 +8,13 @@ So a voltmeter, connected **across**, must have a huge resistance and take almos
 
 ## Meters with a pointer
 
+::: define PMMC instrument
+Definition: A permanent magnet moving coil (PMMC) instrument measures direct current by the torque on a coil in the field of a permanent magnet.
+Explanation: $T=NBAI$, scale **uniform**. It shows the average, so 0 for pure AC. **Moving iron** meters show RMS, with a crowded scale, for AC and DC.
+Simple example: A compass needle turned by the current.
+Scientific example: Sensitivity $\dfrac1{I_{fs}}$: 50 µA gives 20 kΩ/V.
+:::
+
 | Type | Reads | Scale | For |
 |---|---|---|---|
 | **PMMC (d'Arsonval)** | **average** | **even** | **DC only**; most accurate |
@@ -21,6 +28,13 @@ So a voltmeter, connected **across**, must have a huge resistance and take almos
 PMMC torque: $T=NBAI$. Three torques: **deflecting, controlling** (spring), **damping** (eddy currents, air).
 
 ## Making the range larger
+
+::: define Shunt and multiplier
+Definition: A shunt is a low resistance in parallel with a meter that extends its current range. A multiplier is a high resistance in series that extends its voltage range.
+Explanation: $R_{sh}=\dfrac{R_m}{n-1}$ and $R_s=(n-1)R_m$, where $n$ is how many times the range grows.
+Simple example: A side road for most of the cars.
+Scientific example: 100 Ω, 1 mA to 10 mA: $\dfrac{100}9=11.1$ Ω.
+:::
 
 {{fig:meter-range}}
 
@@ -51,6 +65,13 @@ $$R_{sh}=\frac{R_m}{n-1}\ \text{(parallel, ammeter)}\qquad R_s=R_m(n-1)\ \text{(
 For large AC: **current transformer** (secondary must **never be open**) and **potential transformer**.
 
 ## Power and energy
+
+::: define Two wattmeter method
+Definition: The two wattmeter method measures the total power of a three-phase load with only two wattmeters.
+Explanation: $P=W_1+W_2$ and $\tan\phi=\sqrt3\,\dfrac{W_1-W_2}{W_1+W_2}$.
+Simple example: Three children on the scale, but two weighings are enough.
+Scientific example: Power factor 0.5: one shows 0. Below 0.5: one shows negative.
+:::
 
 $$P=VI\cos\phi\quad Q=VI\sin\phi\ (\text{VAR})\quad S=VI\ (\text{VA})$$
 
@@ -87,6 +108,13 @@ $$P=W_1+W_2\qquad\tan\phi=\sqrt3\,\frac{W_1-W_2}{W_1+W_2}$$
 
 ## Errors
 
+::: define Accuracy and precision
+Definition: Accuracy is the closeness of a measured value to the true value. Precision is the closeness of repeated measurements to each other.
+Explanation: **Gross**, **systematic** (can be corrected) and **random** errors (mean and standard deviation). Resolution = smallest change that is shown.
+Simple example: Arrows near the centre, and arrows near each other.
+Scientific example: True 100 V, readings 103.1, 103.0, 103.1: precise, not accurate.
+:::
+
 - **Accuracy:** near the truth. **Precision:** repeats itself. **Resolution:** smallest change shown.
 - **Gross** (human), **systematic** (instrument, environment), **random** (statistics).
 - Error given as **% of full scale**: at low readings it is relatively large.
@@ -104,7 +132,15 @@ $$P=W_1+W_2\qquad\tan\phi=\sqrt3\,\frac{W_1-W_2}{W_1+W_2}$$
 **Combining errors:** products and quotients: relative errors add. Power $x^n$: $n$ times.
 
 ::: check A PMMC voltmeter is connected to 230 V AC mains. What does it show?
-**Zero** (the pointer shivers): the average of a sine wave is zero.
+**Idea.** In a PMMC meter the torque is proportional to the current **at each moment**. The heavy pointer shows the average.
+
+**Step 1.** In the positive half the coil is pushed to the right, in the negative half to the left, 50 times in a second.
+
+**Step 2.** The average of a full sine is 0.
+
+[[It shows 0]]
+
+**Easy way to remember.** PMMC: **average**, only DC. Moving iron, dynamometer, thermocouple, electrostatic: **RMS**, AC and DC. PMMC with a full-wave rectifier: shows $1.11\times$ average, right only for a sine.
 :::
 
 ## What the papers keep asking
@@ -180,6 +216,13 @@ Two 100 kΩ resistors are in series on 100 V. A voltmeter of 1 kΩ/V on its 50 V
 
 ::: exam
 What each meter reads, shunt and multiplier values, two-wattmeter readings at pf 0.5, full-scale error.
+:::
+
+::: shortcut
+- **Range ×n:** shunt $\dfrac{R_m}{n-1}$, multiplier $(n-1)R_m$.
+- **Series resistance quickly:** (Ω/V) × range. 20 kΩ/V × 10 V = 200 kΩ in total.
+- **Limiting error at a smaller reading grows:** 1% of 100 V at 50 V: 2%.
+- **Product or quotient → add the % errors.** Square → double it.
 :::
 
 ::: mistake

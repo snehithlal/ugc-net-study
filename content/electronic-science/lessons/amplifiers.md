@@ -8,6 +8,13 @@ This is the most important idea here: an amplifier does not create energy. It us
 
 ## Three configurations of a BJT
 
+::: define Amplifier
+Definition: An amplifier is a circuit that increases the power of a signal, with energy taken from a DC supply, without changing its shape.
+Explanation: **CE:** voltage and current gain, phase turned by 180°. **CB:** no current gain, low input resistance, good at high frequency. **CC** (emitter follower): voltage gain about 1, high input and low output resistance.
+Simple example: A small lever moves a large gate; the river gives the force.
+Scientific example: For impedance matching choose CC, for largest power gain CE.
+:::
+
 | | CE | CB | CC (emitter follower) |
 |---|---|---|---|
 | Input / output | base / collector | emitter / collector | base / emitter |
@@ -45,6 +52,13 @@ $$r_e=\frac{26\text{ mV}}{I_E}\qquad g_m=\frac{I_C}{V_T}=\frac1{r_e}\qquad r_\pi
 
 ## Several stages
 
+::: define Multistage amplifier
+Definition: A multistage amplifier is a chain of amplifier stages in which the output of each stage drives the next.
+Explanation: Gains **multiply** (dB add), but the bandwidth shrinks: $f_H'=f_H\sqrt{2^{1/n}-1}$.
+Simple example: Whispering through a chain of people with louder and louder voices.
+Scientific example: Two equal stages of 20 dB: 40 dB = 100 times. $f_H'=0.64f_H$.
+:::
+
 Total gain = **product** of gains, or **sum** of dB. Bandwidth becomes **smaller**:
 
 $$f_H'=f_H\sqrt{2^{1/n}-1}\qquad f_L'=\frac{f_L}{\sqrt{2^{1/n}-1}}$$
@@ -63,6 +77,13 @@ For $n=2$: 0.644. For $n=3$: 0.51.
 
 ## Frequency response
 
+::: define Bandwidth and gain-bandwidth product
+Definition: The bandwidth of an amplifier is the difference between its upper and lower cut-off frequencies, at which the gain has fallen to 70.7% of its middle value.
+Explanation: Low end: coupling and bypass capacitors. High end: internal capacitances and the **Miller effect**, $C_{in}=C_f(1+|A_v|)$.
+Simple example: The ear hears from 20 Hz to 20 kHz: that is its bandwidth.
+Scientific example: $C_f=2$ pF and gain −50: $2\times51=102$ pF at the input.
+:::
+
 {{fig:amp-response}}
 
 - **Low frequency** fall: **coupling and bypass capacitors**.
@@ -74,6 +95,13 @@ For $n=2$: 0.644. For $n=3$: 0.51.
 Transistor limits: $f_T=\beta f_\beta=\dfrac{g_m}{2\pi(C_\pi+C_\mu)}$. $f_T$ is where the CE current gain falls to 1.
 
 ## Classes of power amplifiers
+
+::: define Power amplifier classes
+Definition: The class of a power amplifier says for which part of the input cycle the transistor conducts: class A 360°, class B 180°, class AB a little more than 180°, class C less than 180°.
+Explanation: Best efficiency: A 25% (50% with transformer), B 78.5%, C above 90%. Class B has **crossover distortion**; AB cures it.
+Simple example: A worker who works all day, half a day, or only for short moments.
+Scientific example: Class C is used with a tuned circuit in radio transmitters, never for sound.
+:::
 
 The class says for how much of each cycle the transistor conducts.
 
@@ -105,7 +133,15 @@ The class says for how much of each cycle the transistor conducts.
 **Distortion:** harmonic (new frequencies that are multiples), intermodulation (sums and differences), phase, frequency. $THD=\sqrt{D_2^2+D_3^2+\dots}$.
 
 ::: check Your phone charger's earphone amplifier must save battery. Would class A be a good choice?
-**No.** It takes full current even in silence. Class D or AB is used.
+**Idea.** Look at the current when there is **no** sound.
+
+- Class A: the transistor always conducts, even in silence. At best 25% efficiency (50% with a transformer).
+- Class AB: only a small resting current, up to about 78%.
+- Class D: switches fully on and off, above 90%.
+
+**Answer.** **No.** Take class D (or AB).
+
+**Remember.** A → 360°, B → 180°, AB between, C below 180°. Less conduction angle: more efficiency, more distortion.
 :::
 
 ## What the papers keep asking
@@ -176,6 +212,13 @@ Audio → **comparator** (compares it with a sawtooth and makes pulses of differ
 
 ::: exam
 Which configuration has which property, order of gains, the efficiency of each class, and crossover distortion.
+:::
+
+::: shortcut
+- **CE gain at once:** $-\dfrac{R_C}{r_e}$; without bypass capacitor $\approx-\dfrac{R_C}{R_E}$.
+- **$r_e=\dfrac{26\text{ mV}}{I_E}$**, $g_m=40I_C$ (1 mA → 40 mS).
+- **One coupling pole:** −3 dB and 45° at the limit frequency.
+- **Darlington:** $\beta_1\beta_2$, input drop 1.4 V.
 :::
 
 ::: mistake

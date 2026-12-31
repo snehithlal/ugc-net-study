@@ -67,6 +67,13 @@ A file of 60 MB comes over a line of 8 Mbps. How long does it take?
 
 ## Counting with two fingers
 
+::: define Bit and byte
+Definition: A bit is the smallest unit of information, with the value 0 or 1. A byte is a group of 8 bits.
+Explanation: 1 KB = 1024 bytes, then MB, GB, TB, PB, each 1024 times larger. $n$ bits give $2^n$ different values.
+Simple example: One yes-or-no answer, and a row of eight.
+Scientific example: One byte: $2^8=256$ values. 1101₂ = 8 + 4 + 0 + 1 = 13.
+:::
+
 We have ten digits (0 to 9). A computer has two: 0 and 1. This is **binary**.
 
 The places are worth 1, 2, 4, 8, 16, 32 … (from right to left, always double).
@@ -94,6 +101,13 @@ So 8, 4, 1 yes, and 2 no: $\mathbf{1101}$.
 **Hexadecimal** has 16 digits: 0 to 9, then A = 10, B = 11, C = 12, D = 13, E = 14, F = 15. $(2A)_{16}=2\times16+10=\mathbf{42}$.
 
 ## Inside a computer
+
+::: define CPU, RAM and ROM
+Definition: The CPU is the part of a computer that executes instructions. RAM is the volatile working memory. ROM is the non-volatile memory with the start program.
+Explanation: Order of speed: registers, **cache**, RAM, SSD, hard disk. Size grows in the opposite direction.
+Simple example: The cook, the kitchen table, and the recipe fixed to the wall.
+Scientific example: Power cut: the unsaved letter in RAM is lost, the file on the disk stays.
+:::
 
 - **CPU** = **ALU** (calculates) + **CU** (controls) + registers. Speed in GHz.
 - **Primary memory:** **RAM** (volatile: forgets without power), **ROM** (keeps: BIOS). **Cache:** small and very fast.
@@ -140,6 +154,13 @@ You write a letter, and somebody in another town gets it. What do you need?
 
 ## Networks and the internet
 
+::: define Internet
+Definition: The internet is a worldwide network of computer networks that exchange data by the protocol family TCP/IP.
+Explanation: The **World Wide Web** is only one service on it. **IP address** = address of a device, **DNS** = turns names into IP addresses, **URL** = address of a page. LAN < MAN < WAN.
+Simple example: The road network; the web is one kind of traffic on it.
+Scientific example: `https`: port 443, encrypted. `http`: 80. Mail: SMTP sends, POP3 and IMAP fetch.
+:::
+
 - **PAN < LAN < MAN < WAN.** **Intranet** = private internet of an organisation; **extranet** = opened to partners.
 - **Internet** = network of networks (from **ARPANET**, 1969). **WWW** = the pages on it. Not the same!
 - **URL** (address), **HTTP/HTTPS** (S = secure), **HTML** (language of pages), **DNS** (name → number), **IP** address (IPv4 32 bits, IPv6 128), **ISP**, **FTP** (files).
@@ -167,10 +188,21 @@ You write a letter, and somebody in another town gets it. What do you need?
 - **DoS:** a thousand people stand at the counter and buy nothing, so real customers cannot come in.
 
 ::: check Your cousin gets a mail: "You have won a car. Click here and enter your card number." What is it?
-**Phishing.** A false message fishes for secrets.
+**Idea.** Look at what the mail wants: a **secret** (card number), by a **false** promise.
+
+**Answer.** **Phishing.**
+
+**Remember the difference.** Spam: unwanted advertisement. Phishing: false message that fishes for secrets. Vishing: by voice call. Smishing: by SMS. Pharming: a false website although the address was typed correctly.
 :::
 
 ## Safety
+
+::: define Malware
+Definition: Malware is software written to damage, disturb or spy on a computer system.
+Explanation: **Virus**: attaches itself to a file. **Worm**: spreads alone. **Trojan**: hides in a useful program. **Ransomware**: locks data for money. **Spyware**: watches. **Phishing** is not malware but a false message.
+Simple example: A germ, a self-moving germ, a wooden horse.
+Scientific example: "Your files are encrypted, pay in Bitcoin": ransomware.
+:::
 
 | Danger | What it is |
 |---|---|
@@ -229,7 +261,15 @@ Protection: strong password, two-factor login, updates, backup, antivirus. **Coo
 Kinds: **G2C** (citizens), **G2B** (business), **G2G**, **G2E** (employees). **Digital India** (2015), **UMANG** (many services in one app), **Aadhaar**, UPI, **e-Office**, CSC (common service centres), MyGov.
 
 ::: check You send a mail to ten strangers and do not want them to see each other's addresses. Which field?
-**Bcc.**
+**Idea.** Three fields:
+
+- **To:** the main receivers, seen by all.
+- **Cc** (carbon copy): for information, seen by all.
+- **Bcc** (blind carbon copy): nobody sees them.
+
+**Answer.** **Bcc.**
+
+**Remember.** B = **b**lind.
 :::
 
 ## What the papers keep asking
@@ -369,6 +409,13 @@ A1 = 4, A2 = 9, A3 = 6 and B1 = 10, B2 = 20, B3 = 30. What does `=SUMIF(A1:A3,">
 
 ::: exam
 Full forms, unit order (KB to YB), RAM and ROM, which protocol sends mail, scheme and purpose, virus or worm.
+:::
+
+::: shortcut
+- **KB → MB → GB → TB → PB → EB: each ×1024.**
+- **Binary place values:** 16 8 4 2 1. Last digit 1 → odd number.
+- **SMTP Sends. POP and IMAP Pull.**
+- **SWAYAM: courses. SWAYAM Prabha: TV. NDL: library. DIKSHA: school. ShodhGanga: theses.**
 :::
 
 ::: mistake

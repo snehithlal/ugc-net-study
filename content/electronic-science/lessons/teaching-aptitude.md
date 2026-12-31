@@ -27,7 +27,15 @@ Imagine that you teach a small girl to make tea.
 In which way has she **learned**? In the third. Nothing else in this lesson is more important. *Learning means that something in the learner has changed and stays changed.* If nothing has changed in the learner, there was talking, but no teaching.
 
 ::: check A teacher explained a chapter very well. Nobody asked anything, and next week nobody knows it. Was it good teaching?
-It was good **speaking**. Teaching is measured by what the **learner** can do afterwards.
+**Idea.** Teaching is judged by the learner, not by the speaker.
+
+**Step 1.** Nobody asked: no **feedback**. The teacher did not know whether they followed.
+
+**Step 2.** Next week nobody knows it: no lasting change, so no learning.
+
+**Answer.** It was good **speaking**, not good teaching.
+
+**In the exam.** If the options are "clear voice", "much content", "students can do it alone", take the one about the **student**.
 :::
 
 **The words of the exam for this scene:**
@@ -39,6 +47,13 @@ It was good **speaking**. Teaching is measured by what the **learner** can do af
 **Before, during, after.** You buy the milk (before). You make tea together (during). In the evening you think: "Next time less sugar" (after). These are the three phases: **pre-active**, **interactive**, **post-active**.
 
 ## What teaching is
+
+::: define Teaching
+Definition: Teaching is a planned, purposeful interaction between teacher and learner that is meant to bring about learning, that is a lasting change in the learner's behaviour.
+Explanation: Three variables: the **teacher** is the independent variable, the **student** the dependent variable, and content and method are the **intervening** variables. Teaching is a process; learning is its result.
+Simple example: A person who sells is a seller only if somebody buys. So it is with teaching and learning.
+Scientific example: A teacher shows a lens experiment, asks questions and lets the students measure. Afterwards they can find a focal length alone: teaching has led to learning.
+:::
 
 Teaching is a **planned, two-way activity** that brings a lasting change in the learner's behaviour, meaning knowledge, skill or attitude.
 
@@ -83,6 +98,13 @@ Go up the stairs and watch two people: the **teacher** speaks less and less, the
 
 ## Three levels of teaching
 
+::: define Levels of teaching
+Definition: Memory level (Herbart) aims at recall of facts. Understanding level (Morrison) aims at seeing relations and using them. Reflective level (Hunt) aims at solving problems by one's own thinking.
+Explanation: The activity of the student rises from level to level. At the reflective level the teacher is most democratic.
+Simple example: Knowing the recipe by heart, knowing why the dough rises, and inventing a new bread.
+Scientific example: "State Ohm's law." "Explain why the lamp glows less." "Plan the wiring of your house."
+:::
+
 {{fig:teaching-levels}}
 
 | | Memory | Understanding | Reflective |
@@ -125,6 +147,13 @@ And not all learning is in the head. When a child learns to **respect** trees, i
 
 ## Bloom's taxonomy
 
+::: define Bloom's taxonomy
+Definition: Bloom's taxonomy is a classification of learning aims into three domains: cognitive (thinking), affective (feeling) and psychomotor (skills), each ordered from simple to complex.
+Explanation: Cognitive, revised (2001): Remember, Understand, Apply, Analyse, Evaluate, **Create**. In the old form (1956) the top was Evaluation.
+Simple example: First you walk, then run, then dance.
+Scientific example: "Compare two teaching methods" = Analyse. "Judge which is better, with reasons" = Evaluate. "Design a new one" = Create.
+:::
+
 Learning happens in three **domains**: **cognitive** (head), **affective** (heart), **psychomotor** (hand).
 
 The cognitive levels (revised in 2001), from low to high:
@@ -144,7 +173,17 @@ In the original 1956 version, the top was *Evaluation*, just above *Synthesis*.
 **Vygotsky and the bicycle.** A boy cannot ride alone, but he can ride while you hold the seat. This space between "alone" and "with help" is the **zone of proximal development**. Your hand on the seat is **scaffolding**. A good teacher does two things: she holds the seat, and she **lets go** at the right moment.
 
 ::: check A girl can already do all sums on the page alone. Is this page in her zone of proximal development?
-No, it is too easy. Things she can never do, even with help, are also outside. The zone is in the middle: *hard, but possible with help*.
+**Idea.** Vygotsky's **ZPD** is the distance between what a learner can do alone and what she can do with help.
+
+| Task | Zone |
+|---|---|
+| She can do it alone | below, too easy |
+| **She can do it with help** | **ZPD: teach here** |
+| She cannot do it even with help | above, too hard |
+
+**Answer.** **No.** The page is too easy.
+
+**Remember.** The help is called **scaffolding**. It is taken away step by step, like the frame around a finished house.
 :::
 
 ## Learners
@@ -249,7 +288,15 @@ Two more scenes:
 - One guest is always ill after dinner. You search for the reason: **diagnostic**.
 
 ::: check You give a small quiz in the middle of a chapter, only to see what to explain again. No marks. Which kind?
-**Formative**: the soup is still on the fire.
+**Idea.** Ask two questions: **when** and **what for**?
+
+**Step 1.** When? In the middle of the chapter.
+
+**Step 2.** What for? To see what to explain again, not to grade.
+
+**Answer.** **Formative** evaluation.
+
+**Easy way to remember.** **Form**ative **form**s the learning. **Sum**mative **sum**s it up. Before the start: placement. To find the cause of trouble: diagnostic.
 :::
 
 **Two ways to give a mark.**
@@ -267,6 +314,13 @@ Two more scenes:
 :::
 
 ## Evaluation
+
+::: define Evaluation
+Definition: Evaluation is the systematic process of judging how far the aims of teaching have been reached, on the basis of evidence.
+Explanation: **Formative**: during teaching, to improve. **Summative**: at the end, to grade. **Diagnostic**: to find the cause of difficulties. **Norm-referenced** compares with others, **criterion-referenced** with a fixed standard.
+Simple example: The cook tastes the soup (formative), the guest tastes it (summative).
+Scientific example: UGC NET itself is summative and, by its cut-off from ranks, norm-referenced. A driving test is criterion-referenced.
+:::
 
 | Type | When | Why |
 |---|---|---|
@@ -404,6 +458,12 @@ Planning (before class) → warm-up question → new content → practice → fe
 **Diversity in the class.** Pupils differ in language, culture, ability and home. **Inclusive** teaching uses it as a strength: different examples, mixed groups, respect for all cultures. **Digital divide:** some have devices and internet, others have not.
 
 **Asking questions** should be encouraged: questions wake curiosity. Steady criticism does the opposite.
+
+::: shortcut
+- **Best answer = the one in which the student acts.** Next best: asks, discovers, discusses. Weakest: dictates, punishes.
+- **During → formative, end → summative, before → placement, cause → diagnostic.**
+- **Two options good for the teacher, one for the learner?** Take the learner.
+:::
 
 ::: mistake
 - **Formative and summative swapped.** *Formative* forms the learner, while it is still going on.

@@ -8,6 +8,13 @@ That language is a **hardware description language (HDL)**. It looks like a C pr
 
 ## The two languages
 
+::: define Hardware description language
+Definition: A hardware description language (HDL) is a language that describes the structure and behaviour of digital circuits as text.
+Explanation: Its statements work **at the same time** (concurrent), unlike the lines of an ordinary program. VHDL: strongly typed, from Ada. Verilog: similar to C.
+Simple example: A plan of a house, not a recipe.
+Scientific example: VHDL: `entity` = the pins, `architecture` = the inside.
+:::
+
 | | VHDL | Verilog |
 |---|---|---|
 | Began | US Department of Defense, 1980s | Gateway, 1984 |
@@ -96,6 +103,13 @@ always @(posedge clk or posedge rst)
 
 ## Synthesis and simulation
 
+::: define Synthesis and simulation
+Definition: Simulation tests the behaviour of a described circuit on a computer. Synthesis translates the description into a netlist of real gates.
+Explanation: Not everything that can be simulated can be synthesised: delays such as `#10` or `after 10 ns` cannot.
+Simple example: Testing a plan on paper, and building the house.
+Scientific example: An `if` without `else` in combinational code makes an unwanted **latch**.
+:::
+
 - **Testbench:** code that gives inputs and checks outputs. It has no ports and is not made into hardware.
 - **Synthesisable** code can become gates. Delays (`#10`, `wait for 10 ns`), `initial` (in most ASIC flows) and file reading cannot.
 - **Accidental latch:** if a combinational `if` has no `else`, or a `case` misses a value, the output must be remembered, so the tool adds a **latch**. Always give a value for every path.
@@ -103,7 +117,15 @@ always @(posedge clk or posedge rst)
 {{fig:hdl-flow}}
 
 ::: check What hardware does `assign y = a ^ b ^ c;` make?
-Two XOR gates: the **sum output of a full adder**.
+**Idea.** In Verilog `^` means XOR.
+
+**Step 1.** `a ^ b`: the first XOR gate.
+
+**Step 2.** The result `^ c`: the second XOR gate.
+
+**Answer.** Two XOR gates: the **sum** of a full adder (a 3-bit odd parity checker).
+
+**Remember.** Verilog: `&` AND, `|` OR, `~` NOT, `^` XOR. The carry would be `(a&b)|(c&(a^b))`.
 :::
 
 ## Also asked in the exam
@@ -116,6 +138,12 @@ Two XOR gates: the **sum output of a full adder**.
 
 ::: exam
 Entity against architecture, signal against variable, blocking against non-blocking, modelling styles, and reading a small piece of code.
+:::
+
+::: shortcut
+- **`<=` with a clock, `=` for combinational.**
+- **Rising edge:** Verilog `posedge clk`, VHDL `rising_edge(clk)`.
+- **Signal in VHDL: changes at the end of the process. Variable: at once.**
 :::
 
 ::: mistake

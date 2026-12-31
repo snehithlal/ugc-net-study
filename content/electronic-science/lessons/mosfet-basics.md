@@ -8,11 +8,25 @@ The islands are the **source** and the **drain**. The flag is the **gate voltage
 
 ## Structure
 
+::: define MOSFET
+Definition: A MOSFET is a field effect transistor whose gate is separated from the channel by a thin insulating oxide layer.
+Explanation: Gate, oxide and silicon form a capacitor. The gate voltage draws carriers to the surface and so makes the channel. Practically no DC current flows into the gate.
+Simple example: A magnet under the table moves iron powder, without touching it.
+Scientific example: The input resistance is $10^{12}$ Ω and more. That is why a chip can hold billions of them.
+:::
+
 An n-channel MOSFET starts with p-type silicon. Two n⁺ islands are made in it: source and drain. Between them, on the surface, lies a very thin layer of SiO₂, and on top of it the gate.
 
 **M-O-S** = Metal, Oxide, Semiconductor. The gate is insulated, so the gate current is practically zero and the input resistance is $10^{12}$ Ω or more. The fourth terminal is the **body** (substrate).
 
 ## Three things the surface can do
+
+::: define Accumulation, depletion and inversion
+Definition: These are the three states of the surface under the gate. Accumulation: majority carriers gather there. Depletion: free carriers are pushed away. Inversion: minority carriers become more numerous at the surface than the majority carriers in the bulk.
+Explanation: Strong inversion begins when the surface potential is $2\phi_F$. The gate voltage needed for it is the **threshold voltage**.
+Simple example: First the locals fill the square, then they are sent away, then strangers fill it.
+Scientific example: On p-type silicon with $10^{16}$ cm⁻³: $\phi_F=0.026\ln\dfrac{10^{16}}{1.5\times10^{10}}=0.35$ V, so inversion begins at a surface potential of 0.70 V.
+:::
 
 Raise the gate voltage slowly from negative to positive (p-type body):
 
@@ -23,6 +37,13 @@ Raise the gate voltage slowly from negative to positive (p-type body):
 The gate voltage at which strong inversion begins is the **threshold voltage** $V_T$.
 
 ## Four kinds of MOSFET
+
+::: define Enhancement and depletion mode
+Definition: In an enhancement mode MOSFET no channel exists at zero gate voltage; the gate voltage must create it. In a depletion mode MOSFET a channel exists already at zero gate voltage; the gate voltage can remove it.
+Explanation: So the first is normally **off**, the second normally **on**.
+Simple example: A door that is closed until you push, and one that is open until you close it.
+Scientific example: All modern CMOS chips use enhancement mode transistors.
+:::
 
 | Type | Channel at $V_{GS}=0$? | Turns on when |
 |---|---|---|
@@ -92,7 +113,15 @@ As a switch, its **on-resistance** is $R_{on}=\dfrac{1}{\mu_nC_{ox}\frac WLV_{ov
 :::
 
 ::: check Why must you never touch the gate pin of a bare MOSFET?
-The oxide is only a few nanometres thick. **Static charge** from your finger can reach hundreds of volts and punch through it. Chips have protection diodes at their pins for this reason.
+**Idea.** The gate is a tiny capacitor: $V=\dfrac QC$. A very small $C$ means a large $V$ from a small charge.
+
+**Step 1.** Numbers: 0.1 nC on 1 pF gives $V=\dfrac{10^{-10}}{10^{-12}}=100$ V.
+
+**Step 2.** SiO₂ breaks at about 10 MV/cm = 1 V for each nm. An oxide of 5 nm dies at 5 V.
+
+**Answer.** **Static charge** from your finger punches through the oxide for ever.
+
+**Remember.** So chips have protection diodes, and are sold in conducting foam. The high input resistance is the reason: the charge cannot leak away.
 :::
 
 ## What the papers keep asking
@@ -178,6 +207,12 @@ How do you see from the symbol whether a MOSFET is enhancement or depletion, and
 
 ::: exam
 Choosing the region is half of the marks. Other favourites: enhancement or depletion type, the body effect, and why input resistance is so high. The physics of $V_T$ and the CMOS inverter are in Unit 2.
+:::
+
+::: shortcut
+- **$V_{GS}-V_T$ twice as large → $I_D$ four times** in saturation, twice in the linear region.
+- **nMOS on p-substrate, pMOS on n-substrate.** Channel always the opposite of the substrate.
+- **C-V curve:** at high frequency the capacitance stays low in inversion; at low frequency it comes back to $C_{ox}$.
 :::
 
 ::: mistake

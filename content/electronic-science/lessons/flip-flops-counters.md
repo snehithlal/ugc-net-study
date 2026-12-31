@@ -8,6 +8,13 @@ They had built the first electronic thing that could **remember**. One push: lef
 
 ## The big idea
 
+::: define Flip-flop
+Definition: A flip-flop is a bistable circuit with two stable states that stores one bit and changes its state only at a clock edge.
+Explanation: A **latch** is sensitive to the level, a flip-flop to the **edge** of the clock.
+Simple example: A light switch stays where you leave it.
+Scientific example: SR: $Q^+=S+\bar RQ$ with $SR=0$. JK: $Q^+=J\bar Q+\bar KQ$. D: $Q^+=D$. T: $Q^+=T\oplus Q$.
+:::
+
 ::: idea
 A logic gate forgets as soon as the input changes. A **flip-flop remembers one bit**, like a light switch that stays where you left it.
 
@@ -54,11 +61,25 @@ Sometimes we know the change we want and need the inputs. $\times$ means "does n
 
 ## Race-around
 
+::: define Race-around condition
+Definition: The race-around condition is the uncontrolled repeated toggling of a level-triggered JK flip-flop with J = K = 1 while the clock is high.
+Explanation: It happens when the clock pulse is longer than the propagation delay. Cures: **edge triggering** or **master-slave**.
+Simple example: A door that swings to and fro as long as you hold the button.
+Scientific example: Delay 20 ns, pulse 100 ns: about 5 changes, and nobody knows the last state.
+:::
+
 In a **level-triggered** JK with $J=K=1$, the output toggles, feeds back and toggles again for as long as the clock is high. The final value is a matter of luck. This is **race-around**.
 
 Three cures: a **master-slave** flip-flop, **edge triggering**, or a clock pulse shorter than the propagation delay.
 
 ## Ripple counters
+
+::: define Asynchronous (ripple) counter
+Definition: In a ripple counter only the first flip-flop gets the clock; each other flip-flop is clocked by the output of the one before.
+Explanation: The delays **add**: $f_{max}=\dfrac1{n\,t_{pd}}$.
+Simple example: Falling dominoes.
+Scientific example: 5 flip-flops of 20 ns: $\dfrac1{100\text{ ns}}=10$ MHz.
+:::
 
 Only the first flip-flop gets the clock. Each output clocks the next one. Every stage divides the frequency by 2.
 
@@ -81,6 +102,13 @@ $$f_{max}=\frac{1}{n\,t_{pd}}$$
 
 ## Synchronous counters
 
+::: define Synchronous counter
+Definition: In a synchronous counter all flip-flops get the same clock and change at the same time.
+Explanation: $f_{max}=\dfrac1{t_{pd}+t_{gate}}$, independent of the number of bits.
+Simple example: A dance group that moves on the same beat.
+Scientific example: The same 5 flip-flops with one gate of 10 ns: $\dfrac1{30\text{ ns}}=33$ MHz.
+:::
+
 All flip-flops share the **same clock**, so they change together. A flip-flop toggles only when all lower bits are 1.
 
 $$f_{max}=\frac{1}{t_{pd}+t_{gate}}$$
@@ -95,6 +123,13 @@ It does not get slower as you add stages (with parallel carry gates), but it nee
 | False states in between | yes (glitches) | largely avoided |
 
 ## Modulus: how many states?
+
+::: define Modulus of a counter
+Definition: The modulus of a counter is the number of different states through which it passes before it repeats.
+Explanation: $n$ flip-flops allow at most $2^n$ states. The output frequency is clock ÷ modulus.
+Simple example: A clock face has modulus 12.
+Scientific example: Mod-60 needs 6 flip-flops ($2^6=64$).
+:::
 
 A **mod-N** counter has N states and divides the clock by N. It needs the smallest $n$ with
 
@@ -177,6 +212,13 @@ So it goes 0, 1, 0, 1...: it **divides by 2**. Use this way of thinking for ever
 A 10 MHz clock goes through a mod-10, a mod-16 and a mod-5 counter. What comes out?
 ---
 Counters in a chain multiply: $10\times16\times5=800$. $10\text{ MHz}/800=\mathbf{12.5\ kHz}$.
+:::
+
+::: shortcut
+- **T = 1 → frequency ÷2.** $n$ of them ÷$2^n$.
+- **mod M needs $n$ with $2^n\ge M$.** mod-100 → 7.
+- **Cascade: moduli multiply.** mod-6 × mod-10 = mod-60.
+- **JK → T: join J and K. JK → D: K = $\bar J$.**
 :::
 
 ::: mistake

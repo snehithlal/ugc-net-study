@@ -96,7 +96,17 @@ A **commission** is a group of wise people. The government asks them a question,
 | **Kasturirangan** (2019) | wrote the draft for **NEP 2020** |
 
 ::: check Which commission spoke about the whole of education, from the first class to the university?
-**Kothari**, 1964 to 1966.
+**Idea.** Sort the commissions by their level of education.
+
+| Commission | Level |
+|---|---|
+| Radhakrishnan (1948–49) | universities |
+| Mudaliar (1952–53) | secondary schools |
+| **Kothari (1964–66)** | **all levels** |
+
+**Answer.** The **Kothari Commission**.
+
+**Remember.** Kothari = complete. It also proposed 10+2+3 and 6% of the national income for education.
 :::
 
 ## NEP 2020
@@ -137,6 +147,13 @@ A **commission** is a group of wise people. The government asks them a question,
 
 ## Kinds of programmes
 
+::: define Formal, non-formal and informal education
+Definition: Formal education is organised, graded and ends with a certificate. Non-formal education is organised but flexible, outside the regular system. Informal education happens in daily life without a plan.
+Explanation: Distance and open learning (IGNOU) belongs to the flexible forms; **conventional** programmes need regular presence.
+Simple example: School, evening course, grandmother's kitchen.
+Scientific example: A MOOC on SWAYAM: organised, flexible.
+:::
+
 - **Oriental learning:** old Indian and Asian subjects: Sanskrit, Pali, Persian, Arabic, Ayurveda, Vedic studies. Degrees such as *Shastri* (bachelor) and *Acharya* (master).
 - **Conventional:** regular classes at a college: BA, BSc, BCom.
 - **Non-conventional:** open and distance learning, online degrees, evening colleges, part-time courses. IGNOU is the largest open university.
@@ -149,6 +166,13 @@ A **commission** is a group of wise people. The government asks them a question,
 
 ## GER with a small village
 
+::: define Gross enrolment ratio
+Definition: The gross enrolment ratio (GER) is the number of students of all ages enrolled in a level of education, as a percentage of the population in the official age group for that level.
+Explanation: For higher education the age group is 18 to 23. NEP 2020 aims at 50% by 2035.
+Simple example: All who sit in the bus, compared with the seats for one group.
+Scientific example: 30 students, 100 young people of 18 to 23: GER 30%.
+:::
+
 In a village live 200 young people between 18 and 23. 60 of them go to a college.
 
 $$\text{GER}=\frac{60}{200}\times100=30\%$$
@@ -158,6 +182,13 @@ That is about the number for the whole of India.
 **General, professional, vocational, technical?** *General:* BA, BSc: to know. *Professional:* doctor, lawyer, teacher: a profession with rules. *Technical:* engineer. *Vocational:* a trade for the hands: electrician, tailor, nurse's helper.
 
 ## How it is governed
+
+::: define University Grants Commission
+Definition: The University Grants Commission (UGC) is the statutory body that coordinates, determines and maintains the standards of university education in India and gives grants to universities.
+Explanation: Founded 1953, statutory by the **UGC Act 1956**. Other bodies: AICTE (technical), NCTE (teacher education), **NAAC** (quality, Bengaluru, 1994), NTA (tests).
+Simple example: The referee who also pays for the pitch.
+Scientific example: UGC NET is conducted by the **NTA** on behalf of the UGC.
+:::
 
 - Education is on the **Concurrent List** (42nd Amendment, **1976**).
 - **Constitution:** **Art. 21A** free education, 6 to 14; **Art. 45** early childhood; **Art. 30** minorities' institutions; Art. 15(4), 46 weaker sections; **Art. 51A(k)** parents' duty.
@@ -189,7 +220,11 @@ That is about the number for the whole of India.
 **Values:** *constitutional* (justice, liberty, equality, fraternity), *human*, *professional*. **Value education:** by example more than by lecture.
 
 ::: check Which commission said "The destiny of India is now being shaped in her classrooms"?
-The **Kothari Commission** (1964-66).
+**Answer.** The **Kothari Commission** (1964–66). It is the first sentence of its report "Education and National Development".
+
+**How to find it.** "Destiny of **India**" speaks about the whole nation, and Kothari is the commission for the whole of education.
+
+**Trap.** Radhakrishnan (1948) dealt only with universities.
 :::
 
 ## Who does what? The family of councils
@@ -350,6 +385,13 @@ Takshashila, Nalanda, Vikramashila, Vallabhi with: Gujarat; Kumaragupta; Dharmap
 
 ::: exam
 Order of commissions, body and task, ancient centre and founder, NEP numbers, articles of the Constitution. **Look at the news once more in the last week.**
+:::
+
+::: shortcut
+- **Commissions in order:** Radhakrishnan 1948, Mudaliar 1952, Kothari 1964.
+- **NEP 2020:** 5+3+3+4, GER 50% by 2035, 6% of GDP.
+- **Oldest first:** Takshashila, Nalanda, Vikramashila.
+- **UGC 1956, NAAC 1994, NTA 2017.**
 :::
 
 ::: mistake

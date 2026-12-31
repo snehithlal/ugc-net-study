@@ -26,6 +26,13 @@ $$R=\frac{5-V_{LED}}{I}$$
 
 ## Keys
 
+::: define Interfacing
+Definition: Interfacing is the connection of a device to a processor by circuits and programs so that both can exchange signals correctly.
+Explanation: It matches voltage, current, speed and format. A key needs a **pull-up resistor** and **debouncing** (about 20 ms).
+Simple example: A translator and an adapter plug between two countries.
+Scientific example: A 4 × 4 keypad needs 8 lines instead of 16.
+:::
+
 - A key joins the pin to ground, with a pull-up. Pressed = 0.
 - **Bounce:** a mechanical contact jumps for about 5 to 20 ms. One press may be read many times. **Debounce:** wait 20 ms and read again.
 - **4 × 4 matrix keyboard:** 16 keys with only **8 lines** (4 rows + 4 columns). Ground one row at a time and read the columns. The pair (row, column) gives the key.
@@ -66,6 +73,13 @@ To show 'A': RS = 1, R/W = 0, data = 41H, pulse EN.
 
 ## Stepper motor
 
+::: define Step angle
+Definition: The step angle is the angle through which the shaft of a stepper motor turns for one pulse.
+Explanation: Steps for each turn = 360° ÷ step angle.
+Simple example: One click of a safe lock.
+Scientific example: 1.8°: 200 steps for each turn. 100 steps in a second: 30 rpm.
+:::
+
 It moves in fixed **steps**, one for each pattern. No feedback is needed.
 
 $$\text{Steps in one turn}=\frac{360°}{\text{step angle}}\qquad\text{rpm}=\frac{\text{steps per second}\times60}{\text{steps per turn}}$$
@@ -94,7 +108,15 @@ $90/1.8=\mathbf{50\ steps}$.
 **Serial buses:** UART (2 wires, no clock), **I²C** (2 wires SDA and SCL, addresses, many devices), **SPI** (4 wires, fastest).
 
 ::: check The LCD shows strange symbols when you send 01H to clear it. Which pin is probably wrong?
-**RS.** It is 1, so 01H is taken as a character and not as a command.
+**Idea.** The **RS** pin tells the LCD what the byte means: RS = 0 command, RS = 1 character.
+
+**Step 1.** 01H as a command means "clear the display".
+
+**Step 2.** The LCD draws a symbol, so it took 01H as a character. So RS was 1.
+
+**Answer.** **RS** is wrong. It must be 0 for commands.
+
+**Remember.** RS = 0 → order, RS = 1 → text. R/W = 0 → write. E: a pulse from high to low takes the byte in.
 :::
 
 ## Also asked in the exam
@@ -103,6 +125,13 @@ $90/1.8=\mathbf{50\ steps}$.
 
 ::: exam
 "RS = 0 is command", stepper steps, "stepper needs a driver", number of lines for a keyboard, port 0 pull-ups.
+:::
+
+::: shortcut
+- **7 segments, common cathode:** 0 = 3FH, 1 = 06H, 8 = 7FH. Common anode: all bits turned.
+- **Rows + columns = lines.** 4 × 4: 8.
+- **LCD:** 38H two lines, 0EH cursor, 01H clear, 80H first line, C0H second.
+- **DAC sawtooth:** 256 steps for each period.
 :::
 
 ::: mistake

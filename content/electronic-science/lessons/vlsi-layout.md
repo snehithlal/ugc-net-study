@@ -29,6 +29,13 @@ The final file (GDSII) goes to the foundry. This moment is called **tape-out**.
 
 ## Stick diagrams
 
+::: define Stick diagram
+Definition: A stick diagram is a simple drawing of a circuit layout that shows the layers as coloured lines and their connections, but no true sizes.
+Explanation: Green or yellow: diffusion, red: polysilicon, blue: metal, black: contact. **Red over green makes a transistor.**
+Simple example: A metro map: it shows the lines, not the distances.
+Scientific example: An inverter: one red line that crosses a green and a yellow one.
+:::
+
 A stick diagram shows **which layer goes where**, using coloured lines. It has **no scale**: only positions and connections matter.
 
 | Layer | Usual colour |
@@ -53,6 +60,13 @@ Rules for reading it:
 
 ## From logic to CMOS gate
 
+::: define Pull-up and pull-down network
+Definition: In a CMOS gate the pull-up network of pMOS transistors connects the output to the supply, and the pull-down network of nMOS transistors connects it to ground. Both are dual to each other.
+Explanation: AND: nMOS in series, pMOS in parallel. OR: the other way round. A static CMOS gate always **inverts**.
+Simple example: Two switches that never close together.
+Scientific example: NAND with 2 inputs: 4 transistors. AND needs an inverter more: 6.
+:::
+
 - The **pull-down** network (nMOS) makes the output 0. **AND = series, OR = parallel.**
 - The **pull-up** network (pMOS) is the **dual**: series becomes parallel, and parallel becomes series.
 - A static CMOS gate always **inverts**, and an $n$-input gate needs **$2n$ transistors**.
@@ -70,12 +84,27 @@ Rules for reading it:
 :::
 
 ::: check How many transistors make a 2-input AND gate in static CMOS?
-**6.** A NAND needs 4 and an inverter needs 2, because static CMOS cannot make a non-inverting gate directly.
+**Idea.** A static CMOS gate always **inverts**. So AND = NAND + inverter.
+
+**Step 1.** NAND with 2 inputs: 2 nMOS in series + 2 pMOS in parallel = 4.
+
+**Step 2.** Inverter: 1 + 1 = 2.
+
+[[6 transistors]]
+
+**Shortcut.** NAND or NOR with $n$ inputs: $2n$. AND or OR: $2n+2$. Transmission gate: 2. SRAM cell: 6. DRAM cell: 1 and a capacitor.
 :::
 
 An **Euler path** is one path that passes every transistor once in both networks in the same order. If it exists, the diffusion can be drawn as one unbroken strip, which saves area.
 
 ## Design rules
+
+::: define Design rules
+Definition: Design rules are the minimum widths, spacings and overlaps that a layout must keep so that the chip can be made reliably.
+Explanation: In **λ rules** every distance is a multiple of λ, which is half of the smallest line. **Micron rules** give real numbers.
+Simple example: The minimum distance between a house and the fence.
+Scientific example: Polysilicon width 2λ. In a 180 nm process λ = 90 nm.
+:::
 
 Design rules give the smallest widths, gaps and overlaps that can be made reliably.
 
@@ -118,6 +147,12 @@ Holes are about 2 to 3 times slower than electrons. So for equal rise and fall t
 
 ::: exam
 Layer colours, "red crosses green", number of transistors, the meaning of λ, and series or parallel networks.
+:::
+
+::: shortcut
+- **Count transistors:** 2 × inputs, for a gate that inverts once. $\overline{AB+C}$: 6.
+- **Series in the nMOS = parallel in the pMOS**, always.
+- **Red crosses green → transistor. Blue crosses → nothing** (without contact).
 :::
 
 ::: mistake

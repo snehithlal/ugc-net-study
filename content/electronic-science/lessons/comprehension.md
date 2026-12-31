@@ -39,6 +39,13 @@ Time: about 8 to 10 minutes for the five questions.
 
 ## Kinds of questions
 
+::: define Inference
+Definition: An inference is a conclusion that is not written in the passage but follows necessarily from what is written.
+Explanation: Different from a **fact** (stated in the text), an **assumption** (what the author takes for granted) and an **opinion** (a judgement). The **central idea** covers the whole passage, not one paragraph.
+Simple example: Wet umbrellas in the hall: it is raining, though nobody said so.
+Scientific example: Text: "All five trains were late today." Inference: the 9 o'clock train, one of the five, was late. Not an inference: "Trains are always late."
+:::
+
 | Kind | Sounds like | What to do |
 |---|---|---|
 | **Detail** | "According to the passage…" | find the sentence |
@@ -126,7 +133,15 @@ An inference is **one** small step from the text, never a jump.
 - ✗ She was ill. (Nothing supports it.)
 
 ::: check A passage says "Some villages have no school." An option says "Most villages have no school." Right?
-No. "Some" is not "most". Small words decide.
+**Idea.** Compare the small words of quantity.
+
+**Step 1.** Passage: **some** = at least one, unknown how many.
+
+**Step 2.** Option: **most** = more than half. The text does not say that.
+
+**Answer.** Wrong. The option goes **further** than the text.
+
+**Shortcut.** Underline in every option: all, most, only, always, never, must. If the passage has a weaker word, the option is out.
 :::
 
 ::: try one step, not two
@@ -233,6 +248,12 @@ Books cannot know a hill, so it is a picture. The book tells **general** things;
 (1) angry (2) warm and respectful (3) bored (4) mocking
 ---
 **(2).** Look at the details: "in forty years … wrong three times". The writer is proud of her.
+:::
+
+::: shortcut
+- **Questions first, then the passage.** You read with a purpose.
+- **Out go:** too wide, too narrow, opposite, "true but not in the text".
+- **Title question → what does every paragraph speak about?**
 :::
 
 ::: mistake

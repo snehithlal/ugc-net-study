@@ -3,6 +3,7 @@ import { inline, markdown } from '../lib/markdown.ts';
 import { exists, read, readJson } from './files.ts';
 import { pastQuestions } from './papers.ts';
 import { practiceFor } from './questions.ts';
+import { explain } from './symbols.ts';
 import { unitLabel, units } from './syllabus.ts';
 import type { Lesson, LessonPart, StudyLink, SyllabusTopic, Topic, Unit } from './types.ts';
 import { markWords } from './words.ts';
@@ -31,13 +32,15 @@ function splitIntoParts(html: string): LessonPart[] {
     });
 }
 
+const explainIn = (slug: string) => (tex: string) => explain(tex, slug).found;
+
 /** The lesson as it was written. */
 export const lessonSource = (slug: string) =>
   exists('lessons', `${slug}.md`) ? read('lessons', `${slug}.md`) : '';
 
 function loadLesson(slug: string): Lesson | null {
   if (!exists('lessons', `${slug}.md`)) return null;
-  const html = markWords(markdown(read('lessons', `${slug}.md`)), slug);
+  const html = markWords(markdown(read('lessons', `${slug}.md`), explainIn(slug)), slug);
   return { html, parts: splitIntoParts(html) };
 }
 

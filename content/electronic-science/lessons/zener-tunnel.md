@@ -10,11 +10,25 @@ The **tunnel diode** is stranger still. Its wall is so thin that electrons do no
 
 ## What is breakdown?
 
+::: define Breakdown
+Definition: Breakdown is the sharp increase of the reverse current of a junction when the reverse voltage reaches a critical value.
+Explanation: The voltage then stays almost constant. The junction is not destroyed, as long as the current, and so the heat, is limited.
+Simple example: A dam that opens a spillway when the water is too high.
+Scientific example: A 1N4007 diode is made to withstand 1000 V. A Zener diode is made to break down at an exact low voltage.
+:::
+
 In reverse bias only a tiny leakage current flows. Raise the reverse voltage and, at one point, the current suddenly shoots up. This is **breakdown**. It does not harm the diode if a resistor limits the current. Only heat kills it.
 
 There are two different reasons for breakdown.
 
 ## Zener breakdown
+
+::: define Zener breakdown
+Definition: Zener breakdown is the direct tunnelling of valence electrons through the thin barrier of a heavily doped junction under a very strong electric field.
+Explanation: Needs a field of about $10^6$ V/cm. Typical below 5 V. Its breakdown voltage **falls** with temperature (negative coefficient).
+Simple example: A wall so thin that one can go straight through.
+Scientific example: A 3.3 V Zener diode works this way.
+:::
 
 The diode is **heavily doped** on both sides, so the depletion layer is very thin. Even a small voltage across a thin layer makes a huge field, about $10^6$ V/cm. The field pulls electrons straight out of their bonds, and they **tunnel** across.
 
@@ -22,6 +36,13 @@ The diode is **heavily doped** on both sides, so the depletion layer is very thi
 - When hot, the gap shrinks and tunnelling becomes easier. So the breakdown voltage **falls**: a **negative** temperature coefficient.
 
 ## Avalanche breakdown
+
+::: define Avalanche breakdown
+Definition: Avalanche breakdown is the multiplication of carriers in which accelerated electrons knock further electrons out of the lattice atoms (impact ionisation).
+Explanation: Typical above 6 V, in lightly doped junctions. Its breakdown voltage **rises** with temperature (positive coefficient), because hot atoms stop the electrons earlier.
+Simple example: One stone starts two, two start four: a landslide.
+Scientific example: A 12 V "Zener" diode really works by avalanche. Near 5.6 V both effects cancel, and the voltage hardly depends on temperature.
+:::
 
 The diode is **lightly doped**, so the layer is wide. A carrier runs a long way, gains speed, and hits an atom hard enough to free a new pair. Those hit more atoms. It grows like a snow slide. This is **impact ionisation**.
 
@@ -42,10 +63,27 @@ $$M=\frac{1}{1-(V/V_{BR})^n}$$
 | Curve | soft knee | sharp knee |
 
 ::: check A voltage reference must not change with temperature. Which Zener voltage would you pick?
-About **5 to 6 V**. Both effects are present there and their temperature changes cancel.
+**Idea.** Compare the temperature behaviour of the two effects.
+
+**Step 1.** Below about 5 V: Zener effect. Hot → smaller gap → easier tunnelling → voltage **falls**.
+
+**Step 2.** Above about 6 V: avalanche. Hot → more collisions → electrons gain less energy → voltage **rises**.
+
+**Step 3.** Between them both cancel.
+
+**Answer.** About **5 to 6 V** (5.6 V is typical).
+
+**Remember.** Zener: negative, avalanche: positive temperature coefficient. Another trick: a 6.8 V Zener (+2 mV/°C and more) in series with a forward diode (−2 mV/°C).
 :::
 
 ## Zener diode as a regulator
+
+::: define Voltage regulator
+Definition: A voltage regulator is a circuit that keeps its output voltage constant although the input voltage or the load current changes.
+Explanation: A Zener diode in breakdown is put **parallel** to the load. A series resistor takes the rest of the voltage. If the load takes less, the Zener takes more.
+Simple example: An overflow pipe keeps the tank at one height.
+Scientific example: 12 V input, 5 V Zener, $R_S=100$ Ω: total current $\dfrac{12-5}{100}=70$ mA. If the load takes 50 mA, 20 mA flow through the Zener.
+:::
 
 {{fig:zener-reg}}
 
@@ -70,6 +108,13 @@ If the load takes less current, the Zener takes more. The total $I_S$ stays the 
 :::
 
 ## Tunnel diode
+
+::: define Tunnelling
+Definition: Tunnelling is the passage of a particle through a potential barrier that is higher than its energy. It is a quantum mechanical effect.
+Explanation: The probability falls exponentially with the thickness of the barrier. In a **tunnel diode** both sides are degenerately doped (about $10^{19}$ to $10^{20}$ cm⁻³), so the barrier is only about 10 nm wide.
+Simple example: A ball never rolls through a hill. An electron, which is also a wave, sometimes does.
+Scientific example: Between peak and valley the current of a tunnel diode **falls** when the voltage rises: negative resistance, used in oscillators at GHz.
+:::
 
 Leo Esaki made it in 1957, so it is also called the **Esaki diode**. Both sides are **extremely heavily doped** (about $10^{19}$ to $10^{20}$ cm⁻³). Two things follow:
 
@@ -114,6 +159,13 @@ Read the curve like a story:
 
 ::: exam
 Assertion and reason questions love this topic. Typical traps: the tunnel diode's negative resistance comes from fewer matching states, **not** from the rise after the valley. A Zener has no negative resistance.
+:::
+
+::: shortcut
+- **Is the Zener on?** Take it out, find the voltage at its place. Above $V_Z$: on. Below: treat it as open.
+- **Order of currents:** first $I_S$, then $I_L$, and $I_Z=I_S-I_L$.
+- **Heaviest doping:** tunnel diode > Zener > ordinary diode.
+- **Negative resistance:** tunnel, Gunn, IMPATT, UJT, SCR.
 :::
 
 ::: mistake

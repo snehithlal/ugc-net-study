@@ -8,6 +8,13 @@ Eleven years later Michael Faraday, who had never studied at a university, asked
 
 ## The quantities
 
+::: define Magnetic flux density
+Definition: The magnetic flux density B is the force on a conductor of unit length that carries unit current at right angles to the field. Its unit is the tesla (Wb/m²).
+Explanation: $\vec B=\mu\vec H$, with $H$ the **field intensity** in A/m. Because no single magnetic pole exists, $\nabla\cdot\vec B=0$.
+Simple example: How dense the lines of iron powder lie.
+Scientific example: Earth about 50 µT, a loudspeaker magnet 1 T, an MRI scanner 1.5 to 3 T.
+:::
+
 - **H** (A/m): magnetic field strength, made by currents.
 - **B** (tesla = Wb/m²): flux density. $\vec B=\mu\vec H$, $\mu=\mu_r\mu_0$, $\mu_0=4\pi\times10^{-7}$ H/m.
 - **Flux** $\phi=\int\vec B\cdot d\vec s$ (weber).
@@ -18,6 +25,13 @@ $$\oint\vec B\cdot d\vec s=0\qquad\nabla\cdot\vec B=0$$
 
 ## Biot-Savart law
 
+::: define Biot-Savart law
+Definition: Biot-Savart law: the magnetic field intensity produced by a small current element is proportional to the current, the length of the element and the sine of the angle to the point, and inversely proportional to the square of the distance.
+Explanation: $d\vec H=\dfrac{I\,d\vec l\times\hat a_R}{4\pi R^2}$. Long wire $\dfrac I{2\pi r}$, centre of a loop $\dfrac I{2a}$.
+Simple example: Many small lamps along a wire together light one point.
+Scientific example: Loop of radius 10 cm with 2 A: $H=\dfrac2{0.2}=10$ A/m.
+:::
+
 A small piece of current gives a small field:
 
 $$d\vec H=\frac{I\,d\vec l\times\hat R}{4\pi R^2}$$
@@ -25,6 +39,13 @@ $$d\vec H=\frac{I\,d\vec l\times\hat R}{4\pi R^2}$$
 It is like Coulomb's law ($1/R^2$), but the direction is perpendicular to both current and distance. **Right-hand rule:** thumb along the current, fingers curl along H.
 
 ## Ampere's law
+
+::: define Ampere's circuital law
+Definition: Ampere's circuital law: the line integral of the magnetic field intensity around any closed path is equal to the current enclosed by that path.
+Explanation: $\oint\vec H\cdot d\vec l=I_{enc}$, or $\nabla\times\vec H=\vec J$. Long solenoid: $H=nI$. Toroid: $H=\dfrac{NI}{2\pi r}$.
+Simple example: A round trip about a tree tells you that the tree is inside.
+Scientific example: Solenoid with 1000 turns per metre and 2 A: $H=2000$ A/m.
+:::
 
 $$\oint\vec H\cdot d\vec l=I_{enclosed}\qquad\nabla\times\vec H=\vec J$$
 
@@ -67,6 +88,13 @@ It is the partner of Gauss's law: easy when there is symmetry.
 
 ## Magnetic materials
 
+::: define Magnetic materials
+Definition: Diamagnetic materials are weakly repelled by a magnetic field, paramagnetic materials weakly attracted, and ferromagnetic materials strongly attracted. Ferromagnetic materials can stay magnetised.
+Explanation: $\mu_r$ slightly below 1 (copper), slightly above 1 (aluminium), much above 1 (iron). Above the **Curie temperature** a ferromagnet becomes paramagnetic.
+Simple example: People who step back a little, nod, or run to you.
+Scientific example: Iron: Curie temperature 770 °C. The area of the **hysteresis loop** is the energy lost in each cycle.
+:::
+
 | Type | $\mu_r$ | Example |
 |---|---|---|
 | Diamagnetic | slightly below 1 | copper, water, bismuth |
@@ -78,6 +106,13 @@ Ferromagnets show **hysteresis**: B lags behind H. Area of the loop = energy los
 Boundary: **normal B** and **tangential H** (no surface current) are continuous.
 
 ## Induction: Faraday and Lenz
+
+::: define Faraday's law and Lenz's law
+Definition: Faraday's law: the induced electromotive force in a circuit is equal to the rate of change of the magnetic flux linked with it. Lenz's law: the induced current flows in the direction that opposes the change which causes it.
+Explanation: $e=-N\,\dfrac{d\phi}{dt}$. The minus sign is Lenz's law, and it follows from the conservation of energy. **Transformer** EMF: B changes. **Motional** EMF $Blv$: the conductor moves.
+Simple example: Push a door, and somebody inside pushes back.
+Scientific example: 100 turns, flux falls by 2 mWb in 10 ms: $100\times0.2=20$ V.
+:::
 
 $$e=-N\frac{d\phi}{dt}\qquad\nabla\times\vec E=-\frac{\partial\vec B}{\partial t}$$
 
@@ -102,7 +137,15 @@ Series coils: $L_1+L_2\pm2M$. **Energy:** $\frac12LI^2$, density $\frac12\mu H^2
 :::
 
 ::: check Drop a strong magnet through a copper pipe. It falls slowly, although copper is not magnetic. Why?
-The moving magnet induces **eddy currents** in the pipe. By Lenz's law, their field opposes the motion.
+**Step 1.** The falling magnet changes the flux through each ring of the pipe.
+
+**Step 2.** Faraday: $e=-\dfrac{d\phi}{dt}$. A voltage appears, and copper conducts well: large **eddy currents** flow.
+
+**Step 3.** Lenz: their magnetic field works **against** the motion.
+
+**Answer.** The magnet is braked. It falls slowly at a steady speed, and the lost energy heats the pipe.
+
+**Remember.** The same effect brakes trains and damps the pointer of a PMMC meter. A slit along the pipe weakens it. In transformers it is unwanted, so the core is **laminated**.
 :::
 
 ## The method, slowly
@@ -165,6 +208,12 @@ An electron with $10^6$ m/s enters a field of 1 mT at a right angle. Find the ra
 
 ::: exam
 Field of a wire and a solenoid, $\nabla\cdot B=0$ and its meaning, Lenz's law, force between parallel wires.
+:::
+
+::: shortcut
+- **Wires with currents in the same direction attract**, opposite repel.
+- **Force on a moving charge:** $qvB\sin\theta$, never does work. Circle: $r=\dfrac{mv}{qB}$.
+- **L ∝ N².** Twice the turns: four times L.
 :::
 
 ::: mistake

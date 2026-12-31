@@ -8,6 +8,13 @@ In a **solar cell**, sunlight wakes up electrons and holes. The **junction field
 
 ## How it works
 
+::: define Photovoltaic effect
+Definition: The photovoltaic effect is the generation of a voltage and a current in a material when it is exposed to light.
+Explanation: Photons with $h\nu>E_g$ make electron-hole pairs. The field of the junction pulls electrons to N and holes to P before they recombine.
+Simple example: Rain falls on a roof, and the slope leads it to the two gutters.
+Scientific example: A silicon cell of 156 × 156 mm gives about 0.6 V and 9 A in full sun.
+:::
+
 1. A photon with energy **more than $E_g$** enters and makes an electron-hole pair.
 2. Pairs made in the depletion region, or within a diffusion length of it, reach the junction.
 3. The built-in field separates them: electrons to N, holes to P.
@@ -16,6 +23,13 @@ In a **solar cell**, sunlight wakes up electrons and holes. The **junction field
 A solar cell has **no battery** attached. A photodiode is similar but works with a reverse bias, to detect light quickly.
 
 ## The I-V curve
+
+::: define Short circuit current and open circuit voltage
+Definition: The short circuit current is the current of the illuminated cell when its voltage is zero. The open circuit voltage is its voltage when the current is zero.
+Explanation: $I_{sc}\approx I_L$ grows in step with the light. $V_{oc}=\dfrac{\eta kT}q\ln\left(\dfrac{I_L}{I_0}+1\right)$ grows only with its logarithm.
+Simple example: The strongest flow with an open tap, and the highest pressure with a closed one.
+Scientific example: $I_L=3$ A and $I_0=10^{-10}$ A: $V_{oc}=0.026\ln(3\times10^{10})=0.63$ V.
+:::
 
 A solar cell is a diode with a light current $I_L$ flowing the other way:
 
@@ -33,6 +47,13 @@ It grows only slowly (as a logarithm) with light. For silicon it is about 0.6 V.
 The curve lies in the **fourth quadrant** when drawn as a diode: voltage positive and current negative. That means it **gives** power.
 
 ## Fill factor and efficiency
+
+::: define Fill factor
+Definition: The fill factor is the ratio of the maximum power of a solar cell to the product of its open circuit voltage and short circuit current.
+Explanation: $FF=\dfrac{V_mI_m}{V_{oc}I_{sc}}$. The efficiency is $\eta=\dfrac{V_{oc}I_{sc}FF}{P_{in}}$. Standard light: 1000 W/m², AM 1.5, 25 °C.
+Simple example: How much of a box is really filled.
+Scientific example: $0.5\text{ V}\times2.8\text{ A}=1.4$ W and $0.6\times3=1.8$ W: $FF=\dfrac{1.4}{1.8}=0.78$.
+:::
 
 The best working point gives the most power: $P_m=V_mI_m$. It is always less than the box $V_{oc}\times I_{sc}$.
 
@@ -62,7 +83,17 @@ A good silicon cell has FF of 0.7 to 0.85. Fill factor tells how **square** the 
 The best gap for sunlight with a single junction is about **1.1 to 1.5 eV**. Silicon (1.12) and GaAs (1.42) are both good. The theoretical limit is about 33% (**Shockley-Queisser limit**).
 
 ::: check On a hot sunny afternoon, does a panel give more or less than the same light on a cold day?
-**Less.** The current is about the same, but the voltage falls with temperature, so the power is lower.
+**Idea.** Look at current and voltage separately.
+
+**Step 1.** *Current.* $I_{sc}$ depends on the light: about the same (it even rises a little).
+
+**Step 2.** *Voltage.* $V_{oc}$ falls by about **2 mV for each °C** in each cell, because $I_0$ grows quickly.
+
+**Example.** 60 cells, 40 °C hotter: $60\times2\text{ mV}\times40=4.8$ V less, of about 37 V: 13%.
+
+**Answer.** **Less** power on the hot day.
+
+**Remember.** Hot → voltage down, power about −0.4% for each °C. More light → current up.
 :::
 
 ## Kinds of solar cell
@@ -117,6 +148,12 @@ A 12 V battery needs about 18 V to charge. One cell gives 0.5 V and 3 A at its b
 
 ::: exam
 Direct number problems on $P_m$, FF and efficiency come often. So does "what happens to $V_{oc}$ and $I_{sc}$ when light or temperature changes".
+:::
+
+::: shortcut
+- **Light ×2:** $I_{sc}$ ×2, $V_{oc}$ only +18 mV ($0.026\ln2$).
+- **Series cells add voltage, parallel cells add current.** 36 cells × 0.5 V = 18 V.
+- **Light area:** 1000 W/m² = 100 mW/cm². 100 cm² gets 10 W; 1.5 W out = 15%.
 :::
 
 ::: mistake

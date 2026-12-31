@@ -32,6 +32,13 @@ Strong inversion begins when the surface potential reaches $2\phi_F$, where $\ph
 
 ## Threshold voltage
 
+::: define Threshold voltage
+Definition: The threshold voltage of a MOSFET is the gate voltage at which strong inversion begins and a conducting channel forms between source and drain.
+Explanation: $V_T=\phi_{ms}-\dfrac{Q_{ox}}{C_{ox}}+2\phi_F+\dfrac{|Q_d|}{C_{ox}}$. The body effect adds $\gamma(\sqrt{2\phi_F+V_{SB}}-\sqrt{2\phi_F})$.
+Simple example: The step that you must climb before you enter the shop.
+Scientific example: A thinner oxide (larger $C_{ox}$) lowers it. Implanting boron into an nMOS raises it.
+:::
+
 $$V_T = \phi_{ms} - \frac{Q_{ox}}{C_{ox}} + 2\phi_F + \frac{\sqrt{2\varepsilon_s q N_A(2\phi_F)}}{C_{ox}}$$
 
 Read it as four small payments:
@@ -65,6 +72,13 @@ This exact number was asked in November 2017.
 
 ## Three regions of operation
 
+::: define Cut-off, linear and saturation region
+Definition: In cut-off the MOSFET has no channel. In the linear region the channel reaches from source to drain. In saturation the channel is pinched off at the drain end.
+Explanation: Cut-off: $V_{GS}<V_T$. Linear: $V_{DS}<V_{GS}-V_T$. Saturation: $V_{DS}\ge V_{GS}-V_T$, with $I_D=\dfrac k2(V_{GS}-V_T)^2$.
+Simple example: Tap closed, tap open, and water that falls as fast as it can.
+Scientific example: $V_{GS}=3$ V, $V_T=1$ V, $V_{DS}=5$ V: $5\ge2$, so saturation.
+:::
+
 Call $V_{ov}=V_{GS}-V_T$ the **overdrive**: how far past threshold the handle is turned. Let $\beta = \mu_nC_{ox}W/L$.
 
 | Region | Condition | Current |
@@ -90,6 +104,13 @@ Now set $V_{DS}=1$ V. Then $1<2$, so it is triode: $I_D = 2[2\times1-0.5]=\mathb
 :::
 
 ## The CMOS inverter
+
+::: define CMOS inverter
+Definition: A CMOS inverter is a logic gate made of a pMOS and an nMOS transistor in series between supply and ground, whose output is the opposite of its input.
+Explanation: In both final states one transistor is off, so the **static power** is almost zero. The output swings fully from 0 to $V_{DD}$.
+Simple example: Two taps on one pipe: when one opens, the other closes.
+Scientific example: Input 0 V: the pMOS is on, the output is 5 V. Input 5 V: the nMOS is on, the output is 0 V.
+:::
 
 {{fig:cmos-inverter}}
 
@@ -125,6 +146,13 @@ If $\beta_n=\beta_p$ and the thresholds match, $V_M=V_{DD}/2$. Holes move about 
 :::
 
 ## Power
+
+::: define Dynamic power
+Definition: Dynamic power is the power that a logic circuit uses for charging and discharging its load capacitance when it switches.
+Explanation: $P=\alpha C_LV_{DD}^2f$. The voltage counts **squared**.
+Simple example: Filling and emptying a bucket again and again.
+Scientific example: 1 pF, 1 V, 1 GHz, α = 1: $10^{-12}\times1\times10^9=1$ mW.
+:::
 
 Each time the output charges and discharges a load $C_L$, energy is lost as heat:
 
@@ -193,6 +221,13 @@ A chip switches 2 nF in all at 500 MHz with 1 V. How much power is it? What does
 **NMOS as a pass switch:** the output is the smaller of the input and $V_G-V_T$. So a weak "1" passes.
 
 **nMOS inverter with depletion load:** $V_{inv}=V_t-\dfrac{V_{td}}{\sqrt{Z_{pu}/Z_{pd}}}$. Usual ratio 4 : 1. **Resistive load:** $V_{OH}=V_{DD}$.
+
+::: shortcut
+- **Which region?** Compare $V_{DS}$ with $V_{GS}-V_T$. Larger: saturation.
+- **Gate joined to drain → always saturation** (if on).
+- **Equal rise and fall:** $W_p\approx2.5W_n$, because holes are slower. Then the switching point is $\dfrac{V_{DD}}2$.
+- **Voltage half → dynamic power a quarter.**
+:::
 
 ::: mistake
 - **Mixing the two conditions.** Saturation needs $V_{DS}\ge V_{GS}-V_T$, not $V_{DS}\ge V_{GS}$.

@@ -8,6 +8,13 @@ A **waveguide** is a speaking tube for microwaves: just a hollow metal pipe, wit
 
 ## Why there is no TEM in a hollow pipe
 
+::: define Waveguide
+Definition: A waveguide is a hollow metal tube (or a dielectric structure) that guides electromagnetic waves by reflection from its walls.
+Explanation: Only one conductor, so **no TEM** wave: only **TE** ($E_z=0$) and **TM** ($H_z=0$). It acts as a **high pass** filter.
+Simple example: A speaking tube on an old ship.
+Scientific example: Used above about 1 GHz, where coaxial cables lose too much.
+:::
+
 A TEM wave needs a voltage between two separate conductors. A hollow pipe is only one conductor. So the wave must have a part of E or H **along** the direction of travel:
 
 - **TE** (H-wave): $E_z=0$, $H_z\ne0$.
@@ -16,6 +23,13 @@ A TEM wave needs a voltage between two separate conductors. A hollow pipe is onl
 The numbers $m,n$ in TE$_{mn}$ count the half-waves of the field along the wide side $a$ and the narrow side $b$.
 
 ## Cut-off frequency (rectangular)
+
+::: define Cut-off frequency and dominant mode
+Definition: The cut-off frequency is the lowest frequency at which a mode can travel in the guide. The dominant mode is the mode with the lowest cut-off frequency.
+Explanation: $f_c=\dfrac c2\sqrt{\left(\dfrac ma\right)^2+\left(\dfrac nb\right)^2}$. Dominant: **TE₁₀** (rectangular), **TE₁₁** (circular). Lowest TM: TM₁₁.
+Simple example: A ball that is too large does not go through the pipe.
+Scientific example: $a=3$ cm: $f_c=\dfrac{3\times10^{10}}{2\times3}=5$ GHz.
+:::
 
 $$f_c=\frac c2\sqrt{\left(\frac ma\right)^2+\left(\frac nb\right)^2}$$
 
@@ -85,6 +99,13 @@ Used in rotating joints of radar. **TE₀₁** has a loss that falls with freque
 
 ## Cavity resonator
 
+::: define Cavity resonator
+Definition: A cavity resonator is a closed metal box in which electromagnetic waves form standing waves at certain resonance frequencies.
+Explanation: $f=\dfrac c2\sqrt{\left(\dfrac ma\right)^2+\left(\dfrac nb\right)^2+\left(\dfrac pd\right)^2}$. Its Q reaches 10,000.
+Simple example: A bottle that hums when you blow over it.
+Scientific example: It takes the place of an LC circuit at microwaves. Used in klystrons and wave meters.
+:::
+
 Close both ends of a guide and it becomes a resonator with a very high Q (thousands):
 
 $$f=\frac c2\sqrt{\left(\frac ma\right)^2+\left(\frac nb\right)^2+\left(\frac pd\right)^2}$$
@@ -102,7 +123,13 @@ The dominant mode is TE₁₀₁ (for $b<a<d$). Your microwave oven is a large c
 **Exciting it:** a small **probe** in the wide wall (for E) or a **loop** (for H). Parts: directional coupler, **magic tee**, circulator and **isolator** (ferrite), attenuator, matched load.
 
 ::: check Why are waveguides not used for 100 MHz FM radio?
-$a$ must be more than $c/2f=1.5$ m. The pipe would be wider than a door.
+**Formula.** Cut-off of TE₁₀: $f_c=\dfrac c{2a}$, so $a=\dfrac c{2f_c}$.
+
+**Step 1.** For 100 MHz: $a=\dfrac{3\times10^8}{2\times10^8}=1.5$ m.
+
+**Answer.** The pipe would have to be wider than **1.5 m**. Coaxial cable is far cheaper at this frequency.
+
+**Shortcut.** $f_c(\text{GHz})=\dfrac{15}{a(\text{cm})}$. X band guide: $a=2.286$ cm gives 6.56 GHz.
 :::
 
 ## The method, slowly
@@ -177,6 +204,13 @@ A box has $a=d=3$ cm (and $b$ is smaller). Find the lowest resonance, TE₁₀�
 
 ::: exam
 $f_c$ and the dominant mode, $v_pv_g=c^2$, the circular TE₁₁ numbers, "TEM cannot exist".
+:::
+
+::: shortcut
+- **TE₁₀:** $\lambda_c=2a$. $f_c=\dfrac{15}{a(\text{cm})}$ GHz.
+- **$\lambda_g>\lambda$, $v_p>c$, $v_g<c$.** All with the same root $\sqrt{1-(f_c/f)^2}$.
+- **$f=2f_c$:** root = 0.866.
+- **a = 2b:** TE₂₀ and TE₀₁ start at the same frequency.
 :::
 
 ::: mistake

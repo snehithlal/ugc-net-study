@@ -8,6 +8,13 @@ In 1964 two engineers, Penzias and Wilson, had a horn antenna with a strange his
 
 ## Where noise comes from
 
+::: define Noise
+Definition: Noise is any unwanted random signal that disturbs the wanted signal.
+Explanation: External: atmosphere, sun, machines. Internal: **thermal**, **shot**, **flicker** (1/f), partition, transit time noise.
+Simple example: Voices in the next room while you listen.
+Scientific example: **White** noise has the same power at all frequencies.
+:::
+
 **External:** atmosphere (lightning; below 30 MHz), sun and stars, machines.
 
 **Internal:**
@@ -21,6 +28,13 @@ In 1964 two engineers, Penzias and Wilson, had a horn antenna with a strange his
 | Burst (popcorn) | defects | random jumps |
 
 ## Thermal noise
+
+::: define Thermal noise
+Definition: Thermal (Johnson) noise is the random voltage across a resistor caused by the thermal movement of its electrons.
+Explanation: $P=kTB$ and $V_{rms}=\sqrt{4kTRB}$. Available power does **not** depend on R.
+Simple example: A pot of water that never stands quite still when warm.
+Scientific example: 290 K and 1 Hz: $4\times10^{-21}$ W = −174 dBm.
+:::
 
 $$P_n=kTB\qquad V_n=\sqrt{4kTRB}$$
 
@@ -43,6 +57,13 @@ The available power does **not** depend on R. Resistors in series: add R. Voltag
 :::
 
 ## Noise figure and noise temperature
+
+::: define Noise factor and noise figure
+Definition: The noise factor is the ratio of the signal-to-noise ratio at the input to that at the output. The noise figure is the noise factor in decibels.
+Explanation: $F=\dfrac{SNR_{in}}{SNR_{out}}$ and $T_e=(F-1)T_0$, with $T_0=290$ K. Ideal: $F=1$, 0 dB.
+Simple example: How much worse a photo becomes when it is copied.
+Scientific example: $F=2$: 3 dB, 290 K.
+:::
 
 **Noise factor:**
 
@@ -88,6 +109,13 @@ A lossy cable of loss $L$ has $F=L$: a cable before the amplifier is very harmfu
 
 ## Random signals
 
+::: define Random process
+Definition: A random process is a collection of time signals, each belonging to one outcome of a random experiment. It is wide-sense stationary if its mean is constant and its autocorrelation depends only on the time difference.
+Explanation: $R(\tau)=E[X(t)X(t+\tau)]$: even, largest at 0, and $R(0)$ = average power. **Wiener-Khinchine:** spectrum = Fourier transform of $R(\tau)$.
+Simple example: The weather of many years on the same day.
+Scientific example: $R(\tau)=25+4e^{-|\tau|}$: mean² = 25, variance 4, power 29.
+:::
+
 Noise cannot be predicted, only described by averages.
 
 - **Mean** = DC value. **Mean square** = total power. **Variance** $\sigma^2$ = AC power $=E[x^2]-m^2$. **Standard deviation** = AC rms.
@@ -101,7 +129,15 @@ Noise cannot be predicted, only described by averages.
 **Matched filter:** $h(t)=s(T-t)$; gives the largest output S/N, $2E/N_0$.
 
 ::: check You double the bandwidth of a receiver. What happens to the noise power?
-It **doubles** (+3 dB). So never use more bandwidth than the signal needs.
+**Formula.** $P=kTB$
+
+**Step 1.** $k$ and $T$ stay. $B\to2B$, so $P\to2P$.
+
+**Step 2.** In decibels: $10\log2=3$ dB.
+
+[[Double, +3 dB]]
+
+**Shortcut.** Noise **power** ∝ $B$, but noise **voltage** ∝ $\sqrt B$: it grows only 1.41 times. Read carefully which one is asked. $P(\text{dBm})=-174+10\log B$.
 :::
 
 ## The method, slowly
@@ -176,6 +212,13 @@ The antenna has 50 K, the amplifier 75 K. The bandwidth is 1 MHz. Find the noise
 
 ::: exam
 $\sqrt{4kTRB}$, NF ↔ $T_e$, Friis for two stages, and the PSD-autocorrelation pair.
+:::
+
+::: shortcut
+- **−174 dBm/Hz.** 1 MHz: + 60 = −114 dBm.
+- **Cascade (Friis):** $F=F_1+\dfrac{F_2-1}{G_1}+\dots$ with **numbers**, not dB. The first stage decides.
+- **Lossy cable at the start: F = its loss.** 3 dB loss = 3 dB noise figure.
+- **Noise voltages add as squares:** 3 µV and 4 µV: 5 µV.
 :::
 
 ::: mistake

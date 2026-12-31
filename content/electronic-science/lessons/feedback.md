@@ -8,6 +8,13 @@ The second cook uses **negative feedback**: he looks at the output and corrects 
 
 ## The basic formula
 
+::: define Feedback
+Definition: Feedback is the return of a part of the output signal of a system to its input.
+Explanation: Negative: opposite phase, $A_f=\dfrac A{1+A\beta}$. Positive: same phase, $A_f=\dfrac A{1-A\beta}$. The product $A\beta$ is the **loop gain**, and $1+A\beta$ the **desensitivity**.
+Simple example: You taste the soup and add salt: negative feedback. A rumour that grows: positive feedback.
+Scientific example: $A=1000$, $\beta=0.009$: $A_f=\dfrac{1000}{10}=100$.
+:::
+
 {{fig:feedback-loop}}
 
 $$A_f=\frac{A}{1+A\beta}$$
@@ -64,6 +71,13 @@ $$\frac{dA_f}{A_f}=\frac1{1+A\beta}\cdot\frac{dA}A$$
 
 ## Four types
 
+::: define Feedback topology
+Definition: The feedback topology says which output quantity is sampled (voltage or current) and how it is mixed with the input (in series or in shunt).
+Explanation: Series mixing **raises** the input resistance, shunt mixing lowers it. Voltage sampling **lowers** the output resistance, current sampling raises it. The factor is always $1+A\beta$.
+Simple example: What do I measure, and where do I put it back?
+Scientific example: Emitter follower: voltage-series. $R_{in}=1$ kΩ with $1+A\beta=50$ becomes 50 kΩ.
+:::
+
 Ask two questions.
 
 **1. What is sampled at the output?** Voltage (join in **parallel/shunt**) or current (join in **series**).
@@ -84,7 +98,15 @@ Ask two questions.
 The reason is simple. Voltage sampling keeps the output voltage steady, so the output acts like a good voltage source: low resistance.
 
 ::: check You want an amplifier that hardly loads its source and drives any load with a steady voltage. Which type?
-**Voltage-series**: high input resistance and low output resistance.
+**Idea.** Translate each wish into a kind of feedback.
+
+**Step 1.** "Hardly loads its source" = high input resistance → mix in **series**.
+
+**Step 2.** "Steady voltage for any load" = low output resistance → sample the **voltage**.
+
+**Answer.** **Voltage-series** (series-shunt).
+
+**Easy way to remember.** Input: series raises, shunt lowers. Output: sampling the voltage lowers, sampling the current raises. Always by the factor $1+A\beta$.
 :::
 
 ## The danger: instability
@@ -164,6 +186,12 @@ An amplifier has a gain of 100 and 10% distortion. We use β = 0.1. What is the 
 
 ::: exam
 $A_f$ numbers, "which quantity increases or decreases", matching types with input and output resistance, and gain-bandwidth being constant.
+:::
+
+::: shortcut
+- **Everything with $D=1+A\beta$.** Gain ÷D, distortion ÷D, bandwidth ×D, change of gain ÷D.
+- **$A\beta\gg1$ → $A_f=\dfrac1\beta$.** β = 0.02: gain 50.
+- **Gain × bandwidth stays the same.**
 :::
 
 ::: mistake

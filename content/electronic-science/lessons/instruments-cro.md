@@ -8,6 +8,13 @@ Braun's tube became the oscilloscope and, later, television. A doctor has the st
 
 ## Digital multimeter (DMM)
 
+::: define Digital multimeter
+Definition: A digital multimeter (DMM) measures voltage, current and resistance by converting them into a DC voltage, digitising it and showing it as a number.
+Explanation: "3½ digits": three full digits (0–9) and one half digit (0 or 1), so up to **1999**. Input resistance about 10 MΩ.
+Simple example: A clock with numbers instead of hands.
+Scientific example: 3½ digits on the 2 V range: resolution 1 mV.
+:::
+
 Measures V, I, R. Everything is first turned into a **DC voltage**, then goes to an **ADC**, usually a **dual slope** type (accurate, rejects 50 Hz noise), then to counter and display.
 
 - Input resistance about **10 MΩ**: little loading.
@@ -26,6 +33,13 @@ Measures V, I, R. Everything is first turned into a **DC voltage**, then goes to
 :::
 
 ## Cathode ray oscilloscope (CRO)
+
+::: define Cathode ray oscilloscope
+Definition: A cathode ray oscilloscope (CRO) is an instrument that shows the waveform of a voltage over time by a moving electron beam on a fluorescent screen.
+Explanation: Deflection $D=\dfrac{Ll_dE_d}{2dE_a}$. Vertical: signal; horizontal: **sawtooth** (time base). Rise time $t_r=\dfrac{0.35}{BW}$.
+Simple example: A pencil that moves evenly while the hand trembles.
+Scientific example: 35 MHz: $t_r=10$ ns.
+:::
 
 {{fig:crt}}
 
@@ -66,6 +80,13 @@ A 35 MHz scope cannot show edges faster than 10 ns. Measured: $t=\sqrt{t_{signal
 
 ## Lissajous figures (X-Y mode)
 
+::: define Lissajous figure
+Definition: A Lissajous figure is the curve on the screen of an oscilloscope when two sine voltages are applied to its horizontal and vertical inputs.
+Explanation: $\dfrac{f_y}{f_x}=\dfrac{\text{horizontal tangencies}}{\text{vertical tangencies}}$. Phase: $\sin\phi=\dfrac{y_{x=0}}{y_{max}}$.
+Simple example: Two swings push one pencil.
+Scientific example: Line: 0° or 180°. Circle: 90° and equal amplitudes.
+:::
+
 {{fig:lissajous}}
 
 Equal frequencies: line at 0° (or 180°), **circle** at 90° with equal sizes, otherwise ellipse:
@@ -89,6 +110,13 @@ Analog storage used special phosphor tubes.
 
 ## Spectrum analyser
 
+::: define Spectrum analyser
+Definition: A spectrum analyser shows the amplitude of a signal as a function of frequency.
+Explanation: A swept superheterodyne receiver, or a digital one with FFT. The oscilloscope works in the **time** domain, the analyser in the **frequency** domain.
+Simple example: It writes the notes of a chord.
+Scientific example: AM with one tone: three lines, at $f_c$ and $f_c\pm f_m$.
+:::
+
 A CRO shows **amplitude against time**; a spectrum analyser shows **amplitude against frequency**.
 
 - **Swept superheterodyne** type: a local oscillator is swept by a sawtooth; IF filter = **resolution bandwidth**.
@@ -100,7 +128,14 @@ A CRO shows **amplitude against time**; a spectrum analyser shows **amplitude ag
 **Signal generators:** AF, RF, function (sine, square, triangle), sweep, pulse.
 
 ::: check You want to see a spark that happens once a day. CRO or DSO?
-**DSO:** set the trigger; it stores the event.
+**Idea.** The spark happens once and is gone.
+
+- **CRO:** draws only while the signal is there. The picture disappears at once.
+- **DSO:** samples the signal all the time, stores it, and stops at the **trigger**. It even shows what happened **before** (pre-trigger).
+
+**Answer.** **DSO**, in single-shot mode.
+
+**Remember.** Repeating signal: both. Single event: digital storage.
 :::
 
 ## What the papers keep asking
@@ -170,6 +205,13 @@ A 0 to 300 V voltmeter has 1% accuracy at full scale. It shows 60 V. What is the
 
 ::: exam
 $t_rB=0.35$, Lissajous ratio, resolution of 3½ digits, DSO's pre-trigger, spectrum analyser axes.
+:::
+
+::: shortcut
+- **$t_r=\dfrac{0.35}{BW}$.** 100 MHz: 3.5 ns.
+- **Peak-to-peak = divisions × V/div; ×10 if the probe is ×10.**
+- **Total rise time:** $\sqrt{t_1^2+t_2^2}$.
+- **½ digit → 0 or 1.** 3½: 1999, 4½: 19999.
 :::
 
 ::: mistake

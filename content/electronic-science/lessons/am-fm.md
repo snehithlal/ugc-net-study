@@ -8,6 +8,13 @@ But thunderstorms change the strength too, so AM crackled. In 1933 Edwin Armstro
 
 ## The big idea
 
+::: define Modulation
+Definition: Modulation is the process of varying a property (amplitude, frequency or phase) of a high frequency carrier in step with the message signal.
+Explanation: Reasons: practical **antenna size** ($\dfrac\lambda4$), many stations side by side (multiplexing), less noise, longer range.
+Simple example: A letter alone does not fly; the pigeon carries it.
+Scientific example: For 3 kHz an antenna of $\dfrac\lambda4$ would be 25 km long; for 100 MHz it is 75 cm.
+:::
+
 ::: idea
 Your voice cannot travel far as a radio wave by itself. So we load it on a fast wave called the **carrier**, like putting a letter on a train.
 
@@ -23,6 +30,13 @@ In **AM** the voice changes the carrier's **height**. In **FM** it changes how *
 {{fig:am-fm-waves}}
 
 ## Amplitude modulation
+
+::: define Amplitude modulation
+Definition: Amplitude modulation (AM) is the modulation in which the amplitude of the carrier varies in proportion to the instantaneous value of the message, while its frequency and phase stay constant.
+Explanation: $s(t)=A_c(1+m\cos\omega_mt)\cos\omega_ct$. $m=\dfrac{A_m}{A_c}$. Bandwidth $2f_m$. $P_t=P_c\left(1+\dfrac{m^2}2\right)$.
+Simple example: The loudness of a tone changes, not its height.
+Scientific example: $m=1$: only one third of the power is in the sidebands (33.3%).
+:::
 
 $$s(t)=A_c[1+m\cos\omega_mt]\cos\omega_ct$$
 
@@ -94,6 +108,13 @@ DSB-SC and SSB need **coherent detection**: the receiver must recreate the carri
 :::
 
 ## Frequency modulation
+
+::: define Frequency modulation
+Definition: Frequency modulation (FM) is the modulation in which the frequency of the carrier varies in proportion to the instantaneous value of the message, while its amplitude stays constant.
+Explanation: $\beta=\dfrac{\Delta f}{f_m}$. **Carson's rule:** $BW=2(\Delta f+f_m)$. The power does not depend on β.
+Simple example: A singer whose tone goes up and down, equally loud.
+Scientific example: 75 kHz deviation, 15 kHz message: β = 5, 180 kHz. Noise changes mostly the amplitude, so FM is clearer.
+:::
 
 $$s(t)=A_c\cos(\omega_ct+\beta\sin\omega_mt),\qquad \beta=\frac{\Delta f}{f_m}$$
 
@@ -226,6 +247,14 @@ Put in order for the indirect (Armstrong) method: frequency multiplier, integrat
 **Diode detector:** $\dfrac{1}{f_c}\ll RC\le\dfrac{\sqrt{1-m^2}}{m\,\omega_m}$.
 
 **Indirect FM transmitter:** crystal oscillator, phase modulator, frequency multiplier, power amplifier, antenna.
+
+::: shortcut
+- **m = 1:** total 1.5 $P_c$. m = 0.5: 1.125 $P_c$.
+- **m from the scope:** $\dfrac{V_{max}-V_{min}}{V_{max}+V_{min}}$.
+- **Several tones:** $m=\sqrt{m_1^2+m_2^2}$. 0.3 and 0.4: 0.5.
+- **SSB saves 83.3%** at m = 1. DSB-SC saves 66.7%.
+- **Frequency multiplier ×n:** Δf ×n, β ×n. **Mixer:** only $f_c$ changes.
+:::
 
 ::: mistake
 - **"FM power rises with modulation."** It is constant. AM power rises.

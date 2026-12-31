@@ -8,6 +8,13 @@ The SCR is this giant. A too fast rise of **voltage** ($dv/dt$) wakes it without
 
 ## Ways to turn on an SCR
 
+::: define Triggering of an SCR
+Definition: Triggering is the process that switches a forward biased SCR from its blocking state to its conducting state.
+Explanation: Ways: gate pulse (normal), forward breakover voltage, **dv/dt**, temperature, light (LASCR).
+Simple example: Waking somebody: call him, shake him, or the sun does it.
+Scientific example: dv/dt: $i=C_j\dfrac{dv}{dt}$. 20 pF and 200 V/µs: 4 mA, enough to fire by mistake.
+:::
+
 1. **Gate triggering:** the normal way.
 2. **Forward voltage** above $V_{BO}$: breakover. May damage; not used.
 3. **dv/dt:** the capacitance of J2 passes $i=C_j\,dv/dt$, which acts like a gate current. Unwanted.
@@ -57,6 +64,13 @@ $\eta$ = **intrinsic stand-off ratio** (0.5 to 0.8).
 
 ## Protection
 
+::: define Snubber
+Definition: A snubber is an RC network in parallel with a switch that limits the rate of rise of the voltage across it.
+Explanation: Against **dv/dt**: RC snubber in parallel. Against **di/dt**: a small inductor in **series**. Overcurrent: fast fuse. Overvoltage: varistor.
+Simple example: A shock absorber.
+Scientific example: di/dt limit 50 A/µs, 400 V: $L=\dfrac{400}{50\times10^6}=8$ µH.
+:::
+
 {{fig:snubber}}
 
 | Danger | What it does | Protection |
@@ -84,12 +98,27 @@ $\eta$ = **intrinsic stand-off ratio** (0.5 to 0.8).
 
 ## Series and parallel
 
+::: define String efficiency
+Definition: The string efficiency is the ratio of the actual voltage (or current) rating of a series (or parallel) connection to the sum of the ratings of its SCRs.
+Explanation: Series for high voltage, with equal resistors and RC networks. Parallel for high current. **Derating** = 1 − efficiency.
+Simple example: Ten people lift, but never with exactly ten times the force of one.
+Scientific example: 10 kV with 1 kV devices and 90%: $\dfrac{10}{0.9\times1}=11.1$, so 12 SCRs.
+:::
+
 - **Series** for more voltage. Equal resistors across each share the static voltage; RC (snubbers) share it while switching.
 - **Parallel** for more current. Shared with small reactors.
 - **String efficiency** $=\dfrac{\text{total rating}}{n\times\text{rating of one}}$. **Derating** = 1 − efficiency.
 
 ::: check A TRIAC fan regulator fires by itself when a motor nearby is switched. What is missing?
-A **snubber**: sudden voltage steps (dv/dt) are turning it on.
+**Formula.** $i=C_j\,\dfrac{dv}{dt}$: a quick voltage step drives a current through the junction capacitance. It acts like a gate current.
+
+**Step 1.** The motor nearby makes steep voltage steps.
+
+**Step 2.** The TRIAC fires without a gate pulse: **dv/dt triggering**.
+
+**Answer.** A **snubber** (R and C in series, across the TRIAC) is missing.
+
+**Remember.** dv/dt → snubber in **parallel**. di/dt → coil in **series**. The R in the snubber limits the discharge of C when the device fires.
 :::
 
 ## Also asked in the exam
@@ -102,6 +131,12 @@ A **snubber**: sudden voltage steps (dv/dt) are turning it on.
 
 ::: exam
 Which part protects against what, firing range of R and RC circuits, UJT period, pulse train for inductive loads.
+:::
+
+::: shortcut
+- **R triggering: up to 90°. RC: up to 180°. UJT: exact pulse.**
+- **UJT:** $T\approx RC\ln\dfrac1{1-\eta}$; η = 0.63 → $T=RC$.
+- **Series → equalise voltage. Parallel → equalise current.**
 :::
 
 ::: mistake

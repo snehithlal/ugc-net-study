@@ -10,6 +10,13 @@ Row 50 is the **Fermi level**. The music is **temperature**. To know how many pe
 
 ## Seats: density of states
 
+::: define Density of states
+Definition: The density of states is the number of allowed energy states for each unit of energy and each unit of volume of the material.
+Explanation: In a bulk crystal it grows with the square root of the energy above the band edge: $g(E)\propto\sqrt{E-E_c}$. It says only how many places **exist**, not how many are filled.
+Simple example: The number of seats in each row of a stadium: few in the first row, more in the higher ones.
+Scientific example: For silicon at 300 K all useful states together act like $N_c=2.8\times10^{19}$ places in each cm³.
+:::
+
 The **density of states** $g(E)$ is the number of available states per unit energy and volume. For an ordinary block (3D):
 
 $$g(E)\propto\sqrt{E-E_c}$$
@@ -19,6 +26,13 @@ It is zero at the band edge and grows as you go up.
 We usually replace the whole band by one number at its edge, the **effective density of states**: $N_c$ for the conduction band and $N_v$ for the valence band. For silicon at 300 K, $N_c=2.8\times10^{19}$ and $N_v\approx1.04\times10^{19}$ cm⁻³. Both grow as $T^{3/2}$.
 
 ## Chance of filling: the Fermi function
+
+::: define Fermi level
+Definition: The Fermi level is the energy at which the probability of finding an electron in a state is exactly one half, at any temperature above 0 K.
+Explanation: The probability is $f(E)=\dfrac1{1+e^{(E-E_F)/kT}}$ (**Fermi-Dirac function**). In thermal equilibrium the Fermi level is **the same everywhere** in the material.
+Simple example: The water level in a glass: below it full, above it empty, with small waves at the surface.
+Scientific example: For a state $3kT$ above $E_F$: $f=\dfrac1{1+e^3}=0.047$. Only about 5% of such states are filled.
+:::
 
 $$f(E)=\frac{1}{1+e^{(E-E_F)/kT}}$$
 
@@ -73,10 +87,29 @@ $$E_F-E_i=kT\ln\frac{N_D}{n_i}\ (\text{n-type})\qquad E_i-E_F=kT\ln\frac{N_A}{n_
 - In **equilibrium the Fermi level is flat** through the whole device. Junction theory starts from this.
 
 ::: check $E_F$ is 0.35 eV above the middle of the gap in silicon. Is it n-type or p-type?
-**n-type**, because it is above the middle. $n=n_ie^{0.35/0.026}\approx1.5\times10^{10}\times7\times10^5\approx10^{16}$ cm⁻³.
+**Step 1.** *Type.* The Fermi level lies **above** the middle, nearer to the conduction band: more electrons. So **n-type**.
+
+**Step 2.** *How many electrons?* The formula is
+
+$$n=n_ie^{(E_F-E_i)/kT}$$
+
+**Step 3.** *The exponent.* $\dfrac{0.35}{0.026}=13.5$, and $e^{13.5}\approx7\times10^5$.
+
+**Step 4.** $n=1.5\times10^{10}\times7\times10^5\approx10^{16}$ cm⁻³.
+
+[[n-type, about 10¹⁶ cm⁻³]]
+
+**Shortcut.** Every 60 meV of distance from the middle multiplies the carriers by 10. $\dfrac{350}{60}\approx6$ powers: $10^{10}\to10^{16}$.
 :::
 
 ## Moving by drift
+
+::: define Drift and mobility
+Definition: Drift is the movement of charge carriers caused by an electric field. Mobility is the average drift velocity of the carriers for each unit of electric field, with the unit cm²/V·s.
+Explanation: In symbols $\mu=\dfrac{v_d}E$ and $J=q(n\mu_n+p\mu_p)E$. Collisions with vibrating atoms and with ions limit the mobility.
+Simple example: A leaf on a river still turns in all directions, but on average it goes with the stream.
+Scientific example: Silicon electrons have $\mu_n=1350$ cm²/V·s. In a field of 100 V/cm: $v_d=1350\times100=1.35\times10^5$ cm/s.
+:::
 
 An electric field pushes carriers. Their average speed is
 
@@ -106,6 +139,13 @@ At high fields, above about $10^4$ to $10^5$ V/cm, the speed stops rising at abo
 
 ## Moving by diffusion
 
+::: define Diffusion
+Definition: Diffusion is the movement of particles from a region of higher concentration to a region of lower concentration, caused by their random thermal motion. It needs no electric field.
+Explanation: The current is $J_n=qD_n\dfrac{dn}{dx}$. Drift and diffusion are linked by the **Einstein relation** $\dfrac D\mu=\dfrac{kT}q$.
+Simple example: Perfume opened in one corner is smelled in the whole room.
+Scientific example: With $\mu_n=1350$: $D_n=0.026\times1350=35$ cm²/s.
+:::
+
 Carriers also spread from a crowded place to an empty place, like the smell of cooking.
 
 $$J_n=qD_n\frac{dn}{dx}\qquad J_p=-qD_p\frac{dp}{dx}$$
@@ -117,6 +157,13 @@ $$\frac{D}{\mu}=\frac{kT}{q}=0.026\text{ V at 300 K}$$
 Extra carriers live for a **lifetime** $\tau$ before they recombine. In that time they travel a **diffusion length** $L=\sqrt{D\tau}$.
 
 ## Hall effect
+
+::: define Hall effect
+Definition: The Hall effect is the appearance of a voltage across a current-carrying conductor, at right angles to both the current and an applied magnetic field.
+Explanation: The **Lorentz force** pushes the carriers to one side until the electric field there balances it. $V_H=\dfrac{IB}{nqt}$, and the Hall coefficient is $R_H=-\dfrac1{nq}$ for electrons, $+\dfrac1{pq}$ for holes.
+Simple example: A side wind pushes all cyclists to one edge of the road.
+Scientific example: The sign tells the type (n or p), and the size tells the number of carriers. This is how a new wafer is tested.
+:::
 
 Put a current-carrying piece in a magnetic field. Carriers are pushed to one side and a voltage appears across it:
 
@@ -187,6 +234,13 @@ Electrons fall from $10^{16}$ cm⁻³ to zero over 1 µm in a straight line. $\m
 
 ::: exam
 This topic gives questions in almost every paper: the Einstein relation, drift time, mass action, position of $E_F$, and "which statements about mobility are right". The four formulas $\mu E$, $qD\,dn/dx$, $\sqrt{D\tau}$ and $D/\mu=kT/q$ are often asked as a match.
+:::
+
+::: shortcut
+- **60 mV = ×10.** Doping 10 times more moves $E_F$ by 60 meV at 300 K.
+- **D = 0.026 µ** at room temperature. 1350 → 35 cm²/s.
+- **1/2 at the Fermi level**, always. At $3kT$ above: 5%, at $3kT$ below: 95%.
+- **Hall sign:** minus → n-type, plus → p-type.
 :::
 
 ::: mistake

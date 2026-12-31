@@ -8,6 +8,20 @@ An ordinary transistor is the doorbell: take away the base current and it stops.
 
 ## The SCR
 
+::: define Silicon controlled rectifier
+Definition: A silicon controlled rectifier (SCR) is a four-layer, three-junction (PNPN) device with anode, cathode and gate that blocks in both directions until a gate pulse switches it on.
+Explanation: Two transistors in one: $I_A=\dfrac{\alpha_2I_G+I_{CO}}{1-(\alpha_1+\alpha_2)}$. It turns on when $\alpha_1+\alpha_2\to1$, and then the gate has **no more control**.
+Simple example: A mousetrap: one touch, and it stays closed.
+Scientific example: Blocks thousands of volts, on-state drop about 1 to 1.5 V.
+:::
+
+::: define Latching and holding current
+Definition: The latching current is the smallest anode current that keeps the SCR on immediately after firing, when the gate pulse is removed. The holding current is the smallest anode current below which it turns off.
+Explanation: Latching > holding (about 2 to 3 times). Latching belongs to turn-**on**, holding to turn-**off**.
+Simple example: More force to lift a door open than to keep it open.
+Scientific example: Latching 40 mA, L = 1 H, 100 V: the pulse must last $\dfrac{0.04\times1}{100}=0.4$ ms.
+:::
+
 Four layers **P-N-P-N**, three junctions (J1, J2, J3), three terminals: **anode, cathode, gate**. It conducts in one direction only.
 
 {{fig:scr-iv}}
@@ -56,6 +70,13 @@ When $\alpha_1+\alpha_2\to1$ the current jumps: **on**.
 
 ## Power transistors
 
+::: define IGBT
+Definition: An insulated gate bipolar transistor (IGBT) is a power switch with the insulated gate of a MOSFET at the input and the low conduction loss of a bipolar transistor at the output.
+Explanation: Voltage controlled. Faster than a BJT, slower than a MOSFET (up to about 50 kHz).
+Simple example: A strong man who listens to a whisper.
+Scientific example: MOSFET: low voltage, high frequency. IGBT: above about 600 V, for example in electric trains.
+:::
+
 | | Power BJT | Power **MOSFET** | **IGBT** |
 |---|---|---|---|
 | Control | current | voltage | voltage |
@@ -72,6 +93,13 @@ When $\alpha_1+\alpha_2\to1$ the current jumps: **on**.
 **Order of power:** SCR > GTO > IGBT > BJT > MOSFET. **Order of speed:** the reverse.
 
 ## Phase control
+
+::: define Firing angle
+Definition: The firing angle is the angle from the moment when the SCR becomes forward biased to the moment when the gate pulse fires it.
+Explanation: Half wave: $V_{dc}=\dfrac{V_m}{2\pi}(1+\cos\alpha)$. Full wave, resistive load: $\dfrac{V_m}\pi(1+\cos\alpha)$. The **conduction angle** is $180°-\alpha$.
+Simple example: Opening a gate late: fewer people get in.
+Scientific example: α = 0: most power. α = 180°: none.
+:::
 
 Delay the gate pulse by the **firing angle α** and you choose how much of each half-wave passes.
 
@@ -94,7 +122,15 @@ For $\alpha>90°$ the last one becomes negative: **inverter** mode, power goes b
 :::
 
 ::: check An SCR conducts 10 A. You disconnect the gate. What happens?
-Nothing. It stays on until the current falls below $I_H$.
+**Idea.** The SCR is two transistors that feed each other's base.
+
+**Step 1.** Once on, each keeps the other on. The gate is no longer needed.
+
+**Answer.** **Nothing happens.** It conducts until the anode current falls below the **holding current** $I_H$.
+
+**How to turn it off?** AC: by itself at the zero crossing (natural commutation). DC: by a capacitor that pushes the current back (forced commutation).
+
+**Remember.** SCR: gate turns on only. **GTO**, IGBT, MOSFET: gate turns on and off.
 :::
 
 ## What the papers keep asking
@@ -205,6 +241,12 @@ One full cycle needs at least $4+96=100$ µs. $f=1/100\ \mu s=\mathbf{10\ kHz}$.
 
 ::: exam
 Layers and junctions, latching or holding, which device is bidirectional, IGBT = MOSFET + BJT, which junction blocks.
+:::
+
+::: shortcut
+- **$V_{dc}$ of a full converter (large L):** $0.9V_{rms}\cos\alpha$. Above 90° it is negative: inverter.
+- **α = 90°, half wave, R:** half of the value at 0°.
+- **Order of frequency:** SCR < GTO < BJT < IGBT < MOSFET. Order of power: the other way round.
 :::
 
 ::: mistake

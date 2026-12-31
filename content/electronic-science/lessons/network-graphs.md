@@ -8,6 +8,13 @@ A **network graph** is this map of a circuit. We forget R, L and C and draw only
 
 ## Drawing the graph
 
+::: define Graph of a network
+Definition: The graph of a network is a drawing in which every element is replaced by a line and every node by a point. It shows only how the elements are connected.
+Explanation: An **oriented** graph has arrows. A **planar** graph can be drawn without crossing lines.
+Simple example: A map of flights: only who is connected with whom.
+Scientific example: Four nodes, each joined to each other, have $\dfrac{4\times3}2=6$ branches.
+:::
+
 Replace each part by a line (**branch**) and keep the **nodes**. An **ideal voltage source** (with nothing in series) becomes a **short**; an **ideal current source** becomes an **open**.
 
 - **Oriented graph:** each branch has an arrow (its current direction).
@@ -17,6 +24,13 @@ Replace each part by a line (**branch**) and keep the **nodes**. An **ideal volt
 - **Complete graph:** every pair of nodes is joined. Branches $=\dfrac{N(N-1)}2$.
 
 ## Tree and co-tree
+
+::: define Tree and co-tree
+Definition: A tree is a connected subgraph that contains all nodes of the graph but no closed loop. The branches left over form the co-tree.
+Explanation: Branches of the tree: **twigs**, $N-1$. Branches of the co-tree: **links**, $B-N+1$. The number of trees is $\det(AA^T)$.
+Simple example: The fewest roads by which every village can still be reached.
+Scientific example: A complete graph with 4 nodes has $n^{n-2}=4^2=16$ trees.
+:::
 
 A **tree** joins **all nodes** with **no closed loop**.
 
@@ -38,6 +52,13 @@ The number of twigs is called the **rank** of the graph. The number of links is 
 One graph has many trees. For a **complete graph** the number of trees is $N^{N-2}$ (Cayley). For 4 nodes: $4^2=16$.
 
 ## Incidence matrix
+
+::: define Incidence matrix
+Definition: The incidence matrix shows for every node and branch whether the branch leaves the node (+1), enters it (−1) or does not touch it (0).
+Explanation: Each column adds up to 0. Without one row it is the **reduced** matrix $A$, and KCL becomes $AI_b=0$.
+Simple example: A list of who sends and who receives each parcel.
+Scientific example: 5 nodes and 8 branches: complete $5\times8$, reduced $4\times8$, rank 4.
+:::
 
 Write one row for each node and one column for each branch.
 
@@ -61,6 +82,13 @@ Shortcut for $AA^T$: diagonal = degree of the node; off-diagonal = −(number of
 
 ## Tie-set: one link at a time
 
+::: define Fundamental loop (tie-set)
+Definition: A fundamental loop, or tie-set, is a loop formed by exactly one link and the twigs that close it.
+Explanation: There are $B-N+1$ of them. They give the KVL equations $B_fV_b=0$.
+Simple example: Add one road to the tree, and one round trip appears.
+Scientific example: 8 branches and 5 nodes: $8-5+1=4$ tie-sets.
+:::
+
 Add **one link** to the tree. It closes exactly one loop. This loop is a **fundamental loop** or **tie-set**.
 
 - Number of tie-sets = number of **links** $=B-N+1$.
@@ -68,6 +96,13 @@ Add **one link** to the tree. It closes exactly one loop. This loop is a **funda
 - The matrix is $B_f$. KVL: $B_fV_b=0$.
 
 ## Cut-set: one twig at a time
+
+::: define Fundamental cut-set
+Definition: A cut-set is a minimal set of branches whose removal divides the graph into two parts. A fundamental cut-set contains exactly one twig.
+Explanation: There are $N-1$ of them. They give the KCL equations $Q_fI_b=0$.
+Simple example: The fewest bridges to close so that an island is cut off.
+Scientific example: 5 nodes: 4 fundamental cut-sets.
+:::
 
 Cut **one twig**. The tree falls into two pieces. The twig, together with the links that join the two pieces, is a **fundamental cut-set**.
 
@@ -88,6 +123,13 @@ They are related: with the same tree, $B_fQ_f^T=0$.
 
 ## Duality
 
+::: define Dual networks
+Definition: Two networks are dual if the mesh equations of one have the same form as the node equations of the other.
+Explanation: Exchange voltage ↔ current, R ↔ G, L ↔ C, series ↔ parallel, open ↔ short, mesh ↔ node.
+Simple example: A photo and its negative.
+Scientific example: R, L, C in series with a voltage source ↔ G, C, L in parallel with a current source.
+:::
+
 Two circuits are **duals** if the mesh equations of one look like the node equations of the other.
 
 | Circuit | Dual |
@@ -105,7 +147,21 @@ Two circuits are **duals** if the mesh equations of one look like the node equat
 Only **planar** networks have a dual. To draw it: put a dot inside every mesh and one dot outside, and draw a line through every branch.
 
 ::: check What is the dual of a series RLC circuit driven by a voltage source?
-A **parallel GCL** circuit driven by a **current source**.
+**Idea.** Exchange every word by its partner.
+
+| Original | Dual |
+|---|---|
+| series | parallel |
+| R | G |
+| L | C |
+| C | L |
+| voltage source | current source |
+
+**Answer.** A **parallel GCL** circuit driven by a **current source**.
+
+**Check.** $L\dfrac{di}{dt}+Ri+\dfrac1C\int i\,dt=v$ becomes $C\dfrac{dv}{dt}+Gv+\dfrac1L\int v\,dt=i$. The same form.
+
+**Remember.** Only the letters change, never the numbers: 3 H becomes 3 F.
 :::
 
 ## Also asked in the exam
@@ -114,6 +170,12 @@ For a graph with s separate parts: loops = b − n + s.
 
 ::: exam
 Twigs, links, number of trees, and "which of these is a tree or a cut-set". Also simple duality pairs.
+:::
+
+::: shortcut
+- **Twigs $N-1$, links $B-N+1$.** Together $B$.
+- **Complete graph:** $\dfrac{N(N-1)}2$ branches, $N^{N-2}$ trees.
+- **Triangle: 3 trees. Square: 4. Square with a diagonal: 8.**
 :::
 
 ::: mistake

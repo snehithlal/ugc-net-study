@@ -8,6 +8,13 @@ A **phase-locked loop (PLL)** does this with waves. It watches an incoming signa
 
 ## Three blocks in a loop
 
+::: define Phase locked loop
+Definition: A phase locked loop (PLL) is a feedback system that keeps the output of a voltage controlled oscillator equal in frequency and fixed in phase to an input signal.
+Explanation: Phase detector → low pass filter → VCO. In lock the frequencies are **equal**, and only a constant phase difference stays.
+Simple example: Two people walk in step: one watches the other and corrects.
+Scientific example: Used in FM demodulation, frequency synthesis and clock recovery.
+:::
+
 {{fig:pll-loop}}
 
 1. **Phase detector:** compares the input with the VCO output. Its output voltage shows the phase difference. (An XOR gate or a multiplier can do it.)
@@ -23,6 +30,13 @@ Often an amplifier sits after the filter. It is a **negative feedback** system. 
 3. **Locked:** the VCO frequency is **exactly equal** to the input. A small constant **phase** difference remains. This phase error gives the voltage that holds the VCO there.
 
 ## Two ranges
+
+::: define Lock range and capture range
+Definition: The lock range is the range of frequencies over which a locked PLL can follow the input. The capture range is the range over which an unlocked PLL can find lock.
+Explanation: The capture range is always **smaller** than (or equal to) the lock range, because of the filter. 565: $f_L=\pm\dfrac{8f_o}V$.
+Simple example: Holding a running dog on the lead is easier than catching it.
+Scientific example: $f_o=10$ kHz, supply ±10 V: $f_L=\pm\dfrac{80}{20}=\pm4$ kHz.
+:::
 
 - **Lock range (tracking range)** $2\Delta f_L$: once locked, how far can the input move before the lock is lost?
 - **Capture range** $2\Delta f_C$: from the unlocked state, how near must the input be to become locked?
@@ -81,7 +95,15 @@ If the reference is first divided by $M$: $f_{out}=\dfrac NMf_{ref}$. The step s
 | Motor speed control | the tachometer is the "VCO" |
 
 ::: check A PLL is locked. Is there any frequency error between the VCO and the input?
-**No.** The frequencies are exactly equal. Only a constant phase difference remains.
+**Idea.** The VCO needs a control voltage, and this comes from the **phase** detector.
+
+**Step 1.** If the frequencies differed, the phase difference would grow for ever.
+
+**Step 2.** The loop would correct it at once. So in lock $f_{VCO}=f_{in}$ exactly.
+
+**Answer.** **No** frequency error. Only a constant **phase** difference remains, which makes the control voltage.
+
+**Remember.** Frequency error: zero. Phase error: constant, and zero only for a type 2 loop. With a divider ÷N: $f_{out}=Nf_{in}$.
 :::
 
 ## Also asked in the exam
@@ -92,6 +114,12 @@ The **lock range** is always larger than the **capture range**. A log amplifier 
 
 ::: exam
 Blocks of a PLL, lock range not smaller than capture range, uses, and $f_{out}=Nf_{in}$.
+:::
+
+::: shortcut
+- **With ÷N in the loop:** $f_o=Nf_{in}$. With ÷M before: $\dfrac NMf_{in}$.
+- **Smallest step of a synthesizer = the reference frequency.**
+- **Capture ≤ lock.**
 :::
 
 ::: mistake

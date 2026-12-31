@@ -8,6 +8,13 @@ A **JFET** is this hose. The current flows in a **channel**. The **gate** is the
 
 ## Structure
 
+::: define Field effect transistor
+Definition: A field effect transistor (FET) is a transistor in which an electric field, set by the gate voltage, controls the conductance of a channel between source and drain.
+Explanation: It is **unipolar**: only one kind of carrier takes part. In a **JFET** the gate is a reverse biased PN junction whose depletion region narrows the channel.
+Simple example: You squeeze a garden hose with your foot, and less water comes.
+Scientific example: The input resistance is above $10^8$ Ω, because the gate junction is reverse biased.
+:::
+
 Take a bar of n-type silicon. One end is the **source** (carriers enter). The other is the **drain** (carriers leave). On the sides are p⁺ regions joined together: the **gate**.
 
 The gate and the channel form a PN junction, and we always keep it **reverse biased**. Its depletion layer grows into the channel, because the channel is lightly doped, and squeezes it.
@@ -17,6 +24,13 @@ The gate and the channel form a PN junction, and we always keep it **reverse bia
 - It is **voltage controlled** and **normally on**. With no gate voltage it conducts fully. So it works only in **depletion mode**.
 
 ## Drain curves
+
+::: define Pinch-off voltage
+Definition: The pinch-off voltage is the voltage between gate and channel at which the depletion regions meet and the channel is just closed at the drain end.
+Explanation: For $V_{DS}\ge V_{GS}-V_P$ the drain current no longer rises with $V_{DS}$: **saturation**.
+Simple example: The hose is squeezed to a thin slit. Pushing harder does not bring more water.
+Scientific example: $V_P=-4$ V and $V_{GS}=-1$ V: saturation begins at $V_{DS}=-1-(-4)=3$ V.
+:::
 
 Keep $V_{GS}=0$ and raise $V_{DS}$:
 
@@ -55,6 +69,13 @@ Remember: at half of $V_P$, the current is a **quarter** of $I_{DSS}$.
 
 ## Three small-signal numbers
 
+::: define Transconductance
+Definition: Transconductance is the ratio of a small change of the output current to the small change of the input voltage that causes it, at constant output voltage. Its unit is the siemens (S).
+Explanation: $g_m=\dfrac{\partial I_D}{\partial V_{GS}}$. With the drain resistance $r_d$ it gives the amplification factor $\mu=g_mr_d$.
+Simple example: How much faster does the car go for one centimetre more on the pedal?
+Scientific example: If 0.5 V more at the gate give 2 mA more: $g_m=\dfrac{2\text{ mA}}{0.5\text{ V}}=4$ mS.
+:::
+
 $$g_m=\frac{\Delta I_D}{\Delta V_{GS}}\qquad r_d=\frac{\Delta V_{DS}}{\Delta I_D}\qquad\mu=\frac{\Delta V_{DS}}{\Delta V_{GS}}$$
 
 They are linked by $\boxed{\mu=g_mr_d}$.
@@ -78,7 +99,15 @@ It can also be written $g_m=\dfrac{2}{|V_P|}\sqrt{I_DI_{DSS}}$.
 :::
 
 ::: check At which gate voltage is the transconductance largest?
-At $V_{GS}=0$, where it equals $g_{m0}$. The curve is steepest there.
+**Formula.** $g_m=g_{m0}\left(1-\dfrac{V_{GS}}{V_P}\right)$ with $g_{m0}=\dfrac{2I_{DSS}}{|V_P|}$.
+
+**Step 1.** $V_{GS}=0$: the bracket is 1, so $g_m=g_{m0}$, the largest value.
+
+**Step 2.** $V_{GS}=V_P$: the bracket is 0, so $g_m=0$.
+
+[[At V_GS = 0]]
+
+**Shortcut.** $g_m=g_{m0}\sqrt{\dfrac{I_D}{I_{DSS}}}$. If $I_D$ is a quarter of $I_{DSS}$, then $g_m$ is half.
 :::
 
 ## Equivalent circuit
@@ -168,6 +197,12 @@ $N_D=10^{16}$ cm⁻³, half channel height 0.5 µm, silicon ($\varepsilon=1.04\t
 
 ::: exam
 $\mu=g_mr_d$, $g_{m0}=2I_{DSS}/|V_P|$ and the difference quotient for $g_m$ have all appeared. Watch the units: 1 mA/V = 1 mS = 1000 µmho.
+:::
+
+::: shortcut
+- **Square law in steps:** $V_{GS}=\dfrac{V_P}2$ → $I_D=\dfrac{I_{DSS}}4$, $g_m=\dfrac{g_{m0}}2$.
+- **$V_{GS}=0.3V_P$ → about half of $I_{DSS}$.**
+- **Saturation starts at** $V_{DS}=V_{GS}-V_P$.
 :::
 
 ::: mistake

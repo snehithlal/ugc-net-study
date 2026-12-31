@@ -8,6 +8,13 @@ The doorbell is an **interrupt**. The processor finishes its present instruction
 
 ## What happens at an interrupt
 
+::: define Interrupt
+Definition: An interrupt is a signal that makes the processor stop its present program, execute a service routine, and then return.
+Explanation: The 8086 pushes flags, CS and IP on the stack, clears IF and TF, and loads the new CS:IP from the vector table. `IRET` returns.
+Simple example: The doorbell rings while you read. You mark the page, open, and read on.
+Scientific example: NMI is type 2 and cannot be masked. INTR can be masked with IF.
+:::
+
 1. The present instruction is **finished**.
 2. **Flags** are pushed on the stack.
 3. **IF and TF are cleared.**
@@ -17,6 +24,13 @@ The doorbell is an **interrupt**. The processor finishes its present instruction
 7. **IRET** pops IP, CS and flags. The program continues.
 
 ## The vector table
+
+::: define Interrupt vector table
+Definition: The interrupt vector table is the area of memory that holds the start addresses of all interrupt service routines.
+Explanation: 256 vectors × 4 bytes = 1 KB, from 00000H to 003FFH. Address = type × 4: first IP, then CS.
+Simple example: A telephone list for emergencies.
+Scientific example: Type 8: $8\times4=32=20H$.
+:::
 
 It lies at the bottom of memory: **00000H to 003FFH** = 1 KB. It has **256** entries of **4 bytes** (IP first, then CS).
 
@@ -114,6 +128,13 @@ D7 = 1, D6 D5 = 00, D4 = 0 (A out), D3 = 0, D2 = 0, D1 = 1 (B in), D0 = 0. $1000
 
 ## DMA
 
+::: define Direct memory access
+Definition: Direct memory access (DMA) is the transfer of data between a device and memory without the processor.
+Explanation: The controller (8237, 8257) asks with **HOLD**, the processor answers with **HLDA** and leaves the bus.
+Simple example: The goods go straight from the lorry to the store, not over the manager's desk.
+Scientific example: Used for disks and other large blocks, because each byte would otherwise need several instructions.
+:::
+
 For large blocks, data go **directly** between memory and device.
 
 1. Device → DMA controller: DREQ.
@@ -127,7 +148,14 @@ Ways: **burst**, **cycle stealing**, transparent.
 {{fig:dma-flow}}
 
 ::: check Which has a higher priority, HOLD or INTR?
-**HOLD** (DMA). The processor gives the buses at the end of the present bus cycle, not even waiting for the end of the instruction.
+**Idea.** Ask at which moment the processor looks at each request.
+
+- **HOLD** (a DMA controller wants the buses) is accepted at the end of the present **bus cycle**.
+- **INTR** is accepted only at the end of the present **instruction**.
+
+**Answer.** **HOLD** is served first.
+
+**Remember.** Among the interrupts themselves: internal ones (such as divide error), then NMI, then INTR, last single step.
 :::
 
 ## What the papers keep asking
@@ -188,6 +216,13 @@ Port A output, port B input, port C upper output, port C lower input, all in mod
 
 ::: exam
 Type × 4, NMI type 2, IF controls INTR, names of support chips, 8255 address lines, order of DMA steps.
+:::
+
+::: shortcut
+- **Vector address = type × 4.** Backwards: 0084H ÷ 4 = 21H.
+- **8255 control word 80H:** all ports output, mode 0. **9BH:** all input.
+- **8259: 8 interrupts; with 8 slaves: 64.**
+- **8254: number to load = input clock ÷ wanted frequency.**
 :::
 
 ::: mistake

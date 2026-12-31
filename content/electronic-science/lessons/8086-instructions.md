@@ -14,6 +14,13 @@ The 8086 is this assistant. Its words are **instructions**, and a list of them i
 
 ## Groups of instructions
 
+::: define Instruction set
+Definition: The instruction set of a processor is the complete list of instructions that it can execute.
+Explanation: Data transfer, arithmetic, logic, string, control transfer and processor control. An instruction = **opcode** + operands; 1 to 6 bytes in the 8086.
+Simple example: The words that a clerk understands.
+Scientific example: `MOV` changes **no** flags. `INC` changes all but the carry flag.
+:::
+
 | Group | Examples |
 |---|---|
 | **Data transfer** | MOV, XCHG, PUSH, POP, IN, OUT, LEA, LDS, XLAT, PUSHF |
@@ -120,7 +127,15 @@ These are orders to the **assembler**, not to the processor: `DB` (byte), `DW` (
 :::
 
 ::: check After `MOV AL,05H` and `MOV BL,03H` and `MUL BL`, where is the answer?
-In **AX**: 000FH.
+**Idea.** `MUL` with an 8-bit register multiplies AL by it. The result can have 16 bits, so it needs AX.
+
+**Step 1.** AL × BL = 5 × 3 = 15.
+
+**Step 2.** 15 in hex is 0FH, as 16 bits 000FH.
+
+**Answer.** **AX = 000FH** (AH = 00H, AL = 0FH).
+
+**Remember.** 8 bits × 8 bits → AX. 16 bits × 16 bits → DX:AX. CF and OF are 0 here, because the upper half is zero.
 :::
 
 ## The method, slowly
@@ -241,6 +256,13 @@ DAA and DAS work on **AL**, so they are 8-bit instructions.
 
 ::: exam
 Follow short programs, results of MUL and DIV, `DAA`, what CALL and RET do, and flags after an ADD.
+:::
+
+::: shortcut
+- **`XOR AX,AX`** clears AX and the carry. **`SHL` 1** = ×2, `SHR` 1 = ÷2.
+- **PUSH: SP − 2. POP: SP + 2.**
+- **`LOOP` uses CX.** CX = 0 at the start: 65,536 rounds.
+- **Time = clock cycles ÷ frequency.** 10 clocks at 5 MHz: 2 µs.
 :::
 
 ::: mistake

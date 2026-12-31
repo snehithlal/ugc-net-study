@@ -8,6 +8,13 @@ Every chip must be connected to the outside world with metal. Sometimes the meta
 
 ## Two words you need: work function and electron affinity
 
+::: define Work function
+Definition: The work function is the minimum energy needed to move an electron from the Fermi level to the vacuum level, just outside the material.
+Explanation: It is written $q\phi$ and measured in eV. The **electron affinity** $q\chi$ is the energy from the lower edge of the conduction band to the vacuum level.
+Simple example: The depth of a well: how high must the bucket be lifted to get it out?
+Scientific example: Aluminium 4.1 eV, gold 5.1 eV. The affinity of silicon is 4.05 eV.
+:::
+
 - **Work function $\phi$:** energy to take an electron from the **Fermi level** out into free space.
 - **Electron affinity $\chi$:** energy to take an electron from the **conduction band edge** out into free space.
 
@@ -31,6 +38,13 @@ Learn the first row. The second row is simply the opposite.
 {{fig:schottky}}
 
 ## Barrier heights
+
+::: define Schottky barrier
+Definition: A Schottky barrier is the potential barrier for carriers at the contact of a metal and a semiconductor.
+Explanation: Ideal, for n-type: $\phi_B=\phi_m-\chi$. It rectifies like a diode, but only **majority** carriers flow.
+Simple example: A step at the door: you can jump down easily, but not up.
+Scientific example: Gold on silicon, ideal: $5.1-4.05=1.05$ eV. Measured is about 0.8 eV, because surface states **pin** the Fermi level.
+:::
 
 Seen from the metal (n-type):
 
@@ -74,7 +88,15 @@ $A^*$ is the Richardson constant. The shape is the same as a PN diode, but the r
 That is why it is used in fast power supplies, mixers, microwave detectors and inside **Schottky TTL**, where it keeps the transistor out of saturation.
 
 ::: check Why is a Schottky diode faster than a PN diode?
-It uses **majority carriers** only. There is no stored minority charge to remove when it turns off, so its reverse recovery time is almost zero.
+**Idea.** What must happen before a diode can block?
+
+**Step 1.** *PN diode.* In forward direction **minority carriers** are stored on both sides. When the voltage turns, they must first be removed: reverse recovery time, from some ns to µs.
+
+**Step 2.** *Schottky diode.* Only **majority carriers** flow from the semiconductor into the metal. Nothing is stored.
+
+**Answer.** It turns off almost at once.
+
+**Remember.** Schottky: fast, small forward drop (0.2 to 0.4 V), but more leakage and a lower blocking voltage.
 :::
 
 ## Measuring the barrier with capacitance
@@ -89,6 +111,13 @@ Plot $1/C^2$ against reverse voltage and you get a **straight line**.
 - **Slope** gives the doping $N_D$. Lighter doping gives a steeper line.
 
 ## How to make a good ohmic contact
+
+::: define Ohmic contact
+Definition: An ohmic contact is a contact between metal and semiconductor whose resistance is negligible and equal for both directions of current.
+Explanation: Two ways: a metal with a low barrier, or very heavy doping (above $10^{19}$ cm⁻³), so that the barrier is thin and the electrons **tunnel**.
+Simple example: An open door without a step.
+Scientific example: Source and drain contacts of a MOSFET are made on n⁺ or p⁺ silicon.
+:::
 
 An ohmic contact must pass current both ways with very little drop.
 
@@ -109,6 +138,12 @@ Aluminium is a good example. On p-type or n⁺ silicon it makes an ohmic contact
 
 ::: exam
 Asked again and again: the $1/C^2$ plot, which contact forms for a given work function, and why Schottky diodes are fast.
+:::
+
+::: shortcut
+- **n-type:** $\phi_m>\phi_s$ → Schottky (rectifies), $\phi_m<\phi_s$ → ohmic. For p-type exactly the other way round.
+- **$\phi_{Bn}+\phi_{Bp}=E_g$.** In silicon: 0.8 eV on n means 0.32 eV on p.
+- **Ohmic in practice:** dope heavily, let the electrons tunnel.
 :::
 
 ::: mistake

@@ -18,6 +18,13 @@ Those few numbers are the **state**. If you know the state **now**, and what hap
 
 ## The equations
 
+::: define State variables
+Definition: The state variables of a system are the smallest set of variables whose values at one moment, together with the later input, completely determine the later behaviour of the system.
+Explanation: $\dot x=Ax+Bu$ and $y=Cx+Du$. In circuits take the **capacitor voltages** and **inductor currents**: they store the energy.
+Simple example: In a chess game the position on the board is enough. You need not know the earlier moves.
+Scientific example: An RLC circuit has 2 states: $v_C$ and $i_L$.
+:::
+
 $$\dot x=Ax+Bu\qquad y=Cx+Du$$
 
 - $x$: state vector ($n\times1$). $u$: inputs. $y$: outputs.
@@ -76,6 +83,13 @@ The poles are the **eigenvalues** of $A$. The system is **stable** if all of the
 
 ## Solving in time
 
+::: define State transition matrix
+Definition: The state transition matrix is the matrix that carries the state of an unforced linear system from one moment to a later one.
+Explanation: $\Phi(t)=e^{At}=\mathcal L^{-1}[(sI-A)^{-1}]$. $\Phi(0)=I$, $\Phi^{-1}(t)=\Phi(-t)$, $\Phi(t_1+t_2)=\Phi(t_1)\Phi(t_2)$.
+Simple example: A timetable that tells where each train will be after t minutes.
+Scientific example: $A=\begin{bmatrix}-1&0\\0&-2\end{bmatrix}$: $\Phi=\begin{bmatrix}e^{-t}&0\\0&e^{-2t}\end{bmatrix}$.
+:::
+
 $$x(t)=e^{At}x(0)+\int_0^te^{A(t-\tau)}Bu(\tau)\,d\tau$$
 
 First part: from the start condition (zero-input). Second part: from the input (zero-state).
@@ -96,6 +110,13 @@ If $A$ is diagonal, $e^{At}$ is easy: put $e^{\lambda_1t},e^{\lambda_2t}$ on the
 
 ## Two questions about control
 
+::: define Controllability and observability
+Definition: A system is controllable if an input exists that moves it from any initial state to any final state in finite time. It is observable if the initial state can be found from the output measured over a finite time.
+Explanation: Controllable: $[B\ AB\ A^2B\dots]$ has rank $n$. Observable: $[C;\ CA;\ CA^2\dots]$ has rank $n$. (**Kalman** test.)
+Simple example: Can the driver reach every place? Can the passenger tell from the window where he is?
+Scientific example: $A=\begin{bmatrix}-1&0\\0&-2\end{bmatrix}$, $B=\begin{bmatrix}1\\0\end{bmatrix}$: $AB=\begin{bmatrix}-1\\0\end{bmatrix}$, rank 1: not controllable.
+:::
+
 **Controllable:** can the input take every state to any value? Test:
 
 $$Q_c=[B\ \ AB\ \ A^2B\dots]\quad\text{must have full rank }(\det\ne0)$$
@@ -113,7 +134,15 @@ $AB=\begin{pmatrix}1\\-3\end{pmatrix}$. $Q_c=\begin{pmatrix}0&1\\1&-3\end{pmatri
 :::
 
 ::: check How many state variables does a circuit with 2 capacitors in parallel and 1 inductor need?
-**Two.** The two capacitors share one voltage, so they count once.
+**Idea.** Count the **independent** energy stores, not simply the parts.
+
+**Step 1.** Two capacitors in parallel always have the same voltage. If you know one, you know the other: together **one** state.
+
+**Step 2.** The inductor gives one more: its current.
+
+[[2 state variables]]
+
+**Shortcut.** Order = (all L and C) − (loops made only of C and voltage sources) − (nodes where only L and current sources meet).
 :::
 
 ## The method, slowly
@@ -194,6 +223,13 @@ Same $A$, and $C=\begin{pmatrix}1&1\end{pmatrix}$.
 
 ::: exam
 Number of states, eigenvalues as poles, properties of $\Phi(t)$, and controllability of a 2×2 system.
+:::
+
+::: shortcut
+- **Poles = eigenvalues of A.** For 2×2: $\lambda^2-(\text{trace})\lambda+\det=0$.
+- **Triangular A:** the eigenvalues stand on the diagonal.
+- **Companion form:** the last row holds the coefficients with minus sign, backwards.
+- **2×2, one input:** controllable if $\det[B\ AB]\ne0$.
 :::
 
 ::: mistake

@@ -8,6 +8,13 @@ A computer is arranged in the same way. The **cache** is the desk, made of fast 
 
 ## Size of a memory
 
+::: define Memory capacity
+Definition: The capacity of a memory is the number of bits it can store: number of words × bits in each word.
+Explanation: $n$ address lines select $2^n$ words. $1K=2^{10}$, $1M=2^{20}$, $1G=2^{30}$.
+Simple example: Number of houses in a street × rooms in each house.
+Scientific example: $4K\times8$: $2^{12}$ words, 12 address lines, 32,768 bits.
+:::
+
 A memory is a table: rows are **words** (chosen by address lines) and columns are **data lines**.
 
 $$\text{Capacity}=2^n\times m\ \text{bits}$$
@@ -39,6 +46,13 @@ $n$ address lines, $m$ data lines. Remember: 10 lines = 1K, 11 = 2K, 12 = 4K, 13
 :::
 
 ## RAM and ROM
+
+::: define Volatile and non-volatile memory
+Definition: A volatile memory loses its content when the power is switched off. A non-volatile memory keeps it.
+Explanation: **SRAM** (6 transistors, flip-flop) and **DRAM** (1 transistor + 1 capacitor, needs **refresh**) are volatile. ROM, EPROM, EEPROM and flash are not.
+Simple example: A blackboard that is wiped each evening, and a printed book.
+Scientific example: DRAM must be refreshed about every 64 ms, because its capacitor leaks.
+:::
 
 **RAM** (random access): read and write; loses data without power. "Random access" means that every address takes the same time.
 
@@ -82,6 +96,13 @@ Inputs: 3 address lines, 8 words. Largest output $7^2=49$: 6 bits. So **8 × 6**
 
 ## Cache and hierarchy
 
+::: define Cache memory
+Definition: A cache is a small, fast memory between processor and main memory that keeps copies of the data used most recently.
+Explanation: It works because of **locality**: programs use the same and neighbouring addresses again. $t_{av}=ht_c+(1-h)t_m$ (look-aside form).
+Simple example: The spices that stand beside the stove, not in the cellar.
+Scientific example: $h=0.9$, 10 ns and 100 ns: $9+10=19$ ns.
+:::
+
 Registers → cache → main memory → SSD/disk: each step is larger, slower and cheaper.
 
 Average time: $t=h\,t_c+(1-h)\,t_m$, with hit ratio $h$ (if the miss goes directly to memory). Cache works because of **locality**: programs use the same data again and again, and data near it.
@@ -96,7 +117,15 @@ Average time: $t=h\,t_c+(1-h)\,t_m$, with hit ratio $h$ (if the miss goes direct
 - **Cycle time:** shortest time between two accesses. For DRAM the cycle time is longer than the access time.
 
 ::: check A chip has 13 address pins and 8 data pins. How many bytes?
-$2^{13}=8192$: **8 KB**.
+**Formula.** Capacity = $2^{\text{address lines}}\times\text{data lines}$
+
+**Step 1.** *Words.* $2^{13}=2^3\times2^{10}=8\times1K=8K=8192$.
+
+**Step 2.** *Each word* has 8 bits = 1 byte.
+
+[[8 KB (64 Kbit)]]
+
+**Shortcut.** Split the exponent: $2^{10}=1K$, $2^{20}=1M$, $2^{30}=1G$. 13 = 10 + 3 → 8K. 16 → 64K, 20 → 1M.
 :::
 
 ## Also asked in the exam
@@ -107,6 +136,12 @@ $2^{13}=8192$: **8 KB**.
 
 ::: exam
 Address and data lines, number of chips, "which needs refresh", how EPROM and EEPROM are erased, and squares with a ROM.
+:::
+
+::: shortcut
+- **Chips needed:** (needed words × bits) ÷ (chip words × bits). 64K×8 from 16K×4: 4 × 2 = 8.
+- **Last address:** 4 KB = 0FFFH, 8 KB = 1FFFH, 16 KB = 3FFFH, 64 KB = FFFFH.
+- **S = static, 6 transistors, fast. D = dynamic, 1 + C, refresh.**
 :::
 
 ::: mistake

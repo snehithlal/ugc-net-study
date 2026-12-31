@@ -18,6 +18,13 @@ Polysilicon is made of many small crystals. A chip needs **one single crystal**.
 
 ## Czochralski (CZ) method
 
+::: define Czochralski method
+Definition: The Czochralski (CZ) method is the growth of a single crystal by slowly pulling a rotating seed crystal out of the melt.
+Explanation: The atoms of the melt settle on the seed and copy its order. The melt stands in a **quartz crucible**, which gives some oxygen to the crystal.
+Simple example: A thread hung in sugar water collects one large sugar crystal.
+Scientific example: Silicon melts at 1412 °C. The method gives crystals of 300 mm diameter: more than 90% of all wafers.
+:::
+
 1. Melt the EGS at **1414 °C** in a **quartz (SiO₂) crucible**, in argon gas. Add a little dopant.
 2. Dip a small **seed crystal** and rotate it.
 3. Pull it up slowly. The seed and the crucible turn in **opposite directions** to mix the melt.
@@ -30,6 +37,13 @@ The quartz crucible slowly dissolves, so CZ silicon contains **oxygen**, about $
 
 ## Float zone (FZ) method
 
+::: define Float zone method
+Definition: The float zone (FZ) method is the purification and growth of a crystal by moving a narrow molten zone along a rod, without a crucible.
+Explanation: Impurities prefer the melt and wander with it to the end of the rod.
+Simple example: A broom that pushes the dirt to the end of the corridor.
+Scientific example: Resistivity above 1000 Ω·cm, for power devices and detectors.
+:::
+
 No crucible at all. A polysilicon rod stands upright. A **heating coil** melts a narrow zone that is moved along the rod. The zone holds itself up by surface tension. Behind it, the silicon freezes as a single crystal.
 
 - Very **pure**, little oxygen, high resistivity.
@@ -39,6 +53,13 @@ No crucible at all. A polysilicon rod stands upright. A **heating coil** melts a
 **Bridgman method:** the melt is cooled slowly in a boat with a seed at one end. Used for **GaAs**. **LEC** is Czochralski for GaAs, with a layer of liquid B₂O₃ on top that stops arsenic from escaping.
 
 ## Why impurities do not mix evenly: segregation
+
+::: define Segregation coefficient
+Definition: The segregation coefficient is the ratio of the impurity concentration in the solid to that in the liquid, at the boundary between both.
+Explanation: $k_0=\dfrac{C_S}{C_L}$. For $k_0<1$ the melt becomes richer and richer, so the tail of the crystal is doped more: $C_S=k_0C_0(1-X)^{k_0-1}$.
+Simple example: Sea ice is less salty than the sea: the salt stays in the water.
+Scientific example: Boron 0.8, phosphorus 0.35, aluminium 0.002.
+:::
 
 When a melt freezes, impurities usually prefer to stay in the liquid.
 
@@ -66,6 +87,13 @@ In **zone refining**, a molten zone is moved along the rod again and again. It s
 
 ## Wafers, planes and defects
 
+::: define Crystal defect
+Definition: A crystal defect is an interruption of the regular arrangement of atoms in a crystal.
+Explanation: **Point** defects (vacancy, interstitial), **line** defects (dislocation), **plane** defects (stacking fault), **volume** defects (precipitate).
+Simple example: A missing person, a wrong row, a wrong block in a parade.
+Scientific example: A missing atom (vacancy) is a **Schottky** defect. An atom that moved from its place into a gap is a **Frenkel** defect.
+:::
+
 The ingot is ground, given a flat or notch, sliced with a diamond saw, etched and polished.
 
 Silicon has the **diamond structure**: 8 atoms per unit cell, lattice constant 0.543 nm, $5\times10^{22}$ atoms/cm³.
@@ -78,6 +106,13 @@ Silicon has the **diamond structure**: 8 atoms per unit cell, lattice constant 0
 Defects: **point** (vacancy, interstitial, Frenkel, Schottky), **line** (dislocation), **plane** (stacking fault, grain boundary), **volume** (precipitate).
 
 ## Epitaxy
+
+::: define Epitaxy
+Definition: Epitaxy is the growth of a thin crystalline layer on a crystalline substrate such that the layer continues the crystal structure of the substrate.
+Explanation: **Homoepitaxy**: same material. **Heteroepitaxy**: another material with nearly the same lattice constant.
+Simple example: Bricks laid exactly on the pattern of the row below.
+Scientific example: A lightly doped layer on a heavily doped wafer, or AlGaAs on GaAs by MBE.
+:::
 
 **Epitaxy** means growing a thin crystal layer that **copies the substrate**. The layer can have different doping, for example a light layer on a heavily doped wafer.
 
@@ -93,7 +128,17 @@ Defects: **point** (vacancy, interstitial, Frenkel, Schottky), **line** (disloca
 During hot epitaxy, dopants may move from the substrate into the new layer. This is **autodoping** or **out-diffusion**.
 
 ::: check Which method would you choose for a laser with layers only 5 nm thick, in a research lab?
-**MBE.** It grows about one atomic layer per second at low temperature, so layers stay sharp and exact.
+**Idea.** 5 nm is only about 20 atomic layers. The method must be slow and cool.
+
+**Step 1.** Czochralski and float zone give large crystals, not layers.
+
+**Step 2.** VPE is quick and hot: layers mix at their borders.
+
+**Step 3.** MBE works in ultra-high vacuum, about one atomic layer in a second, at 500 to 700 °C.
+
+**Answer.** **MBE.** In the factory, where many wafers are needed, **MOCVD** is used.
+
+**Remember.** Exact and slow: MBE. Mass production: MOCVD.
 :::
 
 ## Also asked in the exam
@@ -104,6 +149,13 @@ During hot epitaxy, dopants may move from the substrate into the new layer. This
 
 ::: exam
 Asked before: the definition $K=C_S/C_L$ in zone refining. Other favourites: CZ against FZ (oxygen, purity), Miller indices, and which epitaxy gives atomic control.
+:::
+
+::: shortcut
+- **CZ has a crucible → oxygen. FZ has none → pure.**
+- **$k_0<1$ → tail richer, $k_0>1$ → head richer.** Boron (0.8) is the most even.
+- **Defects:** Schottky = gone, Frenkel = moved.
+- **Flats:** the primary flat shows the direction, the secondary flat the type.
 :::
 
 ::: mistake

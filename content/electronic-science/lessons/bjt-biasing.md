@@ -8,6 +8,13 @@ An amplifier must follow a signal that goes up **and** down. If the transistor r
 
 ## The BJT in five lines
 
+::: define Bipolar junction transistor
+Definition: A bipolar junction transistor (BJT) is a three-terminal device with two PN junctions, in which the base current controls the collector current. Both electrons and holes take part.
+Explanation: **Active:** emitter junction forward, collector junction reverse. **Saturation:** both forward. **Cut-off:** both reverse. The base is thin and lightly doped, the emitter heavily.
+Simple example: A small signal of the policeman moves a stream of cars.
+Scientific example: $\alpha=\dfrac{I_C}{I_E}=0.99$ means $\beta=\dfrac{0.99}{0.01}=99$.
+:::
+
 $$I_E=I_B+I_C\qquad I_C=\beta I_B+(1+\beta)I_{CBO}$$
 
 $$\alpha=\frac{I_C}{I_E}=\frac{\beta}{1+\beta}\qquad\beta=\frac{\alpha}{1-\alpha}$$
@@ -39,6 +46,13 @@ Doping: emitter **heavy**, base **light and thin**, collector medium and largest
 
 ## DC load line
 
+::: define Load line and Q-point
+Definition: The DC load line is the set of all possible pairs of collector current and collector-emitter voltage for a given supply and resistors. The Q-point (operating point) is the actual pair without a signal.
+Explanation: It goes from $V_{CC}$ on the voltage axis to $\dfrac{V_{CC}}{R_C+R_E}$ on the current axis. For the largest undistorted swing Q lies in the **middle**.
+Simple example: The resting place of a swing, with room on both sides.
+Scientific example: 12 V, $R_C=2$ kΩ, $R_E=1$ kΩ: from 12 V to 4 mA. Good Q: 6 V, 2 mA.
+:::
+
 For a collector resistor: $V_{CC}=I_CR_C+V_{CE}$. Draw this straight line on the output curves.
 
 - When $V_{CE}=0$: $I_C=V_{CC}/R_C$ (saturation end).
@@ -49,6 +63,13 @@ For a collector resistor: $V_{CC}=I_CR_C+V_{CE}$. Draw this straight line on the
 The Q-point is where this line meets the curve of the chosen $I_B$. For the largest clean swing, take $V_{CE}\approx V_{CC}/2$. The **AC load line** is steeper, because for AC the load is $R_C\parallel R_L$.
 
 ## Four ways to bias
+
+::: define Biasing
+Definition: Biasing is the application of DC voltages and currents that set the operating point of a transistor.
+Explanation: Fixed bias is the worst, **voltage divider bias** the most stable, because it hardly depends on β.
+Simple example: Tuning a guitar before the concert.
+Scientific example: Divider bias: $V_E=V_B-0.7$, then $I_C\approx\dfrac{V_E}{R_E}$. β does not appear.
+:::
 
 **1. Fixed bias.** One resistor from supply to base.
 
@@ -81,6 +102,13 @@ $\beta$ is not in the formula! It holds if $(1+\beta)R_E\gg R_1\parallel R_2$. *
 :::
 
 ## Why the Q-point moves
+
+::: define Stability factor
+Definition: The stability factor S is the rate of change of the collector current with the leakage current, with β and the base-emitter voltage constant.
+Explanation: $S=\dfrac{\partial I_C}{\partial I_{CO}}$. Fixed bias: $S=1+\beta$. Divider bias: $S=\dfrac{(1+\beta)(1+R_B/R_E)}{1+\beta+R_B/R_E}$. Ideal: 1.
+Simple example: How strongly a boat rocks when one person moves.
+Scientific example: β = 100, fixed bias: $S=101$. The leakage current is multiplied by 101.
+:::
 
 When the temperature rises:
 
@@ -115,7 +143,15 @@ Solve $V_{GS}=V_G-I_DR_S$ together with the square law.
 **Current mirror:** on a chip, two matched transistors share the same $V_{BE}$ (or $V_{GS}$), so their currents are equal: $I_o=\dfrac{I_{ref}}{1+2/\beta}$. This is how all ICs are biased, because large resistors take too much area.
 
 ::: check In a circuit you measure $V_{CE}=0.2$ V and $V_{BE}=0.75$ V. In which region is the transistor?
-**Saturation.** It is a closed switch.
+**Idea.** Look at both junctions, or simply at $V_{CE}$.
+
+**Step 1.** $V_{BE}=0.75$ V: the emitter junction is forward biased. So it is not cut off.
+
+**Step 2.** $V_{BC}=V_{BE}-V_{CE}=0.75-0.2=0.55$ V: the collector junction is **also** forward biased.
+
+**Answer.** Both forward: **saturation**. It works as a closed switch.
+
+**Shortcut.** $V_{CE}\approx0.2$ V → saturation. $V_{CE}\approx V_{CC}$ → cut-off. Something in the middle → active.
 :::
 
 ## The method, slowly
@@ -188,6 +224,12 @@ $I_{DSS}=8$ mA, $V_P=-4$ V, $R_S=1$ kΩ, the gate is at 0 V. Find $I_D$.
 
 ::: exam
 Region from bias of the two junctions, α and β, values with β "very large", S of fixed bias, and what happens when hot.
+:::
+
+::: shortcut
+- **Saturated?** Compare $\beta I_B$ with $I_{C(sat)}=\dfrac{V_{CC}-0.2}{R_C}$. Larger: saturated.
+- **$\alpha\to\beta$:** 0.98 → 49, 0.99 → 99, 0.995 → 199.
+- **$I_{CEO}=(1+\beta)I_{CBO}$.**
 :::
 
 ::: mistake

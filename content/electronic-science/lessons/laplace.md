@@ -8,6 +8,13 @@ Differential equations are the hard language. They describe every circuit with a
 
 ## Definition
 
+::: define Laplace transform
+Definition: The Laplace transform changes a function of time into a function of the complex frequency s by multiplying it with a decaying exponential and integrating from zero to infinity.
+Explanation: $F(s)=\displaystyle\int_0^\infty f(t)e^{-st}dt$ with $s=\sigma+j\omega$. Differential equations become algebraic ones, and initial conditions are included.
+Simple example: Like logarithms: a hard multiplication becomes an easy addition, then you go back.
+Scientific example: $f(t)=e^{-2t}u(t)$: $F(s)=\dfrac1{s+2}$ for $\sigma>-2$.
+:::
+
 $$F(s)=\int_0^\infty f(t)\,e^{-st}\,dt\qquad s=\sigma+j\omega$$
 
 You will almost never do this integral. You will use a small table.
@@ -46,6 +53,13 @@ Memory trick: **c**osine has $s$ on top; sine has only the number $\omega$ on to
 Periodic signal of period $T$: $F(s)=\dfrac{F_1(s)}{1-e^{-sT}}$, where $F_1$ is the transform of the first cycle.
 
 ## First and last value without going back
+
+::: define Initial and final value theorem
+Definition: The initial value theorem gives the value of a function at time zero, and the final value theorem gives its value at infinite time, both directly from its transform.
+Explanation: $f(0^+)=\lim_{s\to\infty}sF(s)$ and $f(\infty)=\lim_{s\to0}sF(s)$. The final value theorem holds only if all poles of $sF(s)$ lie in the **left** half plane.
+Simple example: The first and last page of a book, without reading it.
+Scientific example: $F=\dfrac1{s^2+1}$ (a sine): the formula says 0, but a sine has **no** final value. The poles $\pm j$ forbid it.
+:::
 
 $$\text{Initial: }f(0^+)=\lim_{s\to\infty}sF(s)\qquad\text{Final: }f(\infty)=\lim_{s\to0}sF(s)$$
 
@@ -89,6 +103,13 @@ Break the fraction into pieces that are in the table.
 
 ## Region of convergence (ROC)
 
+::: define Region of convergence
+Definition: The region of convergence (ROC) is the set of values of s for which the integral of the transform converges to a finite value.
+Explanation: It never contains a pole. Right-sided signal: ROC to the right of the rightmost pole. A system is **stable** if the ROC contains the $j\omega$ axis.
+Simple example: The area in which the radio station can be heard.
+Scientific example: $e^{-2t}u(t)$ and $-e^{-2t}u(-t)$ have the same $\dfrac1{s+2}$, but the ROC is $\sigma>-2$ and $\sigma<-2$.
+:::
+
 The integral exists only for some values of $s$. For $e^{-at}u(t)$ the ROC is Re$(s)>-a$. The signal $-e^{-at}u(-t)$ has the **same** $F(s)$, but its ROC is Re$(s)<-a$. So $F(s)$ alone is not enough; you also need the ROC.
 
 - Right-sided signal: ROC to the **right** of the last pole.
@@ -124,7 +145,14 @@ Then use Ohm's law, dividers, mesh and nodal exactly as for resistors.
 :::
 
 ::: check Can Laplace handle a circuit with a switch at t = 0 better than phasors can?
-**Yes.** Phasors give only the steady state for sine waves. Laplace gives the transient and the steady state together, with initial conditions.
+**Idea.** Compare what each method can do.
+
+- **Phasors:** only sine waves of one frequency, only the steady state.
+- **Laplace:** any input, transient **and** steady state, and the starting values $v_C(0^-)$ and $i_L(0^-)$ are put in directly.
+
+**Answer.** **Yes**, Laplace.
+
+**Remember.** Put $s=j\omega$ into the Laplace result and you get the phasor result: phasors are a special case.
 :::
 
 ## The method, slowly
@@ -225,6 +253,12 @@ A pulse is 5 V high from $t=0$ to $t=2$ s and zero after that. Find its transfor
 
 ::: exam
 Partial fractions with a quick check, the two value theorems and when the final one fails, matching pairs with their ROC.
+:::
+
+::: shortcut
+- **Final value:** set $s=0$ in $sF(s)$. First check the poles.
+- **$\dfrac1{s+a}\to e^{-at}$, $\dfrac1{s^2}\to t$, $\dfrac\omega{s^2+\omega^2}\to\sin$, $\dfrac s{s^2+\omega^2}\to\cos$.**
+- **$e^{-at}$ in time → replace $s$ by $s+a$. Delay $T$ → times $e^{-sT}$.**
 :::
 
 ::: mistake

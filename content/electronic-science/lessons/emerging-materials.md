@@ -8,6 +8,13 @@ Silicon has served us for sixty years. But for very small, very hot, very high v
 
 ## Graphene
 
+::: define Graphene
+Definition: Graphene is a single layer of carbon atoms arranged in a hexagonal (honeycomb) lattice.
+Explanation: Conduction and valence band touch at the **Dirac points**, so the gap is zero, and near them energy grows **linearly** with $k$. The electrons behave as if they had no mass.
+Simple example: One single sheet of a thick pad of paper (graphite).
+Scientific example: Mobility up to about 200,000 cm²/V·s, thickness 0.34 nm. Without a gap a transistor cannot be switched off well.
+:::
+
 One layer of carbon atoms in a **honeycomb**. Each carbon joins three neighbours with strong **sp²** bonds. The fourth electron is free to move.
 
 - **Zero band gap.** The two bands touch at the **Dirac points**. It is called a semimetal.
@@ -23,6 +30,13 @@ Diamond: every carbon joins four others (sp³). Very hard, insulator, gap 5.5 eV
 :::
 
 ## Carbon nanotubes (CNT)
+
+::: define Carbon nanotube
+Definition: A carbon nanotube is a hollow cylinder formed by a rolled sheet of graphene, with a diameter of about one to some tens of nanometres.
+Explanation: The **chiral vector** $(n,m)$ says how it is rolled. If $n-m$ is a multiple of 3 it is metallic, otherwise semiconducting.
+Simple example: Roll a sheet of squared paper straight or slanted: the pattern becomes different.
+Scientific example: (9, 0): $9-0=9$, a multiple of 3: metallic. (8, 0): semiconducting.
+:::
 
 Roll a sheet of graphene into a tube about 1 nm wide.
 
@@ -79,7 +93,17 @@ Roll a sheet of graphene into a tube about 1 nm wide.
 | Best at | everything cheap | high power, hot | high frequency power |
 
 ::: check Why does a wide gap help in a power device?
-A wide gap needs a larger field to break down. So the device can be thinner and more heavily doped for the same voltage, and its **on-resistance is much lower**. It also leaks less when hot.
+**Idea.** Follow the chain from the gap to the resistance.
+
+**Step 1.** Wide gap → an electron needs more energy to knock out another → a larger **breakdown field** (SiC about 10 times silicon).
+
+**Step 2.** So for the same voltage the layer may be 10 times thinner and much more doped.
+
+**Step 3.** Thin and well doped → much lower **on-resistance** → less heat.
+
+**Step 4.** Wide gap → tiny $n_i$ → little leakage, works hot.
+
+**Remember.** Wide gap = high voltage, high temperature, high frequency. SiC 3.26 eV, GaN 3.4 eV, against silicon 1.12 eV.
 :::
 
 Other names you may meet: **MoS₂** (2D, gap 1.8 eV as a single layer, direct), **perovskites** (solar cells), **organic semiconductors** (flexible displays), **Ga₂O₃** (gap about 4.8 eV).
@@ -92,6 +116,12 @@ Other names you may meet: **MoS₂** (2D, gap 1.8 eV as a single layer, direct),
 
 ::: exam
 Band gap order (Ge, Si, GaAs, SiC, GaN, ZnO, diamond), "graphene has zero gap", the $(n-m)/3$ rule, and which material suits high power.
+:::
+
+::: shortcut
+- **CNT (n, m):** $n=m$ armchair, always metallic. $m=0$ zigzag. Otherwise chiral.
+- **Metallic if $n-m$ is a multiple of 3.** One third of all kinds.
+- **Gap of a tube:** about $\dfrac{0.8}{d(\text{nm})}$ eV.
 :::
 
 ::: mistake

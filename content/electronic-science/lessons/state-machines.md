@@ -8,6 +8,13 @@ The same action, putting a coin, gave two different results, because the machine
 
 ## The parts
 
+::: define Finite state machine
+Definition: A finite state machine is a sequential circuit with a finite number of states that moves from one state to the next depending on its present state and its inputs.
+Explanation: Next-state logic + state register + output logic. $S$ states need at least $\lceil\log_2S\rceil$ flip-flops.
+Simple example: A traffic light.
+Scientific example: 5 states: 3 flip-flops, and 3 states are unused.
+:::
+
 - **States:** what it remembers. Stored in **flip-flops**.
 - **Next-state logic:** decides where to go.
 - **Output logic.**
@@ -17,6 +24,13 @@ $n$ flip-flops can hold up to $2^n$ states. For $S$ states: $n=\lceil\log_2S\rce
 {{fig:fsm}}
 
 ## Moore and Mealy
+
+::: define Moore and Mealy machine
+Definition: In a Moore machine the outputs depend only on the present state. In a Mealy machine they depend on the present state and the present inputs.
+Explanation: Mealy needs fewer or equal states and answers in the same clock; Moore is one clock later, but free of glitches.
+Simple example: A lamp that shows only the floor of the lift, and one that reacts at once to your button.
+Scientific example: Detecting 101: Mealy 3 states, Moore 4.
+:::
 
 | | Moore | Mealy |
 |---|---|---|
@@ -99,7 +113,13 @@ $$T\ge t_{CQ}+t_{logic}+t_{setup}$$
 :::
 
 ::: check A machine has 9 states. How many flip-flops for binary and for one-hot codes?
-Binary: **4** ($2^4=16\ge9$). One-hot: **9**.
+**Step 1.** *Binary code.* $n$ flip-flops give $2^n$ states. $2^3=8$ is too little, $2^4=16$ is enough: **4**.
+
+**Step 2.** *One-hot code.* One flip-flop for each state: **9**.
+
+[[4 and 9]]
+
+**Shortcut.** Unused states in binary: $16-9=7$. One-hot needs more flip-flops, but less logic between them, so it is quick: usual in FPGAs.
 :::
 
 ## The method, slowly
@@ -174,6 +194,12 @@ Can we remove a state?
 
 ::: exam
 Moore or Mealy, number of flip-flops, order of the design steps, and state table ↔ state diagram.
+:::
+
+::: shortcut
+- **Sequence of $n$ bits:** Mealy $n$ states, Moore $n+1$.
+- **Flip-flops:** next power of two.
+- **Output drawn on the arrow → Mealy. In the circle → Moore.**
 :::
 
 ::: mistake

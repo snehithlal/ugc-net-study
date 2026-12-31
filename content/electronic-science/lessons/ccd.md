@@ -10,6 +10,13 @@ Replace rain with **light**, water with **electrons**, and buckets with **potent
 
 ## Structure
 
+::: define Charge coupled device
+Definition: A charge coupled device (CCD) is a row of closely spaced MOS capacitors that store packets of charge and pass them on from one to the next under clock pulses.
+Explanation: The packets sit in **potential wells** under the gates, in **deep depletion**.
+Simple example: A line of people hands on buckets of water.
+Scientific example: With three clock phases ($\phi_1,\phi_2,\phi_3$) one pixel needs three gates.
+:::
+
 A CCD is a row of **MOS capacitors** placed very close together on one piece of silicon (usually p-type), with thin oxide between the gates and the silicon. The gaps are so small that neighbouring depletion regions touch.
 
 ## Storing charge
@@ -41,6 +48,13 @@ Three gates make one cell (pixel) in a **three-phase** CCD, with three clock lin
 Three things move the charge: **self-induced drift** (electrons push each other; fast, at the beginning), **thermal diffusion**, and **fringing field drift** (the last few electrons).
 
 ## Transfer efficiency
+
+::: define Charge transfer efficiency
+Definition: The charge transfer efficiency is the fraction of the charge that is moved from one well to the next in a single transfer.
+Explanation: After $n$ transfers $\eta^n$ is left. The lost part $\epsilon=1-\eta$ is the **transfer inefficiency**.
+Simple example: At each hand-over some drops of water fall.
+Scientific example: $\eta=0.99999$ and 3000 transfers: $0.99999^{3000}=0.97$: 97% arrive.
+:::
 
 A little charge is left behind at each step. If the efficiency of one transfer is $\eta$, after $n$ transfers the remaining part is
 
@@ -86,7 +100,15 @@ At the end, the charge falls on a small capacitor (**floating diffusion**), and 
 | Seen in | telescopes, science | phones |
 
 ::: check A CCD delay line has 500 stages and a 1 MHz clock. What is the delay?
-$500/10^6=$ **0.5 ms**.
+**Idea.** The packet moves one stage in each clock period.
+
+**Step 1.** One clock period: $T=\dfrac1{10^6}=1$ µs.
+
+**Step 2.** 500 stages: $500\times1\ \mu s=500$ µs.
+
+[[0.5 ms]]
+
+**Shortcut.** Delay = number of stages ÷ clock frequency. Slower clock, longer delay: so it can be **set by the clock**.
 :::
 
 ## Also asked in the exam
@@ -95,6 +117,12 @@ A CCD works in a line: shift register and image sensor. It is a linear scanning 
 
 ::: exam
 "Charge is stored in potential wells", deep depletion, the $\eta^n$ calculation, and why a buried channel is better.
+:::
+
+::: shortcut
+- **Three phases = three gates for each pixel.**
+- **Output:** $V=\dfrac{Nq}C$. 10,000 electrons on 0.1 pF: 16 mV.
+- **Loss for small ε:** total ≈ $n\epsilon$. 1000 transfers × $10^{-5}$ = 1%.
 :::
 
 ::: mistake

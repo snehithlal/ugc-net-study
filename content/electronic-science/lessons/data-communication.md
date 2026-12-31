@@ -8,6 +8,13 @@ The telephone line was made for voices, not for bits. So a small box **mod**ulat
 
 ## Basic words
 
+::: define Simplex, half duplex and full duplex
+Definition: Simplex: transmission in one direction only. Half duplex: both directions, but not at the same time. Full duplex: both directions at the same time.
+Explanation: **Synchronous**: a common clock, blocks of data. **Asynchronous**: start and stop bits for each character.
+Simple example: Radio, walkie-talkie, telephone.
+Scientific example: Asynchronous 8 data bits with start and stop: $\dfrac8{10}=80\%$ useful.
+:::
+
 - **Simplex:** one way only (radio, keyboard). **Half duplex:** both ways, but in turns (walkie-talkie). **Full duplex:** both at once (telephone).
 - **Serial:** bits one after another; long distance. **Parallel:** many together; short distance.
 - **Asynchronous:** start bit + data + stop bit(s) for each character. **Synchronous:** large blocks with a common clock; more efficient.
@@ -43,6 +50,13 @@ Old standards: FSK at 300 bit/s; QAM up to 33.6 kbit/s (V.34); 56 kbit/s (V.90) 
 
 ## The OSI model: seven floors
 
+::: define OSI reference model
+Definition: The OSI model is a reference model of the International Organization for Standardization that divides communication into seven layers, each with its own task.
+Explanation: Physical (bits), Data link (**frames**), Network (**packets**), Transport (**segments**), Session, Presentation, Application.
+Simple example: A letter passes from the boss to the secretary, the post room, the lorry, and back up.
+Scientific example: Hub: layer 1. Switch and bridge: 2. Router: 3. Gateway: up to 7.
+:::
+
 {{fig:osi}}
 
 Memory line, from below: **P**lease **D**o **N**ot **T**hrow **S**ausage **P**izza **A**way.
@@ -63,6 +77,13 @@ Memory line, from below: **P**lease **D**o **N**ot **T**hrow **S**ausage **P**iz
 
 ## Networks
 
+::: define Network topology
+Definition: The topology of a network is the way in which its devices are connected.
+Explanation: Bus, star, ring, tree, mesh. A full mesh of $n$ devices needs $\dfrac{n(n-1)}2$ links.
+Simple example: Houses along one road, or around one market place.
+Scientific example: 6 devices: star 6 links, mesh 15.
+:::
+
 - **LAN, MAN, WAN.** Shapes: bus, star, ring, mesh ($n(n-1)/2$ links), tree.
 - **Circuit switching:** a fixed path (old telephone). **Packet switching:** each packet finds its way (internet). **Message switching:** store and forward.
 - **Flow control:** stop-and-wait, **sliding window**. Stop-and-wait efficiency: $\dfrac1{1+2a}$, $a=\dfrac{t_{prop}}{t_{frame}}$.
@@ -71,7 +92,17 @@ Memory line, from below: **P**lease **D**o **N**ot **T**hrow **S**ausage **P**iz
 **SONET/SDH** (fibre networks): **OC-1 / STS-1 = 51.84 Mbit/s**; OC-3 = STM-1 = 155.52; OC-n = n × 51.84.
 
 ::: check How many links are needed to join 6 computers in a full mesh?
-$6\times5/2=\mathbf{15}$.
+**Idea.** Each computer needs a link to every other. But a link serves two computers, so it must not be counted twice.
+
+**Formula.** $\dfrac{n(n-1)}2$
+
+**Step 1.** Each of the 6 has 5 partners: $6\times5=30$.
+
+**Step 2.** Each link was counted twice: $\dfrac{30}2=15$.
+
+[[15 links]]
+
+**Shortcut.** Star: $n$ (with a hub), ring: $n$, bus: 1 main cable. Ports for each computer in a mesh: $n-1=5$. It is the same sum as handshakes in Paper 1.
 :::
 
 ## Also asked in the exam
@@ -82,6 +113,13 @@ $6\times5/2=\mathbf{15}$.
 
 ::: exam
 Matching OSI layer with job or device, ASCII bits, duplex types, baud and bits, OC rates.
+:::
+
+::: shortcut
+- **Hosts:** $2^{32-\text{prefix}}-2$. /24 → 254, /26 → 62.
+- **Class from the first number:** A 1–126, B 128–191, C 192–223.
+- **Pure ALOHA 18.4%, slotted 36.8%.**
+- **Port:** HTTP 80, HTTPS 443, FTP 21, SMTP 25, DNS 53.
 :::
 
 ::: mistake

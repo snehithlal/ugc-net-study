@@ -25,10 +25,25 @@ Everything in this lesson can be seen in one village pond.
 :::
 
 ::: check A river has much DO and little BOD. Clean or dirty?
-**Clean.** Much oxygen, and the microbes have little to eat.
+**Idea.** **DO** = dissolved oxygen, which fish breathe. **BOD** = the oxygen that microbes need to eat the dirt.
+
+**Step 1.** Much DO: enough oxygen is left.
+
+**Step 2.** Little BOD: there is little dirt to eat.
+
+**Answer.** **Clean.**
+
+**Easy way to remember.** DO up = **do**ing well. BOD up = **bad**. They move in opposite directions.
 :::
 
 ## Development and environment
+
+::: define Sustainable development
+Definition: Sustainable development is development that meets the needs of the present without compromising the ability of future generations to meet their own needs (Brundtland Report, 1987).
+Explanation: Three pillars: economy, society, environment. **MDGs**: 8 goals, 2000–2015. **SDGs**: 17 goals with 169 targets, 2015–2030.
+Simple example: Take the interest, not the capital.
+Scientific example: Cutting only as many trees as grow again in the same year.
+:::
 
 **Sustainable development** (**Brundtland Report**, *Our Common Future*, **1987**): development that meets the needs of today without harming the ability of **future generations** to meet theirs.
 
@@ -70,6 +85,13 @@ Match: (a) ozone (b) the first numbers for rich countries (c) 17 goals (d) all c
 :::
 
 ## Pollution
+
+::: define Pollution
+Definition: Pollution is the presence of substances or energy in the environment in such amounts that they harm living beings or the environment.
+Explanation: **Primary** pollutants come directly (CO, SO₂). **Secondary** ones form in the air (ozone, PAN, acid rain). **BOD** = oxygen that microbes need to break down the organic matter in water: high BOD, dirty water.
+Simple example: A pinch of salt helps the soup, a cup ruins it.
+Scientific example: PM2.5: particles below 2.5 µm; they reach the depth of the lungs. Noise is measured in dB.
+:::
 
 **Air pollution**
 
@@ -126,6 +148,13 @@ Match: (a) ozone (b) the first numbers for rich countries (c) 17 goals (d) all c
 **Why is CO so dangerous?** The blood carries oxygen like a bus carries passengers. CO sits down on all the seats and does not get up. You cannot smell it.
 
 ## Climate change
+
+::: define Greenhouse effect
+Definition: The greenhouse effect is the warming of the lower atmosphere because certain gases let sunlight in but absorb the heat radiation of the earth.
+Explanation: Gases: water vapour, CO₂, CH₄, N₂O, CFCs, ozone. The natural effect keeps the earth at about +15 °C and not −18 °C. The danger is the **increase**.
+Simple example: A car in the sun with closed windows.
+Scientific example: Paris Agreement (2015): well below 2 °C, if possible 1.5 °C.
+:::
 
 {{fig:greenhouse}}
 
@@ -192,6 +221,13 @@ Is it renewable? Does it make CO₂ when it works? Coal, wind, nuclear, wood.
 
 ## Life and disasters
 
+::: define Biodiversity
+Definition: Biodiversity is the variety of life at the level of genes, species and ecosystems.
+Explanation: **Hotspot**: a region with many species found nowhere else and under strong threat. India has parts of four: Himalaya, Indo-Burma, Western Ghats, Sundaland.
+Simple example: A garden with a hundred plants survives a disease better than one with a single kind.
+Scientific example: In situ: national park. Ex situ: zoo, seed bank.
+:::
+
 - **Biodiversity hotspots in India:** Himalaya, Western Ghats, Indo-Burma, Sundaland (Nicobar).
 - *In situ:* national parks, biosphere reserves. *Ex situ:* zoos, seed banks.
 - **Natural disasters:** earthquake (Richter, magnitude), cyclone, flood, drought, tsunami, landslide. Cycle: prevention → preparedness → response → recovery. **Mitigation** makes the damage smaller **before** it happens: strong buildings for earthquakes, warning systems and shelters for cyclones, mangroves for tsunamis, dams and drains for floods, trees on slopes for landslides. **NDMA** (Disaster Management Act, **2005**; chair: Prime Minister).
@@ -199,7 +235,15 @@ Is it renewable? Does it make CO₂ when it works? Coal, wind, nuclear, wood.
 **Laws:** Wildlife 1972, Water 1974, Air 1981, **Environment (Protection) Act 1986** (after Bhopal, 1984), Biodiversity 2002, **National Green Tribunal 2010**. **EIA** = environmental impact assessment, before large projects. **National Action Plan on Climate Change** 2008: 8 missions.
 
 ::: check A lake has a very high BOD. Is the water good?
-No. Microbes use much oxygen to break down the dirt. Fish cannot breathe.
+**Step 1.** High BOD = much organic dirt (sewage, dead plants).
+
+**Step 2.** The microbes that eat it use up the oxygen.
+
+**Step 3.** DO falls, and fish die.
+
+**Answer.** **No**, the water is polluted.
+
+**In the exam.** Clean river: BOD below about 5 mg/L. Raw sewage: some 200 mg/L or more. **COD** is always larger than BOD, because it also counts what microbes cannot eat.
 :::
 
 ## Before, during and after a flood
@@ -335,6 +379,13 @@ Which goal: (a) every girl goes to school, (b) solar pumps for farmers, (c) less
 
 ::: exam
 Years and agreements in order, SDG number, pollutant and illness, PM2.5, primary or secondary pollutant, India's targets. Check the newest numbers a week before the exam.
+:::
+
+::: shortcut
+- **Years:** 1972 Stockholm, 1987 Montreal, 1992 Rio, 1997 Kyoto, 2015 Paris and SDGs.
+- **MDG 8 (to 2015), SDG 17 (to 2030).**
+- **Primary = from the chimney. Secondary = cooked in the air (ozone, PAN).**
+- **DO up is good, BOD up is bad.**
 :::
 
 ::: mistake

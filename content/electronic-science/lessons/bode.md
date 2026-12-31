@@ -8,6 +8,13 @@ An engineer answers with two graphs. The first shows **how loud** each frequency
 
 ## Transfer function, poles and zeros
 
+::: define Transfer function
+Definition: The transfer function of a linear time-invariant system is the ratio of the Laplace transform of the output to that of the input, with all initial conditions zero.
+Explanation: **Zeros** are the values of $s$ where it is 0, **poles** where it is infinite. It does not depend on the input.
+Simple example: A recipe: tell me what goes in, and I tell you what comes out.
+Scientific example: RC low pass: $H=\dfrac1{1+sRC}$, pole at $-\dfrac1{RC}$, no finite zero.
+:::
+
 $$H(s)=\frac{\text{output}(s)}{\text{input}(s)}\bigg|_{\text{initial conditions}=0}=K\frac{(s+z_1)(s+z_2)\dots}{(s+p_1)(s+p_2)\dots}$$
 
 - **Zeros:** values of $s$ that make $H=0$. Marked **o**.
@@ -33,6 +40,13 @@ $H(s)$ depends only on the system, not on the input. It is the Laplace transform
 Put $s=j\omega$. Then $|H(j\omega)|$ is the gain and $\angle H(j\omega)$ is the phase for a steady sine wave.
 
 ## Drawing the Bode plot
+
+::: define Bode plot
+Definition: A Bode plot consists of two graphs of a transfer function over the logarithm of frequency: the magnitude in decibels and the phase in degrees.
+Explanation: Each simple pole bends the line by −20 dB per decade and gives −90° in the end. Each zero gives +20 dB per decade and +90°.
+Simple example: The height profile of a walk: at each corner the path becomes steeper.
+Scientific example: $\dfrac{100}{s(s+10)}$ begins with −20 and goes on with −40 dB/decade after 10 rad/s.
+:::
 
 Horizontal axis: frequency on a **log** scale. A **decade** is 10 times; an **octave** is 2 times. Vertical: $20\log_{10}|H|$ in dB, and the phase in degrees.
 
@@ -85,6 +99,13 @@ Slope change: **−20 dB/decade = −6 dB/octave**. The final slope is $-20\time
 
 ## Stability from the plot
 
+::: define Gain margin and phase margin
+Definition: The gain margin is the amount of gain, in decibels, that can be added before the closed loop becomes unstable. The phase margin is the additional phase lag that would make it unstable.
+Explanation: $GM=-|G|_{dB}$ at the phase crossover ($-180°$). $PM=180°+\angle G$ at the gain crossover (0 dB). Both must be positive.
+Simple example: The distance to the edge of a cliff, measured in two directions.
+Scientific example: Phase at 0 dB is −135°: $PM=45°$. Gain at −180° is −8 dB: $GM=8$ dB. Stable.
+:::
+
 For the open-loop function $GH$ of a feedback system:
 
 - **Gain crossover** $\omega_{gc}$: where the gain is 0 dB.
@@ -103,7 +124,15 @@ A **time delay** $e^{-sT}$ does not change the gain but adds phase lag $-\omega 
 It shows the **steady** response to sine waves. It does not directly show the transient: rise time, overshoot, settling time. There are rough links: a wider bandwidth means a faster rise ($t_r\approx0.35/BW$), and a higher peak in the gain means more overshoot.
 
 ::: check A Bode magnitude plot ends with a slope of −60 dB/decade. What do you know?
-The system has **three more poles than zeros**.
+**Idea.** Each pole bends the line by −20 dB/decade, each zero by +20.
+
+**Step 1.** Final slope = $-20\times(\text{poles}-\text{zeros})$.
+
+**Step 2.** $-60=-20\times3$.
+
+**Answer.** There are **three more poles than zeros**. Not simply "three poles".
+
+**Shortcut.** Final phase of a minimum phase system: $-90°\times3=-270°$. And at the **start**, a slope of −20 dB/decade means one pole at the origin (type 1).
 :::
 
 ## The method, slowly
@@ -170,6 +199,12 @@ $G(s)=\dfrac{10}{s(s+1)(s+5)}$. Find the gain margin.
 
 ::: exam
 Slopes, the phase at a corner, "what is a Bode plot not used for", margins, and the definition of the transfer function (Laplace, zero initial conditions).
+:::
+
+::: shortcut
+- **Slope at the start:** −20 × type.
+- **Break = pole at $\dfrac1T$** for $(1+sT)$. At the break the real curve is 3 dB lower.
+- **ζ ≈ $\dfrac{PM}{100}$.** PM 45°: ζ about 0.45.
 :::
 
 ::: mistake

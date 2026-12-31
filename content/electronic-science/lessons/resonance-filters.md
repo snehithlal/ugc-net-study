@@ -8,6 +8,13 @@ It can be useful: turning the knob of a radio changes the favourite rhythm of a 
 
 ## Series resonance
 
+::: define Resonance
+Definition: Resonance is the condition of a circuit with L and C in which the inductive and capacitive reactances cancel, so that the input impedance is purely resistive and voltage and current are in phase.
+Explanation: $\omega_0=\dfrac1{\sqrt{LC}}$. **Series:** smallest impedance, largest current (acceptor). **Parallel:** largest impedance, smallest current (rejector).
+Simple example: Push a swing in its own rhythm, and it goes high.
+Scientific example: 1 mH and 1 µF: $f_0=\dfrac1{2\pi\sqrt{10^{-9}}}=5.03$ kHz.
+:::
+
 R, L and C are in one line. $X_L=\omega L$ grows with frequency. $X_C=\dfrac1{\omega C}$ falls. At one frequency they are equal and **cancel**:
 
 $$f_0=\frac1{2\pi\sqrt{LC}}$$
@@ -24,6 +31,13 @@ Below $f_0$ the circuit is capacitive. Above it is inductive.
 {{fig:resonance}}
 
 ## Quality factor and bandwidth
+
+::: define Quality factor
+Definition: The quality factor (Q) is 2π times the ratio of the energy stored to the energy lost in one cycle at resonance.
+Explanation: Series: $Q=\dfrac{\omega_0L}R$. Parallel: $Q=\dfrac R{\omega_0L}$. And $Q=\dfrac{f_0}{BW}$: large Q, narrow band.
+Simple example: A good bell rings long.
+Scientific example: $f_0=1$ MHz and bandwidth 10 kHz: $Q=100$. At series resonance the capacitor has 100 times the input voltage.
+:::
 
 $$Q=\frac{\omega_0L}R=\frac1{\omega_0CR}=\frac1R\sqrt{\frac LC}\qquad BW=f_2-f_1=\frac{f_0}Q=\frac R{2\pi L}$$
 
@@ -66,6 +80,13 @@ For a real coil: $f_0=\dfrac1{2\pi}\sqrt{\dfrac1{LC}-\dfrac{R^2}{L^2}}$.
 
 ## Passive filters
 
+::: define Filter
+Definition: A filter is a two-port network that passes a certain range of frequencies with little loss and attenuates all others.
+Explanation: Low pass, high pass, band pass, band stop, all pass (changes only the phase). The **cut-off frequency** is where the power is halved (−3 dB).
+Simple example: A sieve that lets fine flour through and keeps the lumps.
+Scientific example: RC low pass with 1 kΩ and 0.1 µF: $f_c=\dfrac1{2\pi RC}=1.59$ kHz.
+:::
+
 A **filter** passes some frequencies and stops others. A **passive** filter uses only R, L and C, so its gain is never more than 1.
 
 | Type | Passes |
@@ -91,11 +112,26 @@ Memory trick: at high frequency a capacitor is a wire. If the output is across t
 **What makes a filter good?** Small loss in the pass band, large loss in the stop band, a sharp change between them, and impedance matched to the line.
 
 ::: check Your loudspeaker box has a small tweeter for high notes. Which filter goes in front of it?
-A **high-pass** filter. A simple capacitor in series is often enough. The woofer gets a low-pass (a series coil).
+**Idea.** The tweeter should get only high notes, so low ones must be stopped: **high pass**.
+
+**Step 1.** Reactance of a capacitor: $X_C=\dfrac1{2\pi fC}$. Large for low $f$, small for high $f$.
+
+**Step 2.** So a capacitor in **series** is the simplest high pass.
+
+**Example.** Tweeter 8 Ω, limit 4 kHz: $C=\dfrac1{2\pi\times4000\times8}=5$ µF.
+
+**Remember.** C in series or L in parallel: high pass. L in series or C in parallel: low pass.
 :::
 
 ::: exam
 "At resonance, which are maximum?" statements, the Q and bandwidth numbers, $f_c$ of RC filters, and dB per decade or octave.
+:::
+
+::: shortcut
+- **Q in series:** $\dfrac1R\sqrt{\dfrac LC}$; in parallel upside down: $R\sqrt{\dfrac CL}$.
+- **$f_0=\sqrt{f_1f_2}$**: the geometric mean of the half power points.
+- **C ×4 → $f_0$ half.**
+- **Below resonance** the series circuit is capacitive, above it inductive.
 :::
 
 ::: mistake

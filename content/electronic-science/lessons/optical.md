@@ -8,6 +8,13 @@ Charles Kao looked closely and said something simple: *the fault is not in glass
 
 ## How light stays inside
 
+::: define Numerical aperture
+Definition: The numerical aperture (NA) of a fibre is the sine of the largest angle to the axis at which light can enter and still be guided.
+Explanation: $NA=\sqrt{n_1^2-n_2^2}\approx n_1\sqrt{2\Delta}$. Guiding by **total internal reflection**, because the core has the larger index.
+Simple example: A funnel: a wide one catches more rain.
+Scientific example: 1.50 and 1.48: $\sqrt{0.0596}=0.244$, 14.1°.
+:::
+
 {{fig:fibre}}
 
 The **core** ($n_1$) has a slightly larger index than the **cladding** ($n_2$). Total internal reflection keeps the light in.
@@ -30,6 +37,13 @@ $\theta_a$ = **acceptance angle**: light within this cone is caught. $\sin\theta
 
 ## Kinds of fibre
 
+::: define Single mode and multimode fibre
+Definition: A single mode fibre allows only one mode to travel; a multimode fibre allows many.
+Explanation: $V=\dfrac{2\pi a}\lambda NA$. Single mode: $V<2.405$. Number of modes: $\dfrac{V^2}2$ (step index), $\dfrac{V^2}4$ (graded index).
+Simple example: A path for one person, and a broad road.
+Scientific example: $V=20$: 200 modes in a step index fibre.
+:::
+
 $$V=\frac{2\pi a}\lambda NA$$
 
 - **Single mode:** $V<2.405$; core 8 to 10 µm; long distance; laser needed.
@@ -37,6 +51,13 @@ $$V=\frac{2\pi a}\lambda NA$$
 - **Multimode graded index:** the index falls smoothly from the centre; modes $\approx V^2/4$. Outer rays go further but faster, so all arrive nearly together.
 
 ## Loss (attenuation)
+
+::: define Attenuation
+Definition: Attenuation is the reduction of the optical power along a fibre, usually given in decibels per kilometre.
+Explanation: $\alpha=\dfrac{10}L\log\dfrac{P_{in}}{P_{out}}$. Causes: **Rayleigh scattering** ($\dfrac1{\lambda^4}$), absorption (OH⁻ at 1380 nm), bending.
+Simple example: A torch in fog.
+Scientific example: Lowest loss at **1550 nm**, about 0.2 dB/km. 50 km: 10 dB.
+:::
 
 $$\alpha=\frac{10}L\log_{10}\frac{P_{in}}{P_{out}}\text{ dB/km}$$
 
@@ -62,6 +83,13 @@ $$\alpha=\frac{10}L\log_{10}\frac{P_{in}}{P_{out}}\text{ dB/km}$$
 
 ## Dispersion: pulses become wide
 
+::: define Dispersion
+Definition: Dispersion is the spreading of a light pulse in time as it travels along the fibre.
+Explanation: **Intermodal** (different ways, only multimode), **material** and **waveguide** dispersion (different colours). Zero dispersion of silica near **1310 nm**.
+Simple example: Runners start together and arrive one after another.
+Scientific example: 17 ps/nm·km, 1 nm, 100 km: 1.7 ns.
+:::
+
 - **Intermodal:** different paths; only multimode. Step index: $\Delta t=\dfrac{Ln_1\Delta}c$.
 - **Chromatic = material + waveguide:** different colours have different speeds. $\Delta t=D\,L\,\Delta\lambda$.
 - **Polarisation mode dispersion:** small.
@@ -82,6 +110,13 @@ Dispersion limits the bit rate: $B_{max}\approx\dfrac1{2\Delta t}$. Bandwidth ×
 $\lambda(\mu m)=1.24/E_g(eV)$. **GaAs/AlGaAs** at 850 nm, **InGaAsP** at 1310 and 1550 nm. A laser needs **population inversion** and a **cavity**.
 
 ## Detectors
+
+::: define Photodetector
+Definition: A photodetector is a device that converts light into an electric current. Its responsivity is the current for each watt of light.
+Explanation: $R=\dfrac{\eta\lambda}{1.24}$ A/W (λ in µm). **PIN:** no gain. **APD:** gain by avalanche.
+Simple example: A letter box that counts each letter.
+Scientific example: η = 0.7 at 1.3 µm: $\dfrac{0.91}{1.24}=0.73$ A/W.
+:::
 
 $$R=\frac{I_p}P=\eta\frac{q\lambda}{hc}=\frac{\eta\lambda(\mu m)}{1.24}\text{ A/W}$$
 
@@ -108,7 +143,17 @@ $$R=\frac{I_p}P=\eta\frac{q\lambda}{hc}=\frac{\eta\lambda(\mu m)}{1.24}\text{ A/
 **Why fibre?** Huge bandwidth, low loss, no electrical interference, light, safe from tapping. Weak: joints are difficult, bends break it.
 
 ::: check Why is long distance traffic sent at 1550 nm?
-The loss is lowest there, and the EDFA works there.
+**Idea.** Look at the loss of silica over the wavelength.
+
+**Step 1.** *Short wavelengths:* Rayleigh scattering $\propto\dfrac1{\lambda^4}$ is large.
+
+**Step 2.** *Above about 1600 nm:* the glass itself absorbs infrared.
+
+**Step 3.** Between them lies the lowest loss: about **0.2 dB/km at 1550 nm**. And the EDFA amplifies exactly from 1530 to 1565 nm.
+
+**Answer.** Lowest loss and a ready optical amplifier.
+
+**Easy way to remember.** 850 nm: first window, 1310 nm: **zero dispersion**, 1550 nm: **lowest loss**.
 :::
 
 ## What the papers keep asking
@@ -203,6 +248,13 @@ A material takes in one photon of 150 nm and gives out two photons. One has 250 
 
 ::: exam
 NA and V, the two windows, LED versus laser, PIN versus APD, scattering $1/\lambda^4$, type of dispersion in each fibre.
+:::
+
+::: shortcut
+- **NA ≈ $n_1\sqrt{2\Delta}$.** 1.5 and 1%: 0.21.
+- **Single mode: V < 2.405.** Longer wavelength or smaller core → fewer modes.
+- **Power:** 3 dB lost = half, 10 dB = a tenth.
+- **0 dBm = 1 mW.** Received (dBm) = sent (dBm) − all losses (dB).
 :::
 
 ::: mistake

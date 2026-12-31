@@ -8,6 +8,13 @@ Thomson, and later the lonely genius Oliver Heaviside, understood the mistake: a
 
 ## The big idea
 
+::: define Transmission line
+Definition: A transmission line is a system of at least two conductors that guides electromagnetic energy from one place to another, and whose length is comparable to the wavelength.
+Explanation: It is described by R, L, G, C **per unit length** (distributed parameters). Rule: longer than about $\dfrac\lambda{10}$.
+Simple example: A long corridor in which you hear your own echo.
+Scientific example: At 50 Hz ($\lambda=6000$ km) a wire of 10 m is just a wire. At 1 GHz (30 cm) even 5 cm is a line.
+:::
+
 ::: idea
 Shake one end of a rope tied to a wall. A wave runs along it and **bounces back**. Now imagine the rope ends in a perfect shock absorber: nothing returns.
 
@@ -19,6 +26,13 @@ When its length is a fair fraction of a wavelength (often more than about $\lamb
 :::
 
 ## Line constants
+
+::: define Characteristic impedance
+Definition: The characteristic impedance is the ratio of voltage to current of a wave travelling in one direction on the line. It is the input impedance of an infinitely long line.
+Explanation: $Z_0=\sqrt{\dfrac{R+j\omega L}{G+j\omega C}}$, without loss $\sqrt{\dfrac LC}$. **Distortionless:** $\dfrac RL=\dfrac GC$.
+Simple example: The "feel" of a rope when you send a wave along it.
+Scientific example: L = 250 nH/m, C = 100 pF/m: $Z_0=\sqrt{2500}=50$ Ω.
+:::
 
 Each metre of line has resistance $R$, inductance $L$, conductance $G$ and capacitance $C$.
 
@@ -58,6 +72,13 @@ $$\Gamma=\frac{Z_L-Z_0}{Z_L+Z_0}$$
 Fraction of **power** reflected is $|\Gamma|^2$. Return loss is $-20\log_{10}|\Gamma|$ dB.
 
 ## VSWR
+
+::: define Standing wave ratio
+Definition: The voltage standing wave ratio (VSWR) is the ratio of the largest to the smallest voltage amplitude along a line.
+Explanation: $S=\dfrac{1+|\Gamma|}{1-|\Gamma|}$, from 1 (matched) to infinity (total reflection). Neighbouring maxima are $\dfrac\lambda2$ apart.
+Simple example: Calm water if nothing comes back, high and low places if waves return.
+Scientific example: $Z_L=100$ Ω on 50 Ω: $\Gamma=\frac13$, $S=2$.
+:::
 
 The going and returning waves add in some places and cancel in others. The pattern stands still, so it is a **standing wave**.
 
@@ -103,6 +124,13 @@ Check: $Z_{in}=100^2/200=50$ Ω. It matches, but only near one frequency.
 :::
 
 ## Matching tools
+
+::: define Impedance matching
+Definition: Impedance matching is the adjustment of a load so that its impedance equals the characteristic impedance of the line and no wave is reflected.
+Explanation: **Quarter wave transformer:** $Z_T=\sqrt{Z_0Z_L}$. **Stub:** a short piece of line that cancels the reactance. The **Smith chart** shows all this.
+Simple example: A soft ramp instead of a step.
+Scientific example: 50 Ω to 200 Ω: $\sqrt{10000}=100$ Ω.
+:::
 
 - **Quarter-wave transformer:** for real loads
 - **Stub:** a short piece of line, open or shorted, placed in parallel to cancel the reactance
@@ -180,6 +208,13 @@ A line shows 100 Ω with an open end and 25 Ω with a shorted end. Find $Z_0$. A
 | Impedance $Z_0$ | $\dfrac1{2\pi}\sqrt{\dfrac\mu\varepsilon}\ln\dfrac ba=\dfrac{138}{\sqrt{\varepsilon_r}}\log\dfrac ba$ |
 
 **How to remember:** C and G look alike (ε and σ on top, ln below). L is the other way round. For a two-wire line with distance $d$ and wire radius $r$: $Z_0=\dfrac{276}{\sqrt{\varepsilon_r}}\log\dfrac dr$.
+
+::: shortcut
+- **λ/2 repeats the load. λ/4 turns it upside down:** $\dfrac{Z_0^2}{Z_L}$. Short → open.
+- **Real load:** $S=\dfrac{Z_L}{Z_0}$ or $\dfrac{Z_0}{Z_L}$, whichever is above 1.
+- **$Z_0=\sqrt{Z_{oc}Z_{sc}}$.**
+- **S = 3 → |Γ| = 0.5 → 25% comes back.**
+:::
 
 ::: mistake
 - **Swapping the terms in $\Gamma$.** The load comes first: $Z_L-Z_0$.

@@ -8,6 +8,13 @@ Why do we need special tubes and diodes at all? At several gigahertz, an electro
 
 ## Bands
 
+::: define Microwaves
+Definition: Microwaves are electromagnetic waves with frequencies from about 1 GHz to 300 GHz, that is wavelengths from 30 cm to 1 mm.
+Explanation: IEEE bands: L 1–2, S 2–4, C 4–8, **X 8–12**, Ku 12–18, K 18–27, Ka 27–40 GHz.
+Simple example: Between the radio and the warmth of a stove.
+Scientific example: Oven 2.45 GHz (S), satellite TV 12 GHz (Ku).
+:::
+
 | Band | GHz | Band | GHz |
 |---|---|---|---|
 | L | 1 to 2 | Ku | 12 to 18 |
@@ -18,6 +25,13 @@ Why do we need special tubes and diodes at all? At several gigahertz, an electro
 Microwaves: 1 to 300 GHz (wavelength 30 cm to 1 mm).
 
 ## Tubes: velocity modulation
+
+::: define Velocity modulation
+Definition: Velocity modulation is the periodic change of the speed of the electrons in a beam by a microwave field, so that they gather in bunches.
+Explanation: In the **klystron** the bunches give their energy to a second cavity. In the **TWT** a slow wave structure (helix) lets beam and wave travel together. The **magnetron** uses crossed E and B fields.
+Simple example: Fast cars catch the slow ones: a bunch.
+Scientific example: Klystron: narrow band amplifier. TWT: wide band. Magnetron: oscillator with pulses of megawatts.
+:::
 
 Let the signal speed up some electrons and slow down others. After some distance the fast ones catch the slow ones and they form **bunches**. Bunches passing a cavity give their energy to it.
 
@@ -38,6 +52,13 @@ Let the signal speed up some electrons and slow down others. After some distance
 **Magnetron:** electrons leave the central cathode; the magnetic field bends them. They form a turning "wheel with spokes" that passes the cavities. Above the **Hull cut-off** magnetic field they do not reach the anode directly.
 
 ## Solid state sources
+
+::: define Transferred electron effect
+Definition: The transferred electron (Gunn) effect is the transfer of electrons in GaAs from a valley with high mobility to one with low mobility when the field exceeds a threshold, which gives a negative differential resistance.
+Explanation: Threshold about 3.3 kV/cm. $f=\dfrac{v}L$. The Gunn device has **no junction**.
+Simple example: On a crowded fast lane people change to the slow one.
+Scientific example: $L=10$ µm, $v=10^7$ cm/s: 10 GHz. Silicon cannot do it: it has no such valleys.
+:::
 
 | Device | Principle | Facts |
 |---|---|---|
@@ -76,7 +97,14 @@ Let the signal speed up some electrons and slow down others. After some distance
 - **Slotted line:** finds VSWR by moving a probe. **Bolometer** (thermistor or barretter) measures power.
 
 ::: check You need a local oscillator of 20 mW and a radar transmitter of 1 MW. Which devices?
-A **Gunn diode** (or reflex klystron) and a **magnetron** (or klystron amplifier).
+**Idea.** Look at the power first.
+
+- **mW to some W:** semiconductors. A Gunn diode gives 10 mW to 1 W with little noise.
+- **kW to MW:** tubes. A magnetron gives pulses of MW.
+
+**Answer.** **Gunn diode** (or reflex klystron) for 20 mW, **magnetron** (or klystron amplifier) for 1 MW.
+
+**Remember.** Low noise, low power: Gunn. More power, much noise: IMPATT. Wide band: TWT. Kitchen oven and radar: magnetron.
 :::
 
 ## What the papers keep asking
@@ -151,6 +179,13 @@ Which one for: (a) a microwave oven, (b) a satellite amplifier with a wide band,
 
 ::: exam
 Match each device with its principle or job: magnetron (M-type, high power oscillator), TWT (wide band), Gunn (no junction), IMPATT (noisy), PIN (switch).
+:::
+
+::: shortcut
+- **O-type: beam along the field (klystron, TWT). M-type: crossed fields (magnetron).**
+- **Gunn frequency ∝ 1 ÷ length.**
+- **Magic tee, circulator, isolator:** isolator passes one way only.
+- **Coupler:** coupling $10\log\dfrac{P_1}{P_4}$. 20 dB: 1% is taken.
 :::
 
 ::: mistake

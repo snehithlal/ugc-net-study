@@ -8,6 +8,13 @@ He cannot run a bank. But he can run a washing machine for twenty years without 
 
 ## Microprocessor or microcontroller?
 
+::: define Microcontroller
+Definition: A microcontroller is a complete small computer on one chip: processor, memory, input and output ports, and timers.
+Explanation: A microprocessor needs all these as outside chips. 8051: 4 KB ROM, 128 bytes RAM, 32 port lines, 2 timers, 1 serial port, 5 interrupts.
+Simple example: A full kitchen in one cupboard.
+Scientific example: Washing machines use microcontrollers, laptops microprocessors.
+:::
+
 | | Microprocessor (8086) | Microcontroller (8051) |
 |---|---|---|
 | On the chip | only CPU | CPU + RAM + ROM + ports + timers + serial |
@@ -71,6 +78,13 @@ Program and data have separate memories: this is the **Harvard** style. (The 808
 
 ## Important registers
 
+::: define Special function register
+Definition: A special function register (SFR) is a register at a fixed address that controls or shows the state of a part of the microcontroller.
+Explanation: Addresses 80H to FFH, only by **direct** addressing. Those whose address ends in 0 or 8 are **bit addressable**.
+Simple example: Labelled switches on a control panel.
+Scientific example: ACC E0H, B F0H, PSW D0H, SP 81H (value 07H after reset).
+:::
+
 | Register | Job |
 |---|---|
 | **A** (E0H) | accumulator |
@@ -113,7 +127,15 @@ To use a pin as **input**, first write **1** to it.
 In **idle** mode (IDL = 1) the CPU sleeps, but timers and serial port work. In **power down** (PD = 1) the oscillator stops; RAM is kept.
 
 ::: check An 8051 project has no pull-up resistors on P0, and its LEDs do not light correctly. Why?
-P0 pins are **open drain**. They can pull down but cannot give a high level. Add about 10 kΩ to +5 V.
+**Idea.** Look at how the output stage of port 0 is built. Ports 1, 2 and 3 have a resistor inside that pulls the pin up to 5 V. Port 0 has none: its pins are **open drain**.
+
+**Step 1.** *Write 0.* The transistor connects the pin to ground: a proper LOW.
+
+**Step 2.** *Write 1.* The transistor is off. Nothing pulls the pin up, so it floats: no proper HIGH.
+
+**Answer.** Add a pull-up resistor of about **10 kΩ** from each P0 pin to +5 V.
+
+**Remember.** P**0** has **0** pull-ups. In exams: "Which port needs external pull-ups?" is always P0.
 :::
 
 ## What the papers keep asking
@@ -183,6 +205,13 @@ A = 9CH, then `ADD A,#64H`. Find A and CY, AC, OV, P.
 
 ::: exam
 "128 bytes and 4 KB", which port needs pull-ups, PC has 16 bits, SP after reset, register bank addresses.
+:::
+
+::: shortcut
+- **Machine cycle:** $\dfrac{12}f$. 12 MHz: 1 µs, 11.0592 MHz: 1.085 µs.
+- **Bank n starts at address 8n.** R5 of bank 2: 10H + 5 = 15H.
+- **Bit addresses 00H–7FH** lie in bytes 20H–2FH: byte = 20H + bit ÷ 8.
+- **PUSH: SP + 1** (8086: SP − 2).
 :::
 
 ::: mistake

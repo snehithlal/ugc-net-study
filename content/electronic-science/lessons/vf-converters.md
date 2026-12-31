@@ -8,6 +8,13 @@ He has a better idea. At the well, a circuit **clicks** faster when the water is
 
 ## V/F converter
 
+::: define Voltage to frequency converter
+Definition: A voltage to frequency converter gives an output whose frequency is directly proportional to the input voltage.
+Explanation: $f_o=kV_{in}$. An integrator charges, a comparator fires a one-shot, and the charge is taken back in equal portions.
+Simple example: A tap that drips faster when you open it more.
+Scientific example: 1 kHz/V: 3.7 V give 3700 Hz. Sent over a long line, noise cannot change the **count**.
+:::
+
 $$f_o=k\,V_{in}$$
 
 The output is a train of pulses. Double the voltage and the frequency doubles. A good one is linear within 0.01%.
@@ -44,6 +51,13 @@ $k=1$ kHz per volt. $f=\mathbf{3.5\ kHz}$.
 :::
 
 ## F/V converter
+
+::: define Frequency to voltage converter
+Definition: A frequency to voltage converter gives an output voltage directly proportional to the frequency of the input.
+Explanation: Each input edge fires a pulse of fixed height and width; a low pass filter takes the average.
+Simple example: The more people pass a counter each minute, the higher the needle.
+Scientific example: Tachometer: 60 teeth, 1200 rpm: 1200 Hz, with 1 V/kHz gives 1.2 V.
+:::
 
 $$V_o=k\,f_{in}$$
 
@@ -87,7 +101,15 @@ Full count $=100{,}000\times0.1=10{,}000$. Resolution is **1 part in 10,000**, a
 :::
 
 ::: check Why does a frequency survive a long noisy wire better than a voltage?
-Noise changes the **height** of the pulses, but not their **number**. A comparator at the far end cleans them, so the count is still right.
+**Idea.** What can noise do to the signal?
+
+**Step 1.** *Voltage.* 0.1 V of noise on 5 V is an error of 2% at once.
+
+**Step 2.** *Pulses.* 0.1 V on pulses of 5 V changes only their height. A comparator at the end asks only "above 2.5 V or not?".
+
+**Answer.** The **number** of pulses in one second stays right.
+
+**Remember.** It is the same reason why FM is better than AM, and digital better than analog.
 :::
 
 ## Also asked in the exam
@@ -96,6 +118,12 @@ Noise changes the **height** of the pulses, but not their **number**. A comparat
 
 ::: exam
 "555 can do V/F because it can work as a VCO", matching F/V with speed measurement, and the blocks (integrator, comparator, one-shot).
+:::
+
+::: shortcut
+- **Count for a time, get a number.** 5 kHz counted for 0.1 s: 500.
+- **V/F + counter = ADC. F/V = tachometer, FM demodulator.**
+- **Longer counting → better resolution, slower.**
 :::
 
 ::: mistake

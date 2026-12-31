@@ -8,9 +8,23 @@ Later Nikola Tesla, walking in a park in Budapest, saw in his mind a magnetic fi
 
 ## The principle
 
+::: define Electric motor
+Definition: An electric motor is a machine that converts electrical energy into mechanical energy, by the force on a current-carrying conductor in a magnetic field.
+Explanation: $F=BIl$ (**Fleming's left hand**). A generator works the other way round (right hand).
+Simple example: A swing that is pushed by an invisible hand.
+Scientific example: 0.5 T, 10 A, 0.2 m: 1 N.
+:::
+
 A wire with current in a magnetic field feels a force: $F=BIL$. **Fleming's left hand** for motors: first finger **F**ield, middle finger **C**urrent, thumb **M**otion.
 
 ## DC motor
+
+::: define Back EMF
+Definition: The back EMF is the voltage induced in the armature of a motor by its own rotation. It opposes the supply voltage.
+Explanation: $E_b=V-I_aR_a=\dfrac{\phi ZNP}{60A}$. Speed $N\propto\dfrac{E_b}\phi$. Torque $T\propto\phi I_a$.
+Simple example: The faster you cycle, the stronger the wind against you.
+Scientific example: At the start $E_b=0$, so a **starter** must limit the current. Series motor: never without load.
+:::
 
 **Parts:** stator (field poles), **armature** (rotor with windings), **commutator** (reverses the current so that the turning goes on), carbon **brushes**.
 
@@ -54,6 +68,13 @@ At start $N=0$, so $E_b=0$ and the current $V/R_a$ is huge: a **starter** (3-poi
 
 ## AC: three-phase induction motor
 
+::: define Slip
+Definition: The slip of an induction motor is the difference between synchronous speed and rotor speed, as a fraction of the synchronous speed.
+Explanation: $s=\dfrac{N_s-N}{N_s}$, $N_s=\dfrac{120f}P$, rotor frequency $sf$. Without slip no torque.
+Simple example: A dog behind a cart: it pulls only while the rope is tight.
+Scientific example: 50 Hz, 4 poles: 1500 rpm. At 1440 rpm: $s=4\%$, rotor frequency 2 Hz.
+:::
+
 Three windings, 120° apart, carry three-phase currents: together they make a field that **rotates** with the **synchronous speed**
 
 $$N_s=\frac{120f}P\qquad s=\frac{N_s-N}{N_s}\qquad f_r=sf$$
@@ -87,7 +108,15 @@ At standstill $s=1$. At full load 2 to 5%.
 - **Servo:** motor + feedback. **BLDC:** magnets on the rotor, electronic commutation; drones, electric cars.
 
 ::: check Which motor would you never start without a load?
-The **DC series** motor. With little current the flux is tiny and $N\propto1/\phi$ becomes dangerous.
+**Formula.** $N\propto\dfrac{E_b}\phi$
+
+**Step 1.** In a series motor the field coil carries the armature current. Little load → little current → little flux $\phi$.
+
+**Step 2.** $\phi\to0$, so $N\to\infty$: the motor runs away and may fly apart.
+
+**Answer.** The **DC series** motor.
+
+**Shortcut.** Series: $T\propto I^2$, great starting torque → trains, cranes, always coupled to the load. Shunt: nearly constant speed → lathes, fans.
 :::
 
 ## The method, slowly
@@ -165,6 +194,13 @@ A motor runs at 950 rpm on 50 Hz. How many poles does it have, what is the slip,
 
 ::: exam
 $N_s$ and slip, which motor for which job, speed control below and above rated speed, role of commutator and starter.
+:::
+
+::: shortcut
+- **$N_s=\dfrac{120f}P$ at 50 Hz:** 2 poles 3000, 4 poles 1500, 6 poles 1000, 8 poles 750.
+- **Rotor speed a bit below 1500 → 4 poles.** 1440 → 4%.
+- **Speed below normal: armature voltage. Above: weaker field.**
+- **Stepper: steps = 360 ÷ angle.**
 :::
 
 ::: mistake

@@ -8,6 +8,13 @@ A cook making the same toast looks at the colour, and turns the flame up or down
 
 ## Open or closed?
 
+::: define Open loop and closed loop system
+Definition: In an open loop system the output has no effect on the control action. In a closed loop system the output is measured, compared with the desired value, and used to correct the input.
+Explanation: Closed: accurate, less sensitive, but it may oscillate. $T=\dfrac G{1+GH}$.
+Simple example: A toaster with a timer, and an air conditioner with a thermostat.
+Scientific example: $G=100$, $H=1$: if G falls by 10%, T falls only by about 0.1%.
+:::
+
 | | Open loop | Closed loop (feedback) |
 |---|---|---|
 | Output is checked | no | **yes** |
@@ -57,6 +64,13 @@ $GH$ = loop gain; $1+GH=0$ = **characteristic equation**.
 
 ## Signal flow graph and Mason's rule
 
+::: define Mason's gain formula
+Definition: Mason's gain formula gives the overall transfer function of a signal flow graph directly from its forward paths and loops.
+Explanation: $T=\dfrac{\sum P_k\Delta_k}\Delta$, $\Delta=1-\sum L_i+\sum L_iL_j-\dots$ (products of non-touching loops).
+Simple example: All roads from A to B, corrected for all roundabouts.
+Scientific example: One path $G$ and one loop $-GH$: $\dfrac G{1+GH}$.
+:::
+
 {{fig:sfg}}
 
 Nodes are signals, arrows are gains.
@@ -82,6 +96,13 @@ $\Delta_k$ = Δ using only loops that **do not touch** path $k$.
 :::
 
 ## Time response
+
+::: define Time response specifications
+Definition: The rise time is the time from 10% to 90% of the final value. The peak overshoot is the largest excess over the final value. The settling time is the time after which the response stays within 2% (or 5%) of the final value.
+Explanation: $M_p=e^{-\pi\zeta/\sqrt{1-\zeta^2}}$, $t_p=\dfrac\pi{\omega_d}$, $t_s\approx\dfrac4{\zeta\omega_n}$ (2%).
+Simple example: How quickly a scale needle comes near, how far it overshoots, when it rests.
+Scientific example: ζ = 0.5, $\omega_n=4$: $t_s=2$ s, $M_p=16.3\%$.
+:::
 
 **First order** $\dfrac K{1+s\tau}$: 63% at τ, 98% at 4τ.
 
@@ -113,7 +134,13 @@ $$\omega_d=\omega_n\sqrt{1-\zeta^2}\qquad t_p=\frac\pi{\omega_d}\qquad M_p=e^{-\
 :::
 
 ::: check A traffic light changes every 60 seconds, whatever the traffic. Open or closed loop?
-**Open loop.** If a camera counted the cars, it would be closed.
+**Idea.** Ask one question: does anybody **measure** the output and use it?
+
+**Step 1.** The output is the flow of cars. The timer does not look at it.
+
+**Answer.** **Open loop.** With a camera that counts the cars and changes the times, it would be closed loop.
+
+**Remember.** Open: toaster, washing machine with a timer, fan regulator. Closed: refrigerator, air conditioner, human body temperature.
 :::
 
 ## The method, slowly
@@ -209,6 +236,12 @@ $G(s)=\dfrac{20}{s+4}$ with unity feedback and a unit step. Find the steady-stat
 
 ::: exam
 Closed loop T, Mason with two loops, comparison of ζ with 1, open or closed loop examples.
+:::
+
+::: shortcut
+- **Unity feedback, $G=\dfrac K{s(s+a)}$:** $\omega_n=\sqrt K$, $2\zeta\omega_n=a$.
+- **Move a take-off point behind a block → ÷G in the branch. Move a summing point behind a block → ×G.**
+- **ζ = 0.5 → 16% overshoot, 0.7 → 5%, 1 → 0.**
 :::
 
 ::: mistake

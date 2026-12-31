@@ -8,6 +8,13 @@ Light reflects from the outer skin and also from the inner skin, only a few hund
 
 ## Reflection and refraction
 
+::: define Refraction and total internal reflection
+Definition: Refraction is the change of direction of a wave when it passes into a medium with another speed of propagation. Total internal reflection is the complete reflection at a boundary to a rarer medium, when the angle of incidence exceeds the critical angle.
+Explanation: **Snell:** $n_1\sin\theta_1=n_2\sin\theta_2$. Critical angle: $\sin\theta_c=\dfrac{n_2}{n_1}$, only for $n_1>n_2$.
+Simple example: A straw in a glass looks broken.
+Scientific example: Glass 1.5 to air: $\theta_c=\sin^{-1}\dfrac1{1.5}=41.8°$. Optical fibres use this.
+:::
+
 - **Reflection:** angle in = angle out.
 - **Snell's law:** $n_1\sin\theta_1=n_2\sin\theta_2$, $n=\sqrt{\varepsilon_r}=c/v$.
 - Into a denser medium the ray bends **towards** the normal. The **frequency does not change**; speed and wavelength do.
@@ -18,6 +25,13 @@ $$\sin\theta_c=\frac{n_2}{n_1}$$
 Optical fibres and the shine of diamonds depend on it.
 
 ## Polarisation
+
+::: define Polarisation
+Definition: The polarisation of a wave is the curve that the tip of its electric field vector traces at a fixed point in space with time.
+Explanation: **Linear**: phase difference 0° or 180°. **Circular**: equal amplitudes and 90°. **Elliptical**: everything else.
+Simple example: Shake a rope up and down, or in circles.
+Scientific example: $E_x=3\cos\omega t$, $E_y=3\sin\omega t$: circular. With 3 and 4: elliptical.
+:::
 
 It is the **path traced by the tip of E** as time passes, seen at one place. With $E_x=A\cos\omega t$ and $E_y=B\cos(\omega t+\phi)$:
 
@@ -62,6 +76,13 @@ It is the **path traced by the tip of E** as time passes, seen at one place. Wit
 
 ## Interference
 
+::: define Interference
+Definition: Interference is the superposition of two or more coherent waves that gives a fixed pattern of strengthened and weakened intensity.
+Explanation: Bright: path difference $m\lambda$. Dark: $(m+\frac12)\lambda$. Width of a stripe in Young's experiment $\dfrac{\lambda D}d$.
+Simple example: Two stones in a pond make a pattern of high and still water.
+Scientific example: Two equal waves in phase: twice the amplitude, **four** times the intensity.
+:::
+
 Two waves add. They must be **coherent**: the same frequency and a constant phase difference.
 
 $$I=I_1+I_2+2\sqrt{I_1I_2}\cos\phi$$
@@ -90,12 +111,26 @@ $$I=I_1+I_2+2\sqrt{I_1I_2}\cos\phi$$
 
 ## Coherence
 
+::: define Coherence
+Definition: Coherence is the property of waves to keep a constant phase relation, in time (temporal) or across space (spatial).
+Explanation: Coherence length $L_c=c\,\tau_c\approx\dfrac{\lambda^2}{\Delta\lambda}$.
+Simple example: Soldiers who stay in step for a long time.
+Scientific example: White light about 1 µm, a good laser many metres.
+:::
+
 - **Temporal coherence:** how long the wave stays in step with itself. **Coherence time** $\tau_c\approx\dfrac1{\Delta\nu}$. **Coherence length** $L_c=c\tau_c=\dfrac{\lambda^2}{\Delta\lambda}$.
 - **Spatial coherence:** in step across the width of the beam.
 
 A laser has a coherence length of centimetres to kilometres; a lamp only micrometres.
 
 ## Diffraction
+
+::: define Diffraction
+Definition: Diffraction is the bending of waves round obstacles and their spreading behind openings whose size is comparable to the wavelength.
+Explanation: Single slit, dark at $a\sin\theta=m\lambda$. Grating, bright at $d\sin\theta=m\lambda$. **Fresnel**: near field, **Fraunhofer**: far field.
+Simple example: You hear somebody behind a corner, but you do not see him: sound waves are long.
+Scientific example: Resolution of a telescope: $1.22\dfrac\lambda D$. A larger opening sees more detail.
+:::
 
 Waves bend round edges. It is strong when the opening is about as large as the wavelength.
 
@@ -106,11 +141,26 @@ Waves bend round edges. It is strong when the opening is about as large as the w
 **Fresnel** (near the object, curved waves) or **Fraunhofer** (far away, plane waves).
 
 ::: check Which phenomenon proves that light is a transverse wave?
-**Polarisation.** Longitudinal waves such as sound cannot be polarised.
+**Idea.** What is possible only if the wave swings **across** its direction of travel?
+
+- Reflection, refraction, interference, diffraction: sound can do them too.
+- **Polarisation:** needs a direction across the travel.
+
+**Answer.** **Polarisation.**
+
+**Test.** Two crossed polarisers let nothing through. With sound such a filter is impossible.
+
+**Remember.** Interference and diffraction prove that light is a **wave**. Polarisation proves that it is **transverse**. The photoelectric effect shows its particles.
 :::
 
 ::: exam
 Circular or elliptical (check both conditions), Brewster angle, coherence length $\lambda^2/\Delta\lambda$, and definitions in assertion-reason form.
+:::
+
+::: shortcut
+- **Brewster:** $\tan\theta_B=\dfrac{n_2}{n_1}$; reflected and refracted ray are at 90°. Glass: 56.3°.
+- **Malus:** $I=I_0\cos^2\theta$. Unpolarised light: first polariser takes half.
+- **Quarter wave plate:** linear → circular. Half wave plate: turns the plane.
 :::
 
 ::: mistake

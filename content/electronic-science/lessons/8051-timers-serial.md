@@ -10,6 +10,13 @@ The 8051 has two such kitchen timers, and one walkie-talkie: the **serial port**
 
 ## Timer or counter?
 
+::: define Timer and counter
+Definition: A timer counts the internal machine cycles; a counter counts pulses from outside.
+Explanation: One machine cycle = 12 clock periods. Mode 0: 13 bits, **mode 1: 16 bits**, **mode 2: 8 bits with auto-reload**, mode 3: two 8-bit timers.
+Simple example: A clock counts seconds; a turnstile counts visitors.
+Scientific example: 12 MHz: 1 µs for each count, mode 1 at most 65.536 ms.
+:::
+
 Both timers are 16 bits: **TH** (high) and **TL** (low).
 
 - **Timer:** counts machine cycles (crystal ÷ 12). At 12 MHz: 1 µs each. At 11.0592 MHz: 1.085 µs.
@@ -53,6 +60,13 @@ When the count passes FFFFH it returns to 0000H and sets the flag **TF**.
 {{fig:timer-count}}
 
 ## Serial port
+
+::: define Baud rate
+Definition: The baud rate is the number of signal changes (symbols) transmitted in one second.
+Explanation: Timer 1 in mode 2: $\text{baud}=\dfrac{2^{SMOD}}{32}\times\dfrac{f_{osc}}{12(256-TH1)}$.
+Simple example: The speed of dictation: both must use the same.
+Scientific example: 11.0592 MHz, TH1 = FDH (253): $\dfrac{28800}3=9600$ baud.
+:::
 
 **Asynchronous frame:** start bit (0), 8 data bits (**LSB first**), stop bit (1) = 10 bits for one byte.
 
@@ -119,7 +133,15 @@ They are 8 bytes apart. Reset is at 0000H.
 - An outside interrupt may be level triggered (IT = 0) or falling edge (IT = 1).
 
 ::: check Both INT1 and TF0 arrive together, and IP = 00H. Which is served first?
-**TF0.** The order is INT0, TF0, INT1, TF1, serial.
+**Idea.** IP = 00H gives all interrupts the same priority. Then a fixed order inside the chip decides.
+
+**Step 1.** The order is INT0, TF0, INT1, TF1, serial.
+
+**Step 2.** TF0 is second, INT1 is third.
+
+**Answer.** **TF0** is served first.
+
+**Shortcut.** The order is the order of the vector addresses: 0003H, 000BH, 0013H, 001BH, 0023H. The lower address wins. To put INT1 first, set the bit PX1 in IP.
 :::
 
 ## What the papers keep asking
@@ -182,6 +204,13 @@ Timer 1, INT1 and the serial port ask at the same moment, all with the same prio
 
 ::: exam
 Matching PCON, TMOD, TCON and PSW; mode 2 for the baud rate; interrupt order; delay calculations; full duplex.
+:::
+
+::: shortcut
+- **Mode 1:** load = 65536 − counts. 50 ms at 12 MHz: 15536 = 3CB0H.
+- **Mode 2:** load = 256 − counts. 100 counts: 156 = 9CH.
+- **Baud at 11.0592 MHz:** 9600 → FDH, 4800 → FAH, 2400 → F4H. Baud half → distance from 256 double.
+- **TMOD:** low half timer 0, high half timer 1.
 :::
 
 ::: mistake

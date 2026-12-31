@@ -124,6 +124,13 @@ From 1 to 50: $\frac{50}2\times(1+50)=25\times51=\mathbf{1275}$.
 
 ## HCF and LCM
 
+::: define HCF and LCM
+Definition: The highest common factor (HCF) is the largest number that divides all given numbers. The least common multiple (LCM) is the smallest number that all given numbers divide.
+Explanation: For two numbers: HCF × LCM = product of the numbers. "Largest size, greatest number of equal groups" → HCF. "Again together, next meeting" → LCM.
+Simple example: Longest ruler that measures both sticks; first day on which two friends meet again.
+Scientific example: 12 and 18: HCF 6, LCM 36, and $6\times36=216=12\times18$.
+:::
+
 **HCF** (highest common factor): the **largest** number that divides all of them. *Two ropes of 12 m and 18 m must be cut into equal pieces, as long as possible.* 6 divides both: pieces of **6 m**.
 
 **LCM** (lowest common multiple): the **smallest** number that all of them divide. *One bell rings every 12 minutes, another every 18. When do they ring together again?* After **36** minutes.
@@ -216,6 +223,13 @@ B = 2, E = 5, D = 4: $2+5+4=\mathbf{11}$.
 
 ## Percentages
 
+::: define Percentage
+Definition: A percentage is a ratio written as a fraction of 100.
+Explanation: Change in per cent = $\dfrac{\text{change}}{\text{old value}}\times100$. The base is always the **old** value.
+Simple example: 40 out of 50 marks is as good as 80 out of 100.
+Scientific example: ₹200 to ₹250: $\dfrac{50}{200}\times100=25\%$.
+:::
+
 - $x\%$ of $y$ equals $y\%$ of $x$. So 16% of 25 is 25% of 16 = 4.
 - Up by $a\%$, then by $b\%$: total change $=a+b+\dfrac{ab}{100}$. Use a minus sign for a fall.
 
@@ -270,6 +284,13 @@ The price of sugar rises by 25%. By how many per cent must a family use less, to
 :::
 
 ## Ratio, average, profit
+
+::: define Average
+Definition: The average (arithmetic mean) of a set of values is their sum divided by their number.
+Explanation: So sum = average × number. That is the key to nearly every question about averages.
+Simple example: All put their sweets into one bowl and share equally.
+Scientific example: 5 students average 60; a sixth with 90 comes: $\dfrac{300+90}6=65$.
+:::
 
 - Split ₹600 in the ratio 2 : 3 : 5. One part is $600/10=60$, so 120, 180, 300.
 - Average = total ÷ number. **Work with totals**: 5 numbers of average 20 have a total of 100.
@@ -356,6 +377,13 @@ Two chairs are sold for ₹960 each. On one the shop gains 20%, on the other it 
 :::
 
 ## Interest and discount
+
+::: define Simple and compound interest
+Definition: Simple interest is calculated on the original sum only. Compound interest is calculated on the sum together with the interest already earned.
+Explanation: $SI=\dfrac{PRT}{100}$. $A=P\left(1+\dfrac R{100}\right)^T$. For two years the difference is $P\left(\dfrac R{100}\right)^2$.
+Simple example: A snowball that grows also from its own new snow.
+Scientific example: ₹1000, 10%, 2 years: simple ₹200, compound ₹210, difference ₹10.
+:::
 
 $P$ = principal (the money given), $r$ = rate in % a year, $t$ = years.
 
@@ -600,6 +628,14 @@ About five questions in each Paper 1. These kinds come again and again:
 7. **$x+\frac1x$** and simple angles.
 
 **A plan for each question:** 1. What is asked? Underline it. 2. Which kind is it? 3. Do one step per line. 4. Put your answer back into the question: does it fit? If nothing comes to your mind after one minute, **put the options into the question** one by one. Often the second one already fits.
+
+::: shortcut
+- **Series:** look at the differences first; if they grow fast, look at ×; then squares ±1.
+- **Average speed, same way:** $\dfrac{2ab}{a+b}$. 40 and 60: 48, not 50.
+- **Two percentages:** $a+b+\dfrac{ab}{100}$. +20% and −20%: −4%.
+- **Work together:** $\dfrac{ab}{a+b}$. 6 and 12 days: 4.
+- **Odd days:** ordinary year 1, leap year 2.
+:::
 
 ::: mistake
 - **Averaging speeds directly.**

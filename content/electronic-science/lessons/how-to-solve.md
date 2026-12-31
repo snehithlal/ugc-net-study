@@ -89,7 +89,17 @@ You are sure: LED → light, (b)-(iv). Three of four options may already be gone
 - Then choose one and go on. A guess from two is worth one mark on average.
 
 ::: check Options for the capacitance of a junction under large reverse bias: (1) grows for ever, (2) falls slowly. No formula comes to mind. What helps?
-Picture: reverse bias → wider gap → capacitor plates further apart → **smaller C**.
+**Idea.** Draw a picture when no formula comes.
+
+**Step 1.** Reverse bias pulls the carriers away: the empty zone becomes **wider**.
+
+**Step 2.** The zone is like a capacitor. Its thickness is the distance of the plates: $C=\dfrac{\varepsilon A}W$.
+
+**Step 3.** Larger $W$, smaller $C$.
+
+**Answer.** Option (2): it **falls slowly**.
+
+**Remember.** Picture → "larger or smaller?" → option. It works without numbers.
 :::
 
 ## How to use this site for it
@@ -101,6 +111,13 @@ Picture: reverse bias → wider gap → capacitor plates further apart → **sma
 
 ::: exam
 In this subject, most questions are short facts and one-step formulas. Regular revision of small facts brings more marks than one very hard topic.
+:::
+
+::: shortcut
+- **Units decide.** If the answer must be in ohms, throw out every option that is not volts per ampere.
+- **Extreme values.** Put 0 or infinity into the formula. A wrong option usually gives nonsense.
+- **Two options say the opposite?** One of them is mostly right.
+- **Round boldly.** 26 mV ≈ 25 mV, π² ≈ 10. The options are usually far apart.
 :::
 
 ::: mistake

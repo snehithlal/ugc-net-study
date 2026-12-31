@@ -8,6 +8,13 @@ A passive filter (R, L, C) works like a tired sieve: some of the good flour is a
 
 ## Active or passive?
 
+::: define Active filter
+Definition: An active filter is a frequency-selective circuit made of resistors, capacitors and an amplifier, without inductors.
+Explanation: It can have gain, does not load the source, and is easily tuned. Limit: the bandwidth of the op-amp (about 1 MHz).
+Simple example: A sieve with a helper who also lifts the flour.
+Scientific example: Order $n$ gives a slope of $20n$ dB per decade.
+:::
+
 | | Active (R, C, op-amp) | Passive (R, L, C) |
 |---|---|---|
 | Gain | can be above 1 | never above 1 (RC) |
@@ -59,6 +66,13 @@ $$H=\frac{1-j\omega RC}{1+j\omega RC}\qquad\phi=-2\tan^{-1}(2\pi fRC)$$
 
 ## The four famous shapes
 
+::: define Butterworth, Chebyshev, Bessel and elliptic response
+Definition: Butterworth: maximally flat pass band. Chebyshev: ripple in the pass band and a steeper edge. Bessel: nearly linear phase. Elliptic: ripple in both bands and the steepest edge.
+Explanation: Butterworth: $|H|=\dfrac1{\sqrt{1+(f/f_c)^{2n}}}$. Its poles lie on a circle, Chebyshev's on an ellipse.
+Simple example: A flat road, a bumpy quick road, a punctual bus, and a very steep one.
+Scientific example: Butterworth, $n=2$, at $f=2f_c$: $\dfrac1{\sqrt{17}}=0.24$ = −12.3 dB.
+:::
+
 {{fig:filter-shapes}}
 
 | Type | Special quality | Weakness |
@@ -102,7 +116,11 @@ The cut-off depends on a **ratio of capacitors** and the clock, both very exact.
 :::
 
 ::: check An ECG pulse must keep its exact shape. Which filter type would you choose?
-**Bessel**, because its phase is nearly linear, so all frequencies are delayed equally.
+**Idea.** A pulse is a sum of many frequencies. Its shape stays only if **all** of them are delayed by the same time. That needs a phase that falls in a straight line with frequency.
+
+**Answer.** **Bessel**: nearly linear phase, constant delay.
+
+**Easy way to remember.** **B**utterworth = **b**est flatness. **Ch**ebyshev = ripple, steep. **Be**ssel = **be**st pulse. Elliptic = steepest, ripple in both bands.
 :::
 
 ## Also asked in the exam
@@ -115,6 +133,12 @@ The cut-off depends on a **ratio of capacitors** and the clock, both very exact.
 
 ::: exam
 Slope per order, matching each type with its quality, advantages over passive filters, and $f_c$.
+:::
+
+::: shortcut
+- **Order × 20 dB per decade = order × 6 dB per octave.** 80 dB/decade: order 4.
+- **Sallen-Key, equal parts, Butterworth:** gain 1.586.
+- **Band pass wide:** high pass + low pass in a chain. **Band stop:** both parallel, added.
 :::
 
 ::: mistake

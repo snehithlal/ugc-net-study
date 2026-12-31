@@ -8,6 +8,13 @@ A **shift register** is this queue. The people are bits, the places are flip-flo
 
 ## What it is
 
+::: define Shift register
+Definition: A shift register is a chain of flip-flops with a common clock in which each clock pulse moves the stored bits by one place.
+Explanation: Four kinds: SISO, SIPO, PISO, PIPO. A shift to the left multiplies by 2, to the right divides by 2.
+Simple example: People on a bench who all move up by one seat.
+Scientific example: 0110 (6) shifted left is 1100 (12).
+:::
+
 A chain of **D flip-flops** with one common clock. Each output goes to the next input. $n$ flip-flops store $n$ bits.
 
 {{fig:shift-reg}}
@@ -41,6 +48,13 @@ A chain of **D flip-flops** with one common clock. Each output goes to the next 
 
 ## Ring counter
 
+::: define Ring counter
+Definition: A ring counter is a shift register whose last output is fed back to its first input.
+Explanation: $n$ flip-flops give **n** states. No decoder is needed.
+Simple example: One token goes round a table.
+Scientific example: 4 bits: 1000 → 0100 → 0010 → 0001.
+:::
+
 Join the last output back to the first input. Start with a single 1: 1000 → 0100 → 0010 → 0001 → 1000.
 
 - $n$ flip-flops give **$n$ states** (mod-$n$).
@@ -49,6 +63,13 @@ Join the last output back to the first input. Start with a single 1: 1000 → 01
 - Output frequency $=f/n$.
 
 ## Johnson (twisted ring) counter
+
+::: define Johnson counter
+Definition: A Johnson counter is a shift register whose complemented last output is fed back to its first input.
+Explanation: $n$ flip-flops give **2n** states. Two-input gates decode each state.
+Simple example: The token comes back turned over.
+Scientific example: 3 bits: 000, 100, 110, 111, 011, 001: 6 states.
+:::
 
 Join the **inverted** last output back. 000 → 100 → 110 → 111 → 011 → 001 → 000.
 
@@ -79,11 +100,25 @@ Join the **inverted** last output back. 000 → 100 → 110 → 111 → 011 → 
 A **linear feedback shift register** feeds back the XOR of some stages. With the right taps it passes through $2^n-1$ states before it repeats. The all-zero state must be avoided. Used in CDMA, encryption, chip testing and CRC.
 
 ::: check A 4-bit register holds 1011. It is shifted right twice with 0 entering. What is left?
-1011 → 0101 → **0010**.
+**Step 1.** Start: 1011 = 11.
+
+**Step 2.** First shift right, a 0 enters on the left: 0101 = 5.
+
+**Step 3.** Second shift: 0010 = 2.
+
+[[0010]]
+
+**Shortcut.** Each shift right = divide by 2 and drop the rest: 11 → 5 → 2. Each shift left = multiply by 2.
 :::
 
 ::: exam
 Number of flip-flops, states of ring and Johnson counters, "PISO loads all bits together", and SISO as a delay.
+:::
+
+::: shortcut
+- **States:** ring $n$, Johnson $2n$, LFSR $2^n-1$.
+- **Serial in, serial out, n bits:** $2n-1$ clocks in total; parallel out after $n$.
+- **Delay of SISO:** $\dfrac nf$.
 :::
 
 ::: mistake

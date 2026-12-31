@@ -8,6 +8,13 @@ You have just heard an **oscillator**. It makes a continuous wave **without any 
 
 ## The rule: Barkhausen criterion
 
+::: define Oscillator
+Definition: An oscillator is a circuit that produces a periodic output without any input signal, by positive feedback, with energy from a DC supply.
+Explanation: **Barkhausen criterion:** the loop gain $|A\beta|=1$ and the phase round the loop is 0° or 360°. To start, $|A\beta|$ must be slightly above 1; **noise** gives the first push.
+Simple example: A swing that you push at the right moment.
+Scientific example: A phase shift oscillator: three RC parts give 180°, the amplifier 180°. $\beta=\dfrac1{29}$, so the gain must be 29.
+:::
+
 With positive feedback $A_f=\dfrac{A}{1-A\beta}$. When $A\beta=1$ the output exists with no input. So:
 
 1. **Loop gain** $|A\beta|=1$ (slightly more than 1 to start).
@@ -62,6 +69,13 @@ Condition to start: Hartley $A\ge L_1/L_2$ (written for the usual CE circuit), C
 
 ## Crystal oscillator: the most stable
 
+::: define Piezoelectric effect
+Definition: The piezoelectric effect is the appearance of a voltage on certain crystals when they are pressed, and the reverse: a voltage deforms them.
+Explanation: A quartz crystal vibrates at a fixed frequency and acts like an RLC circuit with a very high Q ($10^4$ to $10^6$). It has a **series** and, slightly higher, a **parallel** resonance.
+Simple example: Press a gas lighter: click, and a spark.
+Scientific example: 32.768 kHz in watches: $2^{15}$, divided 15 times by 2 gives exactly 1 Hz.
+:::
+
 **Piezoelectric effect:** press quartz and a voltage appears; give a voltage and it bends. A slice of quartz vibrates at a frequency fixed by its thickness: $f\propto1/t$. A thinner crystal gives a higher frequency.
 
 Equivalent circuit: L, C, R in series (motion) with $C_M$ in parallel (holder).
@@ -86,11 +100,25 @@ $$f_s=\frac1{2\pi\sqrt{LC}}\qquad f_p=\frac{1}{2\pi\sqrt{L\frac{CC_M}{C+C_M}}}$$
 | Exact and steady frequency | crystal |
 
 ::: check Why not make a 100 Hz oscillator with an LC tank?
-It would need a huge and heavy coil. With C = 1 µF, L would be about 2.5 H. RC circuits are far smaller.
+**Formula.** $f=\dfrac1{2\pi\sqrt{LC}}$, so $L=\dfrac1{(2\pi f)^2C}$.
+
+**Step 1.** $2\pi f=628$, squared $3.95\times10^5$.
+
+**Step 2.** With $C=1$ µF: $L=\dfrac1{3.95\times10^5\times10^{-6}}=2.5$ H.
+
+**Answer.** 2.5 H is a heavy, expensive coil. For low frequencies one takes **RC** oscillators.
+
+**Easy way to remember.** Audio: RC phase shift, Wien bridge. Radio: Hartley (tapped coil), Colpitts (tapped **c**apacitor), Clapp. Very exact: crystal.
 :::
 
 ::: exam
 Conditions for oscillation (positive feedback, Barkhausen, noise starts it), the numbers 29 and 3, which has two L or two C, and "most stable = crystal".
+:::
+
+::: shortcut
+- **Phase shift:** $f=\dfrac1{2\pi RC\sqrt6}$, gain 29. **Wien:** $f=\dfrac1{2\pi RC}$, gain 3.
+- **Hartley:** coils add ($L_1+L_2$). **Colpitts:** capacitors in series.
+- **C ×4 → f half** (LC). **C ×2 → f half** (RC).
 :::
 
 ::: mistake

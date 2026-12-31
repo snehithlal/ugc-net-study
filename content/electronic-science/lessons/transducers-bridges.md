@@ -8,6 +8,13 @@ Today the **strain gauge** sits in each kitchen scale, truck weighbridge and aer
 
 ## The big idea
 
+::: define Transducer
+Definition: A transducer is a device that converts one form of energy or physical quantity into another, usually into an electrical signal.
+Explanation: **Active** (self-generating): thermocouple, piezo, photovoltaic. **Passive** (needs a supply): strain gauge, RTD, thermistor, LVDT.
+Simple example: A translator from the language of heat to the language of volts.
+Scientific example: A sensor feels; an **actuator** (inverse transducer) acts.
+:::
+
 ::: idea
 A **transducer** is a translator. It turns something physical, like heat, force or movement, into an electrical signal that a circuit can read.
 
@@ -39,6 +46,13 @@ A piezoelectric crystal cannot measure a **steady** force, because its charge le
 
 ## Strain gauge
 
+::: define Gauge factor
+Definition: The gauge factor of a strain gauge is the ratio of the relative change of its resistance to the strain that causes it.
+Explanation: $G_f=\dfrac{\Delta R/R}{\Delta L/L}=1+2\nu+\dfrac{\Delta\rho/\rho}\varepsilon$. Metals about 2, semiconductors 100 to 200 (**piezoresistive** effect).
+Simple example: Pull a rubber band: longer and thinner.
+Scientific example: ν = 0.3 without change of ρ: $G_f=1.6$.
+:::
+
 **Strain** is the fraction by which something stretches: $\varepsilon=\Delta L/L$. It has no unit. **Microstrain** means $10^{-6}$.
 
 $$G_f=\frac{\Delta R/R}{\varepsilon}=1+2\nu+\frac{\Delta\rho/\rho}{\varepsilon}$$
@@ -62,6 +76,13 @@ Metal gauges have $G_f\approx2$. **Semiconductor gauges reach 100 or more**, but
 :::
 
 ## Wheatstone bridge
+
+::: define Wheatstone bridge
+Definition: A Wheatstone bridge is a circuit of four resistors in a square that measures an unknown resistance by comparison, with zero current through the detector at balance.
+Explanation: $\dfrac{R_1}{R_2}=\dfrac{R_3}{R_4}$. The balance does **not** depend on the supply. Range about 1 Ω to 1 MΩ.
+Simple example: A pair of scales.
+Scientific example: For less than 1 Ω: **Kelvin** double bridge. Very high: megger.
+:::
 
 {{fig:bridge}}
 
@@ -105,6 +126,13 @@ In half and full bridges, gauges that stretch and gauges that shrink are put in 
 
 ## LVDT
 
+::: define LVDT
+Definition: A linear variable differential transformer (LVDT) is an inductive transducer that converts a linear displacement into an alternating voltage, by a movable core between one primary and two secondary coils.
+Explanation: The secondaries are in series **opposition**: $V_o=V_{s1}-V_{s2}$, zero in the middle (**null**). The phase turns by 180° when the core crosses the middle.
+Simple example: Two people pull a rope; in the middle nobody wins.
+Scientific example: No friction, long life, range from µm to some 25 cm.
+:::
+
 A **linear variable differential transformer** has one primary coil, two secondary coils and a moving iron core.
 
 - The secondaries are joined in **series opposition**, so the output is $V_{s1}-V_{s2}$.
@@ -122,6 +150,13 @@ A **linear variable differential transformer** has one primary coil, two seconda
 :::
 
 ## Temperature sensors
+
+::: define RTD, thermistor and thermocouple
+Definition: An RTD is a metal whose resistance rises with temperature. A thermistor is a semiconductor whose resistance changes strongly, mostly falling, with temperature. A thermocouple gives a voltage from the temperature difference of two junctions of different metals.
+Explanation: RTD: linear, exact (platinum). Thermistor: very sensitive, not linear. Thermocouple: widest range, needs **cold junction compensation**.
+Simple example: A calm teacher, an excited child, and a traveller who has been everywhere.
+Scientific example: Pt100 at 100 °C: 138.5 Ω. Type K: 41 µV/°C.
+:::
 
 | | RTD | Thermistor | Thermocouple |
 |---|---|---|---|
@@ -220,6 +255,12 @@ Ask: "Does it give a voltage with no battery?"
 | **Phototransistor** | the same, then multiplied by β | slower than the photodiode | large (mA) |
 
 A photodiode has two ways of working: **photoconductive** (reverse bias, fast) and **photovoltaic** (no bias, like a solar cell).
+
+::: shortcut
+- **Quarter bridge:** $V_o=\dfrac{V\,G_f\varepsilon}4$. Half bridge ×2, full bridge ×4.
+- **Pt100:** +0.385 Ω for each °C. 119 Ω → about 50 °C.
+- **Self-generating?** Thermocouple, piezo, solar cell. All others need a supply.
+:::
 
 ::: mistake
 - **Calling a strain gauge active.** It needs a supply, so it is passive.

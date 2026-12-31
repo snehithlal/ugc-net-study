@@ -8,6 +8,13 @@ A bat flies in a completely dark cave and never hits the wall. It shouts, and li
 
 ## Range
 
+::: define Radar
+Definition: Radar (radio detection and ranging) is a system that detects objects and measures their distance and speed by means of reflected radio waves.
+Explanation: $R=\dfrac{ct}2$. **Range resolution** $\dfrac{c\tau}2$. **Unambiguous range** $\dfrac c{2\,PRF}$.
+Simple example: A bat in the night.
+Scientific example: Echo after 100 µs: 15 km. PRF 1 kHz: up to 150 km without mistake.
+:::
+
 The pulse travels to the target **and back**:
 
 $$R=\frac{ct}2$$
@@ -53,6 +60,13 @@ $$R_{un}=\frac{c}{2\,PRF}$$
 
 ## The radar range equation
 
+::: define Radar range equation
+Definition: The radar range equation gives the greatest distance at which a target can be detected.
+Explanation: $R_{max}=\left[\dfrac{P_tG^2\lambda^2\sigma}{(4\pi)^3P_{min}}\right]^{1/4}$. $\sigma$ is the **radar cross-section**.
+Simple example: The light goes there and comes back, and becomes weaker both times: hence the fourth root.
+Scientific example: 16 times the power: only 2 times the range.
+:::
+
 $$P_r=\frac{P_tG^2\lambda^2\sigma}{(4\pi)^3R^4}\qquad R_{max}=\left[\frac{P_tG^2\lambda^2\sigma}{(4\pi)^3S_{min}}\right]^{1/4}$$
 
 $\sigma$ is the **radar cross section**: how large the target *looks*. $S_{min}$ is the weakest signal that can be detected.
@@ -86,6 +100,13 @@ Trigger → **modulator** → transmitter (**magnetron** or klystron) → **dupl
 
 ## Doppler radar
 
+::: define Doppler effect
+Definition: The Doppler effect is the change of the observed frequency of a wave because source and observer move relative to each other.
+Explanation: For radar $f_d=\dfrac{2v_r}\lambda$ (factor 2: there and back). **Blind speed** $\dfrac{n\lambda\,PRF}2$.
+Simple example: The horn of a passing train.
+Scientific example: 30 m/s at 10 GHz: 2 kHz.
+:::
+
 If the target moves towards the radar with speed $v_r$, the frequency rises:
 
 $$f_d=\frac{2v_r}\lambda=\frac{2v_rf}c$$
@@ -112,7 +133,15 @@ Use only the part of the speed along the line of sight: $v\cos\theta$.
 **Bands:** L for long range air watch, S for airports, X for ships and fire control, Ka and 77 GHz for cars. Weather radar: S and C.
 
 ::: check Why does a police radar not show how far your car is?
-It is a **CW** radar. The wave has no beginning or end, so there is nothing to measure the time from.
+**Idea.** Distance needs a **time**: $R=\dfrac{ct}2$. For this the wave needs a mark, such as the start of a pulse.
+
+**Step 1.** A police radar sends a continuous wave (**CW**). It has no mark.
+
+**Step 2.** But the frequency is changed by the speed: $f_d=\dfrac{2v}\lambda$.
+
+**Answer.** It can measure only the **speed**.
+
+**Remember.** Pulse radar: distance. CW: speed. FM-CW: both (altimeter). MTI and pulse Doppler: moving targets among fixed ones.
 :::
 
 ## Also asked in the exam
@@ -127,6 +156,13 @@ It is a **CW** radar. The wave has no beginning or end, so there is nothing to m
 
 ::: exam
 $R=ct/2$, fourth-power law, unambiguous range, duty cycle, and what the duplexer and MTI do.
+:::
+
+::: shortcut
+- **1 µs of echo time = 150 m.** 200 µs: 30 km.
+- **Pulse of 1 µs → resolution 150 m.**
+- **Range ×2 needs power ×16.**
+- **Doppler at 10 GHz:** 67 Hz for each m/s.
 :::
 
 ::: mistake

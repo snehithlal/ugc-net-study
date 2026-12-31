@@ -8,6 +8,13 @@ Circuits are the same. Switch something on, and for a short time the voltages an
 
 ## Two facts that solve everything
 
+::: define Transient and steady state
+Definition: The transient response is the part of the response that dies out with time after a sudden change. The steady state response is the part that remains.
+Explanation: Transient = **natural** response, set by the circuit. Steady state = **forced** response, set by the source.
+Simple example: The swinging of a lamp after a push, and its rest afterwards.
+Scientific example: $v_C=10-10e^{-t/\tau}$: 10 V is the steady state, $-10e^{-t/\tau}$ the transient.
+:::
+
 1. **Capacitor voltage cannot jump:** $v_C(0^+)=v_C(0^-)$.
 2. **Inductor current cannot jump:** $i_L(0^+)=i_L(0^-)$.
 
@@ -67,6 +74,13 @@ The first slope would reach the final value in exactly **one τ** if it continue
 
 ## Second order: RLC
 
+::: define Damping ratio
+Definition: The damping ratio is the ratio of the actual damping of a second-order system to the damping at which it just does not oscillate.
+Explanation: Series RLC: $\zeta=\dfrac R2\sqrt{\dfrac CL}$. $\zeta<1$ underdamped, $=1$ critically damped, $>1$ overdamped.
+Simple example: A swinging door: loose hinge, right hinge, rusty hinge.
+Scientific example: $L=1$ H, $C=1$ F: critical at $R=2$ Ω.
+:::
+
 Two different stores of energy (L and C) can pass energy to each other, so the circuit may **swing**. For series RLC:
 
 $$s^2+\frac RLs+\frac1{LC}=0$$
@@ -93,7 +107,17 @@ A door closer is a daily example. A good one is critically damped: it closes qui
 For sine waves after the transient has died, use phasors: $R$, $j\omega L$, $\dfrac1{j\omega C}$. The transient may even be zero if the switch closes at the right moment of the wave: when $\omega t+\phi=\tan^{-1}(\omega L/R)$ for an RL circuit.
 
 ::: check Two equal coils (same L and R each) are joined in series. What is the time constant?
-The same as one coil: $2L/2R=L/R$. For different ones with the same R, it is the **average** of the two.
+**Formula.** $\tau=\dfrac LR$
+
+**Step 1.** Series: inductances add: $2L$. Resistances add: $2R$.
+
+**Step 2.** $\tau=\dfrac{2L}{2R}=\dfrac LR$.
+
+[[The same as one coil]]
+
+**Step 3.** *In parallel:* $\dfrac{L/2}{R/2}$: again the same.
+
+**Shortcut.** For different coils in series: $\tau=\dfrac{L_1+L_2}{R_1+R_2}$. Only if the resistances are equal is it the average of the two.
 :::
 
 ## Time response words
@@ -188,6 +212,12 @@ Series circuit: L = 0.1 H, C = 10 µF, R = 50 Ω. Does it swing? With which freq
 
 ::: exam
 Initial and final conditions, τ with several resistors, critical damping, and combining time constants.
+:::
+
+::: shortcut
+- **Any first order circuit:** $x(t)=x_\infty+(x_0-x_\infty)e^{-t/\tau}$. Find start, end, τ. Finished.
+- **τ:** the R that the C or L sees, with sources switched off.
+- **Half value** after $0.69\tau$, 10% to 90% in $2.2\tau$.
 :::
 
 ::: mistake

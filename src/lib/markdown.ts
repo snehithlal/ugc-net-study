@@ -5,12 +5,15 @@
 import { marked } from 'marked';
 import katex from 'katex';
 import { figures } from '../figures/index.ts';
+import type { Explained } from './symbols.ts';
 
 const BLOCK_TITLES: Record<string, string> = {
   story: 'The story',
   exam: 'What the exam asks',
   check: 'Quick check',
   idea: 'In plain words',
+  define: 'Definition',
+  shortcut: 'Shortcuts for the exam',
   recall: 'Forgot this?',
   example: 'Worked example',
   try: 'Try this',
@@ -93,8 +96,60 @@ function withMaths(source: string, convert: (text: string) => string): string {
   return convert(text).replace(/\u0001(\d+)\u0002/g, (_, index) => held[Number(index)]);
 }
 
+/** The letters of a formula and their meanings. The caller knows which lesson it is. */
+export type Explain = (tex: string) => Explained[];
+
+/** Signs that everybody knows need no line in a list of letters. */
+const NO_LETTER =
+  /^(?:[^a-zA-Z\\]|\\(?:times|cdot|approx|propto|le|ge|ne|to|dots|pi|infty|pm|sqrt|Rightarrow|leftrightarrow)$)/;
+const MOST_LETTERS = 9;
+
+/** "What the letters mean" below an explanation. */
+function letterList(source: string, explain?: Explain): string {
+  if (!explain) return '';
+  const formulas = [...source.matchAll(/\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g)].map((m) => m[1] ?? m[2]);
+  const rows = explain(formulas.filter((tex) => /[=\\]/.test(tex)).join(' , '))
+    .map(({ symbols, meaning }) => ({ meaning, letters: symbols.filter((name) => !NO_LETTER.test(name)) }))
+    .filter(({ letters }) => letters.length)
+    .slice(0, MOST_LETTERS)
+    .map(({ letters, meaning }) => {
+      const drawn = letters
+        .map((letter) => katex.renderToString(DRAWN_AS[letter] ?? letter, { output: 'html' }))
+        .join(', ');
+      return `<div><dt>${drawn}</dt><dd>${inline(meaning)}</dd></div>`;
+    });
+  return rows.length
+    ? `<div class="letters"><b>What the letters mean</b><dl>${rows.join('')}</dl></div>`
+    : '';
+}
+
+/** Symbols that cannot be drawn alone. */
+export const DRAWN_AS: Record<string, string> = {
+  'e^': 'e',
+  '^*': 'x^*',
+  '^T': 'A^T',
+  '\\times\\vec': '\\times',
+  '\\bar': '\\bar A',
+  '\\overline': '\\overline{A}',
+  '\\dot': '\\dot x',
+};
+
+/** ::: define Name, then one line for each part: "Definition: ...", "Explanation: ...", and the examples */
+const DEFINITION_PART = /^(Definition|Explanation|Simple example|Scientific example): (.+)$/;
+function definition(title: string, body: string): string {
+  const parts = body.split('\n').map((line) => {
+    if (line.startsWith('\u0003')) return line; // the list of letters
+    const part = line.match(DEFINITION_PART);
+    if (!part) throw new Error(`Bad line in the definition of ${title}: ${line}`);
+    const kind = part[1].split(' ')[0].toLowerCase();
+    return `<div class="piece ${kind}"><b>${part[1]}</b><p>${parseInline(part[2])}</p></div>`;
+  });
+  return `<section class="note define"><h3>${parseInline(title)}</h3>${parts.join('')}</section>\n`;
+}
+
 function block(kind: string, title: string, body: string): string {
   if (!BLOCK_TITLES[kind]) throw new Error(`Unknown block: ${kind}`);
+  if (kind === 'define') return definition(title, body);
   if (kind === 'try') return exampleWithHiddenSteps(title, body);
 
   const inner = parse(body);
@@ -132,9 +187,16 @@ export const inline = (text: string) => withMaths(withTags(String(text)), parseI
 export const solutionStep = (text: string) => inline(oneStepPerLine(String(text)));
 
 /** A whole lesson. */
-export function markdown(source: string): string {
-  const stepByStep = withTags(source).replace(/^::: (?:example|try) [\s\S]*?\n:::[ \t]*$/gm, oneStepPerLine);
-  const html = withMaths(stepByStep, (text) =>
+export function markdown(source: string, explain?: Explain): string {
+  const letters: string[] = [];
+  const prepared = withTags(source)
+    // The list of letters is drawn first, because later the formulas are no longer readable
+    .replace(/^(::: (?:define|check) [\s\S]*?)\n:::[ \t]*$/gm, (_, text: string) => {
+      const gap = text.startsWith('::: check') ? '\n\n' : '\n';
+      return `${text}${gap}\u0003${letters.push(letterList(text, explain)) - 1}\u0004\n:::`;
+    })
+    .replace(/^::: (?:example|try|check|define) [\s\S]*?\n:::[ \t]*$/gm, oneStepPerLine);
+  const html = withMaths(prepared, (text) =>
     parse(
       text
         .replace(/^::: (\w+)[ \t]*(.*)\n([\s\S]*?)\n:::[ \t]*$/gm, (_, kind, title, body) =>
@@ -144,6 +206,7 @@ export function markdown(source: string): string {
     ),
   );
   return html
+    .replace(/(?:<p>)?\u0003(\d+)\u0004(?:<\/p>)?/g, (_, index) => letters[Number(index)])
     .replace(/<h2>([\s\S]*?)<\/h2>/g, (_, heading) => `<h2 id="${headingId(heading)}">${heading}</h2>`)
     .replace(/<table>/g, '<div class="scroll"><table>')
     .replace(/<\/table>/g, '</table></div>');

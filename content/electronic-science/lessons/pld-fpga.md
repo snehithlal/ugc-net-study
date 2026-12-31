@@ -8,6 +8,13 @@ Making a custom chip is the mould. A **programmable logic device** is the box of
 
 ## Why programmable?
 
+::: define Programmable logic device
+Definition: A programmable logic device (PLD) is an integrated circuit whose logic function is set by the user after production.
+Explanation: **PROM:** fixed AND, programmable OR. **PAL:** programmable AND, fixed OR. **PLA:** both programmable.
+Simple example: A box of building blocks instead of a finished toy.
+Scientific example: Full adder in a PLA: 7 product terms, 2 outputs.
+:::
+
 Before this, a board had dozens of 74xx chips. One PLD replaces them: less space, less wiring, better reliability, easy to change, and it hides the design.
 
 Every logic function is a **sum of products**. So a chip needs an **AND array** followed by an **OR array**. The question is only: which of them can be programmed?
@@ -43,6 +50,13 @@ Several PAL-like blocks on one chip, joined by a central **programmable intercon
 
 ## FPGA
 
+::: define Field programmable gate array
+Definition: A field programmable gate array (FPGA) is a chip with an array of configurable logic blocks and programmable connections between them.
+Explanation: A logic block holds **look-up tables** (LUT) and flip-flops. A LUT with $k$ inputs is a $2^k\times1$ memory. Mostly SRAM based, so it must be loaded at every start.
+Simple example: A town of empty workshops with free choice of roads.
+Scientific example: A 4-input LUT has 16 bits and can realise $2^{16}=65536$ different functions.
+:::
+
 **Field programmable gate array:** a sea of small blocks, with wires and switches between them.
 
 1. **CLB** (configurable logic block): **look-up tables (LUT)**, flip-flops, multiplexers.
@@ -72,7 +86,14 @@ A **k-input LUT** is a small memory of $2^k$ bits that holds a truth table. So i
 **Design flow:** HDL → simulation → **synthesis** → mapping → place and route → **bitstream** → load the chip (through **JTAG**).
 
 ::: check You sell only 200 pieces a year and may need to correct the logic later. ASIC or FPGA?
-**FPGA.** The mask cost of an ASIC could never be recovered, and it cannot be changed.
+**Idea.** Compare the costs.
+
+- **ASIC:** masks and design cost crores once, but each piece is cheap. It can never be changed.
+- **FPGA:** no first cost, each piece is dearer. It can be loaded again.
+
+**Answer.** **FPGA**, for small numbers and for later corrections.
+
+**Shortcut.** Break-even number = first cost of the ASIC ÷ saving on each piece. ₹1 crore ÷ ₹1000 = 10,000 pieces. Below it, take the FPGA.
 :::
 
 ## Also asked in the exam
@@ -90,6 +111,12 @@ A **k-input LUT** is a small memory of $2^k$ bits that holds a truth table. So i
 
 ::: exam
 "Which array is fixed", LUT size, FPGA against CPLD, and volatile or not.
+:::
+
+::: shortcut
+- **PROM size:** $2^{\text{inputs}}\times\text{outputs}$. Full adder: 8 × 2.
+- **PAL: AND programmable. PLA: both. PROM: OR.** Think "PLA = **a**ll".
+- **LUT with $k$ inputs:** $2^k$ bits, every function.
 :::
 
 ::: mistake

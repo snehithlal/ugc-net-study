@@ -8,6 +8,13 @@ Making a **thin film** is the same idea. Turn a material into vapour, let it tra
 
 ## Two families
 
+::: define Thin film
+Definition: A thin film is a layer of material with a thickness from less than a nanometre to a few micrometres, deposited on a substrate.
+Explanation: **PVD**: atoms travel physically from a source. **CVD**: a chemical reaction of gases forms the film on the surface.
+Simple example: A coat of paint on a wall, but a thousand times thinner.
+Scientific example: A gate oxide has 1 to 2 nm, a metal layer about 500 nm.
+:::
+
 | Physical (PVD) | Chemical (CVD and others) |
 |---|---|
 | Thermal evaporation | APCVD, LPCVD |
@@ -18,6 +25,13 @@ Making a **thin film** is the same idea. Turn a material into vapour, let it tra
 A thin film is usually below about 1 µm. It grows by one of three ways: **island (Volmer-Weber)**, **layer by layer (Frank-van der Merwe)**, or **layer plus island (Stranski-Krastanov)**.
 
 ## Evaporation
+
+::: define Thermal evaporation
+Definition: Thermal evaporation is the deposition of a film by heating a material in vacuum until its atoms evaporate and condense on a cooler substrate.
+Explanation: A high vacuum (below $10^{-5}$ torr) makes the **mean free path** longer than the way, so atoms fly straight.
+Simple example: Steam from a pot makes drops on the cold window.
+Scientific example: Aluminium boils off a tungsten wire. An alloy may change its composition, because one metal evaporates faster.
+:::
 
 The material is heated in **high vacuum** ($10^{-5}$ to $10^{-7}$ torr) until it evaporates, and it settles on the wafer.
 
@@ -32,6 +46,13 @@ Weak points: poor **step coverage** (atoms come in straight lines, so walls are 
 
 ## Sputtering
 
+::: define Sputtering
+Definition: Sputtering is the ejection of atoms from a solid target by the bombardment with energetic ions, usually argon.
+Explanation: The **sputter yield** is the number of atoms ejected for each ion. Conductors: DC. Insulators: **RF** (13.56 MHz), because DC would charge the target.
+Simple example: A cricket ball thrown on a heap of sand makes sand fly.
+Scientific example: It keeps the composition of alloys, and it covers steps better than evaporation.
+:::
+
 Argon **plasma** is made between two plates. Ar⁺ ions hit the **target** (cathode) and knock out atoms, like a snooker ball. The atoms settle on the wafer.
 
 - **DC sputtering:** only for **conducting** targets.
@@ -44,6 +65,13 @@ Argon **plasma** is made between two plates. Ar⁺ ions hit the **target** (cath
 Good points: keeps the **composition of alloys**, sticks well, better step coverage, works for high melting point materials.
 
 ## Chemical vapour deposition (CVD)
+
+::: define Chemical vapour deposition
+Definition: Chemical vapour deposition (CVD) is the formation of a solid film on a heated substrate by the chemical reaction of gases.
+Explanation: Low temperature: the **reaction** limits the rate. High temperature: the **supply of gas** limits it.
+Simple example: Soot that a candle leaves on a plate.
+Scientific example: Silane SiH₄ → Si + 2H₂ at about 620 °C gives polysilicon for gates.
+:::
 
 Gases react on the hot wafer and leave a solid film.
 
@@ -60,10 +88,27 @@ $$SiH_4\to Si+2H_2\qquad SiH_4+O_2\to SiO_2+2H_2\qquad3SiH_2Cl_2+4NH_3\to Si_3N_
 CVD has two limits. At **low** temperature the surface reaction limits the rate. At **high** temperature the supply of gas limits it.
 
 ::: check Aluminium wiring is already on the wafer. Which method would you use to put nitride over it?
-**PECVD.** Aluminium melts at 660 °C, and LPCVD nitride needs about 800 °C. Plasma gives the energy, so 300 °C is enough.
+**Idea.** Compare the temperature of the method with the melting point of aluminium.
+
+**Step 1.** Aluminium melts at 660 °C, and suffers above about 450 °C.
+
+**Step 2.** LPCVD nitride needs about 800 °C: impossible.
+
+**Step 3.** PECVD: the plasma breaks the gas molecules, so about 300 °C is enough.
+
+**Answer.** **PECVD.**
+
+**Easy way to remember.** AP = quick, not even. LP = even, hot. PE = **cool**, after the metal.
 :::
 
 ## Sheet resistance
+
+::: define Sheet resistance
+Definition: Sheet resistance is the resistance of a square piece of a thin film, measured between two opposite sides. Its unit is ohm per square.
+Explanation: $R_s=\dfrac\rho t$. The size of the square does not matter, because length and width cancel.
+Simple example: A larger square is longer, but also wider: the same.
+Scientific example: The **four-point probe** measures it: $R_s=4.53\,\dfrac VI$.
+:::
 
 For a thin film, the thickness is fixed, so we join it with resistivity:
 
@@ -107,6 +152,12 @@ Thickness is measured with a quartz crystal monitor (its frequency falls as mass
 
 ::: exam
 Evaporation against sputtering, RF for insulators, squares and sheet resistance, trimming of resistors.
+:::
+
+::: shortcut
+- **$R=R_s\times$ number of squares.** 100 µm × 5 µm = 20 squares; with 10 Ω each 200 Ω.
+- **Mean free path:** $\dfrac{0.05}{P(\text{torr})}$ mm for air: at $10^{-5}$ torr some metres.
+- **PVD = physical: evaporation, sputtering. CVD = chemical.**
 :::
 
 ::: mistake

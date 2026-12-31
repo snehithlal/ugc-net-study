@@ -25,6 +25,20 @@ Pure silicon has very few free carriers, so it conducts poorly. We add a tiny am
 
 ## How the depletion region forms
 
+::: define PN junction
+Definition: A PN junction is the boundary between a p-type and an n-type region inside one single crystal of a semiconductor.
+Explanation: Electrons diffuse to the P side and holes to the N side. They leave fixed ions behind: negative on the P side, positive on the N side.
+Simple example: Two crowded rooms with a door between them: people mix near the door.
+Scientific example: It is the core of diodes, transistors, LEDs and solar cells.
+:::
+
+::: define Depletion region
+Definition: The depletion region is the zone around a junction that contains no free carriers, only the fixed ionised dopant atoms.
+Explanation: The ions make an electric field that points from N to P and stops further diffusion.
+Simple example: Between two quarrelling groups an empty strip forms.
+Scientific example: With doping of $10^{16}$ cm⁻³ on both sides it is about 0.4 µm wide at zero voltage.
+:::
+
 {{fig:pn-structure}}
 
 Follow the story step by step:
@@ -38,6 +52,13 @@ Follow the story step by step:
 The empty zone is called the **depletion region** or **space charge region**.
 
 ## Built-in potential
+
+::: define Built-in potential
+Definition: The built-in potential is the potential difference across the depletion region of a junction in thermal equilibrium, without any applied voltage.
+Explanation: It is just large enough that drift and diffusion cancel: $V_{bi}=\dfrac{kT}q\ln\dfrac{N_AN_D}{n_i^2}$.
+Simple example: The height of a dam that the water has built itself.
+Scientific example: $N_A=N_D=10^{16}$: $V_{bi}=0.026\ln\dfrac{10^{32}}{2.25\times10^{20}}=0.70$ V. You cannot measure it with a voltmeter, because the contacts cancel it.
+:::
 
 The voltage that appears across the depletion region is the **built-in potential**:
 
@@ -91,6 +112,13 @@ This gives a rule that is asked again and again: **the depletion region spreads 
 
 ## Forward and reverse bias
 
+::: define Forward and reverse bias
+Definition: A junction is forward biased when the P side is connected to the higher potential, and reverse biased when the N side is connected to the higher potential.
+Explanation: Forward bias lowers the barrier to $V_{bi}-V$, and the current rises exponentially. Reverse bias raises it to $V_{bi}+V_R$, and only a tiny leakage current flows.
+Simple example: Pushing a door in the direction in which it opens, or against it.
+Scientific example: At +0.7 V a small silicon diode carries some mA. At −5 V it carries some nA.
+:::
+
 | | Forward bias | Reverse bias |
 |---|---|---|
 | P side connected to | positive | negative |
@@ -129,6 +157,13 @@ $$I = I_0\left(e^{V/\eta V_T}-1\right)$$
 
 ## Diode resistance
 
+::: define Static and dynamic resistance
+Definition: The static resistance of a diode is the ratio of voltage to current at one point of its curve. The dynamic resistance is the ratio of a small change of voltage to the resulting small change of current.
+Explanation: Dynamic resistance is the inverse of the slope: $r_d=\dfrac{dV}{dI}=\dfrac{\eta V_T}I$.
+Simple example: The average steepness of a whole hill, and the steepness exactly under your feet.
+Scientific example: At 0.7 V and 10 mA: static $\dfrac{0.7}{0.01}=70$ Ω, dynamic $\dfrac{26}{10}=2.6$ Ω.
+:::
+
 - **Static resistance** is $V/I$ at one point.
 - **Dynamic (AC) resistance** is the slope for small signals:
 
@@ -145,6 +180,13 @@ $$r_d = \frac{\eta V_T}{I}$$
 :::
 
 ## Two capacitances
+
+::: define Junction and diffusion capacitance
+Definition: Junction capacitance arises from the change of the fixed charge in the depletion region with voltage. Diffusion capacitance arises from the change of the stored minority carriers with voltage.
+Explanation: Reverse bias: junction capacitance $C_j=\dfrac{\varepsilon A}W$ rules. Forward bias: diffusion capacitance $C_D=\tau g$ rules, and it is much larger.
+Simple example: A folding door (its width changes), and people waiting in a hall (their number changes).
+Scientific example: A **varactor** uses $C_j$: from 0 to 10 V reverse it may fall from 30 pF to 8 pF and tune a radio.
+:::
 
 A junction stores charge in two different ways.
 
@@ -231,6 +273,14 @@ $I_0=2$ nA at 27 °C. What is it at 77 °C?
 **Which plot is straight?** Abrupt junction: $1/C^2$ against V. Linearly graded junction: $1/C^3$ against V.
 
 **Built-in voltage from the bands:** $qV_{bi}=E_g-(qV_n+qV_p)$. **Debye length** is proportional to $1/\sqrt N$. For $N_A\ll N_D$: $V_{bi}=\dfrac{qN_AW^2}{2\varepsilon_s}$.
+
+::: shortcut
+- **Total potential:** forward $V_{bi}-V$, reverse $V_{bi}+V_R$.
+- **W ∝ √V**, so $C\propto\dfrac1{\sqrt V}$ (abrupt junction). Total voltage ×4: width ×2, capacitance half. Linear graded: cube root.
+- **Wider on the lightly doped side:** $x_nN_D=x_pN_A$.
+- **$r_d=\dfrac{26\text{ mV}}I$.** At 1 mA: 26 Ω, at 2 mA: 13 Ω.
+- **Reverse current doubles every 10 °C**, the forward voltage falls 2 mV for each °C.
+:::
 
 ::: mistake
 - **"N-type is negatively charged."** No. It is neutral.

@@ -8,6 +8,13 @@ How can a machine hear the whisper in this storm? It uses one clever fact: the s
 
 ## Difference and common mode
 
+::: define Common mode rejection ratio
+Definition: The common mode rejection ratio (CMRR) is the ratio of the differential gain to the common mode gain of an amplifier.
+Explanation: $CMRR=20\log\dfrac{A_d}{A_{cm}}$. The common mode voltage is the average of the two inputs, the differential voltage is their difference.
+Simple example: At a noisy party you still follow the one voice you want.
+Scientific example: $A_d=1000$, $A_{cm}=0.01$: $10^5$ = 100 dB.
+:::
+
 $$V_d=V_1-V_2\qquad V_{cm}=\frac{V_1+V_2}2$$
 
 $$V_o=A_dV_d+A_{cm}V_{cm}\qquad CMRR=\left|\frac{A_d}{A_{cm}}\right|=20\log_{10}\left|\frac{A_d}{A_{cm}}\right|\text{ dB}$$
@@ -23,6 +30,13 @@ One op-amp with four resistors gives $V_o=\dfrac{R_2}{R_1}(V_2-V_1)$. Its proble
 - CMRR falls quickly if the resistors are not perfectly matched.
 
 ## Three op-amp instrumentation amplifier
+
+::: define Instrumentation amplifier
+Definition: An instrumentation amplifier is a differential amplifier with very high input resistance, high CMRR and a gain set by one single resistor.
+Explanation: $V_o=\left(1+\dfrac{2R}{R_G}\right)(V_2-V_1)$ when the output stage has gain 1.
+Simple example: Two guards take the signals without disturbing them, then a judge subtracts.
+Scientific example: $R=25$ kΩ, $R_G=500$ Ω: gain $1+100=101$.
+:::
 
 {{fig:in-amp}}
 
@@ -69,11 +83,27 @@ Common ICs: AD620, INA128, INA333, LM725 (precision op-amp).
 For long wires: use **twisted pairs** and a **shield**, and drive the shield with the common voltage (**guard drive**). In ECG, the **right leg drive** feeds the inverted common signal back to the body to reduce hum. For the patient's safety, an **isolation amplifier** (optical or transformer) separates the body from the mains.
 
 ::: check A bridge gives 10 mV of difference on top of 2.5 V common voltage. With $A_d=100$ and CMRR = 100 dB, how large is the error?
-$A_{cm}=100/10^5=0.001$. Error $=2.5\times0.001=$ **2.5 mV** at the output, compared with a signal of 1 V.
+**Step 1.** *CMRR as a number.* $100=20\log\dfrac{A_d}{A_{cm}}$, so $\dfrac{A_d}{A_{cm}}=10^5$.
+
+**Step 2.** *Common mode gain.* $A_{cm}=\dfrac{100}{10^5}=0.001$.
+
+**Step 3.** *Error.* $2.5\text{ V}\times0.001=2.5$ mV at the output.
+
+**Step 4.** *Signal.* $10\text{ mV}\times100=1$ V.
+
+[[Error 2.5 mV, that is 0.25%]]
+
+**Shortcut.** Error seen at the **input** = common voltage ÷ CMRR: $\dfrac{2.5}{10^5}=25$ µV, compared with 10 mV.
 :::
 
 ::: exam
 The gain formula, why its input resistance is high, gain control with a single resistor, and CMRR in dB.
+:::
+
+::: shortcut
+- **CMRR 80 dB = 10,000. 100 dB = 100,000. Each 20 dB one zero.**
+- **$R_G$ smaller → gain larger.** $R_G$ open → gain 1.
+- **Common voltage** = average of both inputs. 2.01 V and 1.99 V: 2 V common, 20 mV difference.
 :::
 
 ::: mistake

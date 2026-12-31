@@ -67,7 +67,17 @@ Each lesson has two layers:
 2. **The facts.** Tables, names and years. The part "Also asked in the exam" is for the **second** reading. If it feels like too much, close it. That is normal.
 
 ::: check On the first day you read about Bloom, Vygotsky and Knowles, and you cannot remember who said what. Is something wrong with you?
-No. Nobody remembers names at the first reading. First understand the **idea**. The name comes at the third meeting.
+**Answer.** **No**, nothing is wrong. Nobody keeps names after one reading.
+
+**What to do.**
+
+**Step 1.** First reading: understand only the **idea**. "Some learning steps are harder than others."
+
+**Step 2.** Second meeting, in the questions: connect idea and name. "Steps → Bloom."
+
+**Step 3.** Third meeting, a few days later: the name comes by itself.
+
+**Shortcut.** Tie each name to **one** word: Bloom – steps, Vygotsky – help (ZPD), Knowles – adults, Piaget – stages.
 :::
 
 ## How to learn names
@@ -96,6 +106,12 @@ You do not know 10 questions. (a) You leave them empty. (b) You guess blindly. (
 **(c)** Chance 1 in 2: about 5 right = **10 marks**.
 
 So removing options is a real skill. Practise it.
+:::
+
+::: shortcut
+- **50 questions, no negative marks.** Mark every one.
+- **First pass:** what you know at once. **Second pass:** calculations. Never more than about 90 seconds on one.
+- **Reading passage and data table:** 10 questions, all answers are on the page. Do them early.
 :::
 
 ::: summary

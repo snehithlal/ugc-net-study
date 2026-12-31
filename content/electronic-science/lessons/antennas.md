@@ -24,6 +24,27 @@ Induction and radiation fields are equal at $r=\lambda/2\pi\approx\lambda/6$. Th
 
 ## The words of antennas
 
+::: define Antenna
+Definition: An antenna is a device that converts guided electromagnetic waves into free-space waves and the reverse.
+Explanation: **Reciprocity:** gain, pattern and impedance are the same for sending and receiving.
+Simple example: A mouth and an ear in one.
+Scientific example: A dipole of $\dfrac\lambda2$ at 100 MHz is 1.5 m long.
+:::
+
+::: define Directivity and gain
+Definition: The directivity is the ratio of the maximum radiation intensity to the average intensity over all directions. The gain is the directivity multiplied by the radiation efficiency.
+Explanation: $D=\dfrac{4\pi U_{max}}{P_{rad}}$ and $G=\eta D$. $D\approx\dfrac{41253}{\theta_E\theta_H}$ (degrees). Also $A_e=\dfrac{\lambda^2}{4\pi}G$.
+Simple example: A torch does not make more light than a bulb; it only sends it one way.
+Scientific example: Isotropic 1, short dipole 1.5 (1.76 dB), half wave dipole 1.64 (2.15 dB).
+:::
+
+::: define Radiation resistance
+Definition: The radiation resistance is the imagined resistance that would use the same power as the antenna radiates, if it carried the same current.
+Explanation: $R_r=\dfrac{P_{rad}}{I_{rms}^2}$. Efficiency $\dfrac{R_r}{R_r+R_l}$.
+Simple example: The "cost" of sending, written as ohms.
+Scientific example: Half wave dipole 73 Ω, quarter wave monopole 36.5 Ω.
+:::
+
 - **Isotropic antenna:** radiates equally in all directions. It does not exist; it is a reference.
 - **Radiation intensity** $U$ (W per steradian). For isotropic: $U_0=P/4\pi$.
 - **Directivity** $D=\dfrac{U_{max}}{U_{av}}$.
@@ -64,6 +85,13 @@ The pattern of a dipole is a **doughnut**: strongest at right angles to the wire
 
 ## Friis equation
 
+::: define Friis transmission equation
+Definition: The Friis equation gives the power received by one antenna from another at a known distance in free space.
+Explanation: $P_r=P_tG_tG_r\left(\dfrac\lambda{4\pi R}\right)^2$. Double distance: 6 dB less.
+Simple example: The further the lamp, the weaker the light.
+Scientific example: 1 W, both gains 1, λ = 0.3 m, 100 m: $\left(\dfrac{0.3}{1257}\right)^2=57$ nW.
+:::
+
 $$P_r=P_tG_tG_r\left(\frac\lambda{4\pi d}\right)^2$$
 
 **Free space loss** in dB: $32.45+20\log d_{km}+20\log f_{MHz}$. Double the distance: 6 dB less.
@@ -98,6 +126,13 @@ $$P_r=P_tG_tG_r\left(\frac\lambda{4\pi d}\right)^2$$
 
 ## How radio waves travel
 
+::: define Critical frequency and maximum usable frequency
+Definition: The critical frequency is the highest frequency that the ionosphere returns at vertical incidence. The maximum usable frequency (MUF) is the highest one it returns for a given distance.
+Explanation: $f_c=9\sqrt{N_{max}}$ and $\text{MUF}=f_c\sec\theta$ (**secant law**). The **skip distance** is the shortest distance that a sky wave reaches.
+Simple example: A flat stone jumps from the water; thrown steeply it sinks.
+Scientific example: $N_{max}=10^{12}$ m⁻³: $f_c=9$ MHz. With θ = 60°: 18 MHz.
+:::
+
 - **Ground wave:** below 2 MHz, vertical polarisation (AM radio).
 - **Sky wave:** 3 to 30 MHz, returned by the **ionosphere**. Layers from below: D, E, F1, F2. $f_c=9\sqrt{N_{max}}$. **MUF** $=f_c\sec\theta$. **Skip distance**, fading.
 - **Space wave (line of sight):** above 30 MHz (FM, TV, mobile).
@@ -105,7 +140,17 @@ $$P_r=P_tG_tG_r\left(\frac\lambda{4\pi d}\right)^2$$
 $$d=4.12(\sqrt{h_t}+\sqrt{h_r})\text{ km},\quad h\text{ in metres}$$
 
 ::: check An antenna is vertical at the transmitter. How should you hold the receiving antenna?
-**Vertical** too. If they are at right angles, almost nothing is received.
+**Idea.** A vertical antenna sends a wave whose electric field is vertical. The receiving antenna takes only the part of the field along its own direction.
+
+**Formula.** Received power is proportional to $\cos^2\theta$, where $\theta$ is the angle between the antenna and the field.
+
+**Step 1.** Vertical: $\theta=0°$, $\cos^2\theta=1$: everything.
+
+**Step 2.** Horizontal: $\theta=90°$, $\cos^2\theta=0$: nothing.
+
+**Answer.** Hold it **vertical**.
+
+**Shortcut.** At 45° half of the power is lost: −3 dB. A circular wave with a linear antenna also loses 3 dB.
 :::
 
 ## The method, slowly
@@ -193,6 +238,13 @@ Make a half-wave dipole for FM radio at 100 MHz.
 
 ::: exam
 Directivities in dB or as ratio, folded dipole $n^2$, line of sight, order of ionosphere layers, which antenna is wide or narrow band.
+:::
+
+::: shortcut
+- **Gain ×2 = +3 dB. Distance ×2 = −6 dB.**
+- **Dish:** $G=\eta\left(\dfrac{\pi D}\lambda\right)^2$. D ×2 or f ×2: +6 dB.
+- **EIRP = P (dBW) + G (dB).**
+- **Line of sight:** $4.12(\sqrt{h_t}+\sqrt{h_r})$ km, h in metres.
 :::
 
 ::: mistake

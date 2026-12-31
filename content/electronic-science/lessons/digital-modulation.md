@@ -17,6 +17,13 @@ Alec Reeves had this idea for voice in 1937: **measure the voice many times each
 
 ## PCM: sample, quantise, code
 
+::: define Pulse code modulation
+Definition: Pulse code modulation (PCM) is the representation of an analog signal by a series of binary numbers, obtained by sampling, quantising and encoding.
+Explanation: Bit rate $nf_s$. $SQNR=6.02n+1.76$ dB for a sine. **Companding** (A-law in India and Europe, µ-law in the USA) helps weak signals.
+Simple example: You measure the temperature every hour, round it and write it down.
+Scientific example: 8 kHz × 8 bits = 64 kbit/s: one telephone channel.
+:::
+
 $$L=2^n\text{ levels}\qquad\text{step }\Delta=\frac{V_{pp}}{L}\qquad R=nf_s$$
 
 - **Quantisation error** is at most $\pm\Delta/2$; its power is $\Delta^2/12$.
@@ -38,6 +45,13 @@ $$SNR=6.02n+1.76\text{ dB}$$
 
 ## DPCM and delta modulation
 
+::: define Delta modulation
+Definition: Delta modulation is the coding of a signal with one bit for each sample, which only says whether the signal went up or down.
+Explanation: **Slope overload** if $\dfrac\Delta{T_s}$ is smaller than the slope of the signal. **Granular noise** if the step is too large.
+Simple example: A climber who only says "one step up" or "one step down".
+Scientific example: Condition: $\Delta f_s\ge2\pi f_mA$. **Adaptive** DM changes the step.
+:::
+
 - **DPCM:** send only the difference from a prediction. Fewer bits.
 - **Delta modulation (DM):** one bit: up or down one step.
   - **Slope overload:** the signal rises faster than the steps can follow. Avoid: $\dfrac\Delta{T_s}\ge\left|\dfrac{dm}{dt}\right|_{max}$, for a sine $\Delta f_s\ge2\pi f_mA$.
@@ -45,6 +59,13 @@ $$SNR=6.02n+1.76\text{ dB}$$
 - **Adaptive DM:** changes the step size.
 
 ## Moving a carrier with bits
+
+::: define Digital modulation
+Definition: Digital (passband) modulation is the switching of the amplitude, frequency or phase of a carrier between a finite number of values, according to the data bits.
+Explanation: $M$ symbols carry $\log_2M$ bits. QPSK needs **half** the bandwidth of BPSK with the same bit error rate.
+Simple example: Flag signals between two ships.
+Scientific example: 16-QAM: 4 bits for each symbol, 40 Mbit/s need 10 Mbaud.
+:::
 
 | Name | What changes | Notes |
 |---|---|---|
@@ -73,6 +94,13 @@ $$SNR=6.02n+1.76\text{ dB}$$
 
 ## Error probability
 
+::: define Bit error rate
+Definition: The bit error rate (BER) is the ratio of wrongly received bits to all transmitted bits.
+Explanation: Coherent BPSK and QPSK: $Q\left(\sqrt{\dfrac{2E_b}{N_0}}\right)$. Coherent FSK: $Q\left(\sqrt{\dfrac{E_b}{N_0}}\right)$, 3 dB worse.
+Simple example: Printing mistakes on 1000 pages.
+Scientific example: Best to worst: PSK, DPSK, FSK, ASK.
+:::
+
 Depends on the **distance** between the points and on $E_b/N_0$:
 
 | Scheme | $P_e$ |
@@ -89,7 +117,17 @@ So BPSK needs **3 dB** less than FSK for the same error rate. **DPSK** needs no 
 **Line codes:** NRZ, RZ, **Manchester** (a change in the middle of every bit: clock included, no DC; Ethernet), AMI. **ISI** (pulses run into each other) is reduced with raised cosine pulses: $B=\dfrac{R_b}2(1+\alpha)$. The **eye diagram** shows it.
 
 ::: check Why not always use 1024-QAM?
-The points are very close together. A little noise moves one into its neighbour.
+**Idea.** More points in the same area stand closer together.
+
+**Step 1.** 1024-QAM carries $\log_21024=10$ bits for each symbol. That is good.
+
+**Step 2.** But with the same power the distance between the points becomes very small.
+
+**Step 3.** A little noise moves a point into the field of its neighbour: a wrong symbol.
+
+**Answer.** It needs a **very high signal-to-noise ratio**.
+
+**Remember.** More bits for each symbol: less bandwidth, more power needed. Phones change the scheme all the time: near the mast 256-QAM or more, far away QPSK.
 :::
 
 ## What the papers keep asking
@@ -163,6 +201,13 @@ A coherent FSK system uses 100 kHz and 105 kHz. If this is the smallest spacing 
 
 ::: exam
 PCM bit rate and SNR, Nyquist rate of a sum of signals (take the highest frequency), slope overload, baud and bits, ranking by error rate.
+:::
+
+::: shortcut
+- **PCM:** n × f_s. Smallest bandwidth: half of the bit rate.
+- **+1 bit → +6 dB.**
+- **BPSK 1 bit, QPSK 2, 8-PSK 3, 16-QAM 4, 64-QAM 6, 256-QAM 8.** Baud = bit rate ÷ bits.
+- **Bandwidth order:** FSK > ASK = PSK > QPSK.
 :::
 
 ::: mistake

@@ -8,6 +8,13 @@ On his paper strip appeared a small mountain landscape that repeated with each h
 
 ## Where the voltage comes from
 
+::: define Action potential
+Definition: An action potential is the short change of the voltage across the membrane of a cell, from about −70 to −90 mV at rest to about +20 to +40 mV, when it is stimulated.
+Explanation: **Depolarisation:** Na⁺ flows in. **Repolarisation:** K⁺ flows out. Resting potential from the **Nernst** equation, $61\log\dfrac{C_{out}}{C_{in}}$ mV at 37 °C for K⁺.
+Simple example: A row of falling dominoes that stand up again.
+Scientific example: K⁺ with 5 outside and 150 inside: $61\log\dfrac1{30}=-90$ mV.
+:::
+
 A resting cell is about **−70 to −90 mV** inside (more K⁺ inside, Na⁺ outside). When excited, Na⁺ rushes in: **depolarisation**, up to about +20 to +40 mV: the **action potential**. Then **repolarisation**. **Refractory period:** the cell cannot react for a short time.
 
 On the skin, only a small part of this remains:
@@ -20,6 +27,13 @@ On the skin, only a small part of this remains:
 | EOG | eye | 0.05 to 3.5 mV | 0 to 50 Hz |
 
 ## ECG
+
+::: define Electrocardiogram
+Definition: An electrocardiogram (ECG) is the recording of the electrical activity of the heart over time, measured by electrodes on the skin.
+Explanation: **P:** atria depolarise. **QRS:** ventricles depolarise. **T:** ventricles repolarise. About 1 mV, 0.05 to 150 Hz. **Einthoven:** II = I + III.
+Simple example: The rhythm of a drum written on paper.
+Scientific example: RR = 0.8 s: 75 beats a minute.
+:::
 
 {{fig:ecg}}
 
@@ -46,6 +60,13 @@ $$HR=\frac{60}{RR\text{ (s)}}=\frac{1500}{\text{small squares}}=\frac{300}{\text
 
 ## EEG
 
+::: define Electroencephalogram
+Definition: An electroencephalogram (EEG) is the recording of the electrical activity of the brain by electrodes on the scalp.
+Explanation: 2 to 200 µV. **Delta** below 4 Hz (deep sleep), **theta** 4–8, **alpha** 8–13 (awake, eyes closed), **beta** above 13 (active).
+Simple example: The murmur of a stadium heard from outside.
+Scientific example: Electrodes are placed by the 10–20 system.
+:::
+
 Electrodes by the **10-20 system**.
 
 | Wave | Hz | State |
@@ -59,6 +80,13 @@ Electrodes by the **10-20 system**.
 Uses: epilepsy, sleep, coma. Evoked potentials (response to sound or light) are found by **averaging** many times: noise falls with $\sqrt n$.
 
 ## Electrodes and amplifier
+
+::: define Biopotential electrode
+Definition: A biopotential electrode is a transducer that converts the ionic current in the body into the electronic current in a wire.
+Explanation: **Ag/AgCl** is best: small, steady half-cell potential. The amplifier needs high CMRR, high input resistance and **isolation** of the patient.
+Simple example: A money changer between two countries.
+Scientific example: Current through the heart above about 10 to 100 µA can kill (**microshock**).
+:::
 
 - **Ag-AgCl** electrodes with gel: stable, low noise. They change ion current into electron current.
 - Also needle and micro electrodes (single cells).
@@ -90,7 +118,17 @@ Normal about **120/80 mm Hg** (systolic / diastolic). Mean $\approx P_d+\dfrac{P
 **Others:** **pulse oximeter** (red 660 nm and infrared 940 nm light; oxygen in blood), **pacemaker**, **defibrillator** (a strong short shock), ultrasound (1 to 15 MHz), CT (X-rays), MRI (magnet + radio), PET.
 
 ::: check Why is averaging useful for a brain response of 1 µV hidden in 10 µV of noise?
-With 400 repetitions, noise falls $\sqrt{400}=20$ times, to 0.5 µV. The response stays.
+**Idea.** The response comes at the same moment after each stimulus, so it adds up. The noise is random, so it partly cancels.
+
+**Formula.** After $N$ repetitions the noise is divided by $\sqrt N$.
+
+**Step 1.** $\sqrt{400}=20$.
+
+**Step 2.** Noise: $\dfrac{10}{20}=0.5$ µV. The response is still 1 µV.
+
+**Answer.** The signal is now twice as large as the noise and can be seen.
+
+**Shortcut.** 4 times as many repetitions: only 2 times less noise. SNR improves by $10\log N$ dB in power: here 26 dB.
 :::
 
 ## Also asked in the exam
@@ -103,6 +141,12 @@ With 400 repetitions, noise falls $\sqrt{400}=20$ times, to 0.5 µV. The respons
 
 ::: exam
 Sizes and frequencies of signals, meaning of the waves, II = I + III, alpha to delta, CMRR.
+:::
+
+::: shortcut
+- **Rate from the ECG:** $\dfrac{60}{RR}$, or 300 ÷ large squares, or 1500 ÷ small ones.
+- **Size:** ECG mV, EEG µV, EMG up to some mV.
+- **II = I + III.** Two leads known → the third at once.
 :::
 
 ::: mistake

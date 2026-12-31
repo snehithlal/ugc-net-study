@@ -8,6 +8,13 @@ To bring the world into the computer we need someone who looks at the slide and 
 
 ## Resolution
 
+::: define Resolution
+Definition: The resolution of a converter is the smallest change of the analog value that corresponds to one step (one LSB) of the digital number.
+Explanation: $\dfrac{V_{FS}}{2^n}$ (some books: $2^n-1$). In per cent $\dfrac1{2^n}\times100$. Largest rounding error: ±½ LSB.
+Simple example: The smallest marks on a ruler.
+Scientific example: 8 bits and 5.12 V: 20 mV, 0.39%.
+:::
+
 For $n$ bits there are $2^n$ levels and $2^n-1$ steps.
 
 $$\text{Step (LSB)}=\frac{V_{FS}}{2^n-1}\qquad\text{often taken as }\frac{V_{ref}}{2^n}\qquad\%\text{ resolution}=\frac{100}{2^n-1}$$
@@ -26,6 +33,13 @@ $$\text{Step (LSB)}=\frac{V_{FS}}{2^n-1}\qquad\text{often taken as }\frac{V_{ref
 :::
 
 ## DAC
+
+::: define Digital to analog converter
+Definition: A digital to analog converter (DAC) gives an analog voltage or current proportional to a digital number.
+Explanation: **Weighted resistor**: needs many different, exact values. **R-2R ladder**: only two values.
+Simple example: Coins of ₹8, ₹4, ₹2 and ₹1: choose some and add.
+Scientific example: 4 bits, step 0.5 V, input 1010: $10\times0.5=5$ V.
+:::
 
 **1. Weighted resistor:** resistors $R,2R,4R,8R\dots$ into a summing amplifier. Simple, but for 12 bits the largest resistor is 2048 times the smallest: hard to make exactly.
 
@@ -48,6 +62,13 @@ Shortcut: $V_o=\text{(number)}\times\text{(step)}$.
 Words: **settling time**, **monotonic** (output never goes down when the number goes up), **linearity**, **glitch** (a short wrong output when many bits change). IC: **DAC0808**.
 
 ## ADC: five kinds
+
+::: define Analog to digital converter
+Definition: An analog to digital converter (ADC) changes an analog value into the digital number nearest to it.
+Explanation: Conversion time for $n$ bits: flash 1 clock ($2^n-1$ comparators), SAR $n$ clocks, counter up to $2^n$, dual slope up to $2^{n+1}$.
+Simple example: Guessing a number: by halving you need few questions.
+Scientific example: Dual slope is slow, but it averages out 50 Hz noise: for digital voltmeters.
+:::
 
 Before converting, a **sample and hold** circuit keeps the voltage still.
 
@@ -83,7 +104,15 @@ R, C and the clock frequency **cancel**, so it is accurate. If $t_1$ is a multip
 False frequency $=|f_m-kf_s|$. A 7 kHz tone sampled at 10 kHz appears as 3 kHz.
 
 ::: check A digital voltmeter must be accurate and reject hum, and one reading in a second is enough. Which ADC?
-**Dual slope.**
+**Idea.** Compare the needs: accurate, no hum, slow is allowed.
+
+**Step 1.** The dual slope ADC **integrates** the input for a fixed time.
+
+**Step 2.** If this time is one full mains period (20 ms at 50 Hz), the positive and negative halves of the hum cancel.
+
+**Answer.** **Dual slope.**
+
+**Easy way to remember.** Fastest: flash. Middle, most used: SAR. Slow but exact: dual slope. Very high resolution for sound: sigma-delta.
 :::
 
 ## What the papers keep asking
@@ -142,6 +171,13 @@ A temperature from 0 to 100 °C must be measured in steps of 0.1 °C. How many b
 
 ::: exam
 Number of comparators ($2^n-1$), which is fastest or most accurate, resolution, blocks of the dual slope type (integrator, comparator, counter; no differentiator).
+:::
+
+::: shortcut
+- **Comparators in a flash:** $2^n-1$. 8 bits: 255.
+- **One bit more → step half, +6 dB.**
+- **SAR: n clocks**, whatever the input. Counter type: depends on the input.
+- **How many bits?** $2^n\ge\dfrac{\text{range}}{\text{step}}$. 10 V in 10 mV: 1000 → 10 bits.
 :::
 
 ::: mistake

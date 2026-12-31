@@ -8,6 +8,13 @@ Soaking is **diffusion**. Shooting is **ion implantation**. And to remove materi
 
 ## Diffusion
 
+::: define Diffusion doping
+Definition: Diffusion doping is the introduction of dopant atoms into a semiconductor by their thermal movement from a region of high to a region of low concentration, at 800 to 1200 °C.
+Explanation: **Fick's first law:** the flux is proportional to the concentration gradient, $F=-D\,\dfrac{\partial C}{\partial x}$. **Second law:** $\dfrac{\partial C}{\partial t}=D\,\dfrac{\partial^2C}{\partial x^2}$. Constant source: **erfc** profile. Limited source: **Gaussian** profile.
+Simple example: A drop of ink spreads in water, faster if the water is hot.
+Scientific example: **Predeposition** gives the dose (erfc), the **drive-in** pushes it deeper (Gauss).
+:::
+
 Atoms move from a crowded place to an empty one. At about 900 to 1200 °C, dopant atoms can move in silicon. **Fick's laws** describe it:
 
 $$F=-D\frac{\partial N}{\partial x}\qquad\frac{\partial N}{\partial t}=D\frac{\partial^2N}{\partial x^2}$$
@@ -49,6 +56,13 @@ Dopant sources: solid (BN discs, P₂O₅), liquid (**BBr₃, POCl₃**), gas (*
 
 ## Ion implantation
 
+::: define Ion implantation
+Definition: Ion implantation is the introduction of dopant atoms into a semiconductor by accelerating their ions and shooting them into the surface.
+Explanation: The **energy** (1 keV to 1 MeV) sets the depth, the **dose** (current × time) sets the number. The profile is a Gaussian with its peak at the **projected range** $R_p$.
+Simple example: Pellets shot into sand: a stronger gun, a deeper hole.
+Scientific example: It works at room temperature, but it damages the crystal. **Annealing** at about 1000 °C repairs it.
+:::
+
 Dopant atoms are charged, speeded up to 10 to 500 keV, and shot into the wafer.
 
 Path: ion source → **mass analyser magnet** (chooses the right ion) → accelerator → scanner → wafer.
@@ -89,6 +103,13 @@ The peak lies **below the surface**, at $R_p$. Peak concentration $N_p=0.4\,\phi
 
 ## Etching
 
+::: define Etching
+Definition: Etching is the selective removal of material from the surface of a wafer by chemical or physical means.
+Explanation: **Isotropic**: equal in all directions. **Anisotropic**: mostly in one direction. **Selectivity** is the ratio of the etch rates of two materials.
+Simple example: Water dissolves a sugar cube from all sides. A saw cuts only downwards.
+Scientific example: HF removes SiO₂, but not silicon. KOH etches the (100) plane of silicon about 400 times faster than (111).
+:::
+
 Etching removes material that is not protected.
 
 - **Isotropic:** equal in all directions. It cuts under the mask (**undercut**).
@@ -108,7 +129,14 @@ $A_f=0$ is isotropic and 1 is perfectly anisotropic.
 - **Reactive ion etching (RIE):** both together; directional **and** selective. The usual method. CF₄ for oxide, SF₆ or Cl₂ for silicon.
 
 ::: check Why can photoresist mask an implant but not a diffusion?
-Implantation is done near room temperature. Diffusion needs about 1000 °C, where the resist would burn.
+**Idea.** Compare the temperatures.
+
+- **Diffusion:** 900 to 1200 °C. Resist is an organic material and burns above about 200 °C.
+- **Implantation:** near room temperature. The resist survives and stops the ions, if it is thick enough (about 1 µm).
+
+**Answer.** Because of the **temperature**. For diffusion the mask must be SiO₂ (or nitride).
+
+**Remember.** Implant → resist is enough. Diffuse → oxide mask.
 :::
 
 ## What the papers keep asking
@@ -167,6 +195,13 @@ A film of 1 µm is etched with an anisotropy of 0.8. How much is removed under t
 
 ::: exam
 erfc or Gaussian, "annealing is needed after implantation", "wet etching is isotropic", and what fixes depth (energy) and dose (current × time).
+:::
+
+::: shortcut
+- **Depth ∝ √(Dt).** Four times the time: twice the depth.
+- **Constant source → erfc. Limited source → Gauss.**
+- **Dose:** $\dfrac{It}{qA}$. 1 µA for 160 s on 100 cm²: $10^{13}$ cm⁻².
+- **Wet = isotropic, plasma with ions (RIE) = anisotropic.**
 :::
 
 ::: mistake

@@ -8,6 +8,13 @@ The camera did not look often enough, and a fast movement put on the mask of a s
 
 ## Continuous and discrete signals
 
+::: define Linear time-invariant system
+Definition: A system is linear if it obeys superposition. It is time-invariant if a delay of the input only delays the output by the same time. A system with both properties is called LTI.
+Explanation: Test for linearity: $ax_1+bx_2\to ay_1+by_2$. Test for time invariance: $x(t-t_0)\to y(t-t_0)$.
+Simple example: A machine that treats two coins like twice one coin, and works tomorrow like today.
+Scientific example: $y=3x$ is LTI. $y=x^2$ is not linear. $y=t\,x(t)$ is linear, but not time-invariant.
+:::
+
 - A **continuous-time** signal $x(t)$ has a value at every moment: the voltage of a microphone.
 - A **discrete-time** signal $x[n]$ has values only at $n=0,1,2,\dots$: a list of numbers.
 - A **digital** signal is discrete in time **and** its values are rounded to fixed levels (**quantised**).
@@ -19,6 +26,13 @@ The camera did not look often enough, and a fast movement put on the mask of a s
 A discrete sine $\cos(2\pi fn)$ repeats only if $f$ is a **ratio of whole numbers**, $f=k/N$. Its period is $N$ samples, after cancelling. Discrete frequencies are different only between $-\pi$ and $\pi$.
 
 ## Sampling theorem
+
+::: define Sampling theorem
+Definition: Sampling theorem (Nyquist-Shannon): a band-limited signal can be recovered exactly from its samples if the sampling frequency is at least twice the highest frequency in the signal.
+Explanation: $f_s\ge2f_m$. The limit $2f_m$ is the **Nyquist rate**. Below it the copies of the spectrum overlap: **aliasing**.
+Simple example: A wheel in a film seems to turn backwards: too few pictures each second.
+Scientific example: Speech up to 3.4 kHz needs 6.8 kHz; telephony uses 8 kHz. A tone of 5 kHz sampled with 8 kHz appears as $8-5=3$ kHz.
+:::
 
 ::: idea
 Look at a signal **at least twice in each cycle of its fastest part**, and you lose nothing.
@@ -90,6 +104,13 @@ The ideal reconstruction adds one **sinc** curve for each sample. A real DAC onl
 
 ## DFT: the spectrum on a computer
 
+::: define Discrete Fourier transform
+Definition: The discrete Fourier transform (DFT) changes N samples of a signal into N equally spaced samples of its spectrum.
+Explanation: $X[k]=\sum_{n=0}^{N-1}x[n]e^{-j2\pi kn/N}$. Distance of the lines: $\dfrac{f_s}N$.
+Simple example: A row of tuning forks: each answers to its own tone.
+Scientific example: $f_s=8$ kHz, N = 256: one line every 31.25 Hz. $x=\{1,1,1,1\}$ gives $\{4,0,0,0\}$.
+:::
+
 A computer can only work with $N$ numbers. The **discrete Fourier transform** turns $N$ samples into $N$ frequency values:
 
 $$X[k]=\sum_{n=0}^{N-1}x[n]\,W_N^{kn}\qquad W_N=e^{-j2\pi/N}$$
@@ -122,6 +143,13 @@ $X[3]$ is the mirror of $X[1]$: $-2-2j$.
 
 ## FFT: the same answer, much faster
 
+::: define Fast Fourier transform
+Definition: The fast Fourier transform (FFT) is an algorithm that computes the DFT with far fewer multiplications, by dividing it again and again into smaller DFTs.
+Explanation: DFT: $N^2$ complex multiplications. Radix-2 FFT: $\dfrac N2\log_2N$, with additions $N\log_2N$.
+Simple example: Sort a pack of cards by halves.
+Scientific example: N = 1024: 1,048,576 against 5120, about 200 times fewer.
+:::
+
 The **fast Fourier transform** (Cooley and Tukey, 1965) is not a new transform. It is a clever way to calculate the DFT: split the list into even and odd samples, then split again, until only pairs are left.
 
 | | DFT directly | FFT (radix 2) |
@@ -137,6 +165,13 @@ The **fast Fourier transform** (Cooley and Tukey, 1965) is not a new transform. 
 - **In-place** calculation: the results are written over the inputs, so no extra memory is needed.
 
 ## Digital filters
+
+::: define FIR and IIR filter
+Definition: A finite impulse response (FIR) filter has an impulse response that ends after a finite number of samples. The impulse response of an infinite impulse response (IIR) filter never ends, because of feedback.
+Explanation: FIR: only zeros (poles at the origin), always stable, **linear phase** possible. IIR: needs fewer coefficients, but can be unstable.
+Simple example: A clap in a small room, and a clap in the mountains with endless echo.
+Scientific example: $y[n]=x[n]+x[n-1]$ is FIR. $y[n]=x[n]+0.5y[n-1]$ is IIR.
+:::
 
 A digital filter is only a rule for numbers: *new output = some inputs (and maybe some old outputs), each multiplied by a constant.*
 
@@ -187,11 +222,28 @@ $y[n]=x[n]+0.9y[n-1]$ uses an old output: **IIR**. Its pole is at 0.9, so it is 
 **Digital signal processing (DSP)** is exact and repeatable, does not change with age or heat, and a new program makes a new filter. Its limits: the speed of the ADC, power, and quantisation noise. A **DSP processor** (such as the TMS320 family) multiplies and adds in one step (**MAC**) and has separate memories for program and data (**Harvard** architecture).
 
 ::: check Music with sounds up to 20 kHz is sampled at 30 kHz without a filter. What happens to a 20 kHz sound?
-$|20-30|=10$. It appears as a false **10 kHz** sound. After sampling no filter can remove it, because it looks like a real 10 kHz sound. The filter must stand **before** the sampler.
+**Rule.** $f_s\ge2f_m$. Here $2\times20=40$ kHz would be needed, but $f_s=30$ kHz: **aliasing**.
+
+**Step 1.** The false frequency is $|f-nf_s|$, with the nearest multiple of $f_s$.
+
+**Step 2.** $|20-30|=10$ kHz.
+
+[[A false tone of 10 kHz]]
+
+**Why must the filter stand before the sampler?** After sampling, the false 10 kHz looks exactly like a real one.
+
+**Shortcut.** Fold until the result lies between 0 and $\dfrac{f_s}2$: here between 0 and 15 kHz.
 :::
 
 ::: exam
 Nyquist rate of a sum or a product, the alias frequency, a 4-point DFT, the number of FFT multiplications, bit-reversed order, FIR against IIR, window or bilinear method.
+:::
+
+::: shortcut
+- **Product of two sines:** highest frequency = sum. $\cos2\pi50t\cdot\cos2\pi70t$: 120 Hz → Nyquist rate 240 Hz.
+- **Square of a signal:** bandwidth ×2.
+- **Convolution length:** $L+M-1$.
+- **DFT:** $X[0]$ = sum of all samples.
 :::
 
 ::: mistake

@@ -8,6 +8,13 @@ An electron in ordinary silicon is the free bird. If we make the crystal thinner
 
 ## Why size matters
 
+::: define Quantum confinement
+Definition: Quantum confinement is the splitting of continuous energy bands into discrete levels when the motion of the carriers is restricted to a size comparable to their de Broglie wavelength.
+Explanation: For a well with high walls $E_n=\dfrac{n^2h^2}{8m^*L^2}$: a thinner well gives higher levels.
+Simple example: A long guitar string gives a low tone, a short one a high tone.
+Scientific example: Quantum dots of CdSe with 2 nm shine blue, with 6 nm red: the same material, only another size.
+:::
+
 An electron is also a wave. Its **de Broglie wavelength** in a semiconductor is about 10 to 50 nm. When the crystal is this small, the wave does not fit freely. Only certain waves fit, like the notes of a guitar string. So only certain energies are allowed. This is **quantum confinement**.
 
 $$E_n=\frac{n^2h^2}{8m^*L^2}\qquad n=1,2,3\dots$$
@@ -17,6 +24,13 @@ $$E_n=\frac{n^2h^2}{8m^*L^2}\qquad n=1,2,3\dots$$
 - The lowest energy is **not zero**.
 
 ## Well, wire and dot
+
+::: define Quantum well, wire and dot
+Definition: In a quantum well the carriers are confined in one direction, in a quantum wire in two, and in a quantum dot in all three directions.
+Explanation: So they are free in 2, 1 and 0 dimensions. The density of states is a **staircase**, a row of **peaks**, and single **lines**.
+Simple example: A sheet of paper, a thread, and a grain of sand.
+Scientific example: Laser diodes use wells of about 10 nm. QLED screens use dots.
+:::
 
 | | Confined directions | Free directions | Density of states |
 |---|---|---|---|
@@ -41,11 +55,25 @@ A **quantum dot** has separate levels like an atom, so it is called an **artific
 
 ## How a well is made: heterojunction
 
+::: define Heterojunction
+Definition: A heterojunction is a junction between two different semiconductors with different band gaps.
+Explanation: The band edges jump at the border ($\Delta E_c$ and $\Delta E_v$). Both must have nearly the same **lattice constant**, otherwise defects arise.
+Simple example: Two floors of different height that meet at one line.
+Scientific example: GaAs and AlGaAs fit together with less than 0.2% difference.
+:::
+
 A **heterojunction** joins two different semiconductors with different band gaps, such as GaAs (1.42 eV) and AlGaAs (about 1.8 eV). The two crystals must have nearly the same **lattice constant**, or defects appear.
 
 Sandwich a thin GaAs layer between two AlGaAs layers. The lower gap in the middle is a **well**, and electrons fall into it. Such thin layers are grown by **MBE** or **MOCVD**. Many wells in a row make a **superlattice**.
 
 ## HEMT: the quiet and fast transistor
+
+::: define HEMT
+Definition: A high electron mobility transistor (HEMT) is a field effect transistor whose channel is a two-dimensional electron gas at a heterojunction, separated from its donors.
+Explanation: The donors sit in the wide gap material, the electrons run in the undoped one. So ions do not disturb them (**modulation doping**).
+Simple example: The cars are on a clean motorway, the petrol stations stand beside it.
+Scientific example: Used in satellite receivers and 5G: GaN HEMTs work above 100 GHz.
+:::
 
 Here is a problem. To have many electrons we must dope. But dopant ions scatter electrons and slow them down.
 
@@ -64,7 +92,17 @@ The result is very high mobility, especially when cold. The **High Electron Mobi
 - AlGaN/GaN HEMTs also handle high power.
 
 ::: check Why is mobility in a HEMT highest at low temperature?
-Impurity scattering is already removed by the design. Only lattice scattering is left, and that becomes weak when cold. So mobility keeps rising as it cools.
+**Idea.** Two things stop an electron: impurity ions and lattice vibrations. Mobility is limited by both:
+
+$$\frac1\mu=\frac1{\mu_L}+\frac1{\mu_I}$$
+
+**Step 1.** *Ions.* In a HEMT the donors sit in another layer. This part is nearly gone.
+
+**Step 2.** *Lattice.* In the cold the atoms hardly vibrate.
+
+**Answer.** Nothing is left that stops the electrons, so the mobility keeps **rising** as it cools: above $10^6$ cm²/V·s near 4 K.
+
+**Remember.** Ordinary doped silicon: mobility has a **maximum**, and falls again in the cold because of the ions ($\mu_I\propto T^{3/2}$, $\mu_L\propto T^{-3/2}$).
 :::
 
 ## Also asked in the exam
@@ -73,6 +111,12 @@ Impurity scattering is already removed by the design. Only lattice scattering is
 
 ::: exam
 Match-the-following on well, wire and dot with 2D, 1D, 0D and the shape of the density of states. For HEMT: "low noise and high gain" is true; statements that reverse this are the trap.
+:::
+
+::: shortcut
+- **Free directions:** well 2, wire 1, dot 0. Confined = 3 − free.
+- **Density of states:** bulk $\sqrt E$, well steps, wire $\dfrac1{\sqrt E}$, dot lines.
+- **$E_n\propto\dfrac{n^2}{L^2}$.** Half the width: four times the energy.
 :::
 
 ::: mistake

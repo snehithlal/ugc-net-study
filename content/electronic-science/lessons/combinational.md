@@ -8,6 +8,13 @@ And there is a clerk who reads "platform number 5" and switches on lamp 5 only. 
 
 ## Combinational or sequential?
 
+::: define Combinational and sequential circuit
+Definition: In a combinational circuit the output depends only on the present inputs. In a sequential circuit it depends on the present inputs and on the past, which is stored in memory elements.
+Explanation: Sequential = combinational logic + flip-flops + feedback.
+Simple example: A lamp switch, and a lock with a number code that must be entered in order.
+Scientific example: Combinational: adder, MUX, decoder. Sequential: counter, register.
+:::
+
 | Combinational | Sequential |
 |---|---|
 | output depends on present inputs only | on present inputs **and** the past |
@@ -15,6 +22,13 @@ And there is a clerk who reads "platform number 5" and switches on lamp 5 only. 
 | adder, MUX, decoder | counter, register |
 
 ## Adders
+
+::: define Half adder and full adder
+Definition: A half adder adds two bits and gives sum and carry. A full adder adds three bits: two bits and the carry from the lower place.
+Explanation: Half: $S=A\oplus B$, $C=AB$. Full: $S=A\oplus B\oplus C_{in}$, $C_{out}=AB+C_{in}(A\oplus B)$.
+Simple example: Adding on paper: you must not forget the "carry one".
+Scientific example: Full adder = 2 half adders + 1 OR gate. 1 + 1 + 1 = 11 (sum 1, carry 1).
+:::
 
 | | Sum | Carry | Gates |
 |---|---|---|---|
@@ -41,6 +55,13 @@ $0111+1000=1111$ (15). It is above 9, so add 0110: $1111+0110=1\,0101$. Read: ca
 
 ## Multiplexer (MUX): many to one
 
+::: define Multiplexer
+Definition: A multiplexer (MUX) is a combinational circuit that connects one of many data inputs to a single output, chosen by select lines.
+Explanation: $2^n$ inputs need $n$ select lines. It can realise any function of $n+1$ variables with $2^n$ inputs.
+Simple example: A railway switch that leads one of many tracks to the platform.
+Scientific example: 32-to-1 from 8-to-1: four of them and one 4-to-1.
+:::
+
 $2^n$ inputs, $n$ select lines, one output. For a 4-to-1:
 
 $$Y=\bar S_1\bar S_0I_0+\bar S_1S_0I_1+S_1\bar S_0I_2+S_1S_0I_3$$
@@ -61,6 +82,13 @@ Write the pairs: (0,1): only 1, so $I_0=C$. (2,3): only 2, so $I_1=\bar C$. (4,5
 
 ## Decoder and encoder
 
+::: define Decoder and encoder
+Definition: A decoder changes an n-bit code into at most 2ⁿ outputs, of which exactly one is active. An encoder does the opposite: it gives the code of the active input.
+Explanation: Each output of a decoder is a **minterm**. A **priority** encoder takes the highest active input.
+Simple example: Room number → the right door, and door → its number.
+Scientific example: A 3-to-8 decoder and OR gates make a full adder.
+:::
+
 - **Decoder:** $n$ inputs, up to $2^n$ outputs, only one active. 3-to-8: **74138**. Uses: choosing a memory chip, driving displays.
 - A decoder gives all **minterms**, so a decoder + OR gates makes any function. A full adder = one 3-to-8 decoder + two OR gates.
 - **BCD to seven segment** (7447 for common anode, 7448 for common cathode).
@@ -75,7 +103,15 @@ Write the pairs: (0,1): only 1, so $I_0=C$. (2,3): only 2, so $I_1=\bar C$. (4,5
 - **Multiplier:** $n\times m$ array needs $nm$ AND gates. The result has $n+m$ bits.
 
 ::: check How many select lines does a 32-to-1 MUX need?
-$2^5=32$: **5**.
+**Formula.** $n$ select lines choose among $2^n$ inputs.
+
+**Step 1.** $2^n=32$.
+
+**Step 2.** $2^5=32$, so $n=5$.
+
+[[5 select lines]]
+
+**Shortcut.** How many 8-to-1 MUX for 32-to-1? $\dfrac{32}8=4$, then $\dfrac48$ → 1 more: 5 in all (or 4 and one 4-to-1).
 :::
 
 ## What the papers keep asking
@@ -163,6 +199,13 @@ How many 2-input NAND gates for (a) $A\oplus B$, (b) $AB+C$, (c) a full adder?
 
 ::: exam
 Number of select lines, "BCD to 7 segment is a decoder", add 0110, and functions with a MUX.
+:::
+
+::: shortcut
+- **$2^n$-to-1 MUX makes any function of $n+1$ variables.**
+- **n-bit ripple adder delay:** $n$ × carry delay.
+- **Decoder n → $2^n$; 4-to-16 from 3-to-8: two of them.**
+- **n-bit comparator truth table:** $2^{2n}$ rows.
 :::
 
 ::: mistake

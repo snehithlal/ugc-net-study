@@ -8,6 +8,13 @@ That machine was perhaps the first **thing** on the internet. Today a farmer in 
 
 ## What IoT means
 
+::: define Internet of Things
+Definition: The Internet of Things (IoT) is a network of physical objects with sensors, software and connections that collect and exchange data over the internet.
+Explanation: Four parts: things (sensors and actuators), connection, data processing, user interface.
+Simple example: The plant that sends you a message: "I am thirsty."
+Scientific example: A soil sensor, a small controller, Wi-Fi, a cloud and a pump.
+:::
+
 **Internet of Things:** physical objects with sensors, a small computer and a connection, which collect data and act, often without a person.
 
 Sense → connect → process → act.
@@ -45,6 +52,13 @@ Sense → connect → process → act.
 
 ## Messages
 
+::: define MQTT
+Definition: MQTT is a light publish-subscribe protocol in which devices send messages under a topic to a broker, and the broker passes them on to all who subscribed to that topic.
+Explanation: It runs over **TCP** (port 1883). **CoAP** works by request and response over **UDP**.
+Simple example: A notice board: one writes, all interested people read.
+Scientific example: Topic `home/kitchen/temp`: the phone and the heater both get "24".
+:::
+
 | Protocol | Style | On top of |
 |---|---|---|
 | **MQTT** | **publish / subscribe** through a **broker**; very light; QoS 0, 1, 2 | TCP |
@@ -79,7 +93,18 @@ A car must brake by **edge** computing; it cannot wait for the cloud.
 **M2M** is machine to machine on a closed link; IoT is wider and uses the internet.
 
 ::: check Which would you choose for a soil sensor 5 km away that sends ten bytes each hour?
-**LoRaWAN**: long range, tiny data, years on one battery.
+**Idea.** Compare range, amount of data and energy.
+
+| Technology | Range | Data | Battery |
+|---|---|---|---|
+| Bluetooth LE, Zigbee | 10 to 100 m | small | years |
+| Wi-Fi | 50 m | large | days |
+| 4G / 5G | km | large | days |
+| **LoRaWAN** | **up to 10 km and more** | tiny | **years** |
+
+**Answer.** **LoRaWAN.**
+
+**Remember.** Lo-Ra = **Lo**ng **Ra**nge. Price: only some kbit/s.
 :::
 
 ## Also asked in the exam
@@ -92,6 +117,12 @@ A car must brake by **edge** computing; it cannot wait for the cloud.
 
 ::: exam
 Layers in order, MQTT = publish/subscribe, CoAP = UDP, Zigbee = 802.15.4, edge against cloud.
+:::
+
+::: shortcut
+- **MQTT: publish and subscribe, TCP. CoAP: request, UDP.**
+- **Sensor feels, actuator acts.**
+- **Layers from below:** things, network, processing, application.
 :::
 
 ::: mistake

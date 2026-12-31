@@ -36,6 +36,13 @@ In a class: (a) the teacher thinks how to explain gravity simply, (b) the pupils
 
 ## The parts
 
+::: define Communication
+Definition: Communication is the process of transmitting information and meaning from a sender to a receiver through a channel, with feedback.
+Explanation: Sender → **encoding** → message → channel → **decoding** → receiver → **feedback**. **Noise** can disturb at every place. The word comes from Latin *communis*, "common".
+Simple example: A letter: written, posted, opened, read, answered.
+Scientific example: Online class: the teacher encodes with words and slides, the internet is the channel, a bad connection is noise, a question in the chat is feedback.
+:::
+
 {{fig:communication}}
 
 **Sender** → **encoding** (idea into words) → **message** → **channel** (air, paper, phone) → **decoding** → **receiver** → **feedback**. **Noise** can disturb any part. **Context** surrounds everything.
@@ -85,10 +92,25 @@ Your friend says "I am fine", looks at the floor, and her voice is flat. What do
 | **Paralanguage** | say "yes" happily, then angrily | the voice **beside** the words |
 
 ::: check She says the same sentence, "Very clever!", once with a smile and once with a cold voice. What has changed?
-Only the **paralanguage** (tone). The words are the same and the meaning is the opposite.
+**Idea.** Separate the words from the way in which they are said.
+
+**Step 1.** The words are the same, so the **verbal** part is unchanged.
+
+**Step 2.** The tone is different. Tone, speed, loudness and pauses are called **paralanguage** (vocalics).
+
+**Answer.** Only the **paralanguage** has changed, and with it the meaning turns into the opposite.
+
+**Remember.** Para = "beside": what stands beside the words.
 :::
 
 ## Kinds
+
+::: define Verbal and non-verbal communication
+Definition: Verbal communication uses words, spoken or written. Non-verbal communication uses signs other than words: face, gestures, distance, touch, time and tone.
+Explanation: **Kinesics** = movement, **proxemics** = distance, **haptics** = touch, **chronemics** = time, **paralanguage** = tone and speed. When they contradict each other, people believe the non-verbal part.
+Simple example: A nod says yes without a word.
+Scientific example: Coming late to an interview is chronemics. Standing very near is proxemics.
+:::
 
 | By persons | |
 |---|---|
@@ -114,6 +136,13 @@ Only the **paralanguage** (tone). The words are the same and the meaning is the 
 **Characteristics of communication:** it needs at least two sides, it is a process that goes on, it has a purpose, it can be with or without words, and it cannot be taken back.
 
 ## Barriers: four doors that are closed
+
+::: define Barrier to communication
+Definition: A barrier is anything that prevents the message from being received and understood as the sender meant it.
+Explanation: **Physical** (noise, distance), **semantic** (language, jargon), **psychological** (fear, prejudice), **organisational** (too many levels), **cultural**.
+Simple example: A closed door between two rooms.
+Scientific example: "Impedance" said to a beginner without explanation: semantic barrier.
+:::
 
 A message must pass four doors.
 
@@ -212,7 +241,13 @@ Print, radio, TV, film, internet. **Functions:** inform, educate, entertain, per
 McLuhan: *"The medium is the message"*; **global village**. India: Akashvani (All India Radio), Doordarshan (1959), **Prasar Bharati** (1997), Press Council of India, community radio.
 
 ::: check A teacher says "Very good!" in a bored voice without looking up. What will the student believe?
-The **voice and face**. When words and body disagree, people trust the body.
+**Idea.** Here two messages contradict each other: the words praise, the voice and the eyes do not.
+
+**Answer.** The student believes the **voice and face**.
+
+**Why?** Words can be chosen easily. The body is harder to control, so people take it as honest.
+
+**In the exam.** Mehrabian's 7 – 38 – 55 rule: 7% words, 38% voice, 55% body. It holds only for messages about **feelings** in which the parts contradict each other.
 :::
 
 ## What the papers keep asking
@@ -310,6 +345,12 @@ The **voice and face**. When words and body disagree, people trust the body.
 
 ::: exam
 Match type and definition (kinesics, proxemics), models and names, barrier from a short story, media theories, the order of the parts.
+:::
+
+::: shortcut
+- **-ics words:** kinesics = body, proxemics = distance, haptics = touch, chronemics = time, oculesics = eyes.
+- **Intra** = with myself, **inter** = between persons, **group**, **mass**.
+- **Down: orders. Up: reports. Sideways: horizontal. Unofficial: grapevine.**
 :::
 
 ::: mistake

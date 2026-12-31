@@ -8,6 +8,13 @@ The answer is a beautiful idea: the **field**. A charge changes the space around
 
 ## The tools: vector calculus
 
+::: define Gradient, divergence and curl
+Definition: The gradient of a scalar field is the vector that points in the direction of its greatest increase, with that rate as its size. The divergence of a vector field is its net outward flux for each unit volume. The curl of a vector field is its circulation for each unit area.
+Explanation: $\nabla V$, $\nabla\cdot\vec A$, $\nabla\times\vec A$. Always: $\nabla\times(\nabla V)=0$ and $\nabla\cdot(\nabla\times\vec A)=0$. **Divergence theorem:** $\oint\vec A\cdot d\vec S=\int\nabla\cdot\vec A\,dv$. **Stokes:** $\oint\vec A\cdot d\vec l=\int(\nabla\times\vec A)\cdot d\vec S$.
+Simple example: The steepest way up a hill, a tap in a basin, and a whirlpool.
+Scientific example: $\vec r=x\hat x+y\hat y+z\hat z$: divergence 3, curl 0.
+:::
+
 A **scalar** has only size (temperature, V). A **vector** has size and direction (E, wind).
 
 - **Dot product:** $\vec A\cdot\vec B=AB\cos\theta$ (a number; zero if perpendicular).
@@ -53,6 +60,20 @@ $x^2$ changes with x as $2x$. $xy$ changes with y as $x$.
 
 ## Coulomb's law and the field
 
+::: define Coulomb's law
+Definition: Coulomb's law: the force between two point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance between them. It acts along the line that joins them.
+Explanation: $F=\dfrac{Q_1Q_2}{4\pi\varepsilon r^2}$, with $\dfrac1{4\pi\varepsilon_0}=9\times10^9$. In a material the force is $\varepsilon_r$ times smaller.
+Simple example: A lamp: at twice the distance only a quarter of the light arrives.
+Scientific example: Two charges of 1 µC at 1 m: $9\times10^9\times10^{-12}=9$ mN.
+:::
+
+::: define Electric field intensity
+Definition: The electric field intensity at a point is the force on a unit positive test charge placed at that point. Its unit is V/m or N/C.
+Explanation: $\vec E=\dfrac{\vec F}q=-\nabla V$. Point charge $\dfrac1{r^2}$, line charge $\dfrac1r$, plane charge: constant $\dfrac{\rho_s}{2\varepsilon}$.
+Simple example: A small flag shows the wind at each place.
+Scientific example: Parallel plates, 100 V, 1 mm: $E=\dfrac{100}{10^{-3}}=10^5$ V/m.
+:::
+
 $$F=\frac{Q_1Q_2}{4\pi\varepsilon R^2}\qquad E=\frac FQ\qquad\frac1{4\pi\varepsilon_0}=9\times10^9$$
 
 $\varepsilon=\varepsilon_r\varepsilon_0$, $\varepsilon_0=8.854\times10^{-12}$ F/m. In water ($\varepsilon_r=80$) the force is 80 times smaller; that is why salt dissolves.
@@ -60,6 +81,13 @@ $\varepsilon=\varepsilon_r\varepsilon_0$, $\varepsilon_0=8.854\times10^{-12}$ F/
 **Flux density** $\vec D=\varepsilon\vec E$ (C/m²). D does not depend on the material.
 
 ## Gauss's law
+
+::: define Gauss's law
+Definition: Gauss's law: the total electric flux out of any closed surface is equal to the total charge enclosed by that surface.
+Explanation: $\oint\vec D\cdot d\vec S=Q_{enc}$, or $\nabla\cdot\vec D=\rho_v$. It is easy to use when the field is symmetrical.
+Simple example: From the light that leaves a room through all windows you know how many lamps burn inside.
+Scientific example: Outside a charged sphere the field is that of a point charge. Inside a **conducting** sphere it is 0.
+:::
 
 $$\oint\vec D\cdot d\vec s=Q_{inside}\qquad\nabla\cdot\vec D=\rho_v$$
 
@@ -78,6 +106,13 @@ In words: *the flux coming out of a closed surface equals the charge inside.* Ch
 {{fig:field-lines}}
 
 ## Potential
+
+::: define Electric potential
+Definition: The electric potential at a point is the work done to bring a unit positive charge from infinity to that point, against the field.
+Explanation: $V=-\int\vec E\cdot d\vec l$, for a point charge $\dfrac Q{4\pi\varepsilon r}$. With charge: **Poisson** $\nabla^2V=-\dfrac{\rho_v}\varepsilon$. Without: **Laplace** $\nabla^2V=0$.
+Simple example: The height of a place above the sea.
+Scientific example: Work to move 2 C through 5 V: 10 J, whatever way you take.
+:::
 
 $$V=\frac Q{4\pi\varepsilon r}\qquad\vec E=-\nabla V\qquad W=QV$$
 
@@ -101,6 +136,13 @@ $$\nabla^2V=-\frac{\rho_v}\varepsilon\ \text{(Poisson)}\qquad\nabla^2V=0\ \text{
 
 ## Conductors, dielectrics, capacitors
 
+::: define Dielectric
+Definition: A dielectric is an insulating material that is polarised by an electric field: its positive and negative charges shift slightly against each other.
+Explanation: $\vec D=\varepsilon_0\vec E+\vec P=\varepsilon_0\varepsilon_r\vec E$. The **dielectric strength** is the largest field it can bear without breakdown.
+Simple example: People in a crowd lean to one side, but nobody walks away.
+Scientific example: Air: about 3 MV/m. A plate capacitor filled with mica ($\varepsilon_r=6$) stores 6 times more.
+:::
+
 **Conductor in a static field:** inside, $E=0$ and $\rho=0$; all charge is on the surface; the surface is an equipotential; E outside is perpendicular, $E=\rho_s/\varepsilon$.
 
 **Boundary between two dielectrics:**
@@ -115,7 +157,15 @@ $$\nabla^2V=-\frac{\rho_v}\varepsilon\ \text{(Poisson)}\qquad\nabla^2V=0\ \text{
 **Continuity equation** (charge is never lost): $\nabla\cdot\vec J=-\dfrac{\partial\rho}{\partial t}$. **Relaxation time** $\tau=\varepsilon/\sigma$: how quickly charge moves to the surface.
 
 ::: check Why is a car a safe place in a thunderstorm?
-Its metal body is a closed conductor. The charge stays on the outside, and the field inside is zero (a **Faraday cage**).
+**Idea.** Use Gauss's law for a closed conductor.
+
+**Step 1.** Charges in a conductor move until the field inside is zero.
+
+**Step 2.** So all extra charge sits on the **outer** surface.
+
+**Answer.** The field inside is zero, and the current of the lightning runs over the outside to the ground: **Faraday cage**. Not the rubber tyres protect you.
+
+**Remember.** Inside a conductor: $E=0$, $V$ constant, charge density 0. At the surface: $E=\dfrac{\rho_s}\varepsilon$, at right angles.
 :::
 
 ## The method, slowly
@@ -209,6 +259,13 @@ $V=3x^2y$ volts. Find $\vec E$ at (1, 2, 0).
 
 ::: exam
 Gradient or divergence of a given function, unit of D, how fields fall with distance, Poisson and Laplace, force between plates.
+:::
+
+::: shortcut
+- **Distance ×2:** point charge $E$ ÷4, line ÷2, plane unchanged, dipole ÷8.
+- **Potential one power less:** point $\dfrac1r$, dipole $\dfrac1{r^2}$.
+- **Charge in a cube:** flux through each face $\dfrac Q{6\varepsilon_0}$.
+- **Battery taken off:** Q stays. **Battery on:** V stays.
 :::
 
 ::: mistake

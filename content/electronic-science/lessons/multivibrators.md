@@ -14,6 +14,13 @@ Count the resting places: none, one, two. That is the full secret of multivibrat
 
 ## With transistors
 
+::: define Multivibrator
+Definition: A multivibrator is a two-state circuit. An astable multivibrator has no stable state, a monostable one has one, a bistable one has two.
+Explanation: Astable: square wave generator. Monostable: one pulse for each trigger. Bistable: flip-flop, one bit of memory.
+Simple example: A blinking light, a staircase light with a timer, and an ordinary switch.
+Scientific example: Transistor astable: $T=1.38RC$. Monostable pulse: $0.69RC$.
+:::
+
 Two transistors, each driving the base of the other.
 
 - Astable period: $T=0.69(R_1C_1+R_2C_2)=1.38RC$ if equal.
@@ -34,6 +41,13 @@ If $\beta=0.462$, $T=2RC$. For $R_1=R_2$: $T=2RC\ln3=2.2RC$.
 **Triangular wave generator:** a Schmitt trigger followed by an **integrator**.
 
 ## The 555 timer
+
+::: define 555 timer
+Definition: The 555 is an integrated timer with two comparators, a flip-flop and a discharge transistor, whose thresholds lie at one third and two thirds of the supply voltage.
+Explanation: Monostable: $T=1.1RC$. Astable: $f=\dfrac{1.44}{(R_A+2R_B)C}$, duty cycle always above 50% in the basic circuit.
+Simple example: A bucket that fills to a mark, is emptied to a lower mark, and fills again.
+Scientific example: 100 kΩ and 10 µF: $T=1.1\times10^5\times10^{-5}=1.1$ s.
+:::
 
 The most popular chip ever made (1971). Inside: three **5 kΩ** resistors (one story of its name), two comparators, a flip-flop, and a discharge transistor.
 
@@ -104,7 +118,15 @@ A voltage on **pin 5** moves both levels, so the frequency changes: a **VCO**. T
 **Precision rectifier:** a diode inside the feedback loop of an op-amp. The 0.7 V drop is divided by the gain, so even millivolts are rectified.
 
 ::: check You press a button once and a lamp must stay on for 30 seconds. Which circuit?
-A **monostable**. With a 555: $1.1RC=30$ s, for example 270 kΩ and 100 µF.
+**Step 1.** *Which circuit?* One press → one pulse of fixed length → **one** stable state (off): **monostable**.
+
+**Step 2.** *Values with the 555.* $T=1.1RC=30$ s, so $RC=27.3$ s.
+
+**Step 3.** Choose $C=100$ µF: $R=\dfrac{27.3}{10^{-4}}=273$ kΩ. Take 270 kΩ.
+
+[[Monostable, 270 kΩ and 100 µF]]
+
+**Remember.** Mono = 1 stable state (timer). Bi = 2 (memory). A = none (clock).
 :::
 
 ## Also asked in the exam
@@ -113,6 +135,13 @@ A **monostable**. With a 555: $1.1RC=30$ s, for example 270 kΩ and 100 µF.
 
 ::: exam
 Number of stable states, 555 formulas, the duty cycle being above 50%, spikes from a differentiator, and clipper or clamper.
+:::
+
+::: shortcut
+- **555 astable:** $\dfrac{1.44}{(R_A+2R_B)C}$. High: $0.69(R_A+R_B)C$, low: $0.69R_BC$.
+- **555 monostable:** $1.1RC$. 1 MΩ and 1 µF: 1.1 s.
+- **$R_B\gg R_A$ → duty cycle near 50%.**
+- **R ×2 or C ×2 → frequency half.**
 :::
 
 ::: mistake

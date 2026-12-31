@@ -8,6 +8,13 @@ Why learn it? Because **every gate you remove saves money, space and heat**, a m
 
 ## Number systems
 
+::: define Number system
+Definition: A positional number system represents a number by digits whose value depends on their place. The base (radix) is the number of different digits.
+Explanation: The number is the sum of digit × base^place. **2's complement** (invert all bits and add 1) represents negative numbers; $n$ bits reach from $-2^{n-1}$ to $2^{n-1}-1$.
+Simple example: In ₹ 555 each 5 has another value.
+Scientific example: −5 with 4 bits: 0101 → 1010 → **1011**.
+:::
+
 | System | Base | Digits |
 |---|---|---|
 | Binary | 2 | 0, 1 |
@@ -41,6 +48,13 @@ Binary → Gray: copy the first bit, then XOR neighbours. Gray → binary: copy 
 
 ## Rules of Boolean algebra
 
+::: define Boolean algebra
+Definition: Boolean algebra is the algebra of variables that can have only the values 0 and 1, with the operations AND, OR and NOT.
+Explanation: **De Morgan:** $\overline{A+B}=\bar A\cdot\bar B$ and $\overline{A\cdot B}=\bar A+\bar B$. Absorption: $A+AB=A$. Also $A+\bar AB=A+B$.
+Simple example: "Yes or no" questions joined by "and", "or", "not".
+Scientific example: $AB+A\bar B=A(B+\bar B)=A$.
+:::
+
 | Rule | Form |
 |---|---|
 | Identity | $A+0=A$, $A\cdot1=A$ |
@@ -63,11 +77,25 @@ $F=AB+A\bar B+\bar AB=A(B+\bar B)+\bar AB=A+\bar AB=\mathbf{A+B}$.
 
 ## Gates
 
+::: define Logic gate
+Definition: A logic gate is an electronic circuit that performs a basic Boolean operation on one or more inputs and gives one output.
+Explanation: **Universal gates** (NAND, NOR) can build every other gate.
+Simple example: A door that opens only with both keys (AND), or with either (OR).
+Scientific example: XOR needs 4 NAND gates, or 5 NOR gates.
+:::
+
 - **Universal gates:** NAND and NOR. Each alone can make any circuit.
 - NAND only: NOT needs 1, AND 2, OR 3, **XOR 4**. NOR only: NOT 1, OR 2, AND 3, XOR 5.
 - **XOR** $=A\bar B+\bar AB$: 1 when the inputs differ; with many inputs, 1 for an **odd** number of 1s. Used in parity and adders. **XNOR** is the equality gate.
 
 ## SOP, POS, minterms, maxterms
+
+::: define Minterm and maxterm
+Definition: A minterm is a product that contains every variable exactly once and is 1 for exactly one input combination. A maxterm is a sum that contains every variable once and is 0 for exactly one combination.
+Explanation: $n$ variables have $2^n$ of each, and $M_i=\overline{m_i}$. SOP = sum of minterms, POS = product of maxterms.
+Simple example: One exact address in the town, and "everywhere but this address".
+Scientific example: $F=\Sigma m(1,3)$ with 2 variables is $\Pi M(0,2)$, which is $B$.
+:::
 
 - **Minterm:** a product with every variable; belongs to an output of 1. $\Sigma m$.
 - **Maxterm:** a sum with every variable; belongs to an output of 0. $\Pi M$.
@@ -75,6 +103,13 @@ $F=AB+A\bar B+\bar AB=A(B+\bar B)+\bar AB=A+\bar AB=\mathbf{A+B}$.
 - $n$ variables: $2^n$ minterms and $2^{2^n}$ different functions.
 
 ## Karnaugh map
+
+::: define Karnaugh map
+Definition: A Karnaugh map is a graphical form of the truth table in which neighbouring cells differ in only one variable, used to simplify Boolean functions.
+Explanation: Group 1, 2, 4, 8 … cells, as large as possible; the edges are neighbours too. A group of $2^k$ cells removes $k$ variables.
+Simple example: Fields on a map that you join into larger ones.
+Scientific example: Four variables, group of 8 cells: only 1 variable is left.
+:::
 
 A truth table drawn so that neighbours differ in **one** variable. Rows and columns go in Gray order: **00, 01, 11, 10**.
 
@@ -108,7 +143,25 @@ For more than about 5 variables use the **Quine-McCluskey** (tabular) method; a 
 **Hazard (glitch):** a wrong short pulse because paths have different delays. Adding the consensus term removes a static hazard.
 
 ::: check How many NAND gates make a 2-input OR?
-**Three.** Two of them invert A and B; the third gives $\overline{\bar A\bar B}=A+B$.
+**Idea.** Use De Morgan's law to turn OR into NAND.
+
+**Step 1.** $A+B=\overline{\bar A\cdot\bar B}$.
+
+**Step 2.** $\bar A$ is a NAND with both inputs joined to A: gate 1. $\bar B$: gate 2.
+
+**Step 3.** NAND of $\bar A$ and $\bar B$: gate 3.
+
+[[3 NAND gates]]
+
+**Easy way to remember.**
+
+| Gate | NAND | NOR |
+|---|---|---|
+| NOT | 1 | 1 |
+| AND | 2 | 3 |
+| OR | 3 | 2 |
+| XOR | 4 | 5 |
+| XNOR | 5 | 4 |
 :::
 
 ## The method, slowly
@@ -184,6 +237,13 @@ Build $F=AB+CD$ with NAND gates only.
 
 ::: exam
 Base conversion, Gray code gates ($n-1$ XORs), K-map order, and simplification.
+:::
+
+::: shortcut
+- **Hex ↔ binary in groups of 4, octal in groups of 3.**
+- **2's complement quickly:** from the right, keep everything up to the first 1, then turn all bits.
+- **XOR of many bits = 1 if the number of ones is odd.**
+- **Number of functions of $n$ variables:** $2^{2^n}$. $n=2$: 16.
 :::
 
 ::: mistake

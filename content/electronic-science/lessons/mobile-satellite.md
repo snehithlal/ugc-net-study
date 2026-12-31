@@ -8,6 +8,13 @@ The Bell Labs answer was to do the opposite: use **weak** transmitters. If a sig
 
 ## Cells and frequency reuse
 
+::: define Frequency reuse
+Definition: Frequency reuse is the use of the same frequencies in different cells that are far enough apart not to disturb each other.
+Explanation: Cluster size $N=i^2+ij+j^2$ (3, 4, 7, 12 …). $\dfrac DR=\sqrt{3N}$. Smaller $N$: more capacity, more interference.
+Simple example: Two houses of a town may both have number 5, if they are in different streets.
+Scientific example: $N=7$: $\dfrac DR=4.58$.
+:::
+
 {{fig:cells}}
 
 A group of $N$ cells, the **cluster**, uses all channels once. Then the pattern is repeated.
@@ -37,6 +44,13 @@ Why hexagons? They fill a surface without gaps and are nearest to a circle.
 
 ## Moving about
 
+::: define Handoff
+Definition: Handoff (handover) is the transfer of a call in progress from one base station or channel to another without interruption.
+Explanation: **Hard**: break before make (GSM). **Soft**: make before break (CDMA).
+Simple example: A relay race: the stick must not fall.
+Scientific example: It starts when the signal of the neighbour becomes stronger by a set margin.
+:::
+
 - **Handoff (handover):** the call moves to the next cell. **Hard:** break, then make (GSM). **Soft:** make, then break (CDMA).
 - **Roaming:** using another company's network. **HLR** = home register; **VLR** = visitors.
 - **Path loss:** free space $d^{2}$; in a city $d^{3}$ to $d^5$.
@@ -54,6 +68,13 @@ Why hexagons? They fill a surface without gaps and are nearest to a circle.
 | 5G | OFDM, mm waves, massive MIMO | speed, low delay, IoT |
 
 ## Satellites
+
+::: define Geostationary satellite
+Definition: A geostationary satellite moves above the equator from west to east with a period equal to the rotation of the earth, so that it seems fixed in the sky.
+Explanation: Height about 35,786 km, speed 3.07 km/s, period 23 h 56 min. **Three** are enough for almost the whole earth, except the poles.
+Simple example: Two runners side by side on a round track, one inside, one outside.
+Scientific example: Uplink 6 GHz, downlink 4 GHz (C band). The downlink gets the lower frequency, because it loses less.
+:::
 
 Gravity gives the centripetal force:
 
@@ -94,7 +115,15 @@ Access: FDMA, TDMA, CDMA. **VSAT:** small dish networks.
 :::
 
 ::: check Why can a GEO satellite not serve the North Pole?
-It is above the equator. Seen from the pole, it is below the horizon.
+**Idea.** Look at the geometry: earth radius 6378 km, orbit radius 42,164 km, above the equator.
+
+**Step 1.** The last place that sees the satellite is where its ray touches the earth: $\cos\theta=\dfrac{6378}{42164}=0.151$.
+
+**Step 2.** $\theta=81.3°$ of latitude.
+
+**Answer.** Beyond about **81°** north or south it is below the horizon.
+
+**Remember.** For the poles one uses **polar** orbits (LEO) or the long Molniya orbit.
 :::
 
 ## What the papers keep asking
@@ -157,6 +186,13 @@ How long does a signal need to a geostationary satellite and back to the earth?
 
 ::: exam
 Possible cluster sizes (5 is not possible), $D/R=\sqrt{3N}$, uplink higher than downlink, orbit heights, access method of each generation.
+:::
+
+::: shortcut
+- **N:** 1, 3, 4, 7, 9, 12, 13. If 5 or 6 is offered, it is wrong.
+- **Channels for each cell = total ÷ N.** 490 ÷ 7 = 70.
+- **C/I:** $\dfrac{(\sqrt{3N})^4}6$ (path exponent 4). N = 7: 18.7 dB.
+- **GEO delay:** one hop about 250 ms.
 :::
 
 ::: mistake

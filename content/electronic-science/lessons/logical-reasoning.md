@@ -35,6 +35,13 @@ This little talk is about two thousand years old. It is the favourite example of
 
 ## Argument: premises and conclusion
 
+::: define Argument
+Definition: An argument is a set of statements in which some (the premises) are given as reasons for another (the conclusion).
+Explanation: **Deductive**: if the premises are true, the conclusion must be true. **Inductive**: the conclusion is only probable. **Valid** = the form is right. **Sound** = valid, and the premises are true.
+Simple example: "It is raining, so take the umbrella."
+Scientific example: All metals conduct. Copper is a metal. So copper conducts: deductive, valid and sound.
+:::
+
 **Premises** are the reasons; the **conclusion** is what they support. (Conclusion words: therefore, so, hence. Premise words: because, since, as.)
 
 | | **Deductive** | **Inductive** |
@@ -84,6 +91,13 @@ In logic "some" means **at least one, perhaps all**. In daily life we hear "some
 :::
 
 ## Categorical statements
+
+::: define Categorical proposition
+Definition: A categorical proposition states that all or some members of one class belong, or do not belong, to another class.
+Explanation: **A**: All S are P. **E**: No S is P. **I**: Some S are P. **O**: Some S are not P. A and O, E and I are **contradictories**. A and E: contraries. I and O: subcontraries. A distributed term speaks about the whole class: A → S; E → both; I → none; O → P.
+Simple example: Four kinds of labels on boxes of fruit.
+Scientific example: "All students are present" is false as soon as **one** is missing: its contradictory is "Some students are not present".
+:::
 
 | Type | Form | Quantity, quality | Distributes |
 |---|---|---|---|
@@ -196,6 +210,13 @@ So cats and fish are apart: **No cat is a fish** follows.
 
 ## Common mistakes in arguments (fallacies)
 
+::: define Fallacy
+Definition: A fallacy is an error in reasoning that makes an argument invalid or weak, although it may sound convincing.
+Explanation: **Ad hominem** (against the person), **straw man**, **slippery slope**, **begging the question** (circular), **hasty generalisation**, **false cause**.
+Simple example: A coin that looks real, but is not.
+Scientific example: "I passed after wearing a red shirt, so red helps": false cause (post hoc).
+:::
+
 | Fallacy | Meaning |
 |---|---|
 | **Ad hominem** | attacks the person, not the idea |
@@ -230,6 +251,13 @@ A fallacy is a bad argument that sounds good. You hear them every day:
 :::
 
 ## Indian logic: how do we know?
+
+::: define Pramana
+Definition: A pramana is a means by which valid knowledge is obtained.
+Explanation: Six: **pratyaksha** (perception), **anumana** (inference), **upamana** (comparison), **shabda** (word of a reliable person), **arthapatti** (assumption from circumstances), **anupalabdhi** (non-perception). Nyaya accepts the first four.
+Simple example: Seeing the fire, seeing its smoke, being told of it.
+Scientific example: Smoke on the hill, so fire: anumana. The link "where smoke, there fire" is **vyapti**.
+:::
 
 **Pramana** = means of valid knowledge.
 
@@ -268,7 +296,15 @@ A fallacy is a bad argument that sounds good. You hear them every day:
 **Hetvabhasa** = false reason: **asiddha** (unproved: "the sky lotus is fragrant"), **viruddha** (proves the opposite: "sound is eternal because it is produced"), **anaikantika / savyabhichara** (goes with both: "the hill has fire because it can be known"), **satpratipaksha** (an equal counter-reason), **badhita** (against perception: "fire is cold").
 
 ::: check A friend says: "Don't listen to his plan for the exam; he failed once." Which fallacy?
-**Ad hominem.** The plan may still be good.
+**Idea.** What is attacked, the plan or the person?
+
+**Step 1.** Conclusion: the plan is bad. Reason: the person failed once.
+
+**Step 2.** The reason says nothing about the plan itself.
+
+**Answer.** **Ad hominem** ("against the person").
+
+**Remember.** Against the person: ad hominem. Against a twisted version of the plan: straw man. "Everybody does it": ad populum. "A famous man says so": appeal to authority.
 :::
 
 ## Six ways to know, in one morning
@@ -429,6 +465,12 @@ In the middle part: shaded means **No S are P** (E), × means **Some S are P** (
 
 ::: exam
 A, E, I, O and their contradiction; two-statement syllogisms; name of a pramana from an example; number of pramanas by school; order of the five steps; fallacies.
+:::
+
+::: shortcut
+- **Two negatives → no conclusion. Two "some" → no conclusion.** One negative → negative conclusion.
+- **Square:** A true → E false, I true, O false. A false → only O is sure (true).
+- **"Some" → draw both pictures.** Only what holds in all pictures follows.
 :::
 
 ::: mistake

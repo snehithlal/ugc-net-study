@@ -8,6 +8,13 @@ Both are right, and each can find every number alone. In a circuit, the first ac
 
 ## Words you need
 
+::: define Node, branch, loop and mesh
+Definition: A node is a point where two or more elements are joined. A branch is a path with one element between two nodes. A loop is any closed path. A mesh is a loop that contains no other loop inside.
+Explanation: With $B$ branches and $N$ nodes there are $N-1$ independent node equations and $B-N+1$ independent mesh equations.
+Simple example: Junctions, streets, round trips, and single blocks of houses.
+Scientific example: 6 branches, 4 nodes: 3 node equations, 3 mesh equations.
+:::
+
 - **Node:** a place where two or more parts meet. All points joined by plain wire are **one** node.
 - **Branch:** one part between two nodes.
 - **Loop:** any closed path. **Mesh:** a loop with no other loop inside it.
@@ -26,6 +33,13 @@ Nodal: $5-1=\mathbf4$. Mesh: $8-5+1=\mathbf4$. Equal work here.
 :::
 
 ## Nodal analysis in five steps
+
+::: define Nodal analysis
+Definition: Nodal analysis is a method that applies Kirchhoff's current law at each node except the reference node, to find the node voltages.
+Explanation: It works for **all** networks, planar or not. A voltage source between two nodes makes a **supernode**.
+Simple example: Count the traffic at each junction.
+Scientific example: Node $V$ joined to 10 V through 2 Ω and to ground through 3 Ω: $\dfrac{V-10}2+\dfrac V3=0$, so $V=6$ V.
+:::
 
 1. Mark all nodes. Choose one as **ground** (0 V). Pick the one with most connections.
 2. Name the others $V_1,V_2,\dots$
@@ -48,6 +62,13 @@ Nodal: $5-1=\mathbf4$. Mesh: $8-5+1=\mathbf4$. Equal work here.
 **Supernode.** A voltage source sits between two unknown nodes. We do not know its current. Draw a balloon round both nodes and write **one** KCL for the balloon. The second equation is the source itself: $V_1-V_2=V_S$.
 
 ## Mesh analysis in four steps
+
+::: define Mesh analysis
+Definition: Mesh analysis is a method that applies Kirchhoff's voltage law to each mesh of a planar network, to find the mesh currents.
+Explanation: It works only for **planar** networks. A current source between two meshes makes a **supermesh**.
+Simple example: Walk round each block and add the heights.
+Scientific example: A 10 V source with 2 Ω and 3 Ω in one mesh: $10-2I-3I=0$, so $I=2$ A.
+:::
 
 1. Give each mesh a current, all **clockwise**.
 2. Write KVL round each mesh. In a shared part, the current is the **difference** of the two mesh currents.
@@ -82,10 +103,24 @@ If there are only independent sources, you can write the matrix directly.
 The matrix is **symmetric** when there are no dependent sources.
 
 ::: check A circuit has many current sources and few nodes. Which method?
-**Nodal.** Current sources go directly into KCL, and few nodes means few equations. Many voltage sources and few meshes: use mesh.
+**Idea.** Count the equations of both methods and take the smaller number.
+
+- Nodal: $N-1$ equations, minus one for each voltage source.
+- Mesh: $B-N+1$ equations, minus one for each current source.
+
+**Answer.** **Nodal.** Current sources go directly into KCL, and few nodes mean few equations.
+
+**Remember.** Many **c**urrent sources, parallel → nodal. Many **v**oltage sources, series → mesh. Not planar → only nodal.
 :::
 
 ## Network elements
+
+::: define Active, passive, linear and bilateral elements
+Definition: An active element can deliver net energy to a circuit; a passive element cannot. An element is linear if its response is proportional to its excitation, and bilateral if it behaves the same in both directions of current.
+Explanation: R, L and C are passive, linear, bilateral. A source and a transistor are active. A diode is passive, non-linear, unilateral.
+Simple example: A person who earns, and one who only spends or saves.
+Scientific example: $v=5i$ is linear. $v=5i^2$ is not: double the current, four times the voltage.
+:::
 
 - **Active** parts give power (sources). **Passive** parts do not (R, L, C).
 - **Linear:** double the cause gives double the effect.
@@ -181,6 +216,12 @@ Mesh 1 has 20 V and 4 Ω. Mesh 2 has 6 Ω. Between them is a 2 A current source,
 
 ::: exam
 The number of equations, supernode and supermesh, star-delta of equal resistors, and short node-voltage problems.
+:::
+
+::: shortcut
+- **Equations:** nodes $N-1$, meshes $B-N+1$.
+- **Between two nodes only:** one equation, sum of currents = 0.
+- **Voltage source in series with R ↔ current source $\dfrac VR$ parallel to R.** Change the source and combine.
 :::
 
 ::: mistake

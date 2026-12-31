@@ -8,6 +8,13 @@ Walls are **isolation**. Roads are **metallisation**. The box is **packaging and
 
 ## Isolation: walls between devices
 
+::: define Device isolation
+Definition: Device isolation is the electrical separation of neighbouring devices on the same chip.
+Explanation: By a reverse biased junction, by thick oxide (**LOCOS**), or by a trench filled with oxide (**STI**).
+Simple example: Walls between the flats of a house.
+Scientific example: LOCOS loses area by the "bird's beak". STI does not, so it is used below 0.25 µm.
+:::
+
 **1. Junction isolation.** Each device sits in its own n-type island surrounded by p-type. The junction is kept **reverse biased**, so no current passes. Simple, but wastes area and adds capacitance. Used in bipolar ICs.
 
 **2. LOCOS** (LOCal Oxidation of Silicon). The active area is covered with **silicon nitride (Si₃N₄)**, which oxygen cannot pass. A thick **field oxide** grows only in the open places. A thin **pad oxide** under the nitride relieves stress. Oxygen creeps a little under the nitride edge and lifts it. The shape looks like a **bird's beak**, and it wastes space.
@@ -37,6 +44,13 @@ n-well CMOS in order:
 
 ## Metallisation: the roads
 
+::: define Metallisation
+Definition: Metallisation is the deposition and patterning of metal layers that connect the devices of a chip with each other and with the outside.
+Explanation: The metal needs low resistivity, good adhesion, and resistance against **electromigration**: the movement of metal atoms caused by the flow of electrons.
+Simple example: The roads between the houses of a town.
+Scientific example: Aluminium 2.7 µΩ·cm, copper 1.7 µΩ·cm. So copper wires are quicker and live longer.
+:::
+
 A good wiring metal has low resistance, sticks to SiO₂, makes ohmic contact, is easy to pattern, and lasts long.
 
 **Aluminium** ($\rho=2.7$ µΩ·cm) was used for decades. Two problems:
@@ -65,6 +79,13 @@ A good wiring metal has low resistance, sticks to SiO₂, makes ohmic contact, i
 
 ## Packaging: the box
 
+::: define Packaging
+Definition: Packaging is the enclosure of a chip in a housing that protects it, connects it electrically and leads away its heat.
+Explanation: Chip and pins are joined by **wire bonding** (gold or aluminium wires) or **flip chip** (solder balls).
+Simple example: The shell of a nut, with a door and a chimney.
+Scientific example: DIP for the hobby board, BGA with hundreds of balls for processors.
+:::
+
 1. **Wafer test:** probes check each die. Bad ones are marked.
 2. **Dicing:** the wafer is cut into dies with a diamond saw.
 3. **Die attach (die bonding):** the die is fixed to the package with epoxy or a gold-silicon **eutectic** (melts at 363 °C).
@@ -81,7 +102,19 @@ A good wiring metal has low resistance, sticks to SiO₂, makes ohmic contact, i
 Integration scale: SSI (≤ about 10 gates), MSI (to 100), LSI (to 10,000), VLSI (above).
 
 ::: check Why is a large chip much more expensive than two chips of half its size?
-Yield falls exponentially with area. One dust particle kills the whole large chip, but only one of the two small ones.
+**Formula.** Yield $Y=e^{-AD}$, with area $A$ and defect density $D$.
+
+**Example with numbers.** $D=0.5$ defects in 1 cm².
+
+**Step 1.** Chip of 1 cm²: $Y=e^{-0.5}=61\%$.
+
+**Step 2.** Chip of 2 cm²: $Y=e^{-1}=37\%$.
+
+**Step 3.** From the same area, 100 small chips give 61 good ones. The 50 large ones give only 18.
+
+**Answer.** The large chip costs **more than twice** as much, because one dust particle kills the whole of it.
+
+**Shortcut.** Double the area → **square** the yield: $0.61^2=0.37$.
 :::
 
 ## What the papers keep asking
@@ -132,6 +165,12 @@ Choose for: (a) an old bipolar IC, (b) a 1 µm CMOS chip, (c) a 65 nm CMOS chip,
 
 ::: exam
 "Bird's beak goes with LOCOS", copper against aluminium, electromigration, matching isolation methods, and the order of self-aligned gate steps.
+:::
+
+::: shortcut
+- **RC delay ∝ ρ × k.** Copper and low-k both help.
+- **Half the wire width and half the height: four times the resistance.**
+- **Yield:** area ×2 → square the yield.
 :::
 
 ::: mistake

@@ -8,6 +8,13 @@ It sounds impossible, but it is easy. You need only **four numbers**. You apply 
 
 ## The four variables
 
+::: define Two-port network
+Definition: A two-port network is an electrical network with two pairs of terminals, one used as input and one as output, described by two voltages and two currents.
+Explanation: Two of the four quantities are chosen as independent, the other two follow. This gives six sets of parameters. Both currents are counted **into** the box.
+Simple example: A black box with a door in front and a door at the back.
+Scientific example: Amplifiers, filters, transformers and transmission lines are two-ports.
+:::
+
 Left side (input): $V_1, I_1$. Right side (output): $V_2, I_2$. **Both currents are drawn entering the box.**
 
 Choose any two as "causes" and the other two become "effects". That is why there are several sets of parameters.
@@ -68,6 +75,13 @@ $$Y_{11}=Y_a+Y_c\qquad Y_{22}=Y_b+Y_c\qquad Y_{12}=Y_{21}=-Y_c$$
 
 ## Reciprocal and symmetrical
 
+::: define Reciprocal and symmetrical network
+Definition: A two-port is reciprocal if its transfer from port 1 to port 2 equals that from port 2 to port 1. It is symmetrical if its ports can be exchanged without changing the voltages and currents.
+Explanation: Reciprocal: $Z_{12}=Z_{21}$, $Y_{12}=Y_{21}$, $h_{12}=-h_{21}$, $AD-BC=1$. Symmetrical: $Z_{11}=Z_{22}$, $A=D$, $\Delta h=1$.
+Simple example: A road that is equally good both ways, and a dumbbell that looks the same from both sides.
+Scientific example: T network with arms 2, 3 and stem 4 Ω: $Z_{12}=Z_{21}=4$ (reciprocal), $Z_{11}=6\ne Z_{22}=7$ (not symmetrical).
+:::
+
 **Reciprocal:** exchange the source and the meter and the reading is the same. Every network of only R, L, C and transformers is reciprocal. With a transistor or dependent source it usually is not.
 
 **Symmetrical:** the two ends can be exchanged without any change.
@@ -109,7 +123,15 @@ If $\Delta Z=0$, the Y-parameters do not exist. For example, a single shunt resi
 Useful impedances: input impedance with load $Z_L$: $Z_{in}=Z_{11}-\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}$. **Image impedance** of a symmetrical network: $Z_0=\sqrt{B/C}=\sqrt{Z_{oc}Z_{sc}}$.
 
 ::: check At microwave frequencies people use S-parameters instead of Z or Y. Why?
-A true open or short is very hard to make at such frequencies, and it may make a transistor oscillate. **S-parameters** use matched loads and measure travelling waves.
+**Idea.** Z needs open ports, Y needs shorted ports. Is that possible at GHz?
+
+**Step 1.** An open end radiates and has a capacitance. A short wire has an inductance. Neither is exact.
+
+**Step 2.** A transistor with an open or shorted port may oscillate.
+
+**Answer.** **S-parameters** need only a **matched** load (50 Ω), and they measure waves, which is easy.
+
+**Remember.** $S_{11}$ = reflection at the input, $S_{21}$ = gain, $S_{12}$ = backward, $S_{22}$ = reflection at the output. Lossless: $|S_{11}|^2+|S_{21}|^2=1$. Reciprocal: $S_{12}=S_{21}$.
 :::
 
 ## The method, slowly
@@ -193,6 +215,13 @@ $h_{ie}=1$ kΩ, $h_{fe}=50$, $h_{re}$ and $h_{oe}$ are nearly zero, load 2 kΩ. 
 
 ::: exam
 The conditions "open or short" for h-parameters, reciprocity in each set, which set to add for which connection, and T-network numbers.
+:::
+
+::: shortcut
+- **Cascade → multiply ABCD. Series → add Z. Parallel → add Y.** Series-parallel → add h.
+- **T network:** $Z_{11}$ = left arm + stem, $Z_{12}$ = stem.
+- **π network:** $Y_{11}$ = left + top, $Y_{12}$ = −top.
+- **Reciprocal:** $AD-BC=1$.
 :::
 
 ::: mistake

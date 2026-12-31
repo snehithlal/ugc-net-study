@@ -8,6 +8,13 @@ Joseph Fourier, a French scientist studying heat around 1807, claimed that **eve
 
 ## Fourier series: for repeating signals
 
+::: define Fourier series
+Definition: The Fourier series is the representation of a periodic signal as a sum of sine and cosine waves whose frequencies are whole multiples of the fundamental frequency.
+Explanation: $x(t)=a_0+\sum(a_n\cos n\omega_0t+b_n\sin n\omega_0t)$. It exists if the **Dirichlet conditions** hold: absolutely integrable over a period, finite number of maxima, minima and jumps.
+Simple example: Any mixed colour can be made from a few basic colours.
+Scientific example: A square wave of ±5 V: $\dfrac{4\times5}\pi=6.37$ V fundamental, 2.12 V third, 1.27 V fifth harmonic.
+:::
+
 A signal with period $T$ and $\omega_0=2\pi/T$ is
 
 $$x(t)=a_0+\sum_{n=1}^\infty(a_n\cos n\omega_0t+b_n\sin n\omega_0t)$$
@@ -49,6 +56,13 @@ $$\frac{4A}\pi\left(\sin\omega_0t+\frac13\sin3\omega_0t+\frac15\sin5\omega_0t+\d
 
 ## Fourier transform: for signals that do not repeat
 
+::: define Fourier transform
+Definition: The Fourier transform represents a non-periodic signal as a continuous sum of complex exponentials of all frequencies. It gives the spectrum of the signal.
+Explanation: $X(\omega)=\displaystyle\int_{-\infty}^\infty x(t)e^{-j\omega t}dt$. It is the Laplace transform on the line $s=j\omega$, if that line lies in the ROC.
+Simple example: A prism splits white light into its colours.
+Scientific example: A pulse of height 1 and width 1 ms has the spectrum $\tau\,\text{sinc}(f\tau)$, with the first zero at $\dfrac1{1\text{ ms}}=1$ kHz.
+:::
+
 Let the period become infinite. The lines come closer until they form a smooth curve.
 
 $$X(\omega)=\int_{-\infty}^\infty x(t)e^{-j\omega t}dt\qquad x(t)=\frac1{2\pi}\int_{-\infty}^\infty X(\omega)e^{j\omega t}d\omega$$
@@ -68,6 +82,13 @@ $$X(\omega)=\int_{-\infty}^\infty x(t)e^{-j\omega t}dt\qquad x(t)=\frac1{2\pi}\i
 **The sinc shape** $\dfrac{\sin x}x$: the pulse of width $\tau$ has its first zero at $f=1/\tau$.
 
 ## Properties worth learning
+
+::: define Convolution
+Definition: The convolution of two signals is the integral of the product of one signal with the time-reversed and shifted copy of the other.
+Explanation: $y(t)=\displaystyle\int x(\tau)h(t-\tau)d\tau$. It gives the output of a linear time-invariant system from its **impulse response**. In frequency it becomes a simple product: $Y=XH$.
+Simple example: Every clap in a hall leaves an echo, and all echoes add up.
+Scientific example: Two equal rectangular pulses of width T give a **triangle** of width 2T.
+:::
 
 | Property | Time | Frequency |
 |---|---|---|
@@ -115,7 +136,15 @@ An $N$-point DFT needs $N^2$ multiplications; the FFT needs about $\frac N2\log_
 **Laplace or Fourier?** Put $s=j\omega$ in the Laplace transform and you get the Fourier transform, if the $j\omega$ axis is inside the ROC.
 
 ::: check You halve the width of a rectangular pulse. What happens to its spectrum?
-It becomes **twice as wide**: the first zero moves from $1/\tau$ to $2/\tau$. Its height at zero frequency becomes half, because the area is halved.
+**Idea.** The spectrum of a pulse of height $A$ and width $\tau$ is $A\tau\,\text{sinc}(f\tau)$.
+
+**Step 1.** *First zero.* It lies at $f=\dfrac1\tau$. With $\dfrac\tau2$ it moves to $\dfrac2\tau$: twice as wide.
+
+**Step 2.** *Height at $f=0$.* It is the area $A\tau$. Half the width, half the area.
+
+**Answer.** The spectrum becomes **twice as wide and half as high**.
+
+**Remember.** Short in time ↔ wide in frequency. As a rule: $x(at)\leftrightarrow\dfrac1{|a|}X\left(\dfrac fa\right)$.
 :::
 
 ## The method, slowly
@@ -201,6 +230,13 @@ Find the period of $\cos2t+\cos3t$.
 
 ::: exam
 Match pairs of signals and transforms, symmetry of the series, "time shift changes the phase only", and Parseval.
+:::
+
+::: shortcut
+- **Even → only cos (and $a_0$). Odd → only sin. Half wave symmetry → only odd harmonics.**
+- **$a_0$ = average.** Read it from the picture.
+- **Fall of the harmonics:** with jumps $\dfrac1n$, with corners $\dfrac1{n^2}$.
+- **Rectangle ↔ sinc, Gauss ↔ Gauss, impulse ↔ constant.**
 :::
 
 ::: mistake

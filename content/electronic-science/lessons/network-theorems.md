@@ -21,6 +21,13 @@ Imagine a sealed box with two terminals. Inside may be a messy circuit with many
 
 ## Superposition
 
+::: define Superposition theorem
+Definition: Superposition theorem: in a linear network with several independent sources, the voltage or current in any branch is the algebraic sum of those produced by each source acting alone.
+Explanation: "Alone" means: the other voltage sources are replaced by short circuits, the current sources by open circuits. **Dependent sources stay.** It holds for voltage and current, **not for power**, because power goes with the square.
+Simple example: Two people push a cart. The total push is the sum of both.
+Scientific example: Two sources alone give 2 A and 1 A in 5 Ω. Together 3 A and $3^2\times5=45$ W, not $20+5=25$ W.
+:::
+
 **In a linear circuit with several sources, find the effect of each source alone, then add.**
 
 While you study one source, switch the others off:
@@ -42,6 +49,13 @@ Superposition works for voltage and current. It does **not** work for power, bec
 :::
 
 ## Thevenin's theorem
+
+::: define Thevenin's theorem
+Definition: Thevenin's theorem: any linear two-terminal network can be replaced by a single voltage source in series with a single impedance.
+Explanation: The source $V_{TH}$ is the **open circuit voltage** at the terminals. The impedance $R_{TH}$ is seen from the terminals with all independent sources switched off.
+Simple example: The wall socket: you do not see the whole power station, only 230 V and a small inner resistance.
+Scientific example: 12 V, 4 Ω and 12 Ω as a divider: $V_{TH}=12\times\dfrac{12}{16}=9$ V and $R_{TH}=\dfrac{4\times12}{16}=3$ Ω.
+:::
 
 {{fig:thevenin}}
 
@@ -67,6 +81,13 @@ If the circuit has a **dependent source**, step 3 changes: use $R_{TH}=V_{oc}/I_
 
 ## Norton's theorem
 
+::: define Norton's theorem
+Definition: Norton's theorem: any linear two-terminal network can be replaced by a single current source in parallel with a single impedance.
+Explanation: The source $I_N$ is the **short circuit current**. The impedance is the same as Thevenin's: $I_N=\dfrac{V_{TH}}{R_{TH}}$.
+Simple example: The same shop, described by its flow of goods instead of its prices.
+Scientific example: For $V_{TH}=9$ V and $R_{TH}=3$ Ω: $I_N=3$ A beside 3 Ω.
+:::
+
 Same box, drawn differently: a **current source in parallel with a resistor**.
 
 $$I_N=I_{sc}=\frac{V_{TH}}{R_{TH}},\qquad R_N=R_{TH}$$
@@ -74,6 +95,13 @@ $$I_N=I_{sc}=\frac{V_{TH}}{R_{TH}},\qquad R_N=R_{TH}$$
 For the example above, $I_N=8/2.4=3.33$ A.
 
 ## Maximum power transfer
+
+::: define Maximum power transfer theorem
+Definition: Maximum power transfer theorem: a source delivers maximum power to a load when the load impedance is the complex conjugate of the source impedance. For DC this means equal resistances.
+Explanation: $P_{max}=\dfrac{V_{TH}^2}{4R_{TH}}$. The efficiency is then only **50%**. So it is used in communication, not in power supply.
+Simple example: A gear that is neither too light nor too heavy.
+Scientific example: $Z_{TH}=50+j20$ Ω needs $Z_L=50-j20$ Ω.
+:::
 
 How big should the load be to receive the most power?
 
@@ -100,6 +128,13 @@ At this point the **efficiency is only 50%**, because the source resistance wast
 :::
 
 ## Other theorems you should recognise
+
+::: define Reciprocity theorem
+Definition: Reciprocity theorem: in a linear, bilateral network with a single source, the ratio of response to excitation stays the same when the positions of source and response are exchanged.
+Explanation: It needs passive, bilateral elements. Dependent sources or diodes break it. In two-port language: $Z_{12}=Z_{21}$.
+Simple example: If I can see your eyes in the mirror, you can see mine.
+Scientific example: 10 V in branch 1 give 2 A in branch 3. Then 10 V in branch 3 give 2 A in branch 1.
+:::
 
 - **Reciprocity:** swap the source and the ammeter, and the reading stays the same. Needs a linear, bilateral network with one independent source and no dependent sources.
 - **Millman:** several voltage sources with series resistors, all in parallel: $V=\dfrac{\sum V_k/R_k}{\sum 1/R_k}$.
@@ -185,6 +220,13 @@ $I=20/17.9=1.118$ A. $P=1.118^2\times10=\mathbf{12.5\ W}$. Less than in (a), bec
 ## Also asked in the exam
 
 **Symmetry and reciprocity** are often mixed up. Reciprocal: $Z_{12}=Z_{21}$. Symmetrical: $Z_{11}=Z_{22}$.
+
+::: shortcut
+- **$R_{TH}=\dfrac{V_{oc}}{I_{sc}}$**: works always, also with dependent sources.
+- **Millman:** $V=\dfrac{\sum V_kG_k}{\sum G_k}$ for many branches between two nodes.
+- **Maximum power:** half the open voltage on the load, 50% efficiency.
+- **Star → delta, equal arms:** ×3. Delta → star: ÷3.
+:::
 
 ::: mistake
 - **Leaving the load connected** while finding $V_{TH}$ or $R_{TH}$.

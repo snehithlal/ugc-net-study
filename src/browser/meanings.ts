@@ -7,12 +7,13 @@ import { $, $$, closest, escapeHtml, lessonUrl, maybe } from './dom.ts';
 
 const PHONE = 640; // px
 const GAP = 8;
+const MOST_LETTERS = 9;
 
 /** The TeX that a drawn formula was made from. */
 const texOf = (formula: HTMLElement) =>
   $$('annotation', formula)
     .map((element) => element.textContent)
-    .join(' \\quad ');
+    .join(' , ');
 /** The lesson that a word or formula belongs to. It decides what a letter means. */
 const lessonOf = (element: HTMLElement) =>
   element.closest<HTMLElement>('[data-topic-of]')?.dataset.topicOf ??
@@ -26,15 +27,33 @@ function wordHtml(word: HTMLElement): string {
   return `<b>${escapeHtml(name[0].toUpperCase() + name.slice(1))}</b><p>${escapeHtml(meaning)}</p>${link}`;
 }
 
-async function formulaHtml(formula: HTMLElement): Promise<string> {
+/** One row for each letter of the formulas, for example "R: resistance, in ohms". */
+async function letterRows(tex: string, slug: string, limit = Infinity): Promise<string> {
   const { units, meanings, drawn } = await loadMeanings();
-  const slug = lessonOf(formula);
-  const { found } = explainFormula(texOf(formula), [meanings[slug], meanings[units[slug]], meanings.all]);
-  const rows = found.map(({ symbols, meaning }) => {
-    const signs = symbols.map((symbol) => drawn[symbol] ?? numbered(symbol, drawn)).join(', ');
-    return `<div><dt>${signs}</dt><dd>${meaning}</dd></div>`;
-  });
-  return rows.length ? `<b>What the letters mean</b><dl class="symbols">${rows.join('')}</dl>` : '';
+  const { found } = explainFormula(tex, [meanings[slug], meanings[units[slug]], meanings.all]);
+  return found
+    .slice(0, limit)
+    .map(({ symbols, meaning }) => {
+      const signs = symbols.map((symbol) => drawn[symbol] ?? numbered(symbol, drawn)).join(', ');
+      return `<div><dt>${signs}</dt><dd>${meaning}</dd></div>`;
+    })
+    .join('');
+}
+
+async function formulaHtml(formula: HTMLElement): Promise<string> {
+  const rows = await letterRows(texOf(formula), lessonOf(formula));
+  return rows && `<b>What the letters mean</b><dl class="symbols">${rows}</dl>`;
+}
+
+/** Below the steps of a solution: the letters of its formulas. */
+async function listLettersIn(card: HTMLElement) {
+  const tex = $$('.sol ol, .sol > p', card).map(texOf).filter(Boolean).join(' , ');
+  const rows = /[=\\]/.test(tex) ? await letterRows(tex, card.dataset.topicOf!, MOST_LETTERS) : '';
+  if (rows)
+    $('.ans', card).insertAdjacentHTML(
+      'afterend',
+      `<div class="letters"><b>What the letters mean</b><dl>${rows}</dl></div>`,
+    );
 }
 
 /** R_12 has no drawing of its own: draw R and write the number below. */
@@ -52,6 +71,7 @@ export async function markWordsIn(card: HTMLElement) {
     markWords ??= makeWordMarker(words, units);
     for (const text of $$('.ask, .idea, .sol ol, .sol > p:not(.fine)', card))
       text.innerHTML = markWords(text.innerHTML, card.dataset.topicOf!);
+    await listLettersIn(card);
   } catch {
     delete card.dataset.marked; // no connection: try again with the next tap
   }

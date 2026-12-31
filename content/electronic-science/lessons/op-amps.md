@@ -20,6 +20,13 @@ Voltage gain in dB $=20\log_{10}(V_o/V_i)$. So 10 times is 20 dB, 100 times is 4
 
 ## Ideal and real op-amps
 
+::: define Operational amplifier
+Definition: An operational amplifier (op-amp) is a directly coupled amplifier with very high gain, a differential input, and usually a single output.
+Explanation: Ideal: infinite gain, input resistance, bandwidth, CMRR and slew rate; zero output resistance and offset. $V_o=A(V_+-V_-)$.
+Simple example: A very strong judge: the smallest difference decides.
+Scientific example: $A=10^5$: to give 10 V, only 0.1 mV difference is needed.
+:::
+
 | Property | Ideal | Typical 741 |
 |---|---|---|
 | Open-loop gain | infinite | about $2\times10^5$ (106 dB) |
@@ -30,6 +37,13 @@ Voltage gain in dB $=20\log_{10}(V_o/V_i)$. So 10 times is 20 dB, 100 times is 4
 | Slew rate | infinite | 0.5 V/µs |
 
 ## Two golden rules
+
+::: define Virtual ground
+Definition: A virtual ground is a point of a circuit that is held at zero volts by feedback, although it is not connected to ground.
+Explanation: Because of the huge gain $V_+\approx V_-$ (**virtual short**), as long as there is negative feedback and no saturation. No current flows into the inputs.
+Simple example: A scale that a quick hand always keeps level.
+Scientific example: Inverting amplifier: the minus input is at 0 V, so $I=\dfrac{V_{in}}{R_1}$ flows on through $R_f$.
+:::
 
 These hold when there is **negative feedback** and the output is not stuck at the supply:
 
@@ -105,6 +119,13 @@ $$V_o=\left(1+\frac{R_f}{R_1}\right)V_{in}$$
 :::
 
 ## Limits of a real op-amp
+
+::: define Slew rate
+Definition: The slew rate is the maximum rate at which the output voltage of an op-amp can change, usually given in volts per microsecond.
+Explanation: $SR=\dfrac{dV_o}{dt}\Big|_{max}$. A sine needs $2\pi fV_p\le SR$. It is a **large signal** limit; the gain-bandwidth product is the small signal limit.
+Simple example: However hard you press, the car has a top acceleration.
+Scientific example: 741 (0.5 V/µs) and 10 V peak: $f_{max}=\dfrac{0.5\times10^6}{2\pi\times10}=7.96$ kHz.
+:::
 
 **Slew rate (SR):** the fastest the output can move, in V/µs. For an undistorted sine wave of peak $V_p$:
 
@@ -190,6 +211,13 @@ Input offset voltage 2 mV, gain (non-inverting) 101, bias current difference 20 
 ## Also asked in the exam
 
 **Total output offset:** $\left(1+\frac{R_F}{R_1}\right)V_{io}+R_FI_B$. **Stages:** differential (balanced output), differential (one output), level shifter, push-pull. **Log amplifier** = current-to-voltage converter with a transistor. **Voltage-to-current converter:** testing LEDs and Zeners.
+
+::: shortcut
+- **Inverting $-\dfrac{R_f}{R_1}$, non-inverting $1+\dfrac{R_f}{R_1}$.** The second is always 1 more.
+- **Gain × bandwidth = constant.** 1 MHz and gain 100: 10 kHz.
+- **Is the output above the supply?** Then it is saturated: write ±13 V, not 50 V.
+- **C in the feedback: integrator. C at the input: differentiator.**
+:::
 
 ::: mistake
 - **Using the golden rules for a comparator.** With no negative feedback the inputs need not be equal.

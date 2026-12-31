@@ -10,6 +10,13 @@ But there is a limit. If you shrink a door to one centimetre, the furniture no l
 
 ## Moore's law
 
+::: define Moore's law
+Definition: Moore's law is the observation that the number of transistors on a chip doubles about every two years.
+Explanation: It is not a law of nature but a rule of industry, from Gordon Moore (1965).
+Simple example: A sheet of paper folded again and again.
+Scientific example: 1971: 2300 transistors (Intel 4004). Today: more than 50 billion.
+:::
+
 In 1965 Gordon Moore, later a founder of Intel, noticed that the number of transistors on a chip **doubles about every two years** (he first said every year). It is an observation, not a law of physics.
 
 ::: example doubling
@@ -25,6 +32,13 @@ In 1965 Gordon Moore, later a founder of Intel, noticed that the number of trans
 :::
 
 ## Constant field scaling (Dennard scaling)
+
+::: define Scaling
+Definition: Scaling is the systematic reduction of all dimensions of a MOSFET by a common factor S.
+Explanation: With **constant field** the voltages also shrink by S. Then current goes down by S, delay by S, power of each gate by S², and power for each area stays the same.
+Simple example: A photo made smaller: everything keeps its proportion.
+Scientific example: $S=2$: four times as many gates on the same area, each twice as fast, at the same heat.
+:::
 
 Divide all sizes **and** all voltages by the same factor $S$ ($S>1$, typically 1.4). Multiply the doping by $S$. The electric field inside stays the same, so the transistor works in the same way, only smaller.
 
@@ -61,10 +75,27 @@ In practice, the supply voltage was often kept the same (5 V for many years), so
 So constant voltage gives more speed, but the heat and the field become dangerous. Real chips used something in between: **general scaling**, with sizes divided by $S$ and voltages by $U$.
 
 ::: check Why did processor clock speeds stop rising near 4 GHz in about 2005?
-Voltages could not be reduced any more, because $V_T$ cannot fall without a large leakage. So power density began to rise, and the chip could not be cooled. Designers turned to many cores.
+**Idea.** Follow the power: $P=CV^2f$ and leakage.
+
+**Step 1.** As long as $V$ fell with the size, the power for each area stayed the same (Dennard scaling).
+
+**Step 2.** To lower $V$, $V_T$ must also fall. But every 60 to 100 mV less in $V_T$ makes the leakage **10 times** larger.
+
+**Step 3.** So $V$ stopped near 1 V. More $f$ now meant more heat: about 100 W/cm², the limit of cooling.
+
+**Answer.** The **power wall**. Designers turned to several cores instead of higher clocks.
+
+**Remember.** Constant field scaling: power density stays 1. Constant **voltage** scaling: it grows with $S^3$.
 :::
 
 ## The bad news: short channel effects
+
+::: define Short channel effect
+Definition: Short channel effects are the changes in the behaviour of a MOSFET that appear when its channel length is comparable to the depletion widths of source and drain.
+Explanation: Threshold falls, **DIBL**, velocity saturation, hot carriers, punch-through, larger leakage.
+Simple example: In a very short corridor you hear the neighbours.
+Scientific example: DIBL of 100 mV/V: 1 V more at the drain lowers the threshold by 0.1 V, and the leakage grows more than ten times.
+:::
 
 When $L$ becomes close to the depletion widths of source and drain, the gate loses full control.
 
@@ -181,6 +212,11 @@ A chip has 2 billion transistors. How many has its follower after 6 years by Moo
 
 ::: exam
 Tables of scaling ("what happens to delay, power, power density"), Moore's law, DIBL, and the reason for high-k. Recent papers also asked about process nodes.
+:::
+
+::: shortcut
+- **Constant field, factor S:** divided by S: size, voltage, current, capacitance, delay. By S²: power of a gate, area. Multiplied by S: doping. Unchanged: field, power density.
+- **0.7 rule.** Each new generation: lines × 0.7 → area × 0.5.
 :::
 
 ::: mistake

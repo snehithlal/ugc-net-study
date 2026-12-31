@@ -8,6 +8,13 @@ An electromagnetic wave is like this. At each place E grows and falls, H grows a
 
 ## A uniform plane wave
 
+::: define Uniform plane wave
+Definition: A uniform plane wave is an electromagnetic wave whose electric and magnetic fields have the same value and phase everywhere on a plane at right angles to the direction of travel.
+Explanation: $\vec E\perp\vec H\perp$ direction (**TEM**). $\dfrac EH=\eta=\sqrt{\dfrac\mu\varepsilon}$, in free space 377 Ω. $v=\dfrac c{\sqrt{\mu_r\varepsilon_r}}$.
+Simple example: Wide, straight sea waves far from the shore.
+Scientific example: $\varepsilon_r=4$: $v=1.5\times10^8$ m/s, $\eta=188.5$ Ω, wavelength half.
+:::
+
 - E, H and the direction of travel are all **perpendicular** to each other (**TEM**).
 - $\vec E\times\vec H$ points in the direction of travel.
 - In a lossless medium E and H are **in phase**.
@@ -53,6 +60,13 @@ The general formula: $\beta=\omega\sqrt{\dfrac{\mu\varepsilon}2\left[\sqrt{1+\le
 
 ## Skin depth
 
+::: define Skin depth
+Definition: The skin depth is the distance into a conductor at which the amplitude of the wave has fallen to 1/e (36.8%) of its value at the surface.
+Explanation: $\delta=\dfrac1{\sqrt{\pi f\mu\sigma}}$. High frequency current flows only near the surface: **skin effect**.
+Simple example: Sunlight in muddy water: only the top is bright.
+Scientific example: Copper: 9.3 mm at 50 Hz, 66 µm at 1 MHz, 2 µm at 1 GHz.
+:::
+
 $$\delta=\frac1\alpha=\frac{1}{\sqrt{\pi f\mu\sigma}}$$
 
 It is the depth at which the wave has fallen to **37%** ($1/e$). After $5\delta$ almost nothing is left.
@@ -78,6 +92,13 @@ What follows from this:
 
 ## Reflection at a boundary (straight on)
 
+::: define Reflection coefficient
+Definition: The reflection coefficient is the ratio of the amplitude of the reflected wave to that of the incident wave at a boundary.
+Explanation: $\Gamma=\dfrac{\eta_2-\eta_1}{\eta_2+\eta_1}$, transmission $T=1+\Gamma=\dfrac{2\eta_2}{\eta_2+\eta_1}$. Reflected **power**: $|\Gamma|^2$.
+Simple example: A ball against a curtain, a wooden wall, a stone wall.
+Scientific example: Air to a perfect conductor: $\eta_2=0$, $\Gamma=-1$: everything comes back.
+:::
+
 $$\Gamma=\frac{\eta_2-\eta_1}{\eta_2+\eta_1}\qquad T=1+\Gamma=\frac{2\eta_2}{\eta_2+\eta_1}$$
 
 For two non-magnetic dielectrics: $\Gamma=\dfrac{\sqrt{\varepsilon_1}-\sqrt{\varepsilon_2}}{\sqrt{\varepsilon_1}+\sqrt{\varepsilon_2}}$. Reflected power $=|\Gamma|^2$. A **perfect conductor**: $\Gamma=-1$, everything returns and a **standing wave** appears.
@@ -98,12 +119,29 @@ For two non-magnetic dielectrics: $\Gamma=\dfrac{\sqrt{\varepsilon_1}-\sqrt{\var
 
 ## Two speeds
 
+::: define Phase velocity and group velocity
+Definition: The phase velocity is the speed of a point of constant phase of a single frequency. The group velocity is the speed of the envelope of a group of waves, and so of the energy and the information.
+Explanation: $v_p=\dfrac\omega\beta$ and $v_g=\dfrac{d\omega}{d\beta}$. If they differ, the medium is **dispersive**.
+Simple example: A caterpillar: the waves on its back run faster than the animal.
+Scientific example: In a hollow waveguide $v_pv_g=c^2$.
+:::
+
 - **Phase velocity** $v_p=\omega/\beta$: speed of a point of constant phase.
 - **Group velocity** $v_g=d\omega/d\beta$: speed of energy and information.
 - If $v_p$ changes with frequency the medium is **dispersive**, and pulses spread. A good conductor is dispersive.
 
 ::: check A wave has $E=5\hat x$ and travels in +z. In which direction is H?
-**+y**, because $\hat x\times\hat y=\hat z$.
+**Idea.** The three directions belong together: $\hat E\times\hat H=\hat k$ (direction of travel).
+
+**Step 1.** $\hat x\times\ ?=\hat z$.
+
+**Step 2.** The circle x → y → z → x gives $\hat x\times\hat y=\hat z$.
+
+[[H points to +y]]
+
+**Step 3.** *Its size in air:* $H=\dfrac E\eta=\dfrac5{377}=13.3$ mA/m.
+
+**Shortcut.** $\hat H=\hat k\times\hat E$. For a wave to **−z**: H points to −y.
 :::
 
 ## The method, slowly
@@ -176,6 +214,13 @@ A **perfect dielectric** is lossless, isotropic and homogeneous.
 
 ::: exam
 Free-space impedance, skin depth and its $1/\sqrt f$ rule, matching $\beta$ for each medium, conductor or dielectric test.
+:::
+
+::: shortcut
+- **ε_r = 4 → speed ½, wavelength ½, η ½. ε_r = 9 → ⅓.** Take the root.
+- **Read the wave:** $\cos(\omega t-\beta z)$ goes to +z, $\cos(\omega t+\beta z)$ to −z. $v=\dfrac\omega\beta$.
+- **Skin depth:** f ×100 → δ ÷10.
+- **After 5δ practically nothing is left** (0.7%).
 :::
 
 ::: mistake

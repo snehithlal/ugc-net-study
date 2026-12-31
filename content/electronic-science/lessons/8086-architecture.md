@@ -8,6 +8,13 @@ Then in 1981 IBM chose its cheaper brother, the 8088, for a small machine called
 
 ## The big idea
 
+::: define Microprocessor
+Definition: A microprocessor is a central processing unit on a single chip that fetches, decodes and executes instructions.
+Explanation: The 8086: **16-bit** data bus and ALU, **20-bit** address bus ($2^{20}=1$ MB), 40 pins, 5 to 10 MHz.
+Simple example: A clerk who reads one order after another and does it.
+Scientific example: $2^{16}=64$K input/output ports.
+:::
+
 ::: idea
 The 8086 is a **16-bit** processor: its registers hold 16 bits. But its memory is 1 MB, which needs a **20-bit** address. How can a 16-bit register point to a 20-bit place?
 
@@ -19,6 +26,13 @@ One hex digit is 4 bits, so 16 bits are 4 hex digits and 20 bits are 5. A = 10, 
 :::
 
 ## Two units working together
+
+::: define Pipelining
+Definition: Pipelining is the overlapping of the fetching of the next instructions with the execution of the present one.
+Explanation: The **BIU** fetches into a queue of **6 bytes** (8088: 4 bytes), while the **EU** executes. A jump empties the queue.
+Simple example: One washes the plates while the other dries the earlier ones.
+Scientific example: The queue is a FIFO.
+:::
 
 - **BIU (Bus Interface Unit):** fetches instructions and data. It has the segment registers, the instruction pointer (IP), the address adder and a **6-byte queue**.
 - **EU (Execution Unit):** decodes and executes. It has the ALU, the general registers and the flags.
@@ -59,6 +73,13 @@ The **8088** has the same inside, but an 8-bit data bus and a **4-byte** queue.
 
 ## Physical address
 
+::: define Physical address
+Definition: The physical address is the actual 20-bit address on the address bus. It is formed from a 16-bit segment and a 16-bit offset.
+Explanation: $\text{PA}=\text{segment}\times10H+\text{offset}$. A segment has 64 KB.
+Simple example: Street and house number.
+Scientific example: CS = 2000H, IP = 1234H: $20000H+1234H=21234H$.
+:::
+
 $$\text{Physical address}=\text{Segment}\times10H+\text{Offset}$$
 
 {{fig:segment-offset}}
@@ -95,6 +116,13 @@ Add 7FH + 01H in 8 bits. The result is 80H.
 :::
 
 ## Addressing modes
+
+::: define Addressing mode
+Definition: The addressing mode is the way in which an instruction tells where its operand is.
+Explanation: Immediate `MOV AX,5`; register `MOV AX,BX`; direct `MOV AX,[1234H]`; register indirect `MOV AX,[BX]`; based indexed `MOV AX,[BX+SI]`.
+Simple example: "Take five rupees", "take what Ravi has", "take what is in locker 12".
+Scientific example: BP uses the **stack** segment by default, BX, SI and DI the data segment.
+:::
 
 | Mode | Example | Where is the data? |
 |---|---|---|
@@ -174,6 +202,13 @@ The physical address is 12345H. The segment register holds 1200H. What is the of
 **Segment override prefix:** `MOV AX, ES:[BX]` uses ES in place of the usual DS. It works for data. It does **not** work for jumps (always CS), for PUSH and POP (always SS) and for the destination of string instructions (always ES).
 
 **Two registers that are mixed up:** the **program counter** (in the 8086: IP) holds the *address* of the next instruction. The **instruction register** holds the *binary code* of the instruction that is being carried out.
+
+::: shortcut
+- **Physical address:** put a 0 behind the segment, add the offset. 1234H:0010H → 12340 + 0010 = 12350H.
+- **Last address of a segment:** start + FFFFH.
+- **20 lines → 1 MB, 16 lines → 64 KB.**
+- **BP, SP → stack segment. IP → code. DI in string orders → extra.**
+:::
 
 ::: mistake
 - **"The queue is 8 bytes."** It is 6 in the 8086 and 4 in the 8088.

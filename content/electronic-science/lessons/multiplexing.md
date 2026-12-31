@@ -12,6 +12,13 @@ Your phone company has just one room, the air, and has used all three: 1G corner
 
 ## Multiplexing: many signals, one path
 
+::: define Multiplexing
+Definition: Multiplexing is the simultaneous transmission of several signals over one common channel.
+Explanation: **FDM:** different frequencies, with guard bands. **TDM:** different time slots, with synchronisation. **CDM:** different codes.
+Simple example: Several lanes, taking turns, or several languages in one room.
+Scientific example: E1: 32 slots × 64 kbit/s = 2.048 Mbit/s. T1: $(24\times8+1)\times8000=1.544$ Mbit/s.
+:::
+
 {{fig:fdm-tdm}}
 
 **FDM**
@@ -67,6 +74,13 @@ Voice: 8000 samples/s × 8 bits = 64 kbit/s (**DS0**). A frame lasts $1/8000=125
 
 ## Spread spectrum and CDMA
 
+::: define Spread spectrum
+Definition: Spread spectrum is a transmission in which the signal occupies a much larger bandwidth than the data need, by means of a code that is independent of the data.
+Explanation: **Processing gain** = chip rate ÷ bit rate. Hard to jam, hard to hear.
+Simple example: A secret divided among a hundred messengers.
+Scientific example: 1.2288 Mchip/s and 9.6 kbit/s: 128 = 21 dB.
+:::
+
 Spread the signal over a much wider band than it needs.
 
 - **DSSS (direct sequence):** multiply each bit by a fast **chip** code.
@@ -108,7 +122,15 @@ Users simply try. If two speak together: **collision**.
 **OFDM:** splits a fast stream over many slow, **orthogonal** carriers. Resists multipath; made with **IFFT/FFT**; a **cyclic prefix** removes ISI. Weak point: high peak-to-average power.
 
 ::: check GSM: 200 kHz carriers, each shared by 8 users in turns. Which methods are used?
-**FDMA and TDMA** together.
+**Idea.** Translate each part of the sentence.
+
+**Step 1.** "200 kHz carriers" = different **frequencies** → FDMA.
+
+**Step 2.** "8 users in turns" = different **times** → TDMA.
+
+**Answer.** **FDMA and TDMA** together.
+
+**Shortcut.** 25 MHz ÷ 200 kHz = 125 carriers (124 used). × 8 = about 1000 channels. 3G: CDMA. 4G and 5G: OFDMA.
 :::
 
 ## Also asked in the exam
@@ -117,6 +139,12 @@ Users simply try. If two speak together: **collision**.
 
 ::: exam
 T1 and E1 numbers, matching method to generation, near-far problem, ALOHA values, "guard bands ↔ FDM, sync ↔ TDM".
+:::
+
+::: shortcut
+- **E1:** 32 × 64k = 2.048 Mbit/s. **T1:** 1.544 Mbit/s.
+- **TDM rate:** channels × $f_s$ × bits.
+- **FDM:** n channels, $n-1$ guard bands.
 :::
 
 ::: mistake

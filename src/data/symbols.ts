@@ -1,7 +1,7 @@
 // The meaning of each letter in the formulas: symbols.txt
 import katex from 'katex';
 import { explainFormula, tidySymbol, type SymbolTable } from '../lib/symbols.ts';
-import { inline } from '../lib/markdown.ts';
+import { DRAWN_AS, inline } from '../lib/markdown.ts';
 import { readIfThere } from './files.ts';
 import { unitOfTopic, units } from './syllabus.ts';
 
@@ -34,17 +34,6 @@ export const symbolScopes = (slug: string) => [
   symbolTable.all,
 ];
 export const explain = (tex: string, slug: string) => explainFormula(tex, symbolScopes(slug));
-
-/** Symbols that cannot be drawn alone. */
-const DRAWN_AS: Record<string, string> = {
-  'e^': 'e',
-  '^*': 'x^*',
-  '^T': 'A^T',
-  '\\times\\vec': '\\times',
-  '\\bar': '\\bar A',
-  '\\overline': '\\overline{A}',
-  '\\dot': '\\dot x',
-};
 
 /** What the browser needs: the meanings, and each symbol already drawn. */
 export function symbolsForBrowser() {

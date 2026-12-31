@@ -8,11 +8,25 @@ In 1948 Claude Shannon turned this feeling into mathematics. **A rare event carr
 
 ## Information
 
+::: define Information
+Definition: The information of a message is the logarithm of the inverse of its probability. With base 2 its unit is the bit.
+Explanation: $I=\log_2\dfrac1p$. A certain message carries none, a rare one much. Independent messages: information **adds**.
+Simple example: "The sun rose today" tells nothing. "It snowed in Chennai" tells much.
+Scientific example: $p=\dfrac18$: 3 bits.
+:::
+
 $$I=\log_2\frac1p\text{ bits}$$
 
 $p=1$: 0 bits. $p=1/2$: 1 bit (a coin). $p=1/8$: 3 bits. For independent events, information adds.
 
 ## Entropy: average information
+
+::: define Entropy
+Definition: The entropy of a source is the average information for each symbol.
+Explanation: $H=-\sum p_i\log_2p_i$. Largest, $\log_2M$, when all symbols are equally likely.
+Simple example: How surprised you are on average.
+Scientific example: A fair coin: 1 bit. A coin with 0.9 and 0.1: 0.47 bit.
+:::
 
 $$H=\sum p_i\log_2\frac1{p_i}\text{ bits/symbol}$$
 
@@ -38,6 +52,13 @@ $$H=\sum p_i\log_2\frac1{p_i}\text{ bits/symbol}$$
 
 ## Source coding: remove the extra
 
+::: define Source coding
+Definition: Source coding is the representation of the symbols of a source by code words so that the average length is as small as possible.
+Explanation: **Shannon's first theorem:** $L\ge H$. Efficiency $\dfrac HL$. **Kraft:** $\sum2^{-l_i}\le1$ for prefix codes.
+Simple example: Short names for people you call often.
+Scientific example: Probabilities ½, ¼, ⅛, ⅛: lengths 1, 2, 3, 3; $L=H=1.75$: 100%.
+:::
+
 Give **short** codes to frequent symbols, as Morse gave "E" one dot.
 
 $$L=\sum p_il_i\ge H\qquad\eta=\frac HL\qquad\text{redundancy}=1-\eta$$
@@ -54,6 +75,13 @@ $$L=\sum p_il_i\ge H\qquad\eta=\frac HL\qquad\text{redundancy}=1-\eta$$
 For the example: codes 0, 10, 110, 111. $L=\frac12+\frac24+\frac38+\frac38=1.75=H$, so $\eta=100\%$. No code is the beginning of another: a **prefix code**. Also: Shannon-Fano (from the top down), LZW (ZIP files).
 
 ## Channel capacity
+
+::: define Channel capacity
+Definition: The channel capacity is the greatest rate at which information can be sent over a channel with an arbitrarily small probability of error.
+Explanation: **Shannon-Hartley:** $C=B\log_2(1+S/N)$. For endless bandwidth $C=1.44\dfrac S{N_0}$.
+Simple example: The width of a road decides how many cars pass without accidents.
+Scientific example: 1 MHz and S/N = 15: $10^6\times4=4$ Mbit/s.
+:::
 
 **Shannon-Hartley:**
 
@@ -91,7 +119,15 @@ $$C_\infty=1.44\frac S{N_0}\qquad\text{Shannon limit: }E_b/N_0=-1.6\text{ dB}$$
 - **Binary erasure channel:** $C=1-p$.
 
 ::: check A die has eight faces that are all equally likely. How many bits does one throw give?
-$\log_28=\mathbf3$.
+**Formula.** $H=\log_2M$ for $M$ equally likely results.
+
+**Step 1.** $M=8$.
+
+**Step 2.** 2 to which power is 8? $2^3=8$.
+
+[[3 bits]]
+
+**Shortcut.** Equal chances → only count the yes-or-no questions: 8 → 4 → 2 → 1. Three. An ordinary die with 6 faces: $\log_26=2.58$ bits.
 :::
 
 ## The method, slowly
@@ -148,6 +184,13 @@ We want 10 kbit/s through 2 kHz.
 
 ::: exam
 Entropy of short lists, $\log_2M$, capacity with S/N in dB, Huffman average length and efficiency.
+:::
+
+::: shortcut
+- **M equal symbols → log₂M.** 16 → 4 bits.
+- **Rate = symbols per second × H.**
+- **S/N in dB → number first!** 30 dB = 1000 → $\log_2 1001\approx10$. 3 kHz: 30 kbit/s.
+- **Large S/N:** $C\approx\dfrac{B\times\text{SNR in dB}}3$.
 :::
 
 ::: mistake

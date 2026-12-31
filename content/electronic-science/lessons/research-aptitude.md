@@ -32,7 +32,17 @@ Research is only **careful curiosity**. The long words describe simple steps, an
 :::
 
 ::: check Why did you keep the same pot and the same fire?
-If you change three things at once, you never know **which one** helped. Keeping the others the same is called **control**.
+**Idea.** You want to know whether **one** thing (for example the salt) made the difference.
+
+**Step 1.** The thing you change: **independent** variable.
+
+**Step 2.** The thing you measure: **dependent** variable.
+
+**Step 3.** All other things (pot, fire) are held the same: **controlled** variables.
+
+**Answer.** If three things change together, nobody knows which one helped. This is called **control**.
+
+**Remember.** I change the **I**ndependent, I measure the **D**ependent.
 :::
 
 **Variables in the kitchen.** The water is what **you change**: the **independent** variable. The softness of the rice is what you **observe**: the **dependent** variable. If the gas flame was also stronger today, it disturbs your result: a **confounding** (extraneous) variable.
@@ -73,6 +83,13 @@ A teacher wants to know if pupils learn more words with pictures. One class gets
 **Numbers or words?** "72% are happy" is **quantitative** (quantity = how many). "Tell me about your happiest day" is **qualitative** (quality = how is it). The first asks many people a little, the second asks few people a lot.
 
 ## Kinds of research
+
+::: define Research
+Definition: Research is a systematic, controlled and objective investigation that aims to find new knowledge or to test existing knowledge.
+Explanation: By aim: **fundamental** (knowledge itself), **applied** (a practical problem), **action** (one's own classroom or work, at once). By method: historical, descriptive, experimental, ex post facto.
+Simple example: A child who tries which stones float, and writes it down.
+Scientific example: Why do electrons tunnel? Fundamental. A better solar cell? Applied. A teacher tries a new seating plan in her class? Action.
+:::
 
 **By purpose**
 
@@ -115,6 +132,13 @@ A teacher wants to know if pupils learn more words with pictures. One class gets
 
 ## The steps
 
+::: define Hypothesis
+Definition: A hypothesis is a testable statement about the expected relation between two or more variables.
+Explanation: The **null hypothesis** ($H_0$) says "no difference". **Type I** error: rejecting a true $H_0$. **Type II** error: accepting a false $H_0$. The level of significance α is the probability of a Type I error.
+Simple example: "The accused is innocent" is $H_0$. Punishing an innocent person is Type I, freeing a guilty one Type II.
+Scientific example: $H_0$: "Videos make no difference to marks." With α = 0.05 we accept a 5% risk of seeing a difference that is not there.
+:::
+
 {{fig:research-steps}}
 
 1. Identify the **problem**.
@@ -149,7 +173,15 @@ These four are **fair by chance**. The next ones are not:
 - **Snowball:** you search people who lost their job. One leads you to the next, and the ball grows.
 
 ::: check You ask only your friends on WhatsApp if they like online shopping. 95% say yes. Can you say "95% of Indians like it"?
-No. Your spoon was not stirred. It was a **convenience** sample: people like you, with a phone.
+**Step 1.** *Population:* all Indians. *Sample:* your friends.
+
+**Step 2.** They are alike: same age, with phones, friends of yours. Not every Indian had a chance to be asked.
+
+**Answer.** **No.** It is a **convenience** sample (non-probability). Its result holds only for the people asked.
+
+**What would be right?** A random or stratified sample: every group by its share.
+
+**Remember.** A large sample does not cure a wrong choice.
 :::
 
 ::: try cake or grapes?
@@ -159,6 +191,13 @@ No. Your spoon was not stirred. It was a **convenience** sample: people like you
 :::
 
 ## Sampling
+
+::: define Sampling
+Definition: Sampling is the selection of a part of the population from which conclusions about the whole population are drawn.
+Explanation: **Probability** sampling (every unit has a known chance): simple random, systematic, stratified, cluster. **Non-probability**: convenience, purposive, quota, snowball.
+Simple example: One spoon of a well stirred soup.
+Scientific example: A college with 60% girls: 60 girls and 40 boys chosen at random = stratified sample of 100.
+:::
 
 **Probability** (everyone has a known chance; results can be generalised):
 
@@ -171,6 +210,13 @@ No. Your spoon was not stirred. It was a **convenience** sample: people like you
 **Non-probability:** **convenience** (easy to reach), **purposive** (chosen by judgement), **quota** (fixed numbers), **snowball** (one leads to the next; hidden groups).
 
 ## Four kinds of numbers
+
+::: define Scales of measurement
+Definition: A nominal scale only names. An ordinal scale gives an order. An interval scale has equal steps but no true zero. A ratio scale has equal steps and a true zero.
+Explanation: Each scale includes the abilities of the ones before. Only on a ratio scale does "twice as much" have a meaning.
+Simple example: Shirt numbers, race places, degrees Celsius, kilograms.
+Scientific example: 20 °C is not "twice as warm" as 10 °C (interval). 20 kg is twice 10 kg (ratio).
+:::
 
 A shirt number 10 in football is not twice as good as number 5. A number can mean very different things. Ask three questions, one after the other:
 
@@ -258,7 +304,13 @@ A true $H_0$ was rejected: **Type I**.
 - **Broken secrecy:** Esha writes the name of a patient in her thesis.
 
 ::: check You use an idea from a book, but in your own words. Must you name the book?
-Yes. The **idea** is also somebody's work. New words are not enough.
+**Answer.** **Yes.**
+
+**Why?** Not only words but also **ideas**, figures and data belong to somebody. Using them without the name is **plagiarism**, even in new words.
+
+**What needs no source?** Common knowledge: "Delhi is the capital of India."
+
+**In the exam (UGC rules, 2018).** Similarity up to 10%: no penalty. 10 to 40%: corrected script. 40 to 60%: no submission for a year. Above 60%: registration cancelled.
 :::
 
 **A reference tells the reader where to look.** *References* = only what you **cited**. *Bibliography* = everything you **read** for it. The styles are only different orders of the same things: author, year, title, publisher.
@@ -285,10 +337,23 @@ The one very famous paper with 25 does not help much. That is the idea of this i
 - **ICT tools:** Zotero, Mendeley (references), SPSS, R (statistics), NVivo (qualitative), Turnitin (similarity). **Shodhganga** = Indian theses, **ShodhShuddhi** = plagiarism check.
 
 ::: check Ice cream sales and drownings rise together. Does ice cream cause drowning?
-No. **Summer** causes both. Correlation is not cause.
+**Idea.** Two things that rise together are **correlated**. That can have three reasons: A causes B, B causes A, or a third thing causes both.
+
+**Answer.** **No.** The third thing is **summer**: heat sells ice cream and brings people into the water.
+
+**The word for it.** Such a hidden third variable is an **extraneous** (confounding) variable.
+
+**Remember.** Correlation $r$ lies between −1 and +1. Even $r=0.9$ does not prove a cause. Only an experiment can.
 :::
 
 ## Validity and reliability: the arrows
+
+::: define Validity and reliability
+Definition: Validity is the degree to which a test measures what it claims to measure. Reliability is the degree to which it gives the same result when repeated.
+Explanation: A test can be reliable without being valid. But a valid test must be reliable.
+Simple example: A clock that is always ten minutes fast is reliable, but not valid.
+Scientific example: A physics test in difficult English measures English: the marks repeat (reliable), but it is not a valid physics test.
+:::
 
 Four girls shoot arrows at a target.
 
@@ -433,6 +498,13 @@ Problem → review → hypothesis → design → data → analysis → conclusio
 
 ::: exam
 Paper 1 usually has about five questions on research: sampling type from a short story, error types, scales, test selection, order of steps, qualitative against quantitative.
+:::
+
+::: shortcut
+- **Type I = false alarm. Type II = missed alarm.**
+- **Nominal → mode. Ordinal → median. Interval, ratio → mean.**
+- **Two groups → t-test. Three or more → ANOVA. Categories → chi-square.**
+- **Mode = 3 median − 2 mean.**
 :::
 
 ::: mistake

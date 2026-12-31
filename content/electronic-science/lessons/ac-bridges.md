@@ -8,6 +8,13 @@ An electrical bridge is such a balance. The detector must show **zero**. A cheap
 
 ## The rule of balance
 
+::: define Balance of an AC bridge
+Definition: An AC bridge is balanced when the detector shows zero. Then the products of the opposite impedances are equal in both magnitude and phase.
+Explanation: $Z_1Z_4=Z_2Z_3$: $|Z_1||Z_4|=|Z_2||Z_3|$ **and** $\theta_1+\theta_4=\theta_2+\theta_3$. So two adjustments are needed.
+Simple example: Two scales that must be level at the same time.
+Scientific example: $Z_1$ = resistor (0°), $Z_2$ = resistor (0°), $Z_3$ = capacitor (−90°), $Z_4$ = coil (+90°). Then 0° + 90° is not 0° − 90°: this bridge can never balance, whatever the values.
+:::
+
 {{fig:bridge}}
 
 $$Z_1Z_4=Z_2Z_3$$
@@ -57,9 +64,23 @@ So two adjustments are needed. Detectors: headphones, tuned amplifier, CRO.
 
 ## Kelvin double bridge: the small problem of wires
 
+::: define Kelvin double bridge
+Definition: The Kelvin double bridge is a bridge with a second pair of ratio arms that removes the effect of the resistance of leads and contacts. It is used for resistances below 1 Ω.
+Explanation: $R_x=\dfrac{R_1}{R_2}R_s$, if both pairs of arms have the same ratio.
+Simple example: Weighing a feather: the wind of the door must be kept out.
+Scientific example: Cable of 10 m, motor windings, contacts of 0.01 Ω.
+:::
+
 To measure 0.01 Ω, wires of 0.02 Ω would spoil everything. **Four terminals:** two carry the current, two feel the voltage. The second pair of arms, with the same ratio, cancels the resistance of the joining wire.
 
 ## Potentiometer: measuring without taking anything
+
+::: define DC potentiometer
+Definition: A DC potentiometer is an instrument that measures an unknown voltage by balancing it against a known voltage, so that no current is drawn from the source.
+Explanation: $\dfrac{E_1}{E_2}=\dfrac{l_1}{l_2}$. So it measures the true **EMF**, not the terminal voltage.
+Simple example: Two equally strong teams at a rope: nothing moves.
+Scientific example: A standard cell of 1.018 V at 50.9 cm: 0.02 V for each cm.
+:::
 
 A known, even voltage drop along a wire is compared with the unknown EMF. At balance **no current flows**, so the source is not loaded: it reads the true EMF.
 
@@ -74,7 +95,20 @@ Stray capacitance, leakage, magnetic pick-up. **Wagner earth connection** brings
 **Q meter:** series resonance: $Q=\dfrac{V_C}V$. Also finds the coil's own capacitance: $C_d=\dfrac{C_1-4C_2}3$ (second reading at twice the frequency).
 
 ::: check You need the resistance of an aluminium busbar, about 50 µΩ. Which bridge?
-**Kelvin double bridge.**
+**Idea.** 50 µΩ is far smaller than the resistance of the leads and contacts (some mΩ). A Wheatstone bridge would measure mostly the leads.
+
+**Answer.** The **Kelvin double bridge**: its second pair of arms removes the effect of the leads.
+
+**Easy way to remember.**
+
+| To measure | Bridge |
+|---|---|
+| Below 1 Ω | Kelvin |
+| 1 Ω to 1 MΩ | Wheatstone |
+| Coil, Q from 1 to 10 | Maxwell |
+| Coil, Q above 10 | Hay |
+| Capacitance | Schering |
+| Frequency | Wien |
 :::
 
 ## Also asked in the exam
@@ -87,6 +121,12 @@ Stray capacitance, leakage, magnetic pick-up. **Wagner earth connection** brings
 
 ::: exam
 Matching bridge with use is almost sure to come. Also both balance conditions, and formulas of Maxwell and Wien.
+:::
+
+::: shortcut
+- **Wheatstone:** $R_x=R_3\dfrac{R_2}{R_1}$: products of opposite arms are equal.
+- **Wien, equal parts:** $f=\dfrac1{2\pi RC}$, $\dfrac{R_3}{R_4}=2$.
+- **Maxwell: $1<Q<10$. Hay: Q > 10. Schering: C and tan δ.**
 :::
 
 ::: mistake

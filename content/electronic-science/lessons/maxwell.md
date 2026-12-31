@@ -8,6 +8,13 @@ James Clerk Maxwell, a quiet Scotsman, wrote them side by side and noticed somet
 
 ## The four equations
 
+::: define Maxwell's equations
+Definition: Maxwell's equations are the four fundamental equations that describe how electric and magnetic fields are produced by charges, currents and each other's change.
+Explanation: $\nabla\cdot\vec D=\rho_v$ (Gauss), $\nabla\cdot\vec B=0$ (no magnetic poles), $\nabla\times\vec E=-\dfrac{\partial\vec B}{\partial t}$ (Faraday), $\nabla\times\vec H=\vec J+\dfrac{\partial\vec D}{\partial t}$ (Ampere, with Maxwell's term).
+Simple example: Four rules of one game, from which every wave follows.
+Scientific example: In empty space ($\rho=0$, $J=0$) they give a wave with the speed $\dfrac1{\sqrt{\mu_0\varepsilon_0}}=3\times10^8$ m/s.
+:::
+
 | Law | Point form | Integral form | In words |
 |---|---|---|---|
 | **Gauss (E)** | $\nabla\cdot\vec D=\rho_v$ | $\oint\vec D\cdot d\vec s=Q$ | charges are the source of E |
@@ -27,6 +34,13 @@ Helpers: $\vec D=\varepsilon\vec E$, $\vec B=\mu\vec H$, $\vec J=\sigma\vec E$.
 - **Good conductor:** $\vec J\gg\partial\vec D/\partial t$.
 
 ## Displacement current
+
+::: define Displacement current
+Definition: The displacement current density is the rate of change of the electric flux density with time. It produces a magnetic field exactly like a conduction current.
+Explanation: $\vec J_d=\dfrac{\partial\vec D}{\partial t}$. The ratio to the conduction current is $\dfrac{\omega\varepsilon}\sigma$ (inverse of the **loss tangent**).
+Simple example: Between the plates of a capacitor no charge passes, but the "effect" passes.
+Scientific example: Without it, KCL would fail at a capacitor plate.
+:::
 
 {{fig:displacement}}
 
@@ -70,6 +84,13 @@ For one frequency it becomes the **Helmholtz equation**: $\nabla^2\vec E+k^2\vec
 
 ## Poynting theorem: where does the energy go?
 
+::: define Poynting vector
+Definition: The Poynting vector is the power flow of an electromagnetic wave for each unit area. It points in the direction of propagation. Its unit is W/m².
+Explanation: $\vec S=\vec E\times\vec H$. Average for a plane wave: $\dfrac{E_0^2}{2\eta}$.
+Simple example: The strength and direction of the rain on one square metre.
+Scientific example: $E_0=100$ V/m in air: $\dfrac{10^4}{2\times377}=13.3$ W/m².
+:::
+
 $$\vec S=\vec E\times\vec H\quad(\text{W/m}^2)$$
 
 The **Poynting vector** shows the size and direction of the power flow.
@@ -91,10 +112,27 @@ Average for a sine wave: $S_{av}=\frac12\text{Re}(\vec E\times\vec H^*)=\dfrac{E
 :::
 
 ::: check A battery feeds a lamp through two wires. Does the energy travel inside the copper?
-According to Poynting, it travels in the **space around the wires**, where E and H are. The wires only guide it.
+**Formula.** $\vec S=\vec E\times\vec H$: the power flows at right angles to both fields.
+
+**Step 1.** Between the two wires there is a voltage, so an electric field $\vec E$ from one to the other.
+
+**Step 2.** Around the wires there is a magnetic field $\vec H$.
+
+**Step 3.** $\vec E\times\vec H$ points **along** the wires, from battery to lamp, in the space between and around them.
+
+**Answer.** The energy travels in the **space around the wires**. Only the part that heats the wire goes into the copper.
+
+**Remember.** The electrons themselves drift slower than 1 mm in a second. The field is fast.
 :::
 
 ## Boundary conditions
+
+::: define Boundary conditions
+Definition: Boundary conditions are the relations that the fields on the two sides of a surface between two media must satisfy.
+Explanation: Tangential $E$ is continuous; tangential $H$ is continuous without surface current; normal $B$ is continuous; normal $D$ jumps by the surface charge. On a **perfect conductor**: tangential $E=0$, normal $B=0$.
+Simple example: Rules at the border between two countries.
+Scientific example: $E_n=6$ V/m in air, at a material with $\varepsilon_r=3$ (no charge): inside $E_n=\dfrac63=2$ V/m.
+:::
 
 | Quantity | Rule |
 |---|---|
@@ -168,6 +206,12 @@ In air, close to a dielectric with $\varepsilon_r=4$ and no surface charge, E ha
 
 ::: exam
 Match point and integral forms, Maxwell's addition (displacement current), the terms of Poynting's theorem, and boundary conditions.
+:::
+
+::: shortcut
+- **Static fields:** $\nabla\times\vec E=0$ and $\nabla\times\vec H=\vec J$. No change in time, no wave.
+- **$\nabla\cdot B=0$ always.** If an option field has a divergence, it is not a magnetic field.
+- **Conductor or dielectric?** $\dfrac\sigma{\omega\varepsilon}\gg1$ conductor, $\ll1$ dielectric.
 :::
 
 ::: mistake

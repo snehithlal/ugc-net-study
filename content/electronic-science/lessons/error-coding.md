@@ -14,6 +14,13 @@ An **(n, k) code** has $k$ message bits, $n$ total bits, $n-k$ check bits. **Cod
 
 ## Hamming distance
 
+::: define Hamming distance
+Definition: The Hamming distance between two code words of equal length is the number of places in which they differ.
+Explanation: Detect $s$ errors: $d_{min}\ge s+1$. Correct $t$ errors: $d_{min}\ge2t+1$. In a linear code $d_{min}$ is the smallest **weight** of a non-zero word.
+Simple example: In how many letters do "cat" and "car" differ? One.
+Scientific example: 10110 and 11100 differ in 2 places. $d_{min}=3$: detects 2 or corrects 1.
+:::
+
 The number of places in which two words differ: 1**0**11**0** and 1**1**11**1** differ in 2 places.
 
 | To do | Needed $d_{min}$ |
@@ -53,6 +60,13 @@ The number of places in which two words differ: 1**0**11**0** and 1**1**11**1** 
 
 ## Correcting: the Hamming code
 
+::: define Hamming code
+Definition: A Hamming code is a linear block code that corrects any single error in a word, by several parity bits that each check a different group of places.
+Explanation: $2^r\ge k+r+1$. The (7,4) code: 4 data bits, 3 parity bits, $d_{min}=3$. The **syndrome** gives the place of the error.
+Simple example: Three questions with yes or no are enough to find one of eight houses.
+Scientific example: 11 data bits need 4 parity bits: (15,11).
+:::
+
 $$2^r\ge m+r+1$$
 
 $m$ message bits, $r$ check bits. The check bits must be able to name each position, or "no error".
@@ -82,6 +96,13 @@ Check bits sit at positions **1, 2, 4, 8…** P1 checks 1,3,5,7. P2 checks 2,3,6
 
 ## Families
 
+::: define Block code and convolutional code
+Definition: In a block code each block of k data bits gets its own check bits, without memory. In a convolutional code the output depends on the present and several earlier data bits.
+Explanation: Code rate $\dfrac kn$. **Cyclic** codes: each shift of a code word is a code word. Convolutional codes are decoded by the **Viterbi** algorithm.
+Simple example: Closed parcels, and a chain in which each link holds the next.
+Scientific example: BCH and Reed-Solomon are block codes: used on CDs and in QR codes.
+:::
+
 - **Block codes:** Hamming, **cyclic** (a shifted word is also a word; made by shift registers), **BCH**, **Reed-Solomon** (works on symbols; bursts; CD, QR).
 - **Convolutional codes:** each output depends on earlier bits too; described by a **trellis**; decoded by the **Viterbi algorithm**.
 - **Turbo, LDPC:** near Shannon's limit; 4G, 5G.
@@ -90,7 +111,15 @@ Check bits sit at positions **1, 2, 4, 8…** P1 checks 1,3,5,7. P2 checks 2,3,6
 **ARQ** (detect and ask again): stop-and-wait, go-back-N, selective repeat. **FEC** (correct by yourself): needed for space and live video.
 
 ::: check A word 1011 with even parity arrives as 1 0 1 1 1 but two bits had changed. Will parity notice?
-No. Two errors leave the parity right.
+**Idea.** Even parity: the number of ones, with the parity bit, must be even.
+
+**Step 1.** 1011 has three ones. The parity bit is 1. Sent: 10111, four ones.
+
+**Step 2.** Two bits change: for example 01111. Still four ones: even.
+
+**Answer.** The receiver finds nothing wrong. Parity sees only an **odd** number of errors.
+
+**Shortcut.** Single parity: $d_{min}=2$. Detects $d_{min}-1=1$ error, corrects none.
 :::
 
 ## Also asked in the exam
@@ -101,6 +130,12 @@ No. Two errors leave the parity right.
 
 ::: exam
 $d_{min}$ rules, number of Hamming bits, parity limits, CRC remainder, position from the syndrome.
+:::
+
+::: shortcut
+- **Detect $d-1$, correct $\dfrac{d-1}2$ (rounded down).** $d=5$: 4 or 2.
+- **Hamming:** 3 parity bits → 7, 4 → 15, 5 → 31.
+- **CRC:** add as many zeros as the degree, divide with XOR, the rest is the check.
 :::
 
 ::: mistake

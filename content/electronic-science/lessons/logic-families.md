@@ -8,6 +8,27 @@ When the king had ten messengers, food did not matter. When he needed **ten bill
 
 ## Words on the data sheet
 
+::: define Fan-out
+Definition: Fan-out is the maximum number of inputs of the same family that one output can drive without leaving its specified voltage levels.
+Explanation: The smaller of $\dfrac{I_{OH}}{I_{IH}}$ and $\dfrac{I_{OL}}{I_{IL}}$. Fan-in is the number of inputs of a gate.
+Simple example: How many lamps can hang on one socket?
+Scientific example: Standard TTL: $\dfrac{400\ \mu A}{40\ \mu A}=10$ and $\dfrac{16}{1.6}=10$: fan-out 10.
+:::
+
+::: define Noise margin
+Definition: The noise margin is the largest noise voltage that can be added to a signal without changing the logic value that the next gate reads.
+Explanation: $NM_H=V_{OH}-V_{IH}$ and $NM_L=V_{IL}-V_{OL}$.
+Simple example: Free space between the lanes of a road.
+Scientific example: TTL: $2.4-2.0=0.4$ V and $0.8-0.4=0.4$ V.
+:::
+
+::: define Propagation delay
+Definition: The propagation delay is the time between a change at the input of a gate and the resulting change at its output, measured at 50% of the levels.
+Explanation: $t_p=\dfrac{t_{PHL}+t_{PLH}}2$. Power × delay is the **figure of merit** (in pJ); small is good.
+Simple example: The time between the question and the answer.
+Scientific example: 10 mW and 9 ns: 90 pJ for standard TTL.
+:::
+
 - **Propagation delay** $t_p=\dfrac{t_{PHL}+t_{PLH}}2$: how late the output follows.
 - **Power dissipation** per gate.
 - **Speed-power product** = delay × power (in pJ). Smaller is better.
@@ -31,6 +52,13 @@ $$NM_H=V_{OH}-V_{IH}\qquad NM_L=V_{IL}-V_{OL}$$
 :::
 
 ## Saturated or not?
+
+::: define Saturated and non-saturated logic
+Definition: In saturated logic the transistors are driven into saturation when they are on. In non-saturated logic they stay in the active region.
+Explanation: Saturation stores charge in the base, and removing it costs time (**storage time**). So non-saturated families (ECL, Schottky TTL) are faster.
+Simple example: A soaked sponge needs longer to dry than a moist one.
+Scientific example: RTL, DTL and TTL are saturated. ECL (about 1 to 2 ns) is not.
+:::
 
 A saturated BJT stores charge, and clearing it takes time. So:
 
@@ -89,7 +117,17 @@ Values differ a little between books. Learn the **order**.
 TTL output high may be only 2.4 V, but 5 V CMOS wants 3.5 V. Add a **pull-up resistor**, or use **74HCT**, which accepts TTL levels.
 
 ::: check A CMOS chip and its battery: you double the clock frequency and halve the supply voltage. What happens to dynamic power?
-$P\propto V^2f$: $\frac14\times2=$ **half**.
+**Formula.** $P=CV^2f$
+
+**Step 1.** *Voltage.* $V\to\dfrac V2$: the square gives $\dfrac14$.
+
+**Step 2.** *Frequency.* $f\to2f$: factor 2.
+
+**Step 3.** $\dfrac14\times2=\dfrac12$.
+
+[[Half of the power]]
+
+**Shortcut.** Do not put in numbers. Write only the factors and multiply them. The voltage counts **twice**, so lowering it saves most.
 :::
 
 ## What the papers keep asking
@@ -177,6 +215,12 @@ A gate needs 2 mW and has a delay of 9 ns. Another needs 10 mW and 3 ns. Which o
 
 ::: exam
 "Fastest, slowest, lowest power", the reason why ECL and Schottky TTL are fast, order by power, matching special features, and gate numbers: 7400 NAND, 7402 NOR, 7404 NOT, 7408 AND, 7432 OR, 7486 XOR.
+:::
+
+::: shortcut
+- **Fastest: ECL. Least power: CMOS. Largest fan-out: CMOS. Best noise margin: CMOS (and HTL).**
+- **Open TTL input = 1. Open CMOS input = forbidden.**
+- **Wired-AND → open collector. Bus → tri-state.**
 :::
 
 ::: mistake

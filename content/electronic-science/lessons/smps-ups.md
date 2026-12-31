@@ -8,6 +8,13 @@ An old power supply is the first way: extra voltage becomes **heat**. A **switch
 
 ## Linear or switched?
 
+::: define Switched mode power supply
+Definition: A switched mode power supply (SMPS) is a power supply that controls its output by switching a transistor on and off at high frequency, and storing energy in an inductor or transformer.
+Explanation: Efficiency 70 to 95%; a linear supply 30 to 60%. High frequency allows a **small transformer**. Disadvantage: EMI.
+Simple example: Filling a bath with many quick cups instead of a half-closed tap.
+Scientific example: Typical 20 kHz to 1 MHz.
+:::
+
 | | Linear | **SMPS** |
 |---|---|---|
 | Transistor | always half on | fully on or fully off |
@@ -22,6 +29,13 @@ An old power supply is the first way: extra voltage becomes **heat**. A **switch
 **Block diagram:** mains → EMI filter → rectifier + capacitor → **high frequency switch** → transformer → fast rectifier → LC filter → output. Feedback → **PWM controller** (through an opto-coupler) → switch.
 
 ## The three basic choppers
+
+::: define Duty cycle
+Definition: The duty cycle is the fraction of the switching period during which the switch is on.
+Explanation: **Buck** $V_o=DV_i$. **Boost** $V_o=\dfrac{V_i}{1-D}$. **Buck-boost** $V_o=-\dfrac{DV_i}{1-D}$ (continuous current).
+Simple example: A fan that runs 6 minutes in every 10: 60%.
+Scientific example: 12 V, $D=0.4$: buck 4.8 V, boost 20 V, buck-boost −8 V.
+:::
 
 $D=\dfrac{t_{on}}T$ is the **duty cycle**.
 
@@ -62,11 +76,25 @@ No power is lost in the ideal case: $V_iI_i=V_oI_o$. So a boost converter gives 
 
 ## Inverter
 
+::: define Inverter
+Definition: An inverter is a circuit that converts direct voltage into alternating voltage of the wanted amplitude and frequency.
+Explanation: Half bridge: $\pm\dfrac{V_{dc}}2$. Full bridge: $\pm V_{dc}$. **PWM** moves the harmonics to high frequency, where a small filter removes them.
+Simple example: Turning a battery round again and again.
+Scientific example: Fundamental of a full bridge square wave: $\dfrac{4V_{dc}}{\pi\sqrt2}=0.9V_{dc}$ RMS.
+:::
+
 DC → AC. Square wave, or **sinusoidal PWM** (fewer harmonics). Single-phase full bridge: square output with rms $V_{dc}$; first harmonic (rms) $=0.9V_{dc}$.
 
 **Cycloconverter:** AC → AC of lower frequency, without a DC step.
 
 ## UPS: when the mains fails
+
+::: define Uninterruptible power supply
+Definition: An uninterruptible power supply (UPS) is a system that supplies a load without interruption from a battery when the mains fails.
+Explanation: **Online** (double conversion): no switching time, always through the inverter. **Offline**: switches within some ms. **Line interactive**: in between.
+Simple example: A water tank on the roof for the hours without supply.
+Scientific example: Servers and hospitals: online.
+:::
 
 {{fig:ups}}
 
@@ -91,7 +119,15 @@ $$\text{Backup time}=\frac{\text{battery V}\times\text{Ah}\times\eta}{\text{load
 :::
 
 ::: check A buck converter has 20 V in and D = 0.25. What is the output?
-**5 V.**
+**Formula.** $V_o=DV_i$
+
+**Step 1.** $V_o=0.25\times20=5$ V.
+
+[[5 V]]
+
+**Step 2.** *The current goes the other way.* Without loss, $I_i=DI_o$. With 4 A at the output only 1 A flows in.
+
+**Shortcut.** Output lower → buck, output higher → boost $\dfrac{V_i}{1-D}$. With the same numbers a boost gives $\dfrac{20}{0.75}=26.7$ V.
 :::
 
 ## Also asked in the exam
@@ -106,6 +142,13 @@ $$\text{Backup time}=\frac{\text{battery V}\times\text{Ah}\times\eta}{\text{load
 
 ::: exam
 The three duty cycle formulas, linear against SMPS, online UPS has no transfer time, reason for high frequency.
+:::
+
+::: shortcut
+- **D from the voltages:** buck $\dfrac{V_o}{V_i}$, boost $1-\dfrac{V_i}{V_o}$. 12 → 24 V: 0.5.
+- **Volt-seconds:** voltage × time on the coil is equal in on and off.
+- **f ×2 → ripple half → smaller L and C.**
+- **Battery time:** Ah × V × efficiency ÷ load.
 :::
 
 ::: mistake
