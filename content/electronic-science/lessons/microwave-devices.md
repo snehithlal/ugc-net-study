@@ -49,10 +49,6 @@ Let the signal speed up some electrons and slow down others. After some distance
 
 **Gunn frequency:** $f=\dfrac{v}{L}$ with $v\approx10^7$ cm/s.
 
-## Also asked in the exam
-
-**Gyrotron:** electrons spiral in a strong magnetic field and give very high power at millimetre waves. Some books group it with the crossed-field (M-type) tubes.
-
 ::: example Gunn diode
 **Question.** The active length is 10 µm. Find the frequency.
 
@@ -76,6 +72,12 @@ $f=\dfrac{10^7}{10\times10^{-4}}=10^{10}$ Hz $=\mathbf{10\ GHz}$.
 ::: check You need a local oscillator of 20 mW and a radar transmitter of 1 MW. Which devices?
 A **Gunn diode** (or reflex klystron) and a **magnetron** (or klystron amplifier).
 :::
+
+## Also asked in the exam
+
+**Gyrotron:** electrons spiral in a strong magnetic field and give very high power at millimetre waves. Some books group it with the crossed-field (M-type) tubes.
+
+**Magnetron types:** split-anode (negative resistance), cyclotron-frequency, and travelling-wave (cavity). **Gunn diode:** a stable amplification mode needs $n_0L<10^{12}$ /cm².
 
 ::: exam
 Match each device with its principle or job: magnetron (M-type, high power oscillator), TWT (wide band), Gunn (no junction), IMPATT (noisy), PIN (switch).

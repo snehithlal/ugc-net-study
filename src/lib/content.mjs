@@ -96,7 +96,24 @@ function parsePaper(p) {
 }
 
 const html = (x) => ({ ...x, q: inline(x.q), options: x.options.map(inline), hint: x.hint && inline(x.hint), sol: x.sol.split('\n').map((l) => l.trim()).filter(Boolean).map(inline) });
-export const pastQuestions = papers.flatMap(parsePaper).map(html);
+// "(A) ... (B) ... (C) ..." reads badly in one block: put each on its own line, and matching lists side by side
+function labels(t, set) { const at = []; let from = 0; for (const c of set) { const m = new RegExp(`(^|\\s)\\(${c}\\)\\s`).exec(t.slice(from)); if (!m) break; at.push([from + m.index + m[1].length, m[0].length - m[1].length, c]); from += m.index + m[0].length - 1; } return at; }
+const cut = (t, at) => at.map(([i, n, c], k) => [c, t.slice(i + n, at[k + 1]?.[0]).trim().replace(/[,;]$/, '')]);
+const items = (l) => `<ul class="st">${l.map(([c, x]) => `<li><b>${c}</b><span>${x}</span></li>`).join('')}</ul>`;
+export function statements(t) {
+  for (const [set, low] of [['ABCDE', ['I', 'II', 'III', 'IV', 'V']], ['abcde', ['i', 'ii', 'iii', 'iv', 'v']]]) {
+    const a = labels(t, set); if (a.length < 3) continue;
+    const head = t.slice(0, a[0][0]).trim(), l = cut(t, a), end = l.at(-1), r = labels(end[1], low);
+    if (r.length > 2) { const right = cut(end[1], r); end[1] = end[1].slice(0, r[0][0]).replace(/[\s,;:]*(with|and)?[\s:]*$/, ''); right.at(-1)[1] = right.at(-1)[1].replace(/\.$/, ''); return `${head}<div class="pair">${items(l)}${items(right)}</div>`; }
+    const m = /^(.*?[^.])\.\s+([A-Z].*)$/s.exec(end[1]); let tail = ''; if (m) { end[1] = m[1]; tail = m[2]; } else end[1] = end[1].replace(/\.$/, '');
+    return `${head}${items(l)}${tail}`;
+  }
+  return t;
+}
+export const pastQuestions = papers.flatMap(parsePaper).map(html).map((q) => ({ ...q, q: statements(q.q) }));
+// How often each topic came in the three latest papers
+const latest = papers.map((p) => p.id).filter((id) => pastQuestions.some((q) => q.paper === id)).slice(0, 3);
+export const askedLately = (slug) => pastQuestions.filter((q) => q.topic === slug && latest.includes(q.paper)).length;
 export const stepIds = Object.keys(steps);
 
 // One screen for each heading, and one last screen for exam notes, mistakes and the recap

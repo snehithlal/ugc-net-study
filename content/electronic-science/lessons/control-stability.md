@@ -123,6 +123,20 @@ Here $K_p=\lim G$, $K_v=\lim sG$, $K_a=\lim s^2G$ as $s\to0$. These hold only if
 $G=\dfrac{25}{s(s+5)}$. $K_v=25/5=5$. Error $=1/5=\mathbf{0.2}$.
 :::
 
+## Also asked in the exam
+
+**Root locus: drawing rules**
+
+- Number of loci = number of poles P (when P ≥ Z). They start at open-loop poles ($K=0$) and end at zeros ($K=\infty$).
+- $P-Z$ loci go to infinity, along $P-Z$ **asymptotes**.
+- Angles of the asymptotes: $\dfrac{(2q+1)180°}{P-Z}$, with $q=0,1,2...$
+- **Centroid** (where the asymptotes meet) $=\dfrac{\text{sum of poles}-\text{sum of zeros}}{P-Z}$
+- A point on the real axis is on the locus if the number of poles and zeros to its **right is odd**.
+- **Break-away point:** solve $dK/ds=0$.
+- **Angle of departure** from a complex pole $=180°-$ (angles from the other poles) $+$ (angles from the zeros).
+
+*Example:* poles at $-1\pm j\sqrt3$ and a zero at $-2$. There are 2 loci and 1 asymptote. The centroid is $(-2+2)/1=0$. At the upper pole, the other pole is at 90° and the zero at 60°, so the angle of departure is $180-90+60=150°$.
+
 ::: mistake
 - **"All positive means stable."** True only up to second order.
 - **Testing $G(s)$ instead of $1+G(s)H(s)$.**

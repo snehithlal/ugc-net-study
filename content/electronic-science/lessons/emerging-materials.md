@@ -78,6 +78,10 @@ A wide gap needs a larger field to break down. So the device can be thinner and 
 
 Other names you may meet: **MoS₂** (2D, gap 1.8 eV as a single layer, direct), **perovskites** (solar cells), **organic semiconductors** (flexible displays), **Ga₂O₃** (gap about 4.8 eV).
 
+## Also asked in the exam
+
+**Density of states by dimension:** 3D: $\sqrt E$. 2D (well): steps. 1D (wire): $1/\sqrt E$ peaks. 0D (dot): sharp lines. **Hybridisation:** graphene is sp², diamond is sp³.
+
 ::: exam
 Band gap order (Ge, Si, GaAs, SiC, GaN, ZnO, diamond), "graphene has zero gap", the $(n-m)/3$ rule, and which material suits high power.
 :::

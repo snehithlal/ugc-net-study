@@ -47,12 +47,6 @@ The oxide capacitance per area is $C_{ox}=\varepsilon_{ox}/t_{ox}$, with $\varep
 
 $$V_T = V_{T0}+\gamma\left(\sqrt{2\phi_F+V_{SB}}-\sqrt{2\phi_F}\right)$$
 
-## Also asked in the exam
-
-**Loads of a CMOS cascode amplifier, from small to large output swing:** simple cascode current source (needs $V_T+2V_{ov}$), low-voltage cascode ($2V_{ov}$), simple current source ($V_{ov}$), ideal current source.
-
-**NMOS as a pass switch:** the output is the smaller of the input and $V_G-V_T$. So a weak "1" passes.
-
 ::: example oxide capacitance
 **Question.** Find $C_{ox}$ for a 20 nm oxide.
 
@@ -121,6 +115,12 @@ Each time the output charges and discharges a load $C_L$, energy is lost as heat
 $$P_{dyn}=\alpha C_LV_{DD}^2f$$
 
 $\alpha$ is the fraction of clock cycles in which the output charges (1 for a clock-like signal). Because of the **square**, lowering $V_{DD}$ saves the most power.
+
+## Also asked in the exam
+
+**Loads of a CMOS cascode amplifier, from small to large output swing:** simple cascode current source (needs $V_T+2V_{ov}$), low-voltage cascode ($2V_{ov}$), simple current source ($V_{ov}$), ideal current source.
+
+**NMOS as a pass switch:** the output is the smaller of the input and $V_G-V_T$. So a weak "1" passes.
 
 ::: mistake
 - **Mixing the two conditions.** Saturation needs $V_{DS}\ge V_{GS}-V_T$, not $V_{DS}\ge V_{GS}$.

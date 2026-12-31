@@ -1,13 +1,17 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { papers, pastQuestions } from '../../lib/content.mjs';
+import { papers, pastQuestions, topics, askedLately } from '../../lib/content.mjs';
 import { url } from '../../lib/url.mjs';
 const count = (id) => pastQuestions.filter((q) => q.paper === id).length;
+const top = topics.map((t) => ({ t, n: askedLately(t.slug) })).filter((x) => x.n > 3 && x.t.unit !== 'p1').sort((a, b) => b.n - a.n).slice(0, 15);
 ---
 <Layout title="Past papers" page="papers">
   <h1>Past papers</h1>
   <p class="lede">Read and solve everything here. Tap an option to try. The hint gives the idea, and the solution shows every step.</p>
   <ul class="papers">{papers.filter((p) => count(p.id)).map((p) => <li><a href={url(`papers/${p.id}/`)}><b>{p.title}</b><small>{count(p.id)} questions with solutions</small></a></li>)}</ul>
   <p class="soon">Still to add: {papers.filter((p) => !count(p.id)).map((p) => p.title).join(', ')}.</p>
+  <h2>Asked most often</h2>
+  <p>Paper 2 topics in the three latest papers. Every unit brings about 10 questions, so study all ten, and know these very well.</p>
+  <ul class="asked">{top.map(({ t, n }) => <li><a href={url(`learn/${t.slug}/`)}>{t.title}</a><small>{n} questions</small></li>)}</ul>
   <div class="note"><h3>Before you use these</h3><p>The answers are worked out by us, not taken from an official key.</p><p>The syllabus changed in June 2019. Older papers also ask about the 8085, C and FORTRAN. We left out C and FORTRAN questions.</p></div>
 </Layout>

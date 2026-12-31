@@ -70,6 +70,10 @@ Memory line, from below: **P**lease **D**o **N**ot **T**hrow **S**ausage **P**iz
 $6\times5/2=\mathbf{15}$.
 :::
 
+## Also asked in the exam
+
+**SONET OC-1:** 51.84 Mbps in total. 3 of every 90 columns are overhead, so $51.84\times87/90=50.112$ Mbps is left for the **payload** (with its path overhead).
+
 ::: exam
 Matching OSI layer with job or device, ASCII bits, duplex types, baud and bits, OC rates.
 :::

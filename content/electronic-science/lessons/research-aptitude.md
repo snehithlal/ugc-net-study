@@ -102,14 +102,6 @@ That is research: not to believe, not to laugh, but to **test fairly**. The "sup
 - **Type I error (α):** rejecting a **true** $H_0$: a false alarm. **Type II (β):** accepting a **false** $H_0$: a missed one. **Power** = 1 − β.
 - **Level of significance** 0.05: 5% risk of a Type I error. $p<0.05$ → reject $H_0$.
 
-## Also asked in the exam
-
-**Names to match:** Comte: positivism. Popper: **falsification** (a theory must be open to being proved false). Weber: interpretivism, *Verstehen*. **Hypothetico-deductive method:** observe → hypothesis → collect → analyse → accept or reject.
-
-**Personal involvement of the researcher, high to low:** participant observation, observation, unstructured interview, structured interview, questionnaire.
-
-**Codes of ethics** in social research: British Sociological Association (BSA), Social Research Association (SRA).
-
 ::: example which error?
 **Question.** A test says a healthy person is ill. $H_0$: "the person is healthy". Which error?
 
@@ -130,6 +122,14 @@ A true $H_0$ was rejected: **Type I**.
 ::: check Ice cream sales and drownings rise together. Does ice cream cause drowning?
 No. **Summer** causes both. Correlation is not cause.
 :::
+
+## Also asked in the exam
+
+**Names to match:** Comte: positivism. Popper: **falsification** (a theory must be open to being proved false). Weber: interpretivism, *Verstehen*. **Hypothetico-deductive method:** observe → hypothesis → collect → analyse → accept or reject.
+
+**Personal involvement of the researcher, high to low:** participant observation, observation, unstructured interview, structured interview, questionnaire.
+
+**Codes of ethics** in social research: British Sociological Association (BSA), Social Research Association (SRA).
 
 ::: exam
 Paper 1 usually has about five questions on research: sampling type from a short story, error types, scales, test selection, order of steps, qualitative against quantitative.

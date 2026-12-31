@@ -85,6 +85,12 @@ $80+40/3=\mathbf{93.3\ mm\ Hg}$.
 With 400 repetitions, noise falls $\sqrt{400}=20$ times, to 0.5 µV. The response stays.
 :::
 
+## Also asked in the exam
+
+**Do not mix these up:** ECG: heart. EEG: brain. EMG: muscles. **ERG: retina** of the eye. Sphygmomanometer: blood pressure. Manometer: pressure of a gas or liquid. Viscometer: thickness of a liquid.
+
+**ECG machine in order:** electrodes → lead selector → preamplifier → power amplifier → bridge output circuit → pen motor.
+
 ::: exam
 Sizes and frequencies of signals, meaning of the waves, II = I + III, alpha to delta, CMRR.
 :::

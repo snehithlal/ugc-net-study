@@ -105,7 +105,7 @@ code { font: .93em ui-monospace, Consolas, monospace; background: var(--wash); p
 .pick { position: absolute; z-index: 8; translate: -50% 0; border: 0; border-radius: 8px; padding: .5rem .9rem; background: var(--ink); color: var(--bg); font-weight: 650; }
 
 /* Tablet and small laptop */
-@media (min-width: 56rem) { main { max-width: 50rem; } .foot { max-width: 50rem; } .modes { grid-template-columns: repeat(3, 1fr); } .papers { grid-template-columns: 1fr 1fr; } .opts { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 56rem) { main { max-width: 50rem; } .foot { max-width: 50rem; } .modes { grid-template-columns: 1fr 1fr; } .papers { grid-template-columns: 1fr 1fr; } .opts { grid-template-columns: 1fr 1fr; } }
 
 /* Laptop: the parts of the lesson on the left, your notes on the right */
 @media (min-width: 70rem) {
@@ -120,3 +120,9 @@ code { font: .93em ui-monospace, Consolas, monospace; background: var(--wash); p
 }
 @media print { .beside, .outline, .pick, #notetools { display: none !important; } }
 @media (min-width: 70rem) { .playing .foot { display: none; } body.playing { padding-bottom: 0; } }
+
+.st { list-style: none; padding: 0; margin: .7rem 0; } .st li { display: grid; grid-template-columns: 1.6rem 1fr; padding: .28rem 0; } .st b { color: var(--soft); }
+.pair { margin: .7rem 0; border: 1px solid var(--line); border-radius: 12px; padding: .3rem .9rem; } .pair .st { margin: .4rem 0; } .pair .st + .st { border-top: 1px solid var(--line); padding-top: .4rem; } .pair .st + .st li { grid-template-columns: 2.1rem 1fr; }
+@media (min-width: 40rem) { .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; } .pair .st + .st { border: 0; padding: 0; } }
+.asked { padding-left: 0; list-style: none; } .asked li { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--line); padding: .7rem 0; } .asked small { white-space: nowrap; color: var(--soft); }
+.facts { width: 100%; border-collapse: collapse; } main .facts th, main .facts td { background: none; text-align: left; vertical-align: top; padding: .7rem .6rem .7rem 0; border: 0; border-top: 1px solid var(--line); } .facts th { width: 38%; }

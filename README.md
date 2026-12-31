@@ -66,6 +66,8 @@ Question in your own words
 = 3 The working
 ```
 
+Then add every fact the paper asked, and the lessons do not have, to the matching lesson under `## Also asked in the exam`. `node scripts/gaps.mjs <paper id>` lists words in that paper which no lesson contains.
+
 ## Add another subject
 
 Each subject is one folder in `content/` with the same files as `electronic-science`.

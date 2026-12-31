@@ -94,6 +94,10 @@ Read the curve like a story:
 $R=\Delta V/\Delta I=(350-50)/(1-10)=300/(-9)=\mathbf{-33\ \Omega}$.
 :::
 
+## Also asked in the exam
+
+**Who made it:** Shockley: junction transistor (BJT). **Kilby:** first integrated circuit (1958). **Esaki:** tunnel diode. **Lilienfeld:** early idea of the field-effect transistor.
+
 ::: exam
 Assertion and reason questions love this topic. Typical traps: the tunnel diode's negative resistance comes from fewer matching states, **not** from the rise after the valley. A Zener has no negative resistance.
 :::

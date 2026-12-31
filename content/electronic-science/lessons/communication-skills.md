@@ -97,6 +97,10 @@ The **voice and face**. When words and body disagree, people trust the body.
 
 **Genre** = kind of film or book: comedy, tragedy, satire.
 
+**Ways to persuade:** threat ("or I shall be angry"), promise (a reward), liking (friendly words first), altruism ("for my sake").
+
+**Agenda setting** (McCombs and Shaw) and **diffusion of innovations** (Rogers) belong to mass communication, not to conflict between two people.
+
 ::: exam
 Match type and definition (kinesics, proxemics), models and names, barrier from a short story, media theories, the order of the parts.
 :::

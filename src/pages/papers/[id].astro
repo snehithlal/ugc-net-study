@@ -10,5 +10,7 @@ const { p, qs } = Astro.props;
   <p class="crumb"><a href={url('papers/')}>Past papers</a></p>
   <h1>{p.title}</h1>
   <p class="lede">{qs.length} questions with full solutions, restated briefly with the original numbers. A few that are unclear, need a figure or are outside the syllabus are left out.</p>
+  <p class="row"><a class="btn" href={url('practice/') + `#paper=${p.id}`}>Take it as a timed test</a></p>
+  <p class="fine">{Math.round(qs.length * 1.2)} minutes, at exam speed. Or solve the questions one by one below.</p>
   {qs.map((q) => <><Fragment set:html={questionCard({ ...q, source: '', tag: bySlug[q.topic].title }, q.no)} /></>)}
 </Layout>

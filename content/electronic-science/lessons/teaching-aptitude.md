@@ -29,12 +29,6 @@ It has three kinds of **variables**:
 2. **Interactive:** the actual class
 3. **Post-active:** checking and reflecting afterwards
 
-## Also asked in the exam
-
-**Freud's stages of development:** oral, anal, phallic, latency, genital.
-
-**Kinds of reference in assessment:** norm (rank in the class), criterion (a fixed standard), self (compared with one's own past), competency (can you do the task).
-
 ::: example spot the phase
 A teacher writes objectives on Sunday evening: **pre-active**. She asks questions in class on Monday: **interactive**. She studies the test results on Friday: **post-active**.
 :::
@@ -130,6 +124,14 @@ Course A: 4 credits, grade point 8. Course B: 2 credits, grade point 9. Course C
 
 SGPA $=(4\times8+2\times9+4\times7)/10=78/10=\mathbf{7.8}$.
 :::
+
+## Also asked in the exam
+
+**Freud's stages of development:** oral, anal, phallic, latency, genital.
+
+**Kinds of reference in assessment:** norm (rank in the class), criterion (a fixed standard), self (compared with one's own past), competency (can you do the task).
+
+**Outcome-based teaching** starts from what the pupils should be able to do at the end, and plans backwards. **Known to unknown:** first find the pupils' previous knowledge.
 
 ::: mistake
 - **Formative and summative swapped.** *Formative* forms the learner, while it is still going on.

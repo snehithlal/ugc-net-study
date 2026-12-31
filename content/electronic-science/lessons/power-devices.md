@@ -83,10 +83,6 @@ Delay the gate pulse by the **firing angle α** and you choose how much of each 
 
 For $\alpha>90°$ the last one becomes negative: **inverter** mode, power goes back.
 
-## Also asked in the exam
-
-**CoolMOS:** a power MOSFET with a super-junction drift layer. It has a much lower on-resistance at high voltage. **PUT:** a programmable UJT; $V_P=\eta V_{BB}+V_D$, where outside resistors set η.
-
 ::: example half-wave control
 **Question.** $V_m=325$ V, α = 60°. Find the average output of a half-wave controlled rectifier.
 
@@ -96,6 +92,12 @@ $\dfrac{325}{2\pi}(1+0.5)=\mathbf{77.6\ V}$.
 ::: check An SCR conducts 10 A. You disconnect the gate. What happens?
 Nothing. It stays on until the current falls below $I_H$.
 :::
+
+## Also asked in the exam
+
+**CoolMOS:** a power MOSFET with a super-junction drift layer. It has a much lower on-resistance at high voltage. **PUT:** a programmable UJT; $V_P=\eta V_{BB}+V_D$, where outside resistors set η.
+
+**Current ratings of an SCR:** average and RMS ratings are for normal repeated work. The **surge** rating is the largest **non-repetitive** half-sine current, allowed only a few times in a fault.
 
 ::: exam
 Layers and junctions, latching or holding, which device is bidirectional, IGBT = MOSFET + BJT, which junction blocks.

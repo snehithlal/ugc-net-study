@@ -41,12 +41,6 @@ This little talk is about two thousand years old. It is the favourite example of
 - **Subcontrary** (I-O): cannot both be **false**; both may be true.
 - **Subaltern** (A-I, E-O): if the universal is true, the particular is true.
 
-## Also asked in the exam
-
-**Denotation (extension)** of a word: all the things it applies to. **Connotation (intension):** the qualities it means. More qualities, fewer things.
-
-**Hasty generalisation** is also called *converse accident*.
-
 ::: example square
 **Question.** "All birds fly" is false. Which one is surely true?
 
@@ -131,6 +125,12 @@ The red part of tools may lie outside pens. **No.** (The middle term "tools" is 
 ::: check A friend says: "Don't listen to his plan for the exam; he failed once." Which fallacy?
 **Ad hominem.** The plan may still be good.
 :::
+
+## Also asked in the exam
+
+**Denotation (extension)** of a word: all the things it applies to. **Connotation (intension):** the qualities it means. More qualities, fewer things.
+
+**Hasty generalisation** is also called *converse accident*.
 
 ::: exam
 A, E, I, O and their contradiction; two-statement syllogisms; name of a pramana from an example; number of pramanas by school; order of the five steps; fallacies.

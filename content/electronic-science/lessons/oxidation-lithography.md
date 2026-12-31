@@ -105,6 +105,10 @@ Photoresist reacts to blue and UV light. Yellow light does not affect it, so peo
 
 Clean rooms are graded by dust: class 100 means at most 100 particles (0.5 µm or larger) in a cubic foot of air.
 
+## Also asked in the exam
+
+**Resist names:** the HPR series (such as HPR-206) are photoresists. **Match the step:** ion implantation → nuclear stopping; lithography → resist; metallisation → ohmic contact; packaging → TAB.
+
 ::: exam
 Dry or wet oxide, the 0.44 rule, linear and parabolic growth, positive or negative resist, and the trap that ordinary UV "easily" prints nanometres.
 :::

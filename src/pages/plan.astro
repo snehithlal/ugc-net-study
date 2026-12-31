@@ -6,7 +6,7 @@ import { url } from '../lib/url.mjs';
 const order = ['u0', 'u1', 'u2', 'u3', 'u4', 'u5', 'u6', 'u7', 'u8', 'u9', 'u10'];
 const p2 = order.flatMap((id) => units.find((u) => u.id === id).topics), p1 = units.find((u) => u.paper === 1).topics;
 const weeks = Array.from({ length: 20 }, (_, i) => [...p2.slice(Math.round(i * p2.length / 20), Math.round((i + 1) * p2.length / 20)), ...(i % 2 ? [p1[(i - 1) / 2]] : [])]);
-const last = ['Revise units 1 to 5 from the one-minute sheets. One Paper 1 mock.', 'Revise units 6 to 10. One Paper 2 mock.', 'Two full mocks. Redo every question you got wrong.', 'Light revision, formulas and rest.'];
+const last = ['Revise units 1 to 5 from the one-minute sheets. One Paper 1 mock.', 'Revise units 6 to 10. One Paper 2 mock.', 'Two full exams of 3 hours. Redo every question you got wrong.', 'Light revision, formulas and rest.'];
 ---
 <Layout title="Study plan" page="plan">
   <h1>A 24-week plan</h1>

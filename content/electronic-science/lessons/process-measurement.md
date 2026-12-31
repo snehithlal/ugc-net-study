@@ -83,6 +83,12 @@ $$RH=\frac{\text{vapour present}}{\text{the most possible at that temperature}}\
 Blood conducts, and nothing stands in its way.
 :::
 
+## Also asked in the exam
+
+**Instruments by name:** hygrometer (hair, humister): humidity. pH meter: acidity. Chromatograph: separates a mixture. Air bubbler: liquid level.
+
+**Highest temperature of thermocouples (about):** chromel-alumel 1260 °C, then chromel-constantan and iron-constantan (below 1000 °C, tables differ), then copper-constantan 370 °C.
+
 ::: exam
 Matching sensor with quantity and range; $Q\propto\sqrt{\Delta P}$; vacuum gauges; 59 mV per pH; which temperature sensor is active.
 :::

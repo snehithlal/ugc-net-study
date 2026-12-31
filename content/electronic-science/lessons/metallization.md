@@ -53,10 +53,6 @@ A good wiring metal has low resistance, sticks to SiO₂, makes ohmic contact, i
 
 **Interconnect delay** is $RC$. To reduce it: copper (low R) and **low-k** dielectrics (low C). **Silicides** (TiSi₂, CoSi₂, NiSi) lower the resistance of polysilicon and contacts. **Tungsten** plugs fill the small vertical holes (vias).
 
-## Also asked in the exam
-
-**Isolation facts to match:** LOCOS → **bird's beak**. STI → **inverse narrow width effect** (narrow transistors get a lower threshold). Junction isolation → lowest density of parts. Guard ring → against noise and latch-up.
-
 ::: example electromigration
 **Question.** A line lasts 10 years at a current density J. How long at 2J, at the same temperature?
 
@@ -83,6 +79,12 @@ Integration scale: SSI (≤ about 10 gates), MSI (to 100), LSI (to 10,000), VLSI
 ::: check Why is a large chip much more expensive than two chips of half its size?
 Yield falls exponentially with area. One dust particle kills the whole large chip, but only one of the two small ones.
 :::
+
+## Also asked in the exam
+
+**Isolation facts to match:** LOCOS → **bird's beak**. STI → **inverse narrow width effect** (narrow transistors get a lower threshold). Junction isolation → lowest density of parts. Guard ring → against noise and latch-up.
+
+**Thermal conductivity in packages, high to low:** gold, copper alloys, silicon, alumina, epoxy with silica.
 
 ::: exam
 "Bird's beak goes with LOCOS", copper against aluminium, electromigration, matching isolation methods, and the order of self-aligned gate steps.

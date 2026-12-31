@@ -1,12 +1,13 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { units, ready } from '../lib/content.mjs';
+import { units, ready, papers } from '../lib/content.mjs';
 ---
 <Layout title="Practice" page="practice">
   <div id="setup">
     <h1>Practice</h1>
     <div class="modes">
       <button class="mode" type="button" data-mode="daily"><b>Five mixed questions</b><small>From the whole syllabus. About five minutes.</small></button>
+      <button class="mode" type="button" data-mode="full"><b>Full exam</b><small>Both papers together, like the real day. 150 questions in 3 hours.</small></button>
       <button class="mode" type="button" data-mode="mock2"><b>Paper 2 mock</b><small>100 questions in 120 minutes.</small></button>
       <button class="mode" type="button" data-mode="mock1"><b>Paper 1 mock</b><small>50 questions in 60 minutes.</small></button>
     </div>
@@ -19,5 +20,6 @@ import { units, ready } from '../lib/content.mjs';
     </form>
     <section id="history" hidden><h2>Your last tests</h2><ul class="past-tests"></ul></section>
   </div>
+  <script type="application/json" id="papernames" set:html={JSON.stringify(Object.fromEntries(papers.map((p) => [p.id, p.title])))} />
   <div id="quiz" hidden></div>
 </Layout>

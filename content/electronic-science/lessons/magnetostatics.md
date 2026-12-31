@@ -91,6 +91,10 @@ $e=100\times\dfrac{4\times10^{-3}}{20\times10^{-3}}=\mathbf{20\ V}$.
 The moving magnet induces **eddy currents** in the pipe. By Lenz's law, their field opposes the motion.
 :::
 
+## Also asked in the exam
+
+**Conductivity from low to high:** sea water (about 4 S/m), graphite, bronze (about $10^7$), tungsten ($1.8\times10^7$), then copper and silver.
+
 ::: exam
 Field of a wire and a solenoid, $\nabla\cdot B=0$ and its meaning, Lenz's law, force between parallel wires.
 :::

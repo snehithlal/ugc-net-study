@@ -102,6 +102,10 @@ $\nabla^2V=2-2=0$. It satisfies Laplace's equation, so **yes**.
 Its metal body is a closed conductor. The charge stays on the outside, and the field inside is zero (a **Faraday cage**).
 :::
 
+## Also asked in the exam
+
+**Relative permittivity:** air 1, glass 4 to 7, ethyl alcohol about 25, fresh water about 80.
+
 ::: exam
 Gradient or divergence of a given function, unit of D, how fields fall with distance, Poisson and Laplace, force between plates.
 :::

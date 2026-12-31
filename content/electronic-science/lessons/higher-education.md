@@ -107,6 +107,8 @@ The **Kothari Commission** (1964-66).
 
 **Philosophy words that are asked:** Charvaka is a *nastika* school. *Sharantrayi* (three refuges) is the first step of pabbajja. The five *kleshas* of Yoga are avidya, asmita, raga, dvesha and abhinivesha. Mandukya is an Upanishad.
 
+**Vande Mataram:** written by Bankim Chandra Chatterjee, in the novel *Anandamath*. The paper asked the order of its stanzas. **Dunkel draft:** the 1991 trade text that led to the WTO. **Incheon Declaration (2015):** Education 2030, SDG 4.
+
 ::: exam
 Order of commissions, body and task, ancient centre and founder, NEP numbers, articles of the Constitution. **Look at the news once more in the last week.**
 :::

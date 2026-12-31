@@ -33,10 +33,6 @@ A half adder needs **5** NAND gates; a full adder **9**.
 
 **BCD adder:** add in binary. If the result is **above 9 or a carry appears, add 0110**. It skips the six unused codes.
 
-## Also asked in the exam
-
-**Counting:** an n : 1 multiplexer needs n − 1 multiplexers of 2 : 1 (32 : 1 needs 31). A 2 : 1 multiplexer can make every logic function, and even a latch.
-
 ::: example BCD addition
 **Question.** Add 7 and 8 in BCD.
 
@@ -81,6 +77,10 @@ Write the pairs: (0,1): only 1, so $I_0=C$. (2,3): only 2, so $I_1=\bar C$. (4,5
 ::: check How many select lines does a 32-to-1 MUX need?
 $2^5=32$: **5**.
 :::
+
+## Also asked in the exam
+
+**Counting:** an n : 1 multiplexer needs n − 1 multiplexers of 2 : 1 (32 : 1 needs 31). A 2 : 1 multiplexer can make every logic function, and even a latch.
 
 ::: exam
 Number of select lines, "BCD to 7 segment is a decoder", add 0110, and functions with a MUX.

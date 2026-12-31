@@ -97,6 +97,12 @@ $0.8\times1.55/1.24=\mathbf{1\ A/W}$.
 The loss is lowest there, and the EDFA works there.
 :::
 
+## Also asked in the exam
+
+**Matching facts:** Mach-Zehnder → external (indirect) modulator. On-off keying → direct modulation of the laser. Stimulated Raman scattering → stimulated emission. Dispersion → **pulse broadening**.
+
+**From broadening to bandwidth:** if pulses widen by $\tau$ and must not overlap, $B_{max}=\dfrac{1}{2\tau}$. A widening of 0.1 µs gives 5 MHz. Over 15 km it is $100/15=6.67$ ns/km.
+
 ::: exam
 NA and V, the two windows, LED versus laser, PIN versus APD, scattering $1/\lambda^4$, type of dispersion in each fibre.
 :::

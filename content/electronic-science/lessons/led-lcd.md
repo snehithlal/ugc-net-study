@@ -24,12 +24,6 @@ Silicon and germanium are not used, because their gap is indirect and the energy
 
 **White light** is usually a **blue** InGaN LED covered with **yellow phosphor**. The invention of the efficient blue LED won the Nobel Prize in Physics in 2014.
 
-## Also asked in the exam
-
-**VCSEL** (vertical cavity surface emitting laser), from bottom to top: n⁺ substrate, n mirror (DBR), active region with quantum wells, p mirror (DBR). Light leaves through the top surface. Used in fibre links, mice and face recognition.
-
-**LED colours by material:** AlGaAs: red and infrared. GaAsP: red to yellow. InAlGaP: red to yellow-green. **InGaN: blue and green** (shortest). The Zn-O pair is an **isoelectronic centre** that helps GaP to give red light.
-
 ::: example the colour of an LED
 **Question.** An LED has $E_g=1.9$ eV. What colour is it?
 
@@ -102,6 +96,12 @@ To bend a screen, nothing in it may be brittle.
 ::: check Why does an e-book reader run for weeks on one charge?
 The picture stays without any power. Energy is needed only to turn the page, and there is no backlight.
 :::
+
+## Also asked in the exam
+
+**VCSEL** (vertical cavity surface emitting laser), from bottom to top: n⁺ substrate, n mirror (DBR), active region with quantum wells, p mirror (DBR). Light leaves through the top surface. Used in fibre links, mice and face recognition.
+
+**LED colours by material:** AlGaAs: red and infrared. GaAsP: red to yellow. InAlGaP: red to yellow-green. **InGaN: blue and green** (shortest). The Zn-O pair is an **isoelectronic centre** that helps GaP to give red light.
 
 ::: exam
 Wavelength from the band gap, ordering by wavelength, external efficiency, "LCD needs AC", and which one emits light.

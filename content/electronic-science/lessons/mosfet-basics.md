@@ -93,6 +93,10 @@ $g_m=2I_D/V_{ov}=8/2=\mathbf{4\ mS}$.
 The oxide is only a few nanometres thick. **Static charge** from your finger can reach hundreds of volts and punch through it. Chips have protection diodes at their pins for this reason.
 :::
 
+## Also asked in the exam
+
+**Threshold voltage in three parts:** $V_T=V_{FB}+\phi_s+\dfrac{|Q_d|}{C_{ox}}$. $V_{FB}$ is the **flat-band voltage**: the gate voltage at which the bands are flat. $\phi_s=2\phi_F$ at strong inversion.
+
 ::: exam
 Choosing the region is half of the marks. Other favourites: enhancement or depletion type, the body effect, and why input resistance is so high. The physics of $V_T$ and the CMOS inverter are in Unit 2.
 :::

@@ -147,9 +147,9 @@ if (page === 'practice') {
   // Prefer unseen questions, then wrong ones; use at most 2 number-variants of one kind while others remain
   function choose(list, n) { const rank = (q) => { const s = S.q[q.id]; return s ? (s.ok ? 2 : 1) : 0; }; const used = {}, pick = [], rest = []; for (const q of mix([...list]).sort((a, b) => rank(a) - rank(b))) { const g = q.group; if (g && (used[g] || 0) >= 2) rest.push(q); else { if (g) used[g] = (used[g] || 0) + 1; pick.push(q); } } return mix([...pick, ...rest].slice(0, n)); }
   const fail = () => { box.hidden = false; setup.hidden = true; box.innerHTML = '<p class="empty">The questions did not load. Check your connection, then reload this page.</p>'; };
-  async function start(name, filter, n, exam, minutes) {
+  async function start(name, filter, n, exam, minutes, pickList) {
     let b; try { b = await bank(); } catch { return fail(); }
-    const qs = choose(b.filter(filter), n); if (!qs.length) return toast('No questions for this choice yet.');
+    const qs = pickList ? pickList(b) : choose(b.filter(filter), n); minutes ||= Math.round(qs.length * 1.2); if (!qs.length) return toast('No questions for this choice yet.');
     S.test = { name, ids: qs.map((q) => q.id), picks: {}, at: 0, exam, end: exam ? Date.now() + minutes * 6e4 : 0, began: Date.now() }; save(); run();
   }
   async function run() {
@@ -174,12 +174,14 @@ if (page === 'practice') {
     const tick = () => { if (!T.exam) return; const s = Math.max(0, Math.round((T.end - Date.now()) / 1000)); const c = $('#clock'); if (c) c.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')} left`; if (!s) { toast('Time is up.'); finish(); } };
     if (T.exam) clock = setInterval(tick, 1000); draw();
   }
-  const modes = { daily: () => start('Five mixed questions', (q) => q.full, 5, false), mock2: () => start('Paper 2 mock', (q) => q.paper === 2, 100, true, 120), mock1: () => start('Paper 1 mock', (q) => q.paper === 1, 50, true, 60) };
+  const modes = { full: () => start('Full exam', null, 150, true, 180, (b) => [...choose(b.filter((q) => q.paper === 1), 50), ...choose(b.filter((q) => q.paper === 2), 100)]), daily: () => start('Five mixed questions', (q) => q.full, 5, false), mock2: () => start('Paper 2 mock', (q) => q.paper === 2, 100, true, 120), mock1: () => start('Paper 1 mock', (q) => q.paper === 1, 50, true, 60) };
   $$('.mode').forEach((m) => { m.onclick = () => modes[m.dataset.mode](); });
   $('#custom').onsubmit = (e) => { e.preventDefault(); const f = new FormData(e.target), t = f.get('topic'), n = +f.get('count'), exam = f.get('show') === 'end'; start(e.target.topic.selectedOptions[0].textContent, (q) => (t.length === 1 ? q.paper === +t : q.topic === t), n, exam, n * 1.2); };
   if (S.tests.length) { $('#history').hidden = false; $('.past-tests').innerHTML = S.tests.slice(0, 8).map((t) => `<li><span>${esc(t.name)}</span><b>${t.ok} of ${t.of}</b><small>${new Date(t.t).toLocaleDateString(undefined, { day: 'numeric', month: 'short' })}</small></li>`).join(''); }
   if (S.test) { if (S.test.exam && S.test.end < Date.now()) run(); else { const b = document.createElement('p'); b.className = 'resume'; b.innerHTML = `<button type="button">Continue: ${esc(S.test.name)}, question ${S.test.at + 1}</button>`; b.onclick = run; $('.modes').before(b); } }
   else if (location.hash === '#daily') modes.daily();
+  const pid = /^#paper=([\w-]+)$/.exec(location.hash)?.[1];
+  if (pid && !(S.test && S.test.paper === pid)) { const name = JSON.parse($('#papernames').textContent)[pid]; if (name) start(name, null, 0, true, 0, (b) => b.filter((q) => q.id.startsWith(`${pid}-q`)).sort((x, y) => x.id.split('-q')[1] - y.id.split('-q')[1])).then(() => { if (S.test) { S.test.paper = pid; save(); } }); history.replaceState(null, '', location.pathname); }
 }
 
 /* Revision */

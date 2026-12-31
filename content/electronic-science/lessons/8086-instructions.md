@@ -123,6 +123,10 @@ These are orders to the **assembler**, not to the processor: `DB` (byte), `DW` (
 In **AX**: 000FH.
 :::
 
+## Also asked in the exam
+
+**Searching a table:** `CLD` first (move forward), then `REPNE SCASB`. **JCXZ** jumps when CX is 0. `STC` and `CLC` set and clear the carry flag to carry the result.
+
 ::: exam
 Follow short programs, results of MUL and DIV, `DAA`, what CALL and RET do, and flags after an ADD.
 :::

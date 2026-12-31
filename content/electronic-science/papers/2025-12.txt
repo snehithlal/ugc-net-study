@@ -617,7 +617,7 @@ Match the input impedance (A) in general, (B) $Z_L=0$, (C) $Z_L=\infty$, (D) $Z_
 = 1 Put each $Z_L$ in the general formula and the others follow.
 
 Q136 | maxwell | E
-Match (A) $\nabla\cdot D=\rho_v$, (B) $\nabla\cdot B=0$, (C) $\nabla\times E=-\partial B/\partial t$, (D) $\nabla\times H=J+\partial D/\partial t$ with the integral forms (I) $\oint D\cdot ds=\int\rho_v\,dv$, (II) $\oint B\cdot ds=0$, (III) $\oint E\cdot dl=-\frac{\partial}{\partial t}\int B\cdot ds$, (IV) $\oint H\cdot dl=\int(J+\frac{\partial D}{\partial t})\cdot ds$.
+Match (A) $\nabla\cdot D=\rho_v$, (B) $\nabla\cdot B=0$, (C) $\nabla\times E=-\partial B/\partial t$, (D) $\nabla\times H=J+\partial D/\partial t$ with (I) $\oint D\cdot ds=\int\rho_v\,dv$, (II) $\oint B\cdot ds=0$, (III) $\oint E\cdot dl=-\frac{\partial}{\partial t}\int B\cdot ds$, (IV) $\oint H\cdot dl=\int(J+\frac{\partial D}{\partial t})\cdot ds$.
 1) A-I, B-II, C-III, D-IV
 2) A-IV, B-I, C-II, D-III
 3) A-III, B-IV, C-I, D-II

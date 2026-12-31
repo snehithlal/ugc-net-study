@@ -108,6 +108,10 @@ Check: $Z_{in}=100^2/200=50$ Ω. It matches, but only near one frequency.
 - **Stub:** a short piece of line, open or shorted, placed in parallel to cancel the reactance
 - **Smith chart:** a map of impedance on the $\Gamma$ circle. The centre is a perfect match. One full turn is $\lambda/2$. Moving towards the generator is clockwise.
 
+## Also asked in the exam
+
+**Frequency capability from low to high:** open parallel wire, flexible coax, rigid coax, waveguide.
+
 ::: mistake
 - **Swapping the terms in $\Gamma$.** The load comes first: $Z_L-Z_0$.
 - **Using $\Gamma$ for power.** Power needs $|\Gamma|^2$.
